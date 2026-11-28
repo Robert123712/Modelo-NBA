@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-11-28T18:45:00.000575Z",
+ "generated_at": "2026-11-28T19:15:00.000526Z",
  "date_local": "2026-11-28",
  "games": [
   {
@@ -164,24 +164,24 @@
     "code": "IND"
    },
    "projection": {
-    "home_score": 119.5,
-    "away_score": 116.7
+    "home_score": 120.6,
+    "away_score": 117.6
    },
    "win_probability": {
-    "home": 0.5855,
-    "away": 0.4145
+    "home": 0.5891,
+    "away": 0.4109
    },
    "pick": {
     "market": "moneyline",
     "side": "home",
     "label": "Chicago Bulls ML"
    },
-   "data_warning": "Josh Giddey está en duda (questionable)",
+   "data_warning": "T.J. McConnell está en duda (questionable)",
    "spread": {
     "home": -4.0,
     "away": 4.0
    },
-   "total_points": 236.2,
+   "total_points": 238.2,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
@@ -189,20 +189,19 @@
      21.0
     ],
     "total": [
-     210.0,
-     263.0
+     212.0,
+     265.0
     ]
    },
    "game_warnings": [
-    "Josh Giddey está en duda (questionable)",
-    "Jalen Smith está en duda (probable)"
+    "T.J. McConnell está en duda (questionable)"
    ],
    "warnings": [],
    "key_factors": [
     {
      "label": "Los 4 modelos",
      "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a CHI. Margen de CHI: jugadores +3.1, Elo +4.4, equipo +2.1, cuatro factores +1.8.",
+     "detail": "4 de 4 modelos ven ganar a CHI. Margen de CHI: jugadores +3.4, Elo +4.4, equipo +2.1, cuatro factores +1.8.",
      "supports_pick": true
     },
     {
@@ -220,13 +219,13 @@
     {
      "label": "Bajas de IND",
      "favors": "home",
-     "detail": "Sin Tyrese Haliburton, T.J. McConnell, Ben Sheppard: IND pierde 3.2 puntos.",
+     "detail": "Sin Johnny Furphy, Tyrese Haliburton, Quenton Jackson: IND pierde 3.5 puntos.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "away",
-     "detail": "Con los minutos proyectados, la rotación de IND vale 0.8 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de IND vale 0.5 puntos más por partido.",
      "supports_pick": false
     }
    ]
@@ -321,50 +320,50 @@
     "code": "PHI"
    },
    "projection": {
-    "home_score": 114.8,
-    "away_score": 105.4
+    "home_score": 116.3,
+    "away_score": 105.7
    },
    "win_probability": {
-    "home": 0.7516,
-    "away": 0.2484
+    "home": 0.7779,
+    "away": 0.2221
    },
    "pick": {
     "market": "moneyline",
     "side": "home",
     "label": "Houston Rockets ML"
    },
-   "data_warning": "Dean Wade está en duda (day-to-day)",
+   "data_warning": "Kentavious Caldwell-Pope está en duda (questionable)",
    "spread": {
-    "home": -9.0,
-    "away": 9.0
+    "home": -11.0,
+    "away": 11.0
    },
-   "total_points": 220.1,
+   "total_points": 222.0,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
-     -9.0,
-     27.0
+     -8.0,
+     29.0
     ],
     "total": [
-     194.0,
-     246.0
+     196.0,
+     248.0
     ]
    },
    "game_warnings": [
-    "Dean Wade está en duda (day-to-day)"
+    "Kentavious Caldwell-Pope está en duda (questionable)"
    ],
    "warnings": [],
    "key_factors": [
     {
      "label": "Los 4 modelos",
      "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a HOU. Margen de HOU: jugadores +10.9, Elo +3.5, equipo +6.4, cuatro factores +7.1.",
+     "detail": "4 de 4 modelos ven ganar a HOU. Margen de HOU: jugadores +12.6, Elo +3.5, equipo +6.4, cuatro factores +7.1.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "home",
-     "detail": "Con los minutos proyectados, la rotación de HOU vale 7.2 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de HOU vale 9.0 puntos más por partido.",
      "supports_pick": true
     },
     {
@@ -382,7 +381,7 @@
     {
      "label": "Bajas de PHI",
      "favors": "home",
-     "detail": "Sin Jaylen Brown, Joel Embiid, LeBron James: PHI pierde 2.8 puntos.",
+     "detail": "Sin Dominick Barlow, Jaylen Brown, Joel Embiid: PHI pierde 4.6 puntos.",
      "supports_pick": true
     }
    ]
