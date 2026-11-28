@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-11-28T15:15:00.851624Z",
+ "generated_at": "2026-11-28T17:45:00.000585Z",
  "date_local": "2026-11-28",
  "games": [
   {
@@ -330,7 +330,7 @@
     "side": "home",
     "label": "Houston Rockets ML"
    },
-   "data_warning": "Steven Adams está en duda (questionable)",
+   "data_warning": "Dean Wade está en duda (day-to-day)",
    "spread": {
     "home": -9.0,
     "away": 9.0
@@ -348,7 +348,6 @@
     ]
    },
    "game_warnings": [
-    "Steven Adams está en duda (questionable)",
     "Dean Wade está en duda (day-to-day)"
    ],
    "warnings": [],
