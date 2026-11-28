@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-11-28T17:45:00.000585Z",
+ "generated_at": "2026-11-28T18:15:00.000502Z",
  "date_local": "2026-11-28",
  "games": [
   {
@@ -85,24 +85,24 @@
     "code": "BKN"
    },
    "projection": {
-    "home_score": 110.2,
-    "away_score": 102.8
+    "home_score": 110.4,
+    "away_score": 102.9
    },
    "win_probability": {
-    "home": 0.6996,
-    "away": 0.3004
+    "home": 0.7038,
+    "away": 0.2962
    },
    "pick": {
     "market": "moneyline",
     "side": "home",
     "label": "Charlotte Hornets ML"
    },
-   "data_warning": null,
+   "data_warning": "Grayson Allen está en duda (probable)",
    "spread": {
-    "home": -7.0,
-    "away": 7.0
+    "home": -8.0,
+    "away": 8.0
    },
-   "total_points": 213.0,
+   "total_points": 213.4,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
@@ -110,23 +110,25 @@
      25.0
     ],
     "total": [
-     187.0,
+     188.0,
      239.0
     ]
    },
-   "game_warnings": [],
+   "game_warnings": [
+    "Grayson Allen está en duda (probable)"
+   ],
    "warnings": [],
    "key_factors": [
     {
      "label": "Los 4 modelos",
      "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a CHA. Margen de CHA: jugadores +7.8, Elo +6.5, equipo +5.8, cuatro factores +9.1.",
+     "detail": "4 de 4 modelos ven ganar a CHA. Margen de CHA: jugadores +8.0, Elo +6.5, equipo +5.8, cuatro factores +9.1.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "home",
-     "detail": "Con los minutos proyectados, la rotación de CHA vale 4.2 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de CHA vale 4.5 puntos más por partido.",
      "supports_pick": true
     },
     {
@@ -144,7 +146,7 @@
     {
      "label": "Bajas de CHA",
      "favors": "away",
-     "detail": "Sin Grayson Allen, Kon Knueppel, Dennis Schroder: CHA pierde 3.3 puntos.",
+     "detail": "Sin Kon Knueppel, Dennis Schroder: CHA pierde 3.0 puntos.",
      "supports_pick": false
     }
    ]
