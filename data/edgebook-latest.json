@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-11-28T23:15:00.000570Z",
+ "generated_at": "2026-11-28T23:45:00.000598Z",
  "date_local": "2026-11-28",
  "games": [
   {
@@ -18,12 +18,12 @@
     "code": "IND"
    },
    "projection": {
-    "home_score": 120.6,
-    "away_score": 117.6
+    "home_score": 119.7,
+    "away_score": 117.0
    },
    "win_probability": {
-    "home": 0.5889,
-    "away": 0.4111
+    "home": 0.5793,
+    "away": 0.4207
    },
    "pick": {
     "market": "moneyline",
@@ -32,19 +32,19 @@
    },
    "data_warning": "T.J. McConnell está en duda (questionable)",
    "spread": {
-    "home": -4.0,
-    "away": 4.0
+    "home": -3.0,
+    "away": 3.0
    },
-   "total_points": 238.2,
+   "total_points": 236.8,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
      -15.0,
-     21.0
+     20.0
     ],
     "total": [
-     212.0,
-     265.0
+     211.0,
+     263.0
     ]
    },
    "game_warnings": [
@@ -55,7 +55,7 @@
     {
      "label": "Los 4 modelos",
      "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a CHI. Margen de CHI: jugadores +3.4, Elo +4.4, equipo +2.1, cuatro factores +1.8.",
+     "detail": "4 de 4 modelos ven ganar a CHI. Margen de CHI: jugadores +2.8, Elo +4.4, equipo +2.1, cuatro factores +1.8.",
      "supports_pick": true
     },
     {
@@ -73,13 +73,13 @@
     {
      "label": "Bajas de IND",
      "favors": "home",
-     "detail": "Sin Johnny Furphy, Tyrese Haliburton, Quenton Jackson: IND pierde 3.5 puntos.",
+     "detail": "Sin Johnny Furphy, Tyrese Haliburton, Quenton Jackson: IND pierde 2.9 puntos.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "away",
-     "detail": "Con los minutos proyectados, la rotación de IND vale 0.5 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de IND vale 1.1 puntos más por partido.",
      "supports_pick": false
     }
    ]
