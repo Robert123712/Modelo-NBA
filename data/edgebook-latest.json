@@ -2,86 +2,9 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-11-28T22:15:00.000539Z",
+ "generated_at": "2026-11-28T23:15:00.000570Z",
  "date_local": "2026-11-28",
  "games": [
-  {
-   "league_game_id": "401910047",
-   "espn_game_id": "401910047",
-   "starts_at": "2026-11-28T23:00Z",
-   "home": {
-    "name": "Charlotte Hornets",
-    "code": "CHA"
-   },
-   "away": {
-    "name": "Brooklyn Nets",
-    "code": "BKN"
-   },
-   "projection": {
-    "home_score": 110.5,
-    "away_score": 103.0
-   },
-   "win_probability": {
-    "home": 0.704,
-    "away": 0.296
-   },
-   "pick": {
-    "market": "moneyline",
-    "side": "home",
-    "label": "Charlotte Hornets ML"
-   },
-   "data_warning": null,
-   "spread": {
-    "home": -8.0,
-    "away": 8.0
-   },
-   "total_points": 213.4,
-   "season": 2027,
-   "intervals_80": {
-    "home_margin": [
-     -10.0,
-     25.0
-    ],
-    "total": [
-     188.0,
-     239.0
-    ]
-   },
-   "game_warnings": [],
-   "warnings": [],
-   "key_factors": [
-    {
-     "label": "Los 4 modelos",
-     "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a CHA. Margen de CHA: jugadores +8.0, Elo +6.5, equipo +5.8, cuatro factores +9.1.",
-     "supports_pick": true
-    },
-    {
-     "label": "Rotación",
-     "favors": "home",
-     "detail": "Con los minutos proyectados, la rotación de CHA vale 4.5 puntos más por partido.",
-     "supports_pick": true
-    },
-    {
-     "label": "Localía",
-     "favors": "home",
-     "detail": "Jugar en casa vale 1.7 puntos para CHA.",
-     "supports_pick": true
-    },
-    {
-     "label": "Descanso",
-     "favors": "home",
-     "detail": "BKN juega su segundo partido en dos noches: 1.9 puntos.",
-     "supports_pick": true
-    },
-    {
-     "label": "Bajas de CHA",
-     "favors": "away",
-     "detail": "Sin Kon Knueppel, Dennis Schroder: CHA pierde 3.1 puntos.",
-     "supports_pick": false
-    }
-   ]
-  },
   {
    "league_game_id": "401910048",
    "espn_game_id": "401910048",
@@ -386,6 +309,85 @@
      "label": "Localía",
      "favors": "home",
      "detail": "Jugar en casa vale 1.7 puntos para WSH.",
+     "supports_pick": false
+    }
+   ]
+  },
+  {
+   "league_game_id": "401910047",
+   "espn_game_id": "401910047",
+   "starts_at": "2026-11-28T23:00Z",
+   "home": {
+    "name": "Charlotte Hornets",
+    "code": "CHA"
+   },
+   "away": {
+    "name": "Brooklyn Nets",
+    "code": "BKN"
+   },
+   "projection": {
+    "home_score": 110.4,
+    "away_score": 102.9
+   },
+   "win_probability": {
+    "home": 0.7038,
+    "away": 0.2962
+   },
+   "pick": {
+    "market": "moneyline",
+    "side": "home",
+    "label": "Charlotte Hornets ML"
+   },
+   "data_warning": "Grayson Allen está en duda (probable)",
+   "spread": {
+    "home": -8.0,
+    "away": 8.0
+   },
+   "total_points": 213.4,
+   "season": 2027,
+   "intervals_80": {
+    "home_margin": [
+     -10.0,
+     25.0
+    ],
+    "total": [
+     188.0,
+     239.0
+    ]
+   },
+   "game_warnings": [
+    "Grayson Allen está en duda (probable)"
+   ],
+   "warnings": [],
+   "key_factors": [
+    {
+     "label": "Los 4 modelos",
+     "favors": "home",
+     "detail": "4 de 4 modelos ven ganar a CHA. Margen de CHA: jugadores +8.0, Elo +6.5, equipo +5.8, cuatro factores +9.1.",
+     "supports_pick": true
+    },
+    {
+     "label": "Rotación",
+     "favors": "home",
+     "detail": "Con los minutos proyectados, la rotación de CHA vale 4.5 puntos más por partido.",
+     "supports_pick": true
+    },
+    {
+     "label": "Localía",
+     "favors": "home",
+     "detail": "Jugar en casa vale 1.7 puntos para CHA.",
+     "supports_pick": true
+    },
+    {
+     "label": "Descanso",
+     "favors": "home",
+     "detail": "BKN juega su segundo partido en dos noches: 1.9 puntos.",
+     "supports_pick": true
+    },
+    {
+     "label": "Bajas de CHA",
+     "favors": "away",
+     "detail": "Sin Kon Knueppel, Dennis Schroder: CHA pierde 3.0 puntos.",
      "supports_pick": false
     }
    ]
