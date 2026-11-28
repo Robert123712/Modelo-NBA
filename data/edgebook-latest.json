@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-11-28T05:45:00.000532Z",
+ "generated_at": "2026-11-28T15:15:00.851624Z",
  "date_local": "2026-11-28",
  "games": [
   {
@@ -22,8 +22,8 @@
     "away_score": 111.0
    },
    "win_probability": {
-    "home": 0.4037,
-    "away": 0.5963
+    "home": 0.4038,
+    "away": 0.5962
    },
    "pick": {
     "market": "moneyline",
@@ -318,12 +318,12 @@
     "code": "PHI"
    },
    "projection": {
-    "home_score": 115.5,
-    "away_score": 105.0
+    "home_score": 114.8,
+    "away_score": 105.4
    },
    "win_probability": {
-    "home": 0.7733,
-    "away": 0.2267
+    "home": 0.7516,
+    "away": 0.2484
    },
    "pick": {
     "market": "moneyline",
@@ -332,36 +332,37 @@
    },
    "data_warning": "Steven Adams está en duda (questionable)",
    "spread": {
-    "home": -10.0,
-    "away": 10.0
+    "home": -9.0,
+    "away": 9.0
    },
-   "total_points": 220.5,
+   "total_points": 220.1,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
-     -8.0,
-     28.0
+     -9.0,
+     27.0
     ],
     "total": [
-     195.0,
+     194.0,
      246.0
     ]
    },
    "game_warnings": [
-    "Steven Adams está en duda (questionable)"
+    "Steven Adams está en duda (questionable)",
+    "Dean Wade está en duda (day-to-day)"
    ],
    "warnings": [],
    "key_factors": [
     {
      "label": "Los 4 modelos",
      "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a HOU. Margen de HOU: jugadores +12.3, Elo +3.5, equipo +6.4, cuatro factores +7.1.",
+     "detail": "4 de 4 modelos ven ganar a HOU. Margen de HOU: jugadores +10.9, Elo +3.5, equipo +6.4, cuatro factores +7.1.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "home",
-     "detail": "Con los minutos proyectados, la rotación de HOU vale 8.7 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de HOU vale 7.2 puntos más por partido.",
      "supports_pick": true
     },
     {
@@ -379,14 +380,12 @@
     {
      "label": "Bajas de PHI",
      "favors": "home",
-     "detail": "Sin Jaylen Brown, Joel Embiid, LeBron James: PHI pierde 4.2 puntos.",
+     "detail": "Sin Jaylen Brown, Joel Embiid, LeBron James: PHI pierde 2.8 puntos.",
      "supports_pick": true
     }
    ]
   }
  ],
  "skipped_without_id": 0,
- "warnings": [
-  "Sin alineaciones de la NBA (HTTPError); titular del partido anterior"
- ]
+ "warnings": []
 }
