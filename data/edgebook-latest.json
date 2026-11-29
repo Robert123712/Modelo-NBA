@@ -2,74 +2,9 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-11-29T20:15:00.000568Z",
+ "generated_at": "2026-11-29T20:45:00.000532Z",
  "date_local": "2026-11-29",
  "games": [
-  {
-   "league_game_id": "401910054",
-   "espn_game_id": "401910054",
-   "starts_at": "2026-11-29T20:30Z",
-   "home": {
-    "name": "Cleveland Cavaliers",
-    "code": "CLE"
-   },
-   "away": {
-    "name": "Miami Heat",
-    "code": "MIA"
-   },
-   "projection": {
-    "home_score": 122.9,
-    "away_score": 120.5
-   },
-   "win_probability": {
-    "home": 0.568,
-    "away": 0.432
-   },
-   "pick": {
-    "market": "moneyline",
-    "side": "home",
-    "label": "Cleveland Cavaliers ML"
-   },
-   "data_warning": null,
-   "spread": {
-    "home": -3.0,
-    "away": 3.0
-   },
-   "total_points": 243.4,
-   "season": 2027,
-   "intervals_80": {
-    "home_margin": [
-     -15.0,
-     20.0
-    ],
-    "total": [
-     218.0,
-     269.0
-    ]
-   },
-   "game_warnings": [],
-   "warnings": [],
-   "key_factors": [
-    {
-     "label": "Los 4 modelos",
-     "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a CLE. Margen de CLE: jugadores +2.7, Elo +0.8, equipo +1.5, cuatro factores +0.3.",
-     "supports_pick": true
-    },
-    {
-     "label": "Rotación",
-     "favors": "home",
-     "detail": "Con los minutos proyectados, la rotación de CLE vale 0.9 puntos más por partido.",
-     "supports_pick": true
-    },
-    {
-     "label": "Localía",
-     "favors": "home",
-     "detail": "Jugar en casa vale 1.8 puntos para CLE.",
-     "supports_pick": true
-    }
-   ]
-  },
   {
    "league_game_id": "401910051",
    "espn_game_id": "401910051",
@@ -84,55 +19,53 @@
    },
    "projection": {
     "home_score": 117.0,
-    "away_score": 117.7
+    "away_score": 117.2
    },
    "win_probability": {
-    "home": 0.4832,
-    "away": 0.5168
+    "home": 0.4974,
+    "away": 0.5026
    },
    "pick": {
     "market": "moneyline",
     "side": "away",
     "label": "Los Angeles Lakers ML"
    },
-   "data_warning": "Isaiah Stewart está en duda (questionable)",
+   "data_warning": null,
    "spread": {
     "home": 1.0,
     "away": -1.0
    },
-   "total_points": 234.8,
+   "total_points": 234.2,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
-     -19.0,
+     -18.0,
      17.0
     ],
     "total": [
-     209.0,
-     261.0
+     208.0,
+     260.0
     ]
    },
-   "game_warnings": [
-    "Isaiah Stewart está en duda (questionable)"
-   ],
+   "game_warnings": [],
    "warnings": [],
    "key_factors": [
     {
      "label": "Los 4 modelos",
      "favors": "away",
-     "detail": "3 de 4 modelos ven ganar a LAL. Margen de LAL: jugadores +1.5, Elo +0.5, equipo -0.8, cuatro factores +3.2.",
+     "detail": "3 de 4 modelos ven ganar a LAL. Margen de LAL: jugadores +0.7, Elo +0.5, equipo -0.8, cuatro factores +3.2.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "away",
-     "detail": "Con los minutos proyectados, la rotación de LAL vale 3.2 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de LAL vale 2.5 puntos más por partido.",
      "supports_pick": true
     },
     {
      "label": "Bajas de MEM",
      "favors": "away",
-     "detail": "Sin Cameron Boozer, Zach Edey, Jerami Grant: MEM pierde 3.3 puntos.",
+     "detail": "Sin Cameron Boozer, Zach Edey, Jerami Grant: MEM pierde 2.5 puntos.",
      "supports_pick": true
     },
     {
@@ -706,6 +639,71 @@
      "favors": "home",
      "detail": "Sin LaMelo Ball, Jaylen Clark, Donte DiVincenzo: MIN pierde 0.9 puntos.",
      "supports_pick": false
+    }
+   ]
+  },
+  {
+   "league_game_id": "401910054",
+   "espn_game_id": "401910054",
+   "starts_at": "2026-11-29T20:30Z",
+   "home": {
+    "name": "Cleveland Cavaliers",
+    "code": "CLE"
+   },
+   "away": {
+    "name": "Miami Heat",
+    "code": "MIA"
+   },
+   "projection": {
+    "home_score": 122.9,
+    "away_score": 120.5
+   },
+   "win_probability": {
+    "home": 0.568,
+    "away": 0.432
+   },
+   "pick": {
+    "market": "moneyline",
+    "side": "home",
+    "label": "Cleveland Cavaliers ML"
+   },
+   "data_warning": null,
+   "spread": {
+    "home": -3.0,
+    "away": 3.0
+   },
+   "total_points": 243.4,
+   "season": 2027,
+   "intervals_80": {
+    "home_margin": [
+     -15.0,
+     20.0
+    ],
+    "total": [
+     218.0,
+     269.0
+    ]
+   },
+   "game_warnings": [],
+   "warnings": [],
+   "key_factors": [
+    {
+     "label": "Los 4 modelos",
+     "favors": "home",
+     "detail": "4 de 4 modelos ven ganar a CLE. Margen de CLE: jugadores +2.7, Elo +0.8, equipo +1.5, cuatro factores +0.3.",
+     "supports_pick": true
+    },
+    {
+     "label": "Rotación",
+     "favors": "home",
+     "detail": "Con los minutos proyectados, la rotación de CLE vale 0.9 puntos más por partido.",
+     "supports_pick": true
+    },
+    {
+     "label": "Localía",
+     "favors": "home",
+     "detail": "Jugar en casa vale 1.8 puntos para CLE.",
+     "supports_pick": true
     }
    ]
   }
