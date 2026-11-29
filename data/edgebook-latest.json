@@ -2,80 +2,9 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-11-29T21:45:00.000490Z",
+ "generated_at": "2026-11-29T22:15:00.000548Z",
  "date_local": "2026-11-29",
  "games": [
-  {
-   "league_game_id": "401910053",
-   "espn_game_id": "401910053",
-   "starts_at": "2026-11-29T22:00Z",
-   "home": {
-    "name": "Utah Jazz",
-    "code": "UTAH"
-   },
-   "away": {
-    "name": "Phoenix Suns",
-    "code": "PHX"
-   },
-   "projection": {
-    "home_score": 109.8,
-    "away_score": 113.9
-   },
-   "win_probability": {
-    "home": 0.3822,
-    "away": 0.6178
-   },
-   "pick": {
-    "market": "moneyline",
-    "side": "away",
-    "label": "Phoenix Suns ML"
-   },
-   "data_warning": null,
-   "spread": {
-    "home": 5.0,
-    "away": -5.0
-   },
-   "total_points": 223.8,
-   "season": 2027,
-   "intervals_80": {
-    "home_margin": [
-     -22.0,
-     14.0
-    ],
-    "total": [
-     198.0,
-     250.0
-    ]
-   },
-   "game_warnings": [],
-   "warnings": [],
-   "key_factors": [
-    {
-     "label": "Los 4 modelos",
-     "favors": "away",
-     "detail": "4 de 4 modelos ven ganar a PHX. Margen de PHX: jugadores +4.3, Elo +4.8, equipo +3.6, cuatro factores +3.7.",
-     "supports_pick": true
-    },
-    {
-     "label": "Rotación",
-     "favors": "away",
-     "detail": "Con los minutos proyectados, la rotación de PHX vale 6.0 puntos más por partido.",
-     "supports_pick": true
-    },
-    {
-     "label": "Bajas de UTAH",
-     "favors": "away",
-     "detail": "Sin Jaren Jackson Jr., Lauri Markkanen, Svi Mykhailiuk: UTAH pierde 2.8 puntos.",
-     "supports_pick": true
-    },
-    {
-     "label": "Localía",
-     "favors": "home",
-     "detail": "Jugar en casa vale 1.7 puntos para UTAH.",
-     "supports_pick": false
-    }
-   ]
-  },
   {
    "league_game_id": "401910055",
    "espn_game_id": "401910055",
@@ -89,24 +18,24 @@
     "code": "ORL"
    },
    "projection": {
-    "home_score": 109.0,
-    "away_score": 100.1
+    "home_score": 108.8,
+    "away_score": 100.0
    },
    "win_probability": {
-    "home": 0.7357,
-    "away": 0.2643
+    "home": 0.7358,
+    "away": 0.2642
    },
    "pick": {
     "market": "moneyline",
     "side": "home",
     "label": "Detroit Pistons ML"
    },
-   "data_warning": "Anthony Black está en duda (questionable)",
+   "data_warning": null,
    "spread": {
     "home": -9.0,
     "away": 9.0
    },
-   "total_points": 209.1,
+   "total_points": 208.8,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
@@ -114,13 +43,11 @@
      27.0
     ],
     "total": [
-     184.0,
-     235.0
+     183.0,
+     234.0
     ]
    },
-   "game_warnings": [
-    "Anthony Black está en duda (questionable)"
-   ],
+   "game_warnings": [],
    "warnings": [],
    "key_factors": [
     {
@@ -310,12 +237,12 @@
     "code": "NO"
    },
    "projection": {
-    "home_score": 119.8,
-    "away_score": 108.7
+    "home_score": 120.1,
+    "away_score": 108.1
    },
    "win_probability": {
-    "home": 0.786,
-    "away": 0.214
+    "home": 0.8046,
+    "away": 0.1954
    },
    "pick": {
     "market": "moneyline",
@@ -324,15 +251,15 @@
    },
    "data_warning": "Robert Williams III está en duda (questionable)",
    "spread": {
-    "home": -11.0,
-    "away": 11.0
+    "home": -12.0,
+    "away": 12.0
    },
-   "total_points": 228.5,
+   "total_points": 228.2,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
-     -7.0,
-     29.0
+     -6.0,
+     30.0
     ],
     "total": [
      203.0,
@@ -340,27 +267,32 @@
     ]
    },
    "game_warnings": [
-    "Robert Williams III está en duda (questionable)",
-    "Zion Williamson está en duda (questionable)"
+    "Robert Williams III está en duda (questionable)"
    ],
    "warnings": [],
    "key_factors": [
     {
      "label": "Los 4 modelos",
      "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a POR. Margen de POR: jugadores +10.4, Elo +12.1, equipo +12.2, cuatro factores +8.4.",
+     "detail": "4 de 4 modelos ven ganar a POR. Margen de POR: jugadores +11.7, Elo +12.1, equipo +12.2, cuatro factores +8.4.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "home",
-     "detail": "Con los minutos proyectados, la rotación de POR vale 8.6 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de POR vale 9.9 puntos más por partido.",
      "supports_pick": true
     },
     {
      "label": "Localía",
      "favors": "home",
      "detail": "Jugar en casa vale 1.8 puntos para POR.",
+     "supports_pick": true
+    },
+    {
+     "label": "Bajas de NO",
+     "favors": "home",
+     "detail": "Sin Bennedict Mathurin, Dejounte Murray, Jaron Pierre Jr.: NO pierde 1.4 puntos.",
      "supports_pick": true
     }
    ]
@@ -706,6 +638,79 @@
      "label": "Bajas de SA",
      "favors": "away",
      "detail": "Sin Tobias Harris: SA pierde 2.0 puntos.",
+     "supports_pick": false
+    }
+   ]
+  },
+  {
+   "league_game_id": "401910053",
+   "espn_game_id": "401910053",
+   "starts_at": "2026-11-29T22:00Z",
+   "home": {
+    "name": "Utah Jazz",
+    "code": "UTAH"
+   },
+   "away": {
+    "name": "Phoenix Suns",
+    "code": "PHX"
+   },
+   "projection": {
+    "home_score": 110.4,
+    "away_score": 114.8
+   },
+   "win_probability": {
+    "home": 0.3742,
+    "away": 0.6258
+   },
+   "pick": {
+    "market": "moneyline",
+    "side": "away",
+    "label": "Phoenix Suns ML"
+   },
+   "data_warning": "Mo Bamba está en duda (questionable)",
+   "spread": {
+    "home": 5.0,
+    "away": -5.0
+   },
+   "total_points": 225.2,
+   "season": 2027,
+   "intervals_80": {
+    "home_margin": [
+     -22.0,
+     14.0
+    ],
+    "total": [
+     199.0,
+     251.0
+    ]
+   },
+   "game_warnings": [
+    "Mo Bamba está en duda (questionable)"
+   ],
+   "warnings": [],
+   "key_factors": [
+    {
+     "label": "Los 4 modelos",
+     "favors": "away",
+     "detail": "4 de 4 modelos ven ganar a PHX. Margen de PHX: jugadores +4.7, Elo +4.8, equipo +3.6, cuatro factores +3.7.",
+     "supports_pick": true
+    },
+    {
+     "label": "Rotación",
+     "favors": "away",
+     "detail": "Con los minutos proyectados, la rotación de PHX vale 6.4 puntos más por partido.",
+     "supports_pick": true
+    },
+    {
+     "label": "Bajas de UTAH",
+     "favors": "away",
+     "detail": "Sin Jaren Jackson Jr., Lauri Markkanen: UTAH pierde 3.2 puntos.",
+     "supports_pick": true
+    },
+    {
+     "label": "Localía",
+     "favors": "home",
+     "detail": "Jugar en casa vale 1.7 puntos para UTAH.",
      "supports_pick": false
     }
    ]
