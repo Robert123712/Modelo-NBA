@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-11-29T16:15:00.000571Z",
+ "generated_at": "2026-11-29T17:45:00.000567Z",
  "date_local": "2026-11-29",
  "games": [
   {
@@ -377,12 +377,12 @@
     "code": "ATL"
    },
    "projection": {
-    "home_score": 113.0,
-    "away_score": 104.5
+    "home_score": 113.5,
+    "away_score": 105.0
    },
    "win_probability": {
-    "home": 0.7291,
-    "away": 0.2709
+    "home": 0.7318,
+    "away": 0.2682
    },
    "pick": {
     "market": "moneyline",
@@ -394,7 +394,7 @@
     "home": -9.0,
     "away": 9.0
    },
-   "total_points": 217.6,
+   "total_points": 218.5,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
@@ -402,27 +402,27 @@
      26.0
     ],
     "total": [
-     192.0,
-     243.0
+     193.0,
+     244.0
     ]
    },
    "game_warnings": [
     "OG Anunoby está en duda (questionable)",
     "Josh Hart está en duda (questionable)",
-    "Miles McBride está en duda (questionable)"
+    "Miles McBride está en duda (probable)"
    ],
    "warnings": [],
    "key_factors": [
     {
      "label": "Los 4 modelos",
      "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a NY. Margen de NY: jugadores +9.0, Elo +6.8, equipo +6.6, cuatro factores +6.5.",
+     "detail": "4 de 4 modelos ven ganar a NY. Margen de NY: jugadores +9.1, Elo +6.8, equipo +6.6, cuatro factores +6.5.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "home",
-     "detail": "Con los minutos proyectados, la rotación de NY vale 7.3 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de NY vale 7.4 puntos más por partido.",
      "supports_pick": true
     },
     {
@@ -547,8 +547,7 @@
     ]
    },
    "game_warnings": [
-    "Ja Morant está en duda (questionable)",
-    "Bennedict Mathurin está en duda (questionable)"
+    "Ja Morant está en duda (questionable)"
    ],
    "warnings": [],
    "key_factors": [
