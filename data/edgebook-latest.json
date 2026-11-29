@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-11-29T17:45:00.000567Z",
+ "generated_at": "2026-11-29T18:15:00.000586Z",
  "date_local": "2026-11-29",
  "games": [
   {
@@ -296,52 +296,50 @@
     "code": "ORL"
    },
    "projection": {
-    "home_score": 108.4,
-    "away_score": 100.2
+    "home_score": 109.0,
+    "away_score": 100.1
    },
    "win_probability": {
-    "home": 0.721,
-    "away": 0.279
+    "home": 0.7357,
+    "away": 0.2643
    },
    "pick": {
     "market": "moneyline",
     "side": "home",
     "label": "Detroit Pistons ML"
    },
-   "data_warning": "Duncan Robinson está en duda (doubtful)",
+   "data_warning": "Anthony Black está en duda (questionable)",
    "spread": {
-    "home": -8.0,
-    "away": 8.0
+    "home": -9.0,
+    "away": 9.0
    },
-   "total_points": 208.6,
+   "total_points": 209.1,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
-     -10.0,
-     26.0
+     -9.0,
+     27.0
     ],
     "total": [
-     183.0,
-     234.0
+     184.0,
+     235.0
     ]
    },
    "game_warnings": [
-    "Duncan Robinson está en duda (doubtful)",
-    "Anthony Black está en duda (day-to-day)",
-    "Kevin Porter Jr. está en duda (day-to-day)"
+    "Anthony Black está en duda (questionable)"
    ],
    "warnings": [],
    "key_factors": [
     {
      "label": "Los 4 modelos",
      "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a DET. Margen de DET: jugadores +8.2, Elo +7.5, equipo +7.9, cuatro factores +7.5.",
+     "detail": "4 de 4 modelos ven ganar a DET. Margen de DET: jugadores +9.1, Elo +7.5, equipo +7.9, cuatro factores +7.5.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "home",
-     "detail": "Con los minutos proyectados, la rotación de DET vale 4.6 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de DET vale 5.6 puntos más por partido.",
      "supports_pick": true
     },
     {
@@ -359,7 +357,7 @@
     {
      "label": "Bajas de ORL",
      "favors": "home",
-     "detail": "Sin Paolo Banchero: ORL pierde 0.9 puntos.",
+     "detail": "Sin Paolo Banchero, Kevin Porter Jr.: ORL pierde 1.8 puntos.",
      "supports_pick": true
     }
    ]
@@ -585,23 +583,23 @@
    },
    "projection": {
     "home_score": 111.4,
-    "away_score": 109.1
+    "away_score": 109.0
    },
    "win_probability": {
-    "home": 0.5665,
-    "away": 0.4335
+    "home": 0.5689,
+    "away": 0.4311
    },
    "pick": {
     "market": "moneyline",
     "side": "home",
     "label": "Golden State Warriors ML"
    },
-   "data_warning": null,
+   "data_warning": "Gui Santos está en duda (questionable)",
    "spread": {
     "home": -3.0,
     "away": 3.0
    },
-   "total_points": 220.5,
+   "total_points": 220.3,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
@@ -610,16 +608,18 @@
     ],
     "total": [
      195.0,
-     247.0
+     246.0
     ]
    },
-   "game_warnings": [],
+   "game_warnings": [
+    "Gui Santos está en duda (questionable)"
+   ],
    "warnings": [],
    "key_factors": [
     {
      "label": "Los 4 modelos",
      "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a GS. Margen de GS: jugadores +1.6, Elo +4.7, equipo +4.1, cuatro factores +1.7.",
+     "detail": "4 de 4 modelos ven ganar a GS. Margen de GS: jugadores +1.7, Elo +4.7, equipo +4.1, cuatro factores +1.7.",
      "supports_pick": true
     },
     {
@@ -631,7 +631,7 @@
     {
      "label": "Bajas de GS",
      "favors": "away",
-     "detail": "Sin Jimmy Butler III, Stephen Curry, Moses Moody: GS pierde 6.6 puntos.",
+     "detail": "Sin Jimmy Butler III, Stephen Curry, Moses Moody: GS pierde 6.4 puntos.",
      "supports_pick": false
     }
    ]
