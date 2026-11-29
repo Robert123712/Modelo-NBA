@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-11-28T23:45:00.000598Z",
+ "generated_at": "2026-11-29T00:15:00.000555Z",
  "date_local": "2026-11-28",
  "games": [
   {
@@ -18,44 +18,42 @@
     "code": "IND"
    },
    "projection": {
-    "home_score": 119.7,
-    "away_score": 117.0
+    "home_score": 120.5,
+    "away_score": 118.2
    },
    "win_probability": {
-    "home": 0.5793,
-    "away": 0.4207
+    "home": 0.569,
+    "away": 0.431
    },
    "pick": {
     "market": "moneyline",
     "side": "home",
     "label": "Chicago Bulls ML"
    },
-   "data_warning": "T.J. McConnell está en duda (questionable)",
+   "data_warning": null,
    "spread": {
     "home": -3.0,
     "away": 3.0
    },
-   "total_points": 236.8,
+   "total_points": 238.8,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
-     -15.0,
+     -16.0,
      20.0
     ],
     "total": [
-     211.0,
-     263.0
+     213.0,
+     265.0
     ]
    },
-   "game_warnings": [
-    "T.J. McConnell está en duda (questionable)"
-   ],
+   "game_warnings": [],
    "warnings": [],
    "key_factors": [
     {
      "label": "Los 4 modelos",
      "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a CHI. Margen de CHI: jugadores +2.8, Elo +4.4, equipo +2.1, cuatro factores +1.8.",
+     "detail": "4 de 4 modelos ven ganar a CHI. Margen de CHI: jugadores +2.3, Elo +4.4, equipo +2.1, cuatro factores +1.8.",
      "supports_pick": true
     },
     {
@@ -73,13 +71,13 @@
     {
      "label": "Bajas de IND",
      "favors": "home",
-     "detail": "Sin Johnny Furphy, Tyrese Haliburton, Quenton Jackson: IND pierde 2.9 puntos.",
+     "detail": "Sin Johnny Furphy, Tyrese Haliburton, Quenton Jackson: IND pierde 2.4 puntos.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "away",
-     "detail": "Con los minutos proyectados, la rotación de IND vale 1.1 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de IND vale 1.6 puntos más por partido.",
      "supports_pick": false
     }
    ]
