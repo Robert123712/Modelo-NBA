@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-11-29T15:15:00.523421Z",
+ "generated_at": "2026-11-29T16:15:00.000571Z",
  "date_local": "2026-11-29",
  "games": [
   {
@@ -95,7 +95,7 @@
     "side": "away",
     "label": "Los Angeles Lakers ML"
    },
-   "data_warning": "Zach Edey está en duda (doubtful)",
+   "data_warning": "Isaiah Stewart está en duda (questionable)",
    "spread": {
     "home": 1.0,
     "away": -1.0
@@ -113,7 +113,6 @@
     ]
    },
    "game_warnings": [
-    "Zach Edey está en duda (doubtful)",
     "Isaiah Stewart está en duda (questionable)"
    ],
    "warnings": [],
@@ -133,7 +132,7 @@
     {
      "label": "Bajas de MEM",
      "favors": "away",
-     "detail": "Sin Cameron Boozer, Jerami Grant, GG Jackson: MEM pierde 3.3 puntos.",
+     "detail": "Sin Cameron Boozer, Zach Edey, Jerami Grant: MEM pierde 3.3 puntos.",
      "supports_pick": true
     },
     {
@@ -157,28 +156,28 @@
     "code": "BOS"
    },
    "projection": {
-    "home_score": 107.4,
-    "away_score": 105.1
+    "home_score": 107.6,
+    "away_score": 105.5
    },
    "win_probability": {
-    "home": 0.5676,
-    "away": 0.4324
+    "home": 0.5627,
+    "away": 0.4373
    },
    "pick": {
     "market": "moneyline",
     "side": "home",
     "label": "San Antonio Spurs ML"
    },
-   "data_warning": "Keldon Johnson está en duda (questionable)",
+   "data_warning": "Mitchell Robinson está en duda (questionable)",
    "spread": {
     "home": -3.0,
     "away": 3.0
    },
-   "total_points": 212.5,
+   "total_points": 213.1,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
-     -15.0,
+     -16.0,
      20.0
     ],
     "total": [
@@ -187,7 +186,6 @@
     ]
    },
    "game_warnings": [
-    "Keldon Johnson está en duda (questionable)",
     "Mitchell Robinson está en duda (questionable)"
    ],
    "warnings": [],
@@ -195,7 +193,7 @@
     {
      "label": "Los 4 modelos",
      "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a SA. Margen de SA: jugadores +1.8, Elo +5.6, equipo +3.8, cuatro factores +2.9.",
+     "detail": "4 de 4 modelos ven ganar a SA. Margen de SA: jugadores +1.5, Elo +5.6, equipo +3.8, cuatro factores +2.9.",
      "supports_pick": true
     },
     {
@@ -207,7 +205,7 @@
     {
      "label": "Bajas de SA",
      "favors": "away",
-     "detail": "Sin Tobias Harris: SA pierde 1.8 puntos.",
+     "detail": "Sin Tobias Harris: SA pierde 2.0 puntos.",
      "supports_pick": false
     }
    ]
