@@ -2,145 +2,9 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-11-29T20:45:00.000532Z",
+ "generated_at": "2026-11-29T21:15:00.000522Z",
  "date_local": "2026-11-29",
  "games": [
-  {
-   "league_game_id": "401910051",
-   "espn_game_id": "401910051",
-   "starts_at": "2026-11-29T21:00Z",
-   "home": {
-    "name": "Memphis Grizzlies",
-    "code": "MEM"
-   },
-   "away": {
-    "name": "Los Angeles Lakers",
-    "code": "LAL"
-   },
-   "projection": {
-    "home_score": 117.0,
-    "away_score": 117.2
-   },
-   "win_probability": {
-    "home": 0.4974,
-    "away": 0.5026
-   },
-   "pick": {
-    "market": "moneyline",
-    "side": "away",
-    "label": "Los Angeles Lakers ML"
-   },
-   "data_warning": null,
-   "spread": {
-    "home": 1.0,
-    "away": -1.0
-   },
-   "total_points": 234.2,
-   "season": 2027,
-   "intervals_80": {
-    "home_margin": [
-     -18.0,
-     17.0
-    ],
-    "total": [
-     208.0,
-     260.0
-    ]
-   },
-   "game_warnings": [],
-   "warnings": [],
-   "key_factors": [
-    {
-     "label": "Los 4 modelos",
-     "favors": "away",
-     "detail": "3 de 4 modelos ven ganar a LAL. Margen de LAL: jugadores +0.7, Elo +0.5, equipo -0.8, cuatro factores +3.2.",
-     "supports_pick": true
-    },
-    {
-     "label": "Rotación",
-     "favors": "away",
-     "detail": "Con los minutos proyectados, la rotación de LAL vale 2.5 puntos más por partido.",
-     "supports_pick": true
-    },
-    {
-     "label": "Bajas de MEM",
-     "favors": "away",
-     "detail": "Sin Cameron Boozer, Zach Edey, Jerami Grant: MEM pierde 2.5 puntos.",
-     "supports_pick": true
-    },
-    {
-     "label": "Localía",
-     "favors": "home",
-     "detail": "Jugar en casa vale 1.7 puntos para MEM.",
-     "supports_pick": false
-    }
-   ]
-  },
-  {
-   "league_game_id": "401910052",
-   "espn_game_id": "401910052",
-   "starts_at": "2026-11-29T21:00Z",
-   "home": {
-    "name": "San Antonio Spurs",
-    "code": "SA"
-   },
-   "away": {
-    "name": "Boston Celtics",
-    "code": "BOS"
-   },
-   "projection": {
-    "home_score": 107.7,
-    "away_score": 105.5
-   },
-   "win_probability": {
-    "home": 0.5638,
-    "away": 0.4362
-   },
-   "pick": {
-    "market": "moneyline",
-    "side": "home",
-    "label": "San Antonio Spurs ML"
-   },
-   "data_warning": null,
-   "spread": {
-    "home": -3.0,
-    "away": 3.0
-   },
-   "total_points": 213.2,
-   "season": 2027,
-   "intervals_80": {
-    "home_margin": [
-     -16.0,
-     20.0
-    ],
-    "total": [
-     187.0,
-     239.0
-    ]
-   },
-   "game_warnings": [],
-   "warnings": [],
-   "key_factors": [
-    {
-     "label": "Los 4 modelos",
-     "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a SA. Margen de SA: jugadores +1.6, Elo +5.6, equipo +3.8, cuatro factores +2.9.",
-     "supports_pick": true
-    },
-    {
-     "label": "Localía",
-     "favors": "home",
-     "detail": "Jugar en casa vale 1.7 puntos para SA.",
-     "supports_pick": true
-    },
-    {
-     "label": "Bajas de SA",
-     "favors": "away",
-     "detail": "Sin Tobias Harris: SA pierde 2.0 puntos.",
-     "supports_pick": false
-    }
-   ]
-  },
   {
    "league_game_id": "401910053",
    "espn_game_id": "401910053",
@@ -154,24 +18,24 @@
     "code": "PHX"
    },
    "projection": {
-    "home_score": 110.4,
-    "away_score": 114.8
+    "home_score": 109.8,
+    "away_score": 113.9
    },
    "win_probability": {
-    "home": 0.3742,
-    "away": 0.6258
+    "home": 0.3822,
+    "away": 0.6178
    },
    "pick": {
     "market": "moneyline",
     "side": "away",
     "label": "Phoenix Suns ML"
    },
-   "data_warning": "Mo Bamba está en duda (questionable)",
+   "data_warning": null,
    "spread": {
     "home": 5.0,
     "away": -5.0
    },
-   "total_points": 225.2,
+   "total_points": 223.8,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
@@ -179,31 +43,29 @@
      14.0
     ],
     "total": [
-     199.0,
-     251.0
+     198.0,
+     250.0
     ]
    },
-   "game_warnings": [
-    "Mo Bamba está en duda (questionable)"
-   ],
+   "game_warnings": [],
    "warnings": [],
    "key_factors": [
     {
      "label": "Los 4 modelos",
      "favors": "away",
-     "detail": "4 de 4 modelos ven ganar a PHX. Margen de PHX: jugadores +4.7, Elo +4.8, equipo +3.6, cuatro factores +3.7.",
+     "detail": "4 de 4 modelos ven ganar a PHX. Margen de PHX: jugadores +4.3, Elo +4.8, equipo +3.6, cuatro factores +3.7.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "away",
-     "detail": "Con los minutos proyectados, la rotación de PHX vale 6.4 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de PHX vale 6.0 puntos más por partido.",
      "supports_pick": true
     },
     {
      "label": "Bajas de UTAH",
      "favors": "away",
-     "detail": "Sin Jaren Jackson Jr., Lauri Markkanen: UTAH pierde 3.2 puntos.",
+     "detail": "Sin Jaren Jackson Jr., Lauri Markkanen, Svi Mykhailiuk: UTAH pierde 2.8 puntos.",
      "supports_pick": true
     },
     {
@@ -227,12 +89,12 @@
     "code": "ORL"
    },
    "projection": {
-    "home_score": 109.0,
-    "away_score": 100.1
+    "home_score": 108.9,
+    "away_score": 100.3
    },
    "win_probability": {
-    "home": 0.7357,
-    "away": 0.2643
+    "home": 0.7298,
+    "away": 0.2702
    },
    "pick": {
     "market": "moneyline",
@@ -244,7 +106,7 @@
     "home": -9.0,
     "away": 9.0
    },
-   "total_points": 209.1,
+   "total_points": 209.2,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
@@ -264,13 +126,13 @@
     {
      "label": "Los 4 modelos",
      "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a DET. Margen de DET: jugadores +9.1, Elo +7.5, equipo +7.9, cuatro factores +7.5.",
+     "detail": "4 de 4 modelos ven ganar a DET. Margen de DET: jugadores +8.8, Elo +7.5, equipo +7.9, cuatro factores +7.5.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "home",
-     "detail": "Con los minutos proyectados, la rotación de DET vale 5.6 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de DET vale 5.2 puntos más por partido.",
      "supports_pick": true
     },
     {
@@ -288,7 +150,7 @@
     {
      "label": "Bajas de ORL",
      "favors": "home",
-     "detail": "Sin Paolo Banchero, Kevin Porter Jr.: ORL pierde 1.8 puntos.",
+     "detail": "Sin Paolo Banchero, Kevin Porter Jr.: ORL pierde 1.5 puntos.",
      "supports_pick": true
     }
    ]
@@ -306,28 +168,28 @@
     "code": "ATL"
    },
    "projection": {
-    "home_score": 113.5,
-    "away_score": 105.0
+    "home_score": 113.0,
+    "away_score": 105.2
    },
    "win_probability": {
-    "home": 0.7318,
-    "away": 0.2682
+    "home": 0.7095,
+    "away": 0.2905
    },
    "pick": {
     "market": "moneyline",
     "side": "home",
     "label": "New York Knicks ML"
    },
-   "data_warning": "OG Anunoby está en duda (questionable)",
+   "data_warning": null,
    "spread": {
-    "home": -9.0,
-    "away": 9.0
+    "home": -8.0,
+    "away": 8.0
    },
-   "total_points": 218.5,
+   "total_points": 218.2,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
-     -9.0,
+     -10.0,
      26.0
     ],
     "total": [
@@ -335,23 +197,19 @@
      244.0
     ]
    },
-   "game_warnings": [
-    "OG Anunoby está en duda (questionable)",
-    "Josh Hart está en duda (questionable)",
-    "Miles McBride está en duda (probable)"
-   ],
+   "game_warnings": [],
    "warnings": [],
    "key_factors": [
     {
      "label": "Los 4 modelos",
      "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a NY. Margen de NY: jugadores +9.1, Elo +6.8, equipo +6.6, cuatro factores +6.5.",
+     "detail": "4 de 4 modelos ven ganar a NY. Margen de NY: jugadores +7.9, Elo +6.8, equipo +6.6, cuatro factores +6.5.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "home",
-     "detail": "Con los minutos proyectados, la rotación de NY vale 7.4 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de NY vale 6.2 puntos más por partido.",
      "supports_pick": true
     },
     {
@@ -359,6 +217,12 @@
      "favors": "home",
      "detail": "Jugar en casa vale 1.7 puntos para NY.",
      "supports_pick": true
+    },
+    {
+     "label": "Bajas de NY",
+     "favors": "away",
+     "detail": "Sin Andre Drummond, Josh Hart: NY pierde 1.1 puntos.",
+     "supports_pick": false
     }
    ]
   },
@@ -450,12 +314,12 @@
     "code": "NO"
    },
    "projection": {
-    "home_score": 119.6,
-    "away_score": 108.7
+    "home_score": 119.7,
+    "away_score": 108.3
    },
    "win_probability": {
-    "home": 0.7794,
-    "away": 0.2206
+    "home": 0.7931,
+    "away": 0.2069
    },
    "pick": {
     "market": "moneyline",
@@ -467,7 +331,7 @@
     "home": -11.0,
     "away": 11.0
    },
-   "total_points": 228.3,
+   "total_points": 228.0,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
@@ -480,26 +344,33 @@
     ]
    },
    "game_warnings": [
-    "Ja Morant está en duda (questionable)"
+    "Ja Morant está en duda (questionable)",
+    "Zion Williamson está en duda (questionable)"
    ],
    "warnings": [],
    "key_factors": [
     {
      "label": "Los 4 modelos",
      "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a POR. Margen de POR: jugadores +10.0, Elo +12.1, equipo +12.2, cuatro factores +8.4.",
+     "detail": "4 de 4 modelos ven ganar a POR. Margen de POR: jugadores +10.9, Elo +12.1, equipo +12.2, cuatro factores +8.4.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "home",
-     "detail": "Con los minutos proyectados, la rotación de POR vale 8.2 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de POR vale 9.1 puntos más por partido.",
      "supports_pick": true
     },
     {
      "label": "Localía",
      "favors": "home",
      "detail": "Jugar en casa vale 1.8 puntos para POR.",
+     "supports_pick": true
+    },
+    {
+     "label": "Bajas de NO",
+     "favors": "home",
+     "detail": "Sin Bennedict Mathurin, Dejounte Murray, Jaron Pierre Jr.: NO pierde 0.6 puntos.",
      "supports_pick": true
     }
    ]
@@ -704,6 +575,146 @@
      "favors": "home",
      "detail": "Jugar en casa vale 1.8 puntos para CLE.",
      "supports_pick": true
+    }
+   ]
+  },
+  {
+   "league_game_id": "401910051",
+   "espn_game_id": "401910051",
+   "starts_at": "2026-11-29T21:00Z",
+   "home": {
+    "name": "Memphis Grizzlies",
+    "code": "MEM"
+   },
+   "away": {
+    "name": "Los Angeles Lakers",
+    "code": "LAL"
+   },
+   "projection": {
+    "home_score": 117.0,
+    "away_score": 117.7
+   },
+   "win_probability": {
+    "home": 0.4832,
+    "away": 0.5168
+   },
+   "pick": {
+    "market": "moneyline",
+    "side": "away",
+    "label": "Los Angeles Lakers ML"
+   },
+   "data_warning": "Isaiah Stewart está en duda (questionable)",
+   "spread": {
+    "home": 1.0,
+    "away": -1.0
+   },
+   "total_points": 234.8,
+   "season": 2027,
+   "intervals_80": {
+    "home_margin": [
+     -19.0,
+     17.0
+    ],
+    "total": [
+     209.0,
+     261.0
+    ]
+   },
+   "game_warnings": [
+    "Isaiah Stewart está en duda (questionable)"
+   ],
+   "warnings": [],
+   "key_factors": [
+    {
+     "label": "Los 4 modelos",
+     "favors": "away",
+     "detail": "3 de 4 modelos ven ganar a LAL. Margen de LAL: jugadores +1.5, Elo +0.5, equipo -0.8, cuatro factores +3.2.",
+     "supports_pick": true
+    },
+    {
+     "label": "Rotación",
+     "favors": "away",
+     "detail": "Con los minutos proyectados, la rotación de LAL vale 3.2 puntos más por partido.",
+     "supports_pick": true
+    },
+    {
+     "label": "Bajas de MEM",
+     "favors": "away",
+     "detail": "Sin Cameron Boozer, Zach Edey, Jerami Grant: MEM pierde 3.3 puntos.",
+     "supports_pick": true
+    },
+    {
+     "label": "Localía",
+     "favors": "home",
+     "detail": "Jugar en casa vale 1.7 puntos para MEM.",
+     "supports_pick": false
+    }
+   ]
+  },
+  {
+   "league_game_id": "401910052",
+   "espn_game_id": "401910052",
+   "starts_at": "2026-11-29T21:00Z",
+   "home": {
+    "name": "San Antonio Spurs",
+    "code": "SA"
+   },
+   "away": {
+    "name": "Boston Celtics",
+    "code": "BOS"
+   },
+   "projection": {
+    "home_score": 107.6,
+    "away_score": 105.5
+   },
+   "win_probability": {
+    "home": 0.5627,
+    "away": 0.4373
+   },
+   "pick": {
+    "market": "moneyline",
+    "side": "home",
+    "label": "San Antonio Spurs ML"
+   },
+   "data_warning": "Mitchell Robinson está en duda (questionable)",
+   "spread": {
+    "home": -3.0,
+    "away": 3.0
+   },
+   "total_points": 213.1,
+   "season": 2027,
+   "intervals_80": {
+    "home_margin": [
+     -16.0,
+     20.0
+    ],
+    "total": [
+     187.0,
+     239.0
+    ]
+   },
+   "game_warnings": [
+    "Mitchell Robinson está en duda (questionable)"
+   ],
+   "warnings": [],
+   "key_factors": [
+    {
+     "label": "Los 4 modelos",
+     "favors": "home",
+     "detail": "4 de 4 modelos ven ganar a SA. Margen de SA: jugadores +1.5, Elo +5.6, equipo +3.8, cuatro factores +2.9.",
+     "supports_pick": true
+    },
+    {
+     "label": "Localía",
+     "favors": "home",
+     "detail": "Jugar en casa vale 1.7 puntos para SA.",
+     "supports_pick": true
+    },
+    {
+     "label": "Bajas de SA",
+     "favors": "away",
+     "detail": "Sin Tobias Harris: SA pierde 2.0 puntos.",
+     "supports_pick": false
     }
    ]
   }
