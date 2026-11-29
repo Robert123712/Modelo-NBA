@@ -1,10 +1,10 @@
 {
  "401910054": {
-  "generated_at": "2026-11-29T19:15:00.000592Z",
+  "generated_at": "2026-11-29T19:15:37.087349Z",
   "model_version": "nba-0.7.0",
   "game_id": 401910054,
   "starts_at": "2026-11-29T20:30Z",
-  "minutos_antes": 75.0,
+  "minutos_antes": 74.4,
   "proyeccion": {
    "league_game_id": "401910054",
    "espn_game_id": "401910054",
@@ -1523,11 +1523,11 @@
   "tardia": false
  },
  "401910051": {
-  "generated_at": "2026-11-29T19:15:00.000592Z",
+  "generated_at": "2026-11-29T19:15:37.087349Z",
   "model_version": "nba-0.7.0",
   "game_id": 401910051,
   "starts_at": "2026-11-29T21:00Z",
-  "minutos_antes": 105.0,
+  "minutos_antes": 104.4,
   "proyeccion": {
    "league_game_id": "401910051",
    "espn_game_id": "401910051",
@@ -3054,11 +3054,11 @@
   "tardia": false
  },
  "401910052": {
-  "generated_at": "2026-11-29T19:15:00.000592Z",
+  "generated_at": "2026-11-29T19:15:37.087349Z",
   "model_version": "nba-0.7.0",
   "game_id": 401910052,
   "starts_at": "2026-11-29T21:00Z",
-  "minutos_antes": 105.0,
+  "minutos_antes": 104.4,
   "proyeccion": {
    "league_game_id": "401910052",
    "espn_game_id": "401910052",
@@ -4579,11 +4579,11 @@
   "tardia": false
  },
  "401910053": {
-  "generated_at": "2026-11-29T19:15:00.000592Z",
+  "generated_at": "2026-11-29T19:15:37.087349Z",
   "model_version": "nba-0.7.0",
   "game_id": 401910053,
   "starts_at": "2026-11-29T22:00Z",
-  "minutos_antes": 165.0,
+  "minutos_antes": 164.4,
   "proyeccion": {
    "league_game_id": "401910053",
    "espn_game_id": "401910053",
@@ -6110,11 +6110,11 @@
   "tardia": false
  },
  "401910055": {
-  "generated_at": "2026-11-29T19:15:00.000592Z",
+  "generated_at": "2026-11-29T19:15:37.087349Z",
   "model_version": "nba-0.7.0",
   "game_id": 401910055,
   "starts_at": "2026-11-29T23:00Z",
-  "minutos_antes": 225.0,
+  "minutos_antes": 224.4,
   "proyeccion": {
    "league_game_id": "401910055",
    "espn_game_id": "401910055",
@@ -7647,11 +7647,11 @@
   "tardia": false
  },
  "401910056": {
-  "generated_at": "2026-11-29T19:15:00.000592Z",
+  "generated_at": "2026-11-29T19:15:37.087349Z",
   "model_version": "nba-0.7.0",
   "game_id": 401910056,
   "starts_at": "2026-11-29T23:00Z",
-  "minutos_antes": 225.0,
+  "minutos_antes": 224.4,
   "proyeccion": {
    "league_game_id": "401910056",
    "espn_game_id": "401910056",
@@ -9174,11 +9174,11 @@
   "tardia": false
  },
  "401910057": {
-  "generated_at": "2026-11-29T19:15:00.000592Z",
+  "generated_at": "2026-11-29T19:15:37.087349Z",
   "model_version": "nba-0.7.0",
   "game_id": 401910057,
   "starts_at": "2026-11-29T23:00Z",
-  "minutos_antes": 225.0,
+  "minutos_antes": 224.4,
   "proyeccion": {
    "league_game_id": "401910057",
    "espn_game_id": "401910057",
@@ -10703,11 +10703,11 @@
   "tardia": false
  },
  "401910058": {
-  "generated_at": "2026-11-29T19:15:00.000592Z",
+  "generated_at": "2026-11-29T19:15:37.087349Z",
   "model_version": "nba-0.7.0",
   "game_id": 401910058,
   "starts_at": "2026-11-29T23:00Z",
-  "minutos_antes": 225.0,
+  "minutos_antes": 224.4,
   "proyeccion": {
    "league_game_id": "401910058",
    "espn_game_id": "401910058",
@@ -12228,11 +12228,11 @@
   "tardia": false
  },
  "401910059": {
-  "generated_at": "2026-11-29T19:15:00.000592Z",
+  "generated_at": "2026-11-29T19:15:37.087349Z",
   "model_version": "nba-0.7.0",
   "game_id": 401910059,
   "starts_at": "2026-11-30T01:30Z",
-  "minutos_antes": 375.0,
+  "minutos_antes": 374.4,
   "proyeccion": {
    "league_game_id": "401910059",
    "espn_game_id": "401910059",
@@ -13753,11 +13753,11 @@
   "tardia": false
  },
  "401910060": {
-  "generated_at": "2026-11-29T19:15:00.000592Z",
+  "generated_at": "2026-11-29T19:15:37.087349Z",
   "model_version": "nba-0.7.0",
   "game_id": 401910060,
   "starts_at": "2026-11-30T02:00Z",
-  "minutos_antes": 405.0,
+  "minutos_antes": 404.4,
   "proyeccion": {
    "league_game_id": "401910060",
    "espn_game_id": "401910060",
