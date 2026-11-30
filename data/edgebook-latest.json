@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-11-30T18:45:00.000612Z",
+ "generated_at": "2026-11-30T19:15:00.000674Z",
  "date_local": "2026-11-30",
  "games": [
   {
@@ -234,11 +234,11 @@
    },
    "projection": {
     "home_score": 115.0,
-    "away_score": 109.3
+    "away_score": 109.1
    },
    "win_probability": {
-    "home": 0.6651,
-    "away": 0.3349
+    "home": 0.6685,
+    "away": 0.3315
    },
    "pick": {
     "market": "moneyline",
@@ -250,7 +250,7 @@
     "home": -6.0,
     "away": 6.0
    },
-   "total_points": 224.3,
+   "total_points": 224.0,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
@@ -268,13 +268,13 @@
     {
      "label": "Los 4 modelos",
      "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a HOU. Margen de HOU: jugadores +5.7, Elo +3.3, equipo +4.9, cuatro factores +3.8.",
+     "detail": "4 de 4 modelos ven ganar a HOU. Margen de HOU: jugadores +5.9, Elo +3.3, equipo +4.9, cuatro factores +3.8.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "home",
-     "detail": "Con los minutos proyectados, la rotación de HOU vale 2.1 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de HOU vale 2.3 puntos más por partido.",
      "supports_pick": true
     },
     {
@@ -304,28 +304,28 @@
     "code": "BOS"
    },
    "projection": {
-    "home_score": 108.5,
-    "away_score": 111.1
+    "home_score": 108.3,
+    "away_score": 110.9
    },
    "win_probability": {
-    "home": 0.4265,
-    "away": 0.5735
+    "home": 0.4271,
+    "away": 0.5729
    },
    "pick": {
     "market": "moneyline",
     "side": "away",
     "label": "Boston Celtics ML"
    },
-   "data_warning": "Daniel Gafford está en duda (questionable)",
+   "data_warning": "Daniel Gafford está en duda (probable)",
    "spread": {
     "home": 3.0,
     "away": -3.0
    },
-   "total_points": 219.5,
+   "total_points": 219.2,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
-     -21.0,
+     -20.0,
      15.0
     ],
     "total": [
@@ -334,7 +334,7 @@
     ]
    },
    "game_warnings": [
-    "Daniel Gafford está en duda (questionable)",
+    "Daniel Gafford está en duda (probable)",
     "Caleb Martin está en duda (doubtful)"
    ],
    "warnings": [],
@@ -342,13 +342,13 @@
     {
      "label": "Los 4 modelos",
      "favors": "away",
-     "detail": "4 de 4 modelos ven ganar a BOS. Margen de BOS: jugadores +1.8, Elo +1.6, equipo +4.5, cuatro factores +3.6.",
+     "detail": "4 de 4 modelos ven ganar a BOS. Margen de BOS: jugadores +1.7, Elo +1.6, equipo +4.5, cuatro factores +3.6.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "away",
-     "detail": "Con los minutos proyectados, la rotación de BOS vale 5.4 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de BOS vale 5.3 puntos más por partido.",
      "supports_pick": true
     },
     {
@@ -449,12 +449,12 @@
     "code": "NO"
    },
    "projection": {
-    "home_score": 114.1,
-    "away_score": 115.8
+    "home_score": 113.8,
+    "away_score": 116.0
    },
    "win_probability": {
-    "home": 0.45,
-    "away": 0.55
+    "home": 0.436,
+    "away": 0.564
    },
    "pick": {
     "market": "moneyline",
@@ -463,8 +463,8 @@
    },
    "data_warning": "Zach LaVine está en duda (day-to-day)",
    "spread": {
-    "home": 2.0,
-    "away": -2.0
+    "home": 3.0,
+    "away": -3.0
    },
    "total_points": 229.8,
    "season": 2027,
@@ -487,13 +487,13 @@
     {
      "label": "Los 4 modelos",
      "favors": "away",
-     "detail": "4 de 4 modelos ven ganar a NO. Margen de NO: jugadores +1.9, Elo +0.1, equipo +1.6, cuatro factores +1.7.",
+     "detail": "4 de 4 modelos ven ganar a NO. Margen de NO: jugadores +2.6, Elo +0.1, equipo +1.6, cuatro factores +1.7.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "away",
-     "detail": "Con los minutos proyectados, la rotación de NO vale 3.7 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de NO vale 4.4 puntos más por partido.",
      "supports_pick": true
     },
     {
