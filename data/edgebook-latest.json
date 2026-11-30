@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-11-30T21:15:00.000501Z",
+ "generated_at": "2026-11-30T23:45:00.000564Z",
  "date_local": "2026-11-30",
  "games": [
   {
@@ -89,12 +89,12 @@
     "code": "DEN"
    },
    "projection": {
-    "home_score": 114.7,
-    "away_score": 111.2
+    "home_score": 116.0,
+    "away_score": 110.5
    },
    "win_probability": {
-    "home": 0.5999,
-    "away": 0.4001
+    "home": 0.6521,
+    "away": 0.3479
    },
    "pick": {
     "market": "moneyline",
@@ -103,48 +103,50 @@
    },
    "data_warning": "Kevin Huerter está en duda (questionable)",
    "spread": {
-    "home": -4.0,
-    "away": 4.0
+    "home": -6.0,
+    "away": 6.0
    },
-   "total_points": 225.9,
+   "total_points": 226.4,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
-     -14.0,
-     21.0
+     -12.0,
+     23.0
     ],
     "total": [
-     200.0,
+     201.0,
      252.0
     ]
    },
    "game_warnings": [
     "Kevin Huerter está en duda (questionable)",
     "Paul Reed está en duda (questionable)",
-    "Duncan Robinson está en duda (questionable)",
-    "Christian Braun está en duda (questionable)",
-    "DeMar DeRozan está en duda (questionable)",
-    "Aaron Gordon está en duda (questionable)",
-    "Jamal Murray está en duda (questionable)"
+    "Duncan Robinson está en duda (questionable)"
    ],
    "warnings": [],
    "key_factors": [
     {
      "label": "Los 4 modelos",
      "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a DET. Margen de DET: jugadores +3.4, Elo +4.9, equipo +3.9, cuatro factores +5.2.",
+     "detail": "4 de 4 modelos ven ganar a DET. Margen de DET: jugadores +6.2, Elo +4.9, equipo +3.9, cuatro factores +5.2.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "home",
-     "detail": "Con los minutos proyectados, la rotación de DET vale 1.7 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de DET vale 4.5 puntos más por partido.",
      "supports_pick": true
     },
     {
      "label": "Localía",
      "favors": "home",
      "detail": "Jugar en casa vale 1.7 puntos para DET.",
+     "supports_pick": true
+    },
+    {
+     "label": "Bajas de DEN",
+     "favors": "home",
+     "detail": "Sin Christian Braun, DeMar DeRozan, Aaron Gordon: DEN pierde 2.9 puntos.",
      "supports_pick": true
     }
    ]
