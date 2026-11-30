@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-11-30T00:15:00.000538Z",
+ "generated_at": "2026-11-30T01:15:00.000567Z",
  "date_local": "2026-11-29",
  "games": [
   {
@@ -83,50 +83,48 @@
     "code": "MIN"
    },
    "projection": {
-    "home_score": 104.6,
-    "away_score": 116.1
+    "home_score": 103.4,
+    "away_score": 115.7
    },
    "win_probability": {
-    "home": 0.2041,
-    "away": 0.7959
+    "home": 0.1888,
+    "away": 0.8112
    },
    "pick": {
     "market": "moneyline",
     "side": "away",
     "label": "Minnesota Timberwolves ML"
    },
-   "data_warning": "Rudy Gobert está en duda (questionable)",
+   "data_warning": null,
    "spread": {
     "home": 12.0,
     "away": -12.0
    },
-   "total_points": 220.8,
+   "total_points": 219.1,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
-     -29.0,
-     7.0
+     -30.0,
+     6.0
     ],
     "total": [
-     195.0,
-     246.0
+     194.0,
+     244.1
     ]
    },
-   "game_warnings": [
-    "Rudy Gobert está en duda (questionable)"
-   ],
+   "game_warnings": [],
    "warnings": [],
    "key_factors": [
     {
      "label": "Los 4 modelos",
      "favors": "away",
-     "detail": "4 de 4 modelos ven ganar a MIN. Margen de MIN: jugadores +10.9, Elo +9.7, equipo +12.2, cuatro factores +8.8.",
+     "detail": "4 de 4 modelos ven ganar a MIN. Margen de MIN: jugadores +12.1, Elo +9.7, equipo +12.2, cuatro factores +8.8.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "away",
-     "detail": "Con los minutos proyectados, la rotación de MIN vale 12.7 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de MIN vale 13.9 puntos más por partido.",
      "supports_pick": true
     },
     {
@@ -138,7 +136,7 @@
     {
      "label": "Bajas de MIN",
      "favors": "home",
-     "detail": "Sin LaMelo Ball, Jaylen Clark, Donte DiVincenzo: MIN pierde 2.0 puntos.",
+     "detail": "Sin LaMelo Ball, Jaylen Clark, Donte DiVincenzo: MIN pierde 0.9 puntos.",
      "supports_pick": false
     }
    ]
