@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-11-30T19:45:00.000590Z",
+ "generated_at": "2026-11-30T20:45:00.000571Z",
  "date_local": "2026-11-30",
  "games": [
   {
@@ -464,57 +464,63 @@
     "code": "NO"
    },
    "projection": {
-    "home_score": 113.8,
+    "home_score": 116.2,
     "away_score": 116.0
    },
    "win_probability": {
-    "home": 0.436,
-    "away": 0.564
+    "home": 0.5044,
+    "away": 0.4956
    },
    "pick": {
     "market": "moneyline",
-    "side": "away",
-    "label": "New Orleans Pelicans ML"
+    "side": "home",
+    "label": "Sacramento Kings ML"
    },
    "data_warning": "Zach LaVine está en duda (day-to-day)",
    "spread": {
-    "home": 3.0,
-    "away": -3.0
+    "home": -1.0,
+    "away": 1.0
    },
-   "total_points": 229.8,
+   "total_points": 232.2,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
-     -20.0,
-     16.0
+     -18.0,
+     18.0
     ],
     "total": [
-     204.0,
-     256.0
+     206.0,
+     258.0
     ]
    },
    "game_warnings": [
     "Zach LaVine está en duda (day-to-day)",
-    "Zion Williamson está en duda (day-to-day)"
+    "Bennedict Mathurin está en duda (probable)"
    ],
    "warnings": [],
    "key_factors": [
     {
      "label": "Los 4 modelos",
      "favors": "away",
-     "detail": "4 de 4 modelos ven ganar a NO. Margen de NO: jugadores +2.6, Elo +0.1, equipo +1.6, cuatro factores +1.7.",
-     "supports_pick": true
-    },
-    {
-     "label": "Rotación",
-     "favors": "away",
-     "detail": "Con los minutos proyectados, la rotación de NO vale 4.4 puntos más por partido.",
-     "supports_pick": true
+     "detail": "3 de 4 modelos ven ganar a NO. Margen de NO: jugadores -0.8, Elo +0.1, equipo +1.6, cuatro factores +1.7.",
+     "supports_pick": false
     },
     {
      "label": "Localía",
      "favors": "home",
      "detail": "Jugar en casa vale 1.7 puntos para SAC.",
+     "supports_pick": true
+    },
+    {
+     "label": "Bajas de NO",
+     "favors": "home",
+     "detail": "Sin Herbert Jones, Yves Missi, Trey Murphy III: NO pierde 3.0 puntos.",
+     "supports_pick": true
+    },
+    {
+     "label": "Rotación",
+     "favors": "away",
+     "detail": "Con los minutos proyectados, la rotación de NO vale 1.0 puntos más por partido.",
      "supports_pick": false
     }
    ]
