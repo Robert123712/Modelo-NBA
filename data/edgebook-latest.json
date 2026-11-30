@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-11-30T15:15:00.820443Z",
+ "generated_at": "2026-11-30T18:45:00.000612Z",
  "date_local": "2026-11-30",
  "games": [
   {
@@ -89,24 +89,24 @@
     "code": "DEN"
    },
    "projection": {
-    "home_score": 114.0,
-    "away_score": 110.6
+    "home_score": 114.7,
+    "away_score": 111.2
    },
    "win_probability": {
-    "home": 0.596,
-    "away": 0.404
+    "home": 0.5999,
+    "away": 0.4001
    },
    "pick": {
     "market": "moneyline",
     "side": "home",
     "label": "Detroit Pistons ML"
    },
-   "data_warning": "Spencer Jones está en duda (day-to-day)",
+   "data_warning": "Kevin Huerter está en duda (questionable)",
    "spread": {
     "home": -4.0,
     "away": 4.0
    },
-   "total_points": 224.5,
+   "total_points": 225.9,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
@@ -114,25 +114,31 @@
      21.0
     ],
     "total": [
-     199.0,
-     251.0
+     200.0,
+     252.0
     ]
    },
    "game_warnings": [
-    "Spencer Jones está en duda (day-to-day)"
+    "Kevin Huerter está en duda (questionable)",
+    "Paul Reed está en duda (questionable)",
+    "Duncan Robinson está en duda (questionable)",
+    "Christian Braun está en duda (questionable)",
+    "DeMar DeRozan está en duda (questionable)",
+    "Aaron Gordon está en duda (questionable)",
+    "Jamal Murray está en duda (questionable)"
    ],
    "warnings": [],
    "key_factors": [
     {
      "label": "Los 4 modelos",
      "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a DET. Margen de DET: jugadores +3.2, Elo +4.9, equipo +3.9, cuatro factores +5.2.",
+     "detail": "4 de 4 modelos ven ganar a DET. Margen de DET: jugadores +3.4, Elo +4.9, equipo +3.9, cuatro factores +5.2.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "home",
-     "detail": "Con los minutos proyectados, la rotación de DET vale 1.5 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de DET vale 1.7 puntos más por partido.",
      "supports_pick": true
     },
     {
