@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-01T05:45:00.000535Z",
+ "generated_at": "2026-12-01T15:15:00.758574Z",
  "date_local": "2026-12-01",
  "games": [
   {
@@ -301,24 +301,24 @@
     "code": "TOR"
    },
    "projection": {
-    "home_score": 110.5,
-    "away_score": 104.1
+    "home_score": 110.3,
+    "away_score": 104.2
    },
    "win_probability": {
-    "home": 0.6773,
-    "away": 0.3227
+    "home": 0.6682,
+    "away": 0.3318
    },
    "pick": {
     "market": "moneyline",
     "side": "home",
     "label": "Houston Rockets ML"
    },
-   "data_warning": null,
+   "data_warning": "Fred VanVleet está en duda (day-to-day)",
    "spread": {
-    "home": -7.0,
-    "away": 7.0
+    "home": -6.0,
+    "away": 6.0
    },
-   "total_points": 214.6,
+   "total_points": 214.5,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
@@ -326,23 +326,25 @@
      24.0
     ],
     "total": [
-     189.0,
+     188.0,
      241.0
     ]
    },
-   "game_warnings": [],
+   "game_warnings": [
+    "Fred VanVleet está en duda (day-to-day)"
+   ],
    "warnings": [],
    "key_factors": [
     {
      "label": "Los 4 modelos",
      "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a HOU. Margen de HOU: jugadores +6.1, Elo +7.9, equipo +6.7, cuatro factores +4.8.",
+     "detail": "4 de 4 modelos ven ganar a HOU. Margen de HOU: jugadores +5.7, Elo +7.9, equipo +6.7, cuatro factores +4.8.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "home",
-     "detail": "Con los minutos proyectados, la rotación de HOU vale 6.3 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de HOU vale 5.9 puntos más por partido.",
      "supports_pick": true
     },
     {
@@ -354,7 +356,7 @@
     {
      "label": "Bajas de TOR",
      "favors": "home",
-     "detail": "Sin RJ Barrett, Kawhi Leonard: TOR pierde 4.2 puntos.",
+     "detail": "Sin RJ Barrett, Kawhi Leonard: TOR pierde 3.8 puntos.",
      "supports_pick": true
     },
     {
@@ -571,7 +573,5 @@
   }
  ],
  "skipped_without_id": 0,
- "warnings": [
-  "Sin alineaciones de la NBA (HTTPError); titular del partido anterior"
- ]
+ "warnings": []
 }
