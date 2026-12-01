@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-01T22:15:00.000588Z",
+ "generated_at": "2026-12-01T23:15:00.000575Z",
  "date_local": "2026-12-01",
  "games": [
   {
@@ -18,52 +18,48 @@
     "code": "IND"
    },
    "projection": {
-    "home_score": 121.8,
-    "away_score": 116.4
+    "home_score": 121.5,
+    "away_score": 116.9
    },
    "win_probability": {
-    "home": 0.6514,
-    "away": 0.3486
+    "home": 0.631,
+    "away": 0.369
    },
    "pick": {
     "market": "moneyline",
     "side": "home",
     "label": "Cleveland Cavaliers ML"
    },
-   "data_warning": "James Harden está en duda (questionable)",
+   "data_warning": null,
    "spread": {
-    "home": -6.0,
-    "away": 6.0
+    "home": -5.0,
+    "away": 5.0
    },
-   "total_points": 238.2,
+   "total_points": 238.4,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
      -13.0,
-     23.0
+     22.0
     ],
     "total": [
-     212.0,
+     213.0,
      264.0
     ]
    },
-   "game_warnings": [
-    "James Harden está en duda (questionable)",
-    "Tyrese Haliburton está en duda (probable)",
-    "T.J. McConnell está en duda (questionable)"
-   ],
+   "game_warnings": [],
    "warnings": [],
    "key_factors": [
     {
      "label": "Los 4 modelos",
      "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a CLE. Margen de CLE: jugadores +4.3, Elo +8.5, equipo +7.0, cuatro factores +5.9.",
+     "detail": "4 de 4 modelos ven ganar a CLE. Margen de CLE: jugadores +3.2, Elo +8.5, equipo +7.0, cuatro factores +5.9.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "home",
-     "detail": "Con los minutos proyectados, la rotación de CLE vale 2.6 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de CLE vale 1.5 puntos más por partido.",
      "supports_pick": true
     },
     {
@@ -75,7 +71,7 @@
     {
      "label": "Bajas de IND",
      "favors": "home",
-     "detail": "Sin Johnny Furphy, Ben Sheppard: IND pierde 2.4 puntos.",
+     "detail": "Sin Johnny Furphy, Ben Sheppard: IND pierde 1.3 puntos.",
      "supports_pick": true
     }
    ]
@@ -97,15 +93,15 @@
     "away_score": 114.2
    },
    "win_probability": {
-    "home": 0.5083,
-    "away": 0.4917
+    "home": 0.5076,
+    "away": 0.4924
    },
    "pick": {
     "market": "moneyline",
     "side": "home",
     "label": "Philadelphia 76ers ML"
    },
-   "data_warning": "Dominick Barlow está en duda (probable)",
+   "data_warning": null,
    "spread": {
     "home": -1.0,
     "away": 1.0
@@ -122,9 +118,7 @@
      255.0
     ]
    },
-   "game_warnings": [
-    "Dominick Barlow está en duda (probable)"
-   ],
+   "game_warnings": [],
    "warnings": [],
    "key_factors": [
     {
@@ -142,7 +136,7 @@
     {
      "label": "Bajas de MEM",
      "favors": "home",
-     "detail": "Sin Cameron Boozer, Zach Edey, Jerami Grant: MEM pierde 1.1 puntos.",
+     "detail": "Sin Cameron Boozer, Zach Edey, Jerami Grant: MEM pierde 1.0 puntos.",
      "supports_pick": true
     },
     {
@@ -167,51 +161,47 @@
    },
    "projection": {
     "home_score": 120.2,
-    "away_score": 117.7
+    "away_score": 118.1
    },
    "win_probability": {
-    "home": 0.5725,
-    "away": 0.4275
+    "home": 0.56,
+    "away": 0.44
    },
    "pick": {
     "market": "moneyline",
     "side": "home",
     "label": "Miami Heat ML"
    },
-   "data_warning": "Giannis Antetokounmpo está en duda (probable)",
+   "data_warning": null,
    "spread": {
     "home": -3.0,
     "away": 3.0
    },
-   "total_points": 237.9,
+   "total_points": 238.2,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
-     -15.0,
+     -16.0,
      20.0
     ],
     "total": [
-     212.0,
+     213.0,
      264.0
     ]
    },
-   "game_warnings": [
-    "Giannis Antetokounmpo está en duda (probable)",
-    "Pelle Larsson está en duda (questionable)",
-    "Nickeil Alexander-Walker está en duda (questionable)"
-   ],
+   "game_warnings": [],
    "warnings": [],
    "key_factors": [
     {
      "label": "Los 4 modelos",
      "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a MIA. Margen de MIA: jugadores +3.5, Elo +1.3, equipo +0.6, cuatro factores +1.6.",
+     "detail": "4 de 4 modelos ven ganar a MIA. Margen de MIA: jugadores +2.8, Elo +1.3, equipo +0.6, cuatro factores +1.6.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "home",
-     "detail": "Con los minutos proyectados, la rotación de MIA vale 1.7 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de MIA vale 1.0 puntos más por partido.",
      "supports_pick": true
     },
     {
@@ -223,7 +213,7 @@
     {
      "label": "Bajas de ATL",
      "favors": "home",
-     "detail": "Sin Mouhamed Gueye, Jock Landale, CJ McCollum: ATL pierde 2.2 puntos.",
+     "detail": "Sin Mouhamed Gueye, Jock Landale, CJ McCollum: ATL pierde 1.5 puntos.",
      "supports_pick": true
     }
    ]
