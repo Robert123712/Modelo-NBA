@@ -2,163 +2,9 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-01T00:45:00.000522Z",
+ "generated_at": "2026-12-01T01:15:00.000558Z",
  "date_local": "2026-11-30",
  "games": [
-  {
-   "league_game_id": "401910065",
-   "espn_game_id": "401910065",
-   "starts_at": "2026-12-01T01:00Z",
-   "home": {
-    "name": "Dallas Mavericks",
-    "code": "DAL"
-   },
-   "away": {
-    "name": "Boston Celtics",
-    "code": "BOS"
-   },
-   "projection": {
-    "home_score": 106.8,
-    "away_score": 110.9
-   },
-   "win_probability": {
-    "home": 0.3847,
-    "away": 0.6153
-   },
-   "pick": {
-    "market": "moneyline",
-    "side": "away",
-    "label": "Boston Celtics ML"
-   },
-   "data_warning": null,
-   "spread": {
-    "home": 5.0,
-    "away": -5.0
-   },
-   "total_points": 217.7,
-   "season": 2027,
-   "intervals_80": {
-    "home_margin": [
-     -22.0,
-     14.0
-    ],
-    "total": [
-     192.0,
-     244.0
-    ]
-   },
-   "game_warnings": [],
-   "warnings": [],
-   "key_factors": [
-    {
-     "label": "Los 4 modelos",
-     "favors": "away",
-     "detail": "4 de 4 modelos ven ganar a BOS. Margen de BOS: jugadores +3.9, Elo +1.6, equipo +4.5, cuatro factores +3.6.",
-     "supports_pick": true
-    },
-    {
-     "label": "Rotación",
-     "favors": "away",
-     "detail": "Con los minutos proyectados, la rotación de BOS vale 7.5 puntos más por partido.",
-     "supports_pick": true
-    },
-    {
-     "label": "Bajas de DAL",
-     "favors": "away",
-     "detail": "Sin Sergio de Larrea, Dereck Lively II, Caleb Martin: DAL pierde 1.9 puntos.",
-     "supports_pick": true
-    },
-    {
-     "label": "Localía",
-     "favors": "home",
-     "detail": "Jugar en casa vale 1.7 puntos para DAL.",
-     "supports_pick": false
-    },
-    {
-     "label": "Descanso",
-     "favors": "home",
-     "detail": "BOS juega su segundo partido en dos noches: 1.9 puntos.",
-     "supports_pick": false
-    }
-   ]
-  },
-  {
-   "league_game_id": "401910066",
-   "espn_game_id": "401910066",
-   "starts_at": "2026-12-01T01:00Z",
-   "home": {
-    "name": "Milwaukee Bucks",
-    "code": "MIL"
-   },
-   "away": {
-    "name": "San Antonio Spurs",
-    "code": "SA"
-   },
-   "projection": {
-    "home_score": 109.8,
-    "away_score": 122.0
-   },
-   "win_probability": {
-    "home": 0.1882,
-    "away": 0.8118
-   },
-   "pick": {
-    "market": "moneyline",
-    "side": "away",
-    "label": "San Antonio Spurs ML"
-   },
-   "data_warning": null,
-   "spread": {
-    "home": 12.0,
-    "away": -12.0
-   },
-   "total_points": 231.8,
-   "season": 2027,
-   "intervals_80": {
-    "home_margin": [
-     -30.0,
-     6.0
-    ],
-    "total": [
-     206.0,
-     258.0
-    ]
-   },
-   "game_warnings": [],
-   "warnings": [],
-   "key_factors": [
-    {
-     "label": "Los 4 modelos",
-     "favors": "away",
-     "detail": "4 de 4 modelos ven ganar a SA. Margen de SA: jugadores +11.0, Elo +13.0, equipo +14.3, cuatro factores +12.0.",
-     "supports_pick": true
-    },
-    {
-     "label": "Rotación",
-     "favors": "away",
-     "detail": "Con los minutos proyectados, la rotación de SA vale 14.7 puntos más por partido.",
-     "supports_pick": true
-    },
-    {
-     "label": "Localía",
-     "favors": "home",
-     "detail": "Jugar en casa vale 1.7 puntos para MIL.",
-     "supports_pick": false
-    },
-    {
-     "label": "Descanso",
-     "favors": "home",
-     "detail": "SA juega su segundo partido en dos noches: 1.9 puntos.",
-     "supports_pick": false
-    },
-    {
-     "label": "Bajas de SA",
-     "favors": "home",
-     "detail": "Sin Dylan Harper, Tobias Harris, Victor Wembanyama: SA pierde 1.9 puntos.",
-     "supports_pick": false
-    }
-   ]
-  },
   {
    "league_game_id": "401910067",
    "espn_game_id": "401910067",
@@ -515,6 +361,166 @@
      "favors": "home",
      "detail": "LAL juega su segundo partido en dos noches: 1.9 puntos.",
      "supports_pick": true
+    }
+   ]
+  },
+  {
+   "league_game_id": "401910065",
+   "espn_game_id": "401910065",
+   "starts_at": "2026-12-01T01:00Z",
+   "home": {
+    "name": "Dallas Mavericks",
+    "code": "DAL"
+   },
+   "away": {
+    "name": "Boston Celtics",
+    "code": "BOS"
+   },
+   "projection": {
+    "home_score": 107.0,
+    "away_score": 111.1
+   },
+   "win_probability": {
+    "home": 0.3833,
+    "away": 0.6167
+   },
+   "pick": {
+    "market": "moneyline",
+    "side": "away",
+    "label": "Boston Celtics ML"
+   },
+   "data_warning": "Daniel Gafford está en duda (probable)",
+   "spread": {
+    "home": 5.0,
+    "away": -5.0
+   },
+   "total_points": 218.0,
+   "season": 2027,
+   "intervals_80": {
+    "home_margin": [
+     -22.0,
+     14.0
+    ],
+    "total": [
+     192.0,
+     244.0
+    ]
+   },
+   "game_warnings": [
+    "Daniel Gafford está en duda (probable)",
+    "Caleb Martin está en duda (doubtful)",
+    "Mitchell Robinson está en duda (questionable)"
+   ],
+   "warnings": [],
+   "key_factors": [
+    {
+     "label": "Los 4 modelos",
+     "favors": "away",
+     "detail": "4 de 4 modelos ven ganar a BOS. Margen de BOS: jugadores +4.0, Elo +1.6, equipo +4.5, cuatro factores +3.6.",
+     "supports_pick": true
+    },
+    {
+     "label": "Rotación",
+     "favors": "away",
+     "detail": "Con los minutos proyectados, la rotación de BOS vale 7.5 puntos más por partido.",
+     "supports_pick": true
+    },
+    {
+     "label": "Bajas de DAL",
+     "favors": "away",
+     "detail": "Sin Sergio de Larrea, Dereck Lively II: DAL pierde 2.0 puntos.",
+     "supports_pick": true
+    },
+    {
+     "label": "Localía",
+     "favors": "home",
+     "detail": "Jugar en casa vale 1.7 puntos para DAL.",
+     "supports_pick": false
+    },
+    {
+     "label": "Descanso",
+     "favors": "home",
+     "detail": "BOS juega su segundo partido en dos noches: 1.9 puntos.",
+     "supports_pick": false
+    }
+   ]
+  },
+  {
+   "league_game_id": "401910066",
+   "espn_game_id": "401910066",
+   "starts_at": "2026-12-01T01:00Z",
+   "home": {
+    "name": "Milwaukee Bucks",
+    "code": "MIL"
+   },
+   "away": {
+    "name": "San Antonio Spurs",
+    "code": "SA"
+   },
+   "projection": {
+    "home_score": 109.5,
+    "away_score": 121.3
+   },
+   "win_probability": {
+    "home": 0.1958,
+    "away": 0.8042
+   },
+   "pick": {
+    "market": "moneyline",
+    "side": "away",
+    "label": "San Antonio Spurs ML"
+   },
+   "data_warning": "Jaime Jaquez Jr. está en duda (questionable)",
+   "spread": {
+    "home": 12.0,
+    "away": -12.0
+   },
+   "total_points": 230.8,
+   "season": 2027,
+   "intervals_80": {
+    "home_margin": [
+     -30.0,
+     6.0
+    ],
+    "total": [
+     205.0,
+     257.0
+    ]
+   },
+   "game_warnings": [
+    "Jaime Jaquez Jr. está en duda (questionable)"
+   ],
+   "warnings": [],
+   "key_factors": [
+    {
+     "label": "Los 4 modelos",
+     "favors": "away",
+     "detail": "4 de 4 modelos ven ganar a SA. Margen de SA: jugadores +10.5, Elo +13.0, equipo +14.3, cuatro factores +12.0.",
+     "supports_pick": true
+    },
+    {
+     "label": "Rotación",
+     "favors": "away",
+     "detail": "Con los minutos proyectados, la rotación de SA vale 14.1 puntos más por partido.",
+     "supports_pick": true
+    },
+    {
+     "label": "Localía",
+     "favors": "home",
+     "detail": "Jugar en casa vale 1.7 puntos para MIL.",
+     "supports_pick": false
+    },
+    {
+     "label": "Descanso",
+     "favors": "home",
+     "detail": "SA juega su segundo partido en dos noches: 1.9 puntos.",
+     "supports_pick": false
+    },
+    {
+     "label": "Bajas de SA",
+     "favors": "home",
+     "detail": "Sin Dylan Harper, Tobias Harris, Victor Wembanyama: SA pierde 2.5 puntos.",
+     "supports_pick": false
     }
    ]
   }
