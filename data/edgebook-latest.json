@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-01T19:15:00.000642Z",
+ "generated_at": "2026-12-01T21:15:00.000548Z",
  "date_local": "2026-12-01",
  "games": [
   {
@@ -530,12 +530,12 @@
     "code": "MIN"
    },
    "projection": {
-    "home_score": 109.0,
-    "away_score": 109.4
+    "home_score": 108.8,
+    "away_score": 109.5
    },
    "win_probability": {
-    "home": 0.4929,
-    "away": 0.5071
+    "home": 0.4829,
+    "away": 0.5171
    },
    "pick": {
     "market": "moneyline",
@@ -551,12 +551,12 @@
    "season": 2027,
    "intervals_80": {
     "home_margin": [
-     -18.0,
-     18.0
+     -19.0,
+     17.0
     ],
     "total": [
      192.0,
-     245.0
+     244.0
     ]
    },
    "game_warnings": [
@@ -567,13 +567,13 @@
     {
      "label": "Los 4 modelos",
      "favors": "home",
-     "detail": "3 de 4 modelos ven ganar a POR. Margen de POR: jugadores -0.8, Elo +2.1, equipo +0.5, cuatro factores +0.4.",
+     "detail": "3 de 4 modelos ven ganar a POR. Margen de POR: jugadores -1.3, Elo +2.1, equipo +0.5, cuatro factores +0.4.",
      "supports_pick": false
     },
     {
      "label": "Rotación",
      "favors": "away",
-     "detail": "Con los minutos proyectados, la rotación de MIN vale 2.6 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de MIN vale 3.1 puntos más por partido.",
      "supports_pick": true
     },
     {
