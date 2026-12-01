@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-01T21:15:00.000548Z",
+ "generated_at": "2026-12-01T22:15:00.000588Z",
  "date_local": "2026-12-01",
  "games": [
   {
@@ -19,23 +19,23 @@
    },
    "projection": {
     "home_score": 121.8,
-    "away_score": 116.8
+    "away_score": 116.4
    },
    "win_probability": {
-    "home": 0.644,
-    "away": 0.356
+    "home": 0.6514,
+    "away": 0.3486
    },
    "pick": {
     "market": "moneyline",
     "side": "home",
     "label": "Cleveland Cavaliers ML"
    },
-   "data_warning": "Tyrese Haliburton está en duda (probable)",
+   "data_warning": "James Harden está en duda (questionable)",
    "spread": {
-    "home": -5.0,
-    "away": 5.0
+    "home": -6.0,
+    "away": 6.0
    },
-   "total_points": 238.6,
+   "total_points": 238.2,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
@@ -43,11 +43,12 @@
      23.0
     ],
     "total": [
-     213.0,
+     212.0,
      264.0
     ]
    },
    "game_warnings": [
+    "James Harden está en duda (questionable)",
     "Tyrese Haliburton está en duda (probable)",
     "T.J. McConnell está en duda (questionable)"
    ],
@@ -56,13 +57,13 @@
     {
      "label": "Los 4 modelos",
      "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a CLE. Margen de CLE: jugadores +3.9, Elo +8.5, equipo +7.0, cuatro factores +5.9.",
+     "detail": "4 de 4 modelos ven ganar a CLE. Margen de CLE: jugadores +4.3, Elo +8.5, equipo +7.0, cuatro factores +5.9.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "home",
-     "detail": "Con los minutos proyectados, la rotación de CLE vale 2.2 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de CLE vale 2.6 puntos más por partido.",
      "supports_pick": true
     },
     {
@@ -74,7 +75,7 @@
     {
      "label": "Bajas de IND",
      "favors": "home",
-     "detail": "Sin Johnny Furphy, Ben Sheppard: IND pierde 2.0 puntos.",
+     "detail": "Sin Johnny Furphy, Ben Sheppard: IND pierde 2.4 puntos.",
      "supports_pick": true
     }
    ]
@@ -530,12 +531,12 @@
     "code": "MIN"
    },
    "projection": {
-    "home_score": 108.8,
-    "away_score": 109.5
+    "home_score": 108.9,
+    "away_score": 109.6
    },
    "win_probability": {
-    "home": 0.4829,
-    "away": 0.5171
+    "home": 0.4839,
+    "away": 0.5161
    },
    "pick": {
     "market": "moneyline",
@@ -547,7 +548,7 @@
     "home": 1.0,
     "away": -1.0
    },
-   "total_points": 218.4,
+   "total_points": 218.5,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
@@ -556,7 +557,7 @@
     ],
     "total": [
      192.0,
-     244.0
+     245.0
     ]
    },
    "game_warnings": [
