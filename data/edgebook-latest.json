@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-01T15:15:00.758574Z",
+ "generated_at": "2026-12-01T17:45:00.000516Z",
  "date_local": "2026-12-01",
  "games": [
   {
@@ -227,8 +227,8 @@
     "code": "NY"
    },
    "projection": {
-    "home_score": 107.3,
-    "away_score": 115.5
+    "home_score": 107.4,
+    "away_score": 115.6
    },
    "win_probability": {
     "home": 0.2738,
@@ -239,12 +239,12 @@
     "side": "away",
     "label": "New York Knicks ML"
    },
-   "data_warning": "Josh Giddey está en duda (probable)",
+   "data_warning": "Josh Hart está en duda (questionable)",
    "spread": {
     "home": 8.0,
     "away": -8.0
    },
-   "total_points": 222.8,
+   "total_points": 223.0,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
@@ -257,7 +257,6 @@
     ]
    },
    "game_warnings": [
-    "Josh Giddey está en duda (probable)",
     "Josh Hart está en duda (questionable)"
    ],
    "warnings": [],
@@ -265,13 +264,13 @@
     {
      "label": "Los 4 modelos",
      "favors": "away",
-     "detail": "4 de 4 modelos ven ganar a NY. Margen de NY: jugadores +8.4, Elo +6.3, equipo +7.9, cuatro factores +7.7.",
+     "detail": "4 de 4 modelos ven ganar a NY. Margen de NY: jugadores +8.3, Elo +6.3, equipo +7.9, cuatro factores +7.7.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "away",
-     "detail": "Con los minutos proyectados, la rotación de NY vale 10.1 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de NY vale 10.0 puntos más por partido.",
      "supports_pick": true
     },
     {
@@ -283,7 +282,7 @@
     {
      "label": "Bajas de NY",
      "favors": "home",
-     "detail": "Sin Andre Drummond: NY pierde 0.8 puntos.",
+     "detail": "Sin Andre Drummond: NY pierde 0.9 puntos.",
      "supports_pick": false
     }
    ]
