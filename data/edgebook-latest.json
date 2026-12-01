@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-01T05:15:00.000559Z",
+ "generated_at": "2026-12-01T05:45:00.000535Z",
  "date_local": "2026-12-01",
  "games": [
   {
@@ -22,8 +22,8 @@
     "away_score": 116.8
    },
    "win_probability": {
-    "home": 0.6438,
-    "away": 0.3562
+    "home": 0.644,
+    "away": 0.356
    },
    "pick": {
     "market": "moneyline",
@@ -93,11 +93,11 @@
    },
    "projection": {
     "home_score": 114.5,
-    "away_score": 114.1
+    "away_score": 114.2
    },
    "win_probability": {
-    "home": 0.5085,
-    "away": 0.4915
+    "home": 0.5083,
+    "away": 0.4917
    },
    "pick": {
     "market": "moneyline",
@@ -109,7 +109,7 @@
     "home": -1.0,
     "away": 1.0
    },
-   "total_points": 228.6,
+   "total_points": 228.7,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
@@ -169,8 +169,8 @@
     "away_score": 118.3
    },
    "win_probability": {
-    "home": 0.5339,
-    "away": 0.4661
+    "home": 0.5335,
+    "away": 0.4665
    },
    "pick": {
     "market": "moneyline",
@@ -231,8 +231,8 @@
     "away_score": 115.5
    },
    "win_probability": {
-    "home": 0.2742,
-    "away": 0.7258
+    "home": 0.2738,
+    "away": 0.7262
    },
    "pick": {
     "market": "moneyline",
@@ -265,13 +265,13 @@
     {
      "label": "Los 4 modelos",
      "favors": "away",
-     "detail": "4 de 4 modelos ven ganar a NY. Margen de NY: jugadores +8.3, Elo +6.3, equipo +7.9, cuatro factores +7.7.",
+     "detail": "4 de 4 modelos ven ganar a NY. Margen de NY: jugadores +8.4, Elo +6.3, equipo +7.9, cuatro factores +7.7.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "away",
-     "detail": "Con los minutos proyectados, la rotación de NY vale 10.0 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de NY vale 10.1 puntos más por partido.",
      "supports_pick": true
     },
     {
@@ -305,8 +305,8 @@
     "away_score": 104.1
    },
    "win_probability": {
-    "home": 0.6777,
-    "away": 0.3223
+    "home": 0.6773,
+    "away": 0.3227
    },
    "pick": {
     "market": "moneyline",
@@ -327,7 +327,7 @@
     ],
     "total": [
      189.0,
-     240.0
+     241.0
     ]
    },
    "game_warnings": [],
@@ -378,12 +378,12 @@
     "code": "LAC"
    },
    "projection": {
-    "home_score": 114.6,
-    "away_score": 110.2
+    "home_score": 114.7,
+    "away_score": 110.3
    },
    "win_probability": {
-    "home": 0.6271,
-    "away": 0.3729
+    "home": 0.6264,
+    "away": 0.3736
    },
    "pick": {
     "market": "moneyline",
@@ -395,7 +395,7 @@
     "home": -5.0,
     "away": 5.0
    },
-   "total_points": 224.9,
+   "total_points": 225.0,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
@@ -443,12 +443,12 @@
     "code": "UTAH"
    },
    "projection": {
-    "home_score": 111.6,
+    "home_score": 111.7,
     "away_score": 107.0
    },
    "win_probability": {
-    "home": 0.6323,
-    "away": 0.3677
+    "home": 0.6328,
+    "away": 0.3672
    },
    "pick": {
     "market": "moneyline",
@@ -460,7 +460,7 @@
     "home": -5.0,
     "away": 5.0
    },
-   "total_points": 218.6,
+   "total_points": 218.7,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
@@ -518,8 +518,8 @@
     "away_score": 109.4
    },
    "win_probability": {
-    "home": 0.4885,
-    "away": 0.5115
+    "home": 0.4888,
+    "away": 0.5112
    },
    "pick": {
     "market": "moneyline",
@@ -531,7 +531,7 @@
     "home": 1.0,
     "away": -1.0
    },
-   "total_points": 218.2,
+   "total_points": 218.3,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
@@ -552,7 +552,7 @@
     {
      "label": "Los 4 modelos",
      "favors": "home",
-     "detail": "3 de 4 modelos ven ganar a POR. Margen de POR: jugadores -1.0, Elo +2.1, equipo +0.5, cuatro factores +0.4.",
+     "detail": "3 de 4 modelos ven ganar a POR. Margen de POR: jugadores -1.1, Elo +2.1, equipo +0.5, cuatro factores +0.4.",
      "supports_pick": false
     },
     {
