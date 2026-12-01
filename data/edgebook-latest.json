@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-01T17:45:00.000516Z",
+ "generated_at": "2026-12-01T18:15:00.000582Z",
  "date_local": "2026-12-01",
  "games": [
   {
@@ -165,51 +165,64 @@
     "code": "ATL"
    },
    "projection": {
-    "home_score": 119.4,
-    "away_score": 118.3
+    "home_score": 120.2,
+    "away_score": 117.7
    },
    "win_probability": {
-    "home": 0.5335,
-    "away": 0.4665
+    "home": 0.5725,
+    "away": 0.4275
    },
    "pick": {
     "market": "moneyline",
     "side": "home",
     "label": "Miami Heat ML"
    },
-   "data_warning": "Giannis Antetokounmpo está en duda (questionable)",
+   "data_warning": "Giannis Antetokounmpo está en duda (probable)",
    "spread": {
-    "home": -2.0,
-    "away": 2.0
+    "home": -3.0,
+    "away": 3.0
    },
-   "total_points": 237.7,
+   "total_points": 237.9,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
-     -17.0,
-     19.0
+     -15.0,
+     20.0
     ],
     "total": [
      212.0,
-     263.0
+     264.0
     ]
    },
    "game_warnings": [
-    "Giannis Antetokounmpo está en duda (questionable)",
-    "Pelle Larsson está en duda (questionable)"
+    "Giannis Antetokounmpo está en duda (probable)",
+    "Pelle Larsson está en duda (questionable)",
+    "Nickeil Alexander-Walker está en duda (questionable)"
    ],
    "warnings": [],
    "key_factors": [
     {
      "label": "Los 4 modelos",
      "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a MIA. Margen de MIA: jugadores +1.4, Elo +1.3, equipo +0.6, cuatro factores +1.6.",
+     "detail": "4 de 4 modelos ven ganar a MIA. Margen de MIA: jugadores +3.5, Elo +1.3, equipo +0.6, cuatro factores +1.6.",
+     "supports_pick": true
+    },
+    {
+     "label": "Rotación",
+     "favors": "home",
+     "detail": "Con los minutos proyectados, la rotación de MIA vale 1.7 puntos más por partido.",
      "supports_pick": true
     },
     {
      "label": "Localía",
      "favors": "home",
      "detail": "Jugar en casa vale 1.8 puntos para MIA.",
+     "supports_pick": true
+    },
+    {
+     "label": "Bajas de ATL",
+     "favors": "home",
+     "detail": "Sin Mouhamed Gueye, Jock Landale, CJ McCollum: ATL pierde 2.2 puntos.",
      "supports_pick": true
     }
    ]
@@ -300,12 +313,12 @@
     "code": "TOR"
    },
    "projection": {
-    "home_score": 110.3,
-    "away_score": 104.2
+    "home_score": 110.2,
+    "away_score": 104.1
    },
    "win_probability": {
-    "home": 0.6682,
-    "away": 0.3318
+    "home": 0.6706,
+    "away": 0.3294
    },
    "pick": {
     "market": "moneyline",
@@ -317,7 +330,7 @@
     "home": -6.0,
     "away": 6.0
    },
-   "total_points": 214.5,
+   "total_points": 214.3,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
@@ -326,24 +339,25 @@
     ],
     "total": [
      188.0,
-     241.0
+     240.0
     ]
    },
    "game_warnings": [
-    "Fred VanVleet está en duda (day-to-day)"
+    "Fred VanVleet está en duda (day-to-day)",
+    "Allen Graves está en duda (questionable)"
    ],
    "warnings": [],
    "key_factors": [
     {
      "label": "Los 4 modelos",
      "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a HOU. Margen de HOU: jugadores +5.7, Elo +7.9, equipo +6.7, cuatro factores +4.8.",
+     "detail": "4 de 4 modelos ven ganar a HOU. Margen de HOU: jugadores +5.8, Elo +7.9, equipo +6.7, cuatro factores +4.8.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "home",
-     "detail": "Con los minutos proyectados, la rotación de HOU vale 5.9 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de HOU vale 6.0 puntos más por partido.",
      "supports_pick": true
     },
     {
@@ -355,7 +369,7 @@
     {
      "label": "Bajas de TOR",
      "favors": "home",
-     "detail": "Sin RJ Barrett, Kawhi Leonard: TOR pierde 3.8 puntos.",
+     "detail": "Sin RJ Barrett, Kawhi Leonard: TOR pierde 3.9 puntos.",
      "supports_pick": true
     },
     {
@@ -515,12 +529,12 @@
     "code": "MIN"
    },
    "projection": {
-    "home_score": 108.9,
+    "home_score": 109.0,
     "away_score": 109.4
    },
    "win_probability": {
-    "home": 0.4888,
-    "away": 0.5112
+    "home": 0.4929,
+    "away": 0.5071
    },
    "pick": {
     "market": "moneyline",
@@ -532,34 +546,33 @@
     "home": 1.0,
     "away": -1.0
    },
-   "total_points": 218.3,
+   "total_points": 218.4,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
      -18.0,
-     17.0
+     18.0
     ],
     "total": [
      192.0,
-     244.0
+     245.0
     ]
    },
    "game_warnings": [
-    "Deni Avdija está en duda (questionable)",
-    "Robert Williams III está en duda (questionable)"
+    "Deni Avdija está en duda (questionable)"
    ],
    "warnings": [],
    "key_factors": [
     {
      "label": "Los 4 modelos",
      "favors": "home",
-     "detail": "3 de 4 modelos ven ganar a POR. Margen de POR: jugadores -1.1, Elo +2.1, equipo +0.5, cuatro factores +0.4.",
+     "detail": "3 de 4 modelos ven ganar a POR. Margen de POR: jugadores -0.8, Elo +2.1, equipo +0.5, cuatro factores +0.4.",
      "supports_pick": false
     },
     {
      "label": "Rotación",
      "favors": "away",
-     "detail": "Con los minutos proyectados, la rotación de MIN vale 2.8 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de MIN vale 2.6 puntos más por partido.",
      "supports_pick": true
     },
     {
