@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-02T06:45:00.000601Z",
+ "generated_at": "2026-12-02T15:15:00.553843Z",
  "date_local": "2026-12-02",
  "games": [
   {
@@ -18,12 +18,12 @@
     "code": "MEM"
    },
    "projection": {
-    "home_score": 113.3,
-    "away_score": 106.7
+    "home_score": 113.1,
+    "away_score": 107.1
    },
    "win_probability": {
-    "home": 0.681,
-    "away": 0.319
+    "home": 0.667,
+    "away": 0.333
    },
    "pick": {
     "market": "moneyline",
@@ -32,38 +32,39 @@
    },
    "data_warning": "Cade Cunningham está en duda (questionable)",
    "spread": {
-    "home": -7.0,
-    "away": 7.0
+    "home": -6.0,
+    "away": 6.0
    },
-   "total_points": 220.0,
+   "total_points": 220.1,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
-     -11.0,
+     -12.0,
      24.0
     ],
     "total": [
-     194.0,
+     195.0,
      246.0
     ]
    },
    "game_warnings": [
     "Cade Cunningham está en duda (questionable)",
     "Kevin Huerter está en duda (questionable)",
-    "Paul Reed está en duda (questionable)"
+    "Paul Reed está en duda (questionable)",
+    "Zach Edey está en duda (day-to-day)"
    ],
    "warnings": [],
    "key_factors": [
     {
      "label": "Los 4 modelos",
      "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a DET. Margen de DET: jugadores +7.5, Elo +6.3, equipo +4.5, cuatro factores +8.5.",
+     "detail": "4 de 4 modelos ven ganar a DET. Margen de DET: jugadores +6.7, Elo +6.3, equipo +4.5, cuatro factores +8.5.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "home",
-     "detail": "Con los minutos proyectados, la rotación de DET vale 4.0 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de DET vale 3.2 puntos más por partido.",
      "supports_pick": true
     },
     {
@@ -81,7 +82,7 @@
     {
      "label": "Bajas de MEM",
      "favors": "home",
-     "detail": "Sin Cameron Boozer, Zach Edey, Jerami Grant: MEM pierde 1.8 puntos.",
+     "detail": "Sin Cameron Boozer, Jerami Grant, GG Jackson: MEM pierde 1.0 puntos.",
      "supports_pick": true
     }
    ]
@@ -103,8 +104,8 @@
     "away_score": 116.8
    },
    "win_probability": {
-    "home": 0.4338,
-    "away": 0.5662
+    "home": 0.4339,
+    "away": 0.5661
    },
    "pick": {
     "market": "moneyline",
@@ -213,7 +214,7 @@
     {
      "label": "Los 4 modelos",
      "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a BOS. Margen de BOS: jugadores +13.8, Elo +10.0, equipo +10.9, cuatro factores +7.8.",
+     "detail": "4 de 4 modelos ven ganar a BOS. Margen de BOS: jugadores +13.8, Elo +10.0, equipo +10.9, cuatro factores +7.7.",
      "supports_pick": true
     },
     {
@@ -286,7 +287,7 @@
     {
      "label": "Los 4 modelos",
      "favors": "home",
-     "detail": "3 de 4 modelos ven ganar a DAL. Margen de DAL: jugadores -0.2, Elo +1.5, equipo +1.6, cuatro factores +0.9.",
+     "detail": "3 de 4 modelos ven ganar a DAL. Margen de DAL: jugadores -0.2, Elo +1.5, equipo +1.6, cuatro factores +1.0.",
      "supports_pick": true
     },
     {
@@ -316,12 +317,12 @@
     "code": "NY"
    },
    "projection": {
-    "home_score": 107.6,
-    "away_score": 116.7
+    "home_score": 107.2,
+    "away_score": 116.8
    },
    "win_probability": {
-    "home": 0.2555,
-    "away": 0.7445
+    "home": 0.2423,
+    "away": 0.7577
    },
    "pick": {
     "market": "moneyline",
@@ -330,15 +331,15 @@
    },
    "data_warning": "Jaime Jaquez Jr. está en duda (questionable)",
    "spread": {
-    "home": 9.0,
-    "away": -9.0
+    "home": 10.0,
+    "away": -10.0
    },
-   "total_points": 224.2,
+   "total_points": 224.0,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
-     -27.0,
-     9.0
+     -28.0,
+     8.0
     ],
     "total": [
      199.0,
@@ -346,20 +347,21 @@
     ]
    },
    "game_warnings": [
-    "Jaime Jaquez Jr. está en duda (questionable)"
+    "Jaime Jaquez Jr. está en duda (questionable)",
+    "Josh Hart está en duda (day-to-day)"
    ],
    "warnings": [],
    "key_factors": [
     {
      "label": "Los 4 modelos",
      "favors": "away",
-     "detail": "4 de 4 modelos ven ganar a NY. Margen de NY: jugadores +8.6, Elo +8.7, equipo +9.7, cuatro factores +8.9.",
+     "detail": "4 de 4 modelos ven ganar a NY. Margen de NY: jugadores +9.5, Elo +8.7, equipo +9.7, cuatro factores +8.9.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "away",
-     "detail": "Con los minutos proyectados, la rotación de NY vale 12.1 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de NY vale 13.0 puntos más por partido.",
      "supports_pick": true
     },
     {
@@ -372,12 +374,6 @@
      "label": "Descanso",
      "favors": "home",
      "detail": "NY juega su segundo partido en dos noches: 1.9 puntos.",
-     "supports_pick": false
-    },
-    {
-     "label": "Bajas de NY",
-     "favors": "home",
-     "detail": "Sin Andre Drummond, Josh Hart: NY pierde 1.2 puntos.",
      "supports_pick": false
     }
    ]
@@ -399,8 +395,8 @@
     "away_score": 119.7
    },
    "win_probability": {
-    "home": 0.3044,
-    "away": 0.6956
+    "home": 0.3042,
+    "away": 0.6958
    },
    "pick": {
     "market": "moneyline",
@@ -612,8 +608,8 @@
     "away_score": 102.7
    },
    "win_probability": {
-    "home": 0.793,
-    "away": 0.207
+    "home": 0.7932,
+    "away": 0.2068
    },
    "pick": {
     "market": "moneyline",
@@ -790,7 +786,7 @@
     ],
     "total": [
      192.0,
-     244.0
+     243.0
     ]
    },
    "game_warnings": [],
@@ -824,7 +820,5 @@
   }
  ],
  "skipped_without_id": 0,
- "warnings": [
-  "Sin alineaciones de la NBA (HTTPError); titular del partido anterior"
- ]
+ "warnings": []
 }
