@@ -2,86 +2,9 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-02T01:15:00.000543Z",
+ "generated_at": "2026-12-02T01:45:00.000597Z",
  "date_local": "2026-12-01",
  "games": [
-  {
-   "league_game_id": "401910072",
-   "espn_game_id": "401910072",
-   "starts_at": "2026-12-02T01:30Z",
-   "home": {
-    "name": "Houston Rockets",
-    "code": "HOU"
-   },
-   "away": {
-    "name": "Toronto Raptors",
-    "code": "TOR"
-   },
-   "projection": {
-    "home_score": 110.0,
-    "away_score": 104.7
-   },
-   "win_probability": {
-    "home": 0.6494,
-    "away": 0.3506
-   },
-   "pick": {
-    "market": "moneyline",
-    "side": "home",
-    "label": "Houston Rockets ML"
-   },
-   "data_warning": null,
-   "spread": {
-    "home": -6.0,
-    "away": 6.0
-   },
-   "total_points": 214.7,
-   "season": 2027,
-   "intervals_80": {
-    "home_margin": [
-     -13.0,
-     23.0
-    ],
-    "total": [
-     189.0,
-     241.0
-    ]
-   },
-   "game_warnings": [],
-   "warnings": [],
-   "key_factors": [
-    {
-     "label": "Los 4 modelos",
-     "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a HOU. Margen de HOU: jugadores +4.7, Elo +7.9, equipo +6.7, cuatro factores +4.8.",
-     "supports_pick": true
-    },
-    {
-     "label": "Rotación",
-     "favors": "home",
-     "detail": "Con los minutos proyectados, la rotación de HOU vale 4.9 puntos más por partido.",
-     "supports_pick": true
-    },
-    {
-     "label": "Localía",
-     "favors": "home",
-     "detail": "Jugar en casa vale 1.7 puntos para HOU.",
-     "supports_pick": true
-    },
-    {
-     "label": "Bajas de TOR",
-     "favors": "home",
-     "detail": "Sin RJ Barrett, Kawhi Leonard: TOR pierde 2.7 puntos.",
-     "supports_pick": true
-    },
-    {
-     "label": "Descanso",
-     "favors": "away",
-     "detail": "HOU juega su segundo partido en dos noches: 1.9 puntos.",
-     "supports_pick": false
-    }
-   ]
-  },
   {
    "league_game_id": "401910073",
    "espn_game_id": "401910073",
@@ -581,6 +504,85 @@
      "label": "Bajas de NY",
      "favors": "home",
      "detail": "Sin Andre Drummond, Josh Hart: NY pierde 1.5 puntos.",
+     "supports_pick": false
+    }
+   ]
+  },
+  {
+   "league_game_id": "401910072",
+   "espn_game_id": "401910072",
+   "starts_at": "2026-12-02T01:30Z",
+   "home": {
+    "name": "Houston Rockets",
+    "code": "HOU"
+   },
+   "away": {
+    "name": "Toronto Raptors",
+    "code": "TOR"
+   },
+   "projection": {
+    "home_score": 110.0,
+    "away_score": 104.7
+   },
+   "win_probability": {
+    "home": 0.65,
+    "away": 0.35
+   },
+   "pick": {
+    "market": "moneyline",
+    "side": "home",
+    "label": "Houston Rockets ML"
+   },
+   "data_warning": "Allen Graves está en duda (probable)",
+   "spread": {
+    "home": -6.0,
+    "away": 6.0
+   },
+   "total_points": 214.7,
+   "season": 2027,
+   "intervals_80": {
+    "home_margin": [
+     -13.0,
+     23.0
+    ],
+    "total": [
+     189.0,
+     241.0
+    ]
+   },
+   "game_warnings": [
+    "Allen Graves está en duda (probable)"
+   ],
+   "warnings": [],
+   "key_factors": [
+    {
+     "label": "Los 4 modelos",
+     "favors": "home",
+     "detail": "4 de 4 modelos ven ganar a HOU. Margen de HOU: jugadores +4.7, Elo +7.9, equipo +6.7, cuatro factores +4.8.",
+     "supports_pick": true
+    },
+    {
+     "label": "Rotación",
+     "favors": "home",
+     "detail": "Con los minutos proyectados, la rotación de HOU vale 4.9 puntos más por partido.",
+     "supports_pick": true
+    },
+    {
+     "label": "Localía",
+     "favors": "home",
+     "detail": "Jugar en casa vale 1.7 puntos para HOU.",
+     "supports_pick": true
+    },
+    {
+     "label": "Bajas de TOR",
+     "favors": "home",
+     "detail": "Sin RJ Barrett, Kawhi Leonard: TOR pierde 2.8 puntos.",
+     "supports_pick": true
+    },
+    {
+     "label": "Descanso",
+     "favors": "away",
+     "detail": "HOU juega su segundo partido en dos noches: 1.9 puntos.",
      "supports_pick": false
     }
    ]
