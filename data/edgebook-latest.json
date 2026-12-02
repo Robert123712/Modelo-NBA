@@ -2,151 +2,9 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-01T23:15:00.000575Z",
+ "generated_at": "2026-12-02T00:15:00.000509Z",
  "date_local": "2026-12-01",
  "games": [
-  {
-   "league_game_id": "401910068",
-   "espn_game_id": "401910068",
-   "starts_at": "2026-12-02T00:00Z",
-   "home": {
-    "name": "Cleveland Cavaliers",
-    "code": "CLE"
-   },
-   "away": {
-    "name": "Indiana Pacers",
-    "code": "IND"
-   },
-   "projection": {
-    "home_score": 121.5,
-    "away_score": 116.9
-   },
-   "win_probability": {
-    "home": 0.631,
-    "away": 0.369
-   },
-   "pick": {
-    "market": "moneyline",
-    "side": "home",
-    "label": "Cleveland Cavaliers ML"
-   },
-   "data_warning": null,
-   "spread": {
-    "home": -5.0,
-    "away": 5.0
-   },
-   "total_points": 238.4,
-   "season": 2027,
-   "intervals_80": {
-    "home_margin": [
-     -13.0,
-     22.0
-    ],
-    "total": [
-     213.0,
-     264.0
-    ]
-   },
-   "game_warnings": [],
-   "warnings": [],
-   "key_factors": [
-    {
-     "label": "Los 4 modelos",
-     "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a CLE. Margen de CLE: jugadores +3.2, Elo +8.5, equipo +7.0, cuatro factores +5.9.",
-     "supports_pick": true
-    },
-    {
-     "label": "Rotación",
-     "favors": "home",
-     "detail": "Con los minutos proyectados, la rotación de CLE vale 1.5 puntos más por partido.",
-     "supports_pick": true
-    },
-    {
-     "label": "Localía",
-     "favors": "home",
-     "detail": "Jugar en casa vale 1.8 puntos para CLE.",
-     "supports_pick": true
-    },
-    {
-     "label": "Bajas de IND",
-     "favors": "home",
-     "detail": "Sin Johnny Furphy, Ben Sheppard: IND pierde 1.3 puntos.",
-     "supports_pick": true
-    }
-   ]
-  },
-  {
-   "league_game_id": "401910069",
-   "espn_game_id": "401910069",
-   "starts_at": "2026-12-02T00:00Z",
-   "home": {
-    "name": "Philadelphia 76ers",
-    "code": "PHI"
-   },
-   "away": {
-    "name": "Memphis Grizzlies",
-    "code": "MEM"
-   },
-   "projection": {
-    "home_score": 114.5,
-    "away_score": 114.2
-   },
-   "win_probability": {
-    "home": 0.5076,
-    "away": 0.4924
-   },
-   "pick": {
-    "market": "moneyline",
-    "side": "home",
-    "label": "Philadelphia 76ers ML"
-   },
-   "data_warning": null,
-   "spread": {
-    "home": -1.0,
-    "away": 1.0
-   },
-   "total_points": 228.7,
-   "season": 2027,
-   "intervals_80": {
-    "home_margin": [
-     -18.0,
-     18.0
-    ],
-    "total": [
-     203.0,
-     255.0
-    ]
-   },
-   "game_warnings": [],
-   "warnings": [],
-   "key_factors": [
-    {
-     "label": "Los 4 modelos",
-     "favors": "home",
-     "detail": "3 de 4 modelos ven ganar a PHI. Margen de PHI: jugadores +0.4, Elo +3.9, equipo -0.2, cuatro factores +2.4.",
-     "supports_pick": true
-    },
-    {
-     "label": "Localía",
-     "favors": "home",
-     "detail": "Jugar en casa vale 1.7 puntos para PHI.",
-     "supports_pick": true
-    },
-    {
-     "label": "Bajas de MEM",
-     "favors": "home",
-     "detail": "Sin Cameron Boozer, Zach Edey, Jerami Grant: MEM pierde 1.0 puntos.",
-     "supports_pick": true
-    },
-    {
-     "label": "Rotación",
-     "favors": "away",
-     "detail": "Con los minutos proyectados, la rotación de MEM vale 1.3 puntos más por partido.",
-     "supports_pick": false
-    }
-   ]
-  },
   {
    "league_game_id": "401910070",
    "espn_game_id": "401910070",
@@ -303,23 +161,23 @@
    },
    "projection": {
     "home_score": 110.0,
-    "away_score": 104.5
+    "away_score": 104.7
    },
    "win_probability": {
-    "home": 0.6516,
-    "away": 0.3484
+    "home": 0.65,
+    "away": 0.35
    },
    "pick": {
     "market": "moneyline",
     "side": "home",
     "label": "Houston Rockets ML"
    },
-   "data_warning": "Allen Graves está en duda (questionable)",
+   "data_warning": "Allen Graves está en duda (probable)",
    "spread": {
     "home": -6.0,
     "away": 6.0
    },
-   "total_points": 214.5,
+   "total_points": 214.7,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
@@ -328,24 +186,24 @@
     ],
     "total": [
      189.0,
-     240.0
+     241.0
     ]
    },
    "game_warnings": [
-    "Allen Graves está en duda (questionable)"
+    "Allen Graves está en duda (probable)"
    ],
    "warnings": [],
    "key_factors": [
     {
      "label": "Los 4 modelos",
      "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a HOU. Margen de HOU: jugadores +4.8, Elo +7.9, equipo +6.7, cuatro factores +4.8.",
+     "detail": "4 de 4 modelos ven ganar a HOU. Margen de HOU: jugadores +4.7, Elo +7.9, equipo +6.7, cuatro factores +4.8.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "home",
-     "detail": "Con los minutos proyectados, la rotación de HOU vale 5.0 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de HOU vale 4.9 puntos más por partido.",
      "supports_pick": true
     },
     {
@@ -357,7 +215,7 @@
     {
      "label": "Bajas de TOR",
      "favors": "home",
-     "detail": "Sin RJ Barrett, Kawhi Leonard: TOR pierde 2.9 puntos.",
+     "detail": "Sin RJ Barrett, Kawhi Leonard: TOR pierde 2.8 puntos.",
      "supports_pick": true
     },
     {
@@ -571,6 +429,154 @@
      "label": "Localía",
      "favors": "home",
      "detail": "Jugar en casa vale 1.8 puntos para POR.",
+     "supports_pick": false
+    }
+   ]
+  },
+  {
+   "league_game_id": "401910068",
+   "espn_game_id": "401910068",
+   "starts_at": "2026-12-02T00:00Z",
+   "home": {
+    "name": "Cleveland Cavaliers",
+    "code": "CLE"
+   },
+   "away": {
+    "name": "Indiana Pacers",
+    "code": "IND"
+   },
+   "projection": {
+    "home_score": 121.8,
+    "away_score": 116.4
+   },
+   "win_probability": {
+    "home": 0.6514,
+    "away": 0.3486
+   },
+   "pick": {
+    "market": "moneyline",
+    "side": "home",
+    "label": "Cleveland Cavaliers ML"
+   },
+   "data_warning": "James Harden está en duda (questionable)",
+   "spread": {
+    "home": -6.0,
+    "away": 6.0
+   },
+   "total_points": 238.2,
+   "season": 2027,
+   "intervals_80": {
+    "home_margin": [
+     -13.0,
+     23.0
+    ],
+    "total": [
+     212.0,
+     264.0
+    ]
+   },
+   "game_warnings": [
+    "James Harden está en duda (questionable)",
+    "Tyrese Haliburton está en duda (probable)",
+    "T.J. McConnell está en duda (questionable)"
+   ],
+   "warnings": [],
+   "key_factors": [
+    {
+     "label": "Los 4 modelos",
+     "favors": "home",
+     "detail": "4 de 4 modelos ven ganar a CLE. Margen de CLE: jugadores +4.3, Elo +8.5, equipo +7.0, cuatro factores +5.9.",
+     "supports_pick": true
+    },
+    {
+     "label": "Rotación",
+     "favors": "home",
+     "detail": "Con los minutos proyectados, la rotación de CLE vale 2.6 puntos más por partido.",
+     "supports_pick": true
+    },
+    {
+     "label": "Localía",
+     "favors": "home",
+     "detail": "Jugar en casa vale 1.8 puntos para CLE.",
+     "supports_pick": true
+    },
+    {
+     "label": "Bajas de IND",
+     "favors": "home",
+     "detail": "Sin Johnny Furphy, Ben Sheppard: IND pierde 2.4 puntos.",
+     "supports_pick": true
+    }
+   ]
+  },
+  {
+   "league_game_id": "401910069",
+   "espn_game_id": "401910069",
+   "starts_at": "2026-12-02T00:00Z",
+   "home": {
+    "name": "Philadelphia 76ers",
+    "code": "PHI"
+   },
+   "away": {
+    "name": "Memphis Grizzlies",
+    "code": "MEM"
+   },
+   "projection": {
+    "home_score": 114.5,
+    "away_score": 114.2
+   },
+   "win_probability": {
+    "home": 0.5083,
+    "away": 0.4917
+   },
+   "pick": {
+    "market": "moneyline",
+    "side": "home",
+    "label": "Philadelphia 76ers ML"
+   },
+   "data_warning": "Dominick Barlow está en duda (probable)",
+   "spread": {
+    "home": -1.0,
+    "away": 1.0
+   },
+   "total_points": 228.7,
+   "season": 2027,
+   "intervals_80": {
+    "home_margin": [
+     -18.0,
+     18.0
+    ],
+    "total": [
+     203.0,
+     255.0
+    ]
+   },
+   "game_warnings": [
+    "Dominick Barlow está en duda (probable)"
+   ],
+   "warnings": [],
+   "key_factors": [
+    {
+     "label": "Los 4 modelos",
+     "favors": "home",
+     "detail": "3 de 4 modelos ven ganar a PHI. Margen de PHI: jugadores +0.4, Elo +3.9, equipo -0.2, cuatro factores +2.4.",
+     "supports_pick": true
+    },
+    {
+     "label": "Localía",
+     "favors": "home",
+     "detail": "Jugar en casa vale 1.7 puntos para PHI.",
+     "supports_pick": true
+    },
+    {
+     "label": "Bajas de MEM",
+     "favors": "home",
+     "detail": "Sin Cameron Boozer, Zach Edey, Jerami Grant: MEM pierde 1.1 puntos.",
+     "supports_pick": true
+    },
+    {
+     "label": "Rotación",
+     "favors": "away",
+     "detail": "Con los minutos proyectados, la rotación de MEM vale 1.3 puntos más por partido.",
      "supports_pick": false
     }
    ]
