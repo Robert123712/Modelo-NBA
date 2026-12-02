@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-02T05:45:00.000537Z",
+ "generated_at": "2026-12-02T06:45:00.000601Z",
  "date_local": "2026-12-02",
  "games": [
   {
@@ -22,8 +22,8 @@
     "away_score": 106.7
    },
    "win_probability": {
-    "home": 0.6816,
-    "away": 0.3184
+    "home": 0.681,
+    "away": 0.319
    },
    "pick": {
     "market": "moneyline",
@@ -43,7 +43,7 @@
      24.0
     ],
     "total": [
-     194.9,
+     194.0,
      246.0
     ]
    },
@@ -57,7 +57,7 @@
     {
      "label": "Los 4 modelos",
      "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a DET. Margen de DET: jugadores +7.6, Elo +6.3, equipo +4.5, cuatro factores +8.5.",
+     "detail": "4 de 4 modelos ven ganar a DET. Margen de DET: jugadores +7.5, Elo +6.3, equipo +4.5, cuatro factores +8.5.",
      "supports_pick": true
     },
     {
@@ -103,8 +103,8 @@
     "away_score": 116.8
    },
    "win_probability": {
-    "home": 0.4341,
-    "away": 0.5659
+    "home": 0.4338,
+    "away": 0.5662
    },
    "pick": {
     "market": "moneyline",
@@ -136,7 +136,7 @@
     {
      "label": "Los 4 modelos",
      "favors": null,
-     "detail": "Los modelos se dividen 2-2. Margen de PHI: jugadores -3.3, Elo +3.6, equipo +0.1, cuatro factores -0.1.",
+     "detail": "Los modelos se dividen 2-2. Margen de PHI: jugadores -3.3, Elo +3.6, equipo +0.0, cuatro factores -0.1.",
      "supports_pick": false
     },
     {
@@ -182,8 +182,8 @@
     "away_score": 96.9
    },
    "win_probability": {
-    "home": 0.8242,
-    "away": 0.1758
+    "home": 0.8238,
+    "away": 0.1762
    },
    "pick": {
     "market": "moneyline",
@@ -231,7 +231,7 @@
     {
      "label": "Bajas de CHA",
      "favors": "home",
-     "detail": "Sin Kon Knueppel, Dennis Schroder: CHA pierde 4.2 puntos.",
+     "detail": "Sin Kon Knueppel, Dennis Schroder: CHA pierde 4.3 puntos.",
      "supports_pick": true
     }
    ]
@@ -253,8 +253,8 @@
     "away_score": 107.3
    },
    "win_probability": {
-    "home": 0.514,
-    "away": 0.486
+    "home": 0.5137,
+    "away": 0.4863
    },
    "pick": {
     "market": "moneyline",
@@ -317,11 +317,11 @@
    },
    "projection": {
     "home_score": 107.6,
-    "away_score": 116.6
+    "away_score": 116.7
    },
    "win_probability": {
-    "home": 0.2556,
-    "away": 0.7444
+    "home": 0.2555,
+    "away": 0.7445
    },
    "pick": {
     "market": "moneyline",
@@ -395,12 +395,12 @@
     "code": "LAL"
    },
    "projection": {
-    "home_score": 112.4,
+    "home_score": 112.5,
     "away_score": 119.7
    },
    "win_probability": {
-    "home": 0.3043,
-    "away": 0.6957
+    "home": 0.3044,
+    "away": 0.6956
    },
    "pick": {
     "market": "moneyline",
@@ -412,7 +412,7 @@
     "home": 7.0,
     "away": -7.0
    },
-   "total_points": 232.1,
+   "total_points": 232.2,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
@@ -467,11 +467,11 @@
    },
    "projection": {
     "home_score": 117.8,
-    "away_score": 106.9
+    "away_score": 107.0
    },
    "win_probability": {
-    "home": 0.7836,
-    "away": 0.2164
+    "home": 0.7834,
+    "away": 0.2166
    },
    "pick": {
     "market": "moneyline",
@@ -501,7 +501,7 @@
     {
      "label": "Los 4 modelos",
      "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a OKC. Margen de OKC: jugadores +9.3, Elo +11.7, equipo +13.8, cuatro factores +15.2.",
+     "detail": "4 de 4 modelos ven ganar a OKC. Margen de OKC: jugadores +9.3, Elo +11.7, equipo +13.7, cuatro factores +15.2.",
      "supports_pick": true
     },
     {
@@ -541,8 +541,8 @@
     "away_score": 113.1
    },
    "win_probability": {
-    "home": 0.6587,
-    "away": 0.3413
+    "home": 0.6583,
+    "away": 0.3417
    },
    "pick": {
     "market": "moneyline",
@@ -609,11 +609,11 @@
    },
    "projection": {
     "home_score": 114.1,
-    "away_score": 102.6
+    "away_score": 102.7
    },
    "win_probability": {
-    "home": 0.7932,
-    "away": 0.2068
+    "home": 0.793,
+    "away": 0.207
    },
    "pick": {
     "market": "moneyline",
@@ -688,11 +688,11 @@
    },
    "projection": {
     "home_score": 116.9,
-    "away_score": 107.6
+    "away_score": 107.7
    },
    "win_probability": {
-    "home": 0.7508,
-    "away": 0.2492
+    "home": 0.75,
+    "away": 0.25
    },
    "pick": {
     "market": "moneyline",
@@ -704,7 +704,7 @@
     "home": -9.0,
     "away": 9.0
    },
-   "total_points": 224.5,
+   "total_points": 224.6,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
@@ -764,12 +764,12 @@
     "code": "MIN"
    },
    "projection": {
-    "home_score": 105.7,
-    "away_score": 111.9
+    "home_score": 105.5,
+    "away_score": 112.0
    },
    "win_probability": {
-    "home": 0.3256,
-    "away": 0.6744
+    "home": 0.3166,
+    "away": 0.6834
    },
    "pick": {
     "market": "moneyline",
@@ -778,15 +778,15 @@
    },
    "data_warning": null,
    "spread": {
-    "home": 6.0,
-    "away": -6.0
+    "home": 7.0,
+    "away": -7.0
    },
-   "total_points": 217.6,
+   "total_points": 217.5,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
      -24.0,
-     12.0
+     11.0
     ],
     "total": [
      192.0,
@@ -799,13 +799,13 @@
     {
      "label": "Los 4 modelos",
      "favors": "away",
-     "detail": "4 de 4 modelos ven ganar a MIN. Margen de MIN: jugadores +5.8, Elo +5.8, equipo +6.4, cuatro factores +2.9.",
+     "detail": "4 de 4 modelos ven ganar a MIN. Margen de MIN: jugadores +6.2, Elo +6.3, equipo +6.7, cuatro factores +3.2.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "away",
-     "detail": "Con los minutos proyectados, la rotación de MIN vale 7.5 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de MIN vale 7.9 puntos más por partido.",
      "supports_pick": true
     },
     {
@@ -817,7 +817,7 @@
     {
      "label": "Bajas de MIN",
      "favors": "home",
-     "detail": "Sin LaMelo Ball, Jaylen Clark, Donte DiVincenzo: MIN pierde 0.9 puntos.",
+     "detail": "Sin LaMelo Ball, Jaylen Clark, Donte DiVincenzo: MIN pierde 0.7 puntos.",
      "supports_pick": false
     }
    ]
