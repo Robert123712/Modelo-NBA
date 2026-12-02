@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-02T15:15:00.553843Z",
+ "generated_at": "2026-12-02T18:15:00.000581Z",
  "date_local": "2026-12-02",
  "games": [
   {
@@ -18,29 +18,29 @@
     "code": "MEM"
    },
    "projection": {
-    "home_score": 113.1,
-    "away_score": 107.1
+    "home_score": 113.5,
+    "away_score": 106.7
    },
    "win_probability": {
-    "home": 0.667,
-    "away": 0.333
+    "home": 0.6882,
+    "away": 0.3118
    },
    "pick": {
     "market": "moneyline",
     "side": "home",
     "label": "Detroit Pistons ML"
    },
-   "data_warning": "Cade Cunningham está en duda (questionable)",
+   "data_warning": "Zach Edey está en duda (day-to-day)",
    "spread": {
-    "home": -6.0,
-    "away": 6.0
+    "home": -7.0,
+    "away": 7.0
    },
-   "total_points": 220.1,
+   "total_points": 220.3,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
-     -12.0,
-     24.0
+     -11.0,
+     25.0
     ],
     "total": [
      195.0,
@@ -48,9 +48,6 @@
     ]
    },
    "game_warnings": [
-    "Cade Cunningham está en duda (questionable)",
-    "Kevin Huerter está en duda (questionable)",
-    "Paul Reed está en duda (questionable)",
     "Zach Edey está en duda (day-to-day)"
    ],
    "warnings": [],
@@ -58,13 +55,13 @@
     {
      "label": "Los 4 modelos",
      "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a DET. Margen de DET: jugadores +6.7, Elo +6.3, equipo +4.5, cuatro factores +8.5.",
+     "detail": "4 de 4 modelos ven ganar a DET. Margen de DET: jugadores +7.9, Elo +6.3, equipo +4.5, cuatro factores +8.5.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "home",
-     "detail": "Con los minutos proyectados, la rotación de DET vale 3.2 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de DET vale 4.4 puntos más por partido.",
      "supports_pick": true
     },
     {
@@ -82,7 +79,7 @@
     {
      "label": "Bajas de MEM",
      "favors": "home",
-     "detail": "Sin Cameron Boozer, Jerami Grant, GG Jackson: MEM pierde 1.0 puntos.",
+     "detail": "Sin Cameron Boozer, Jerami Grant, GG Jackson: MEM pierde 2.2 puntos.",
      "supports_pick": true
     }
    ]
@@ -100,29 +97,29 @@
     "code": "DEN"
    },
    "projection": {
-    "home_score": 114.4,
-    "away_score": 116.8
+    "home_score": 113.2,
+    "away_score": 118.0
    },
    "win_probability": {
-    "home": 0.4339,
-    "away": 0.5661
+    "home": 0.3646,
+    "away": 0.6354
    },
    "pick": {
     "market": "moneyline",
     "side": "away",
     "label": "Denver Nuggets ML"
    },
-   "data_warning": "Christian Braun está en duda (questionable)",
+   "data_warning": "LeBron James está en duda (doubtful)",
    "spread": {
-    "home": 3.0,
-    "away": -3.0
+    "home": 5.0,
+    "away": -5.0
    },
-   "total_points": 231.2,
+   "total_points": 231.3,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
-     -20.0,
-     16.0
+     -23.0,
+     13.0
     ],
     "total": [
      205.0,
@@ -130,6 +127,7 @@
     ]
    },
    "game_warnings": [
+    "LeBron James está en duda (doubtful)",
     "Christian Braun está en duda (questionable)"
    ],
    "warnings": [],
@@ -137,13 +135,13 @@
     {
      "label": "Los 4 modelos",
      "favors": null,
-     "detail": "Los modelos se dividen 2-2. Margen de PHI: jugadores -3.3, Elo +3.6, equipo +0.0, cuatro factores -0.1.",
+     "detail": "Los modelos se dividen 2-2. Margen de PHI: jugadores -6.9, Elo +3.6, equipo +0.0, cuatro factores -0.1.",
      "supports_pick": false
     },
     {
      "label": "Rotación",
      "favors": "away",
-     "detail": "Con los minutos proyectados, la rotación de DEN vale 3.1 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de DEN vale 6.7 puntos más por partido.",
      "supports_pick": true
     },
     {
@@ -155,7 +153,7 @@
     {
      "label": "Bajas de PHI",
      "favors": "away",
-     "detail": "Sin Jaylen Brown, Dean Wade: PHI pierde 1.5 puntos.",
+     "detail": "Sin Dominick Barlow, Jaylen Brown, Joel Embiid: PHI pierde 5.1 puntos.",
      "supports_pick": true
     },
     {
@@ -391,24 +389,24 @@
     "code": "LAL"
    },
    "projection": {
-    "home_score": 112.5,
-    "away_score": 119.7
+    "home_score": 111.8,
+    "away_score": 118.8
    },
    "win_probability": {
-    "home": 0.3042,
-    "away": 0.6958
+    "home": 0.309,
+    "away": 0.691
    },
    "pick": {
     "market": "moneyline",
     "side": "away",
     "label": "Los Angeles Lakers ML"
    },
-   "data_warning": "Herbert Jones está en duda (questionable)",
+   "data_warning": "Matisse Thybulle está en duda (questionable)",
    "spread": {
     "home": 7.0,
     "away": -7.0
    },
-   "total_points": 232.2,
+   "total_points": 230.7,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
@@ -416,15 +414,11 @@
      11.0
     ],
     "total": [
-     207.0,
-     258.0
+     205.0,
+     257.0
     ]
    },
    "game_warnings": [
-    "Herbert Jones está en duda (questionable)",
-    "Bennedict Mathurin está en duda (questionable)",
-    "Yves Missi está en duda (questionable)",
-    "Trey Murphy III está en duda (probable)",
     "Matisse Thybulle está en duda (questionable)"
    ],
    "warnings": [],
@@ -432,13 +426,13 @@
     {
      "label": "Los 4 modelos",
      "favors": "away",
-     "detail": "4 de 4 modelos ven ganar a LAL. Margen de LAL: jugadores +7.5, Elo +6.8, equipo +6.7, cuatro factores +5.0.",
+     "detail": "4 de 4 modelos ven ganar a LAL. Margen de LAL: jugadores +7.0, Elo +6.8, equipo +6.7, cuatro factores +5.0.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "away",
-     "detail": "Con los minutos proyectados, la rotación de LAL vale 9.2 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de LAL vale 8.7 puntos más por partido.",
      "supports_pick": true
     },
     {
@@ -533,48 +527,50 @@
     "code": "IND"
    },
    "projection": {
-    "home_score": 118.9,
-    "away_score": 113.1
+    "home_score": 119.4,
+    "away_score": 113.0
    },
    "win_probability": {
-    "home": 0.6583,
-    "away": 0.3417
+    "home": 0.6748,
+    "away": 0.3252
    },
    "pick": {
     "market": "moneyline",
     "side": "home",
     "label": "Atlanta Hawks ML"
    },
-   "data_warning": null,
+   "data_warning": "Jock Landale está en duda (questionable)",
    "spread": {
     "home": -6.0,
     "away": 6.0
    },
-   "total_points": 232.0,
+   "total_points": 232.4,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
-     -12.0,
+     -11.0,
      24.0
     ],
     "total": [
-     206.0,
+     207.0,
      258.0
     ]
    },
-   "game_warnings": [],
+   "game_warnings": [
+    "Jock Landale está en duda (questionable)"
+   ],
    "warnings": [],
    "key_factors": [
     {
      "label": "Los 4 modelos",
      "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a ATL. Margen de ATL: jugadores +4.8, Elo +9.8, equipo +7.9, cuatro factores +7.3.",
+     "detail": "4 de 4 modelos ven ganar a ATL. Margen de ATL: jugadores +5.7, Elo +9.8, equipo +7.9, cuatro factores +7.3.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "home",
-     "detail": "Con los minutos proyectados, la rotación de ATL vale 3.0 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de ATL vale 3.9 puntos más por partido.",
      "supports_pick": true
     },
     {
@@ -586,7 +582,7 @@
     {
      "label": "Bajas de IND",
      "favors": "home",
-     "detail": "Sin Johnny Furphy, Tyrese Haliburton, Ben Sheppard: IND pierde 3.6 puntos.",
+     "detail": "Sin Johnny Furphy, Tyrese Haliburton, Ben Sheppard: IND pierde 4.5 puntos.",
      "supports_pick": true
     }
    ]
