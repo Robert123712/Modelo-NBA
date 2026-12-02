@@ -2,74 +2,9 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-02T03:15:00.000530Z",
+ "generated_at": "2026-12-02T04:15:00.000545Z",
  "date_local": "2026-12-01",
  "games": [
-  {
-   "league_game_id": "401910074",
-   "espn_game_id": "401910074",
-   "starts_at": "2026-12-02T04:00Z",
-   "home": {
-    "name": "Portland Trail Blazers",
-    "code": "POR"
-   },
-   "away": {
-    "name": "Minnesota Timberwolves",
-    "code": "MIN"
-   },
-   "projection": {
-    "home_score": 109.5,
-    "away_score": 110.0
-   },
-   "win_probability": {
-    "home": 0.4895,
-    "away": 0.5105
-   },
-   "pick": {
-    "market": "moneyline",
-    "side": "away",
-    "label": "Minnesota Timberwolves ML"
-   },
-   "data_warning": null,
-   "spread": {
-    "home": 1.0,
-    "away": -1.0
-   },
-   "total_points": 219.5,
-   "season": 2027,
-   "intervals_80": {
-    "home_margin": [
-     -18.0,
-     17.0
-    ],
-    "total": [
-     194.0,
-     246.0
-    ]
-   },
-   "game_warnings": [],
-   "warnings": [],
-   "key_factors": [
-    {
-     "label": "Los 4 modelos",
-     "favors": "home",
-     "detail": "3 de 4 modelos ven ganar a POR. Margen de POR: jugadores -1.0, Elo +2.1, equipo +0.5, cuatro factores +0.4.",
-     "supports_pick": false
-    },
-    {
-     "label": "Rotación",
-     "favors": "away",
-     "detail": "Con los minutos proyectados, la rotación de MIN vale 2.8 puntos más por partido.",
-     "supports_pick": true
-    },
-    {
-     "label": "Localía",
-     "favors": "home",
-     "detail": "Jugar en casa vale 1.8 puntos para POR.",
-     "supports_pick": false
-    }
-   ]
-  },
   {
    "league_game_id": "401910068",
    "espn_game_id": "401910068",
@@ -575,6 +510,71 @@
      "label": "Bajas de GS",
      "favors": "away",
      "detail": "Sin Jimmy Butler III, Stephen Curry, Moses Moody: GS pierde 4.1 puntos.",
+     "supports_pick": false
+    }
+   ]
+  },
+  {
+   "league_game_id": "401910074",
+   "espn_game_id": "401910074",
+   "starts_at": "2026-12-02T04:00Z",
+   "home": {
+    "name": "Portland Trail Blazers",
+    "code": "POR"
+   },
+   "away": {
+    "name": "Minnesota Timberwolves",
+    "code": "MIN"
+   },
+   "projection": {
+    "home_score": 109.5,
+    "away_score": 110.0
+   },
+   "win_probability": {
+    "home": 0.4895,
+    "away": 0.5105
+   },
+   "pick": {
+    "market": "moneyline",
+    "side": "away",
+    "label": "Minnesota Timberwolves ML"
+   },
+   "data_warning": null,
+   "spread": {
+    "home": 1.0,
+    "away": -1.0
+   },
+   "total_points": 219.5,
+   "season": 2027,
+   "intervals_80": {
+    "home_margin": [
+     -18.0,
+     17.0
+    ],
+    "total": [
+     194.0,
+     246.0
+    ]
+   },
+   "game_warnings": [],
+   "warnings": [],
+   "key_factors": [
+    {
+     "label": "Los 4 modelos",
+     "favors": "home",
+     "detail": "3 de 4 modelos ven ganar a POR. Margen de POR: jugadores -1.0, Elo +2.1, equipo +0.5, cuatro factores +0.4.",
+     "supports_pick": false
+    },
+    {
+     "label": "Rotación",
+     "favors": "away",
+     "detail": "Con los minutos proyectados, la rotación de MIN vale 2.8 puntos más por partido.",
+     "supports_pick": true
+    },
+    {
+     "label": "Localía",
+     "favors": "home",
+     "detail": "Jugar en casa vale 1.8 puntos para POR.",
      "supports_pick": false
     }
    ]
