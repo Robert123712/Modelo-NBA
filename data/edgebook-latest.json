@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-02T18:45:00.000664Z",
+ "generated_at": "2026-12-02T19:15:00.000543Z",
  "date_local": "2026-12-02",
  "games": [
   {
@@ -320,8 +320,8 @@
     "away_score": 116.8
    },
    "win_probability": {
-    "home": 0.2423,
-    "away": 0.7577
+    "home": 0.2442,
+    "away": 0.7558
    },
    "pick": {
     "market": "moneyline",
@@ -337,7 +337,7 @@
    "season": 2027,
    "intervals_80": {
     "home_margin": [
-     -28.0,
+     -27.0,
      8.0
     ],
     "total": [
@@ -347,20 +347,20 @@
    },
    "game_warnings": [
     "Jaime Jaquez Jr. está en duda (questionable)",
-    "Josh Hart está en duda (day-to-day)"
+    "Josh Hart está en duda (questionable)"
    ],
    "warnings": [],
    "key_factors": [
     {
      "label": "Los 4 modelos",
      "favors": "away",
-     "detail": "4 de 4 modelos ven ganar a NY. Margen de NY: jugadores +9.5, Elo +8.7, equipo +9.7, cuatro factores +8.9.",
+     "detail": "4 de 4 modelos ven ganar a NY. Margen de NY: jugadores +9.3, Elo +8.7, equipo +9.7, cuatro factores +8.9.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "away",
-     "detail": "Con los minutos proyectados, la rotación de NY vale 13.0 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de NY vale 12.9 puntos más por partido.",
      "supports_pick": true
     },
     {
@@ -390,54 +390,57 @@
     "code": "LAL"
    },
    "projection": {
-    "home_score": 112.5,
-    "away_score": 119.7
+    "home_score": 111.8,
+    "away_score": 119.6
    },
    "win_probability": {
-    "home": 0.3042,
-    "away": 0.6958
+    "home": 0.2899,
+    "away": 0.7101
    },
    "pick": {
     "market": "moneyline",
     "side": "away",
     "label": "Los Angeles Lakers ML"
    },
-   "data_warning": "Herbert Jones está en duda (questionable)",
+   "data_warning": "Yves Missi está en duda (probable)",
    "spread": {
-    "home": 7.0,
-    "away": -7.0
+    "home": 8.0,
+    "away": -8.0
    },
-   "total_points": 232.2,
+   "total_points": 231.5,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
-     -25.0,
-     11.0
+     -26.0,
+     10.0
     ],
     "total": [
-     207.0,
-     258.0
+     206.0,
+     257.0
     ]
    },
    "game_warnings": [
-    "Herbert Jones está en duda (questionable)",
-    "Bennedict Mathurin está en duda (questionable)",
-    "Yves Missi está en duda (questionable)",
-    "Trey Murphy III está en duda (probable)",
-    "Matisse Thybulle está en duda (questionable)"
+    "Yves Missi está en duda (probable)",
+    "Trey Murphy III está en duda (probable)"
    ],
    "warnings": [],
    "key_factors": [
     {
      "label": "Los 4 modelos",
      "favors": "away",
-     "detail": "4 de 4 modelos ven ganar a LAL. Margen de LAL: jugadores +7.5, Elo +6.8, equipo +6.7, cuatro factores +5.0.",
+     "detail": "4 de 4 modelos ven ganar a LAL. Margen de LAL: jugadores +8.3, Elo +6.8, equipo +6.7, cuatro factores +5.0.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "away",
-     "detail": "Con los minutos proyectados, la rotación de LAL vale 9.2 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de LAL vale 10.0 puntos más por partido.",
+     "supports_pick": true
+    },
+    {
+     "label": "Bajas de NO",
+     "favors": "away",
+     "detail": "Sin Herbert Jones, Bennedict Mathurin, Dejounte Murray: NO pierde 0.9 puntos.",
      "supports_pick": true
     },
     {
