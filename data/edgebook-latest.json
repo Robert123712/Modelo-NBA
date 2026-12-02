@@ -2,80 +2,9 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-02T00:45:00.000548Z",
+ "generated_at": "2026-12-02T01:15:00.000543Z",
  "date_local": "2026-12-01",
  "games": [
-  {
-   "league_game_id": "401910071",
-   "espn_game_id": "401910071",
-   "starts_at": "2026-12-02T01:00Z",
-   "home": {
-    "name": "Chicago Bulls",
-    "code": "CHI"
-   },
-   "away": {
-    "name": "New York Knicks",
-    "code": "NY"
-   },
-   "projection": {
-    "home_score": 107.6,
-    "away_score": 115.4
-   },
-   "win_probability": {
-    "home": 0.2853,
-    "away": 0.7147
-   },
-   "pick": {
-    "market": "moneyline",
-    "side": "away",
-    "label": "New York Knicks ML"
-   },
-   "data_warning": null,
-   "spread": {
-    "home": 8.0,
-    "away": -8.0
-   },
-   "total_points": 223.0,
-   "season": 2027,
-   "intervals_80": {
-    "home_margin": [
-     -26.0,
-     10.0
-    ],
-    "total": [
-     197.0,
-     249.0
-    ]
-   },
-   "game_warnings": [],
-   "warnings": [],
-   "key_factors": [
-    {
-     "label": "Los 4 modelos",
-     "favors": "away",
-     "detail": "4 de 4 modelos ven ganar a NY. Margen de NY: jugadores +7.7, Elo +6.3, equipo +7.9, cuatro factores +7.7.",
-     "supports_pick": true
-    },
-    {
-     "label": "Rotación",
-     "favors": "away",
-     "detail": "Con los minutos proyectados, la rotación de NY vale 9.4 puntos más por partido.",
-     "supports_pick": true
-    },
-    {
-     "label": "Localía",
-     "favors": "home",
-     "detail": "Jugar en casa vale 1.7 puntos para CHI.",
-     "supports_pick": false
-    },
-    {
-     "label": "Bajas de NY",
-     "favors": "home",
-     "detail": "Sin Andre Drummond, Josh Hart: NY pierde 1.5 puntos.",
-     "supports_pick": false
-    }
-   ]
-  },
   {
    "league_game_id": "401910072",
    "espn_game_id": "401910072",
@@ -166,12 +95,12 @@
     "code": "LAC"
    },
    "projection": {
-    "home_score": 114.7,
-    "away_score": 110.3
+    "home_score": 114.9,
+    "away_score": 110.2
    },
    "win_probability": {
-    "home": 0.6264,
-    "away": 0.3736
+    "home": 0.6353,
+    "away": 0.3647
    },
    "pick": {
     "market": "moneyline",
@@ -187,7 +116,7 @@
    "season": 2027,
    "intervals_80": {
     "home_margin": [
-     -14.0,
+     -13.0,
      22.0
     ],
     "total": [
@@ -201,19 +130,25 @@
     {
      "label": "Los 4 modelos",
      "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a PHX. Margen de PHX: jugadores +4.7, Elo +6.4, equipo +4.0, cuatro factores +2.8.",
+     "detail": "4 de 4 modelos ven ganar a PHX. Margen de PHX: jugadores +5.2, Elo +6.4, equipo +4.0, cuatro factores +2.8.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "home",
-     "detail": "Con los minutos proyectados, la rotación de PHX vale 3.0 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de PHX vale 3.5 puntos más por partido.",
      "supports_pick": true
     },
     {
      "label": "Localía",
      "favors": "home",
      "detail": "Jugar en casa vale 1.7 puntos para PHX.",
+     "supports_pick": true
+    },
+    {
+     "label": "Bajas de LAC",
+     "favors": "home",
+     "detail": "Sin Bradley Beal, Jordan Miller, Yanic Konan Niederhauser: LAC pierde 0.5 puntos.",
      "supports_pick": true
     }
    ]
@@ -576,6 +511,77 @@
      "favors": "home",
      "detail": "Sin Mouhamed Gueye, Jock Landale, CJ McCollum: ATL pierde 1.5 puntos.",
      "supports_pick": true
+    }
+   ]
+  },
+  {
+   "league_game_id": "401910071",
+   "espn_game_id": "401910071",
+   "starts_at": "2026-12-02T01:00Z",
+   "home": {
+    "name": "Chicago Bulls",
+    "code": "CHI"
+   },
+   "away": {
+    "name": "New York Knicks",
+    "code": "NY"
+   },
+   "projection": {
+    "home_score": 107.6,
+    "away_score": 115.4
+   },
+   "win_probability": {
+    "home": 0.2853,
+    "away": 0.7147
+   },
+   "pick": {
+    "market": "moneyline",
+    "side": "away",
+    "label": "New York Knicks ML"
+   },
+   "data_warning": null,
+   "spread": {
+    "home": 8.0,
+    "away": -8.0
+   },
+   "total_points": 223.0,
+   "season": 2027,
+   "intervals_80": {
+    "home_margin": [
+     -26.0,
+     10.0
+    ],
+    "total": [
+     197.0,
+     249.0
+    ]
+   },
+   "game_warnings": [],
+   "warnings": [],
+   "key_factors": [
+    {
+     "label": "Los 4 modelos",
+     "favors": "away",
+     "detail": "4 de 4 modelos ven ganar a NY. Margen de NY: jugadores +7.7, Elo +6.3, equipo +7.9, cuatro factores +7.7.",
+     "supports_pick": true
+    },
+    {
+     "label": "Rotación",
+     "favors": "away",
+     "detail": "Con los minutos proyectados, la rotación de NY vale 9.4 puntos más por partido.",
+     "supports_pick": true
+    },
+    {
+     "label": "Localía",
+     "favors": "home",
+     "detail": "Jugar en casa vale 1.7 puntos para CHI.",
+     "supports_pick": false
+    },
+    {
+     "label": "Bajas de NY",
+     "favors": "home",
+     "detail": "Sin Andre Drummond, Josh Hart: NY pierde 1.5 puntos.",
+     "supports_pick": false
     }
    ]
   }
