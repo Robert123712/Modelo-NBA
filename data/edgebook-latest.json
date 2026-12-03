@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-03T06:15:00.000577Z",
+ "generated_at": "2026-12-03T15:15:00.834749Z",
  "date_local": "2026-12-03",
  "games": [
   {
@@ -224,7 +224,5 @@
   }
  ],
  "skipped_without_id": 0,
- "warnings": [
-  "Sin alineaciones de la NBA (HTTPError); titular del partido anterior"
- ]
+ "warnings": []
 }
