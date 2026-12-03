@@ -2,80 +2,9 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-03T00:15:00.000532Z",
+ "generated_at": "2026-12-03T00:45:00.000525Z",
  "date_local": "2026-12-02",
  "games": [
-  {
-   "league_game_id": "401910078",
-   "espn_game_id": "401910078",
-   "starts_at": "2026-12-03T00:30Z",
-   "home": {
-    "name": "Boston Celtics",
-    "code": "BOS"
-   },
-   "away": {
-    "name": "Charlotte Hornets",
-    "code": "CHA"
-   },
-   "projection": {
-    "home_score": 109.8,
-    "away_score": 96.9
-   },
-   "win_probability": {
-    "home": 0.8238,
-    "away": 0.1762
-   },
-   "pick": {
-    "market": "moneyline",
-    "side": "home",
-    "label": "Boston Celtics ML"
-   },
-   "data_warning": null,
-   "spread": {
-    "home": -13.0,
-    "away": 13.0
-   },
-   "total_points": 206.7,
-   "season": 2027,
-   "intervals_80": {
-    "home_margin": [
-     -5.0,
-     31.0
-    ],
-    "total": [
-     181.0,
-     232.0
-    ]
-   },
-   "game_warnings": [],
-   "warnings": [],
-   "key_factors": [
-    {
-     "label": "Los 4 modelos",
-     "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a BOS. Margen de BOS: jugadores +13.8, Elo +10.0, equipo +10.9, cuatro factores +7.7.",
-     "supports_pick": true
-    },
-    {
-     "label": "Rotación",
-     "favors": "home",
-     "detail": "Con los minutos proyectados, la rotación de BOS vale 12.2 puntos más por partido.",
-     "supports_pick": true
-    },
-    {
-     "label": "Localía",
-     "favors": "home",
-     "detail": "Jugar en casa vale 1.6 puntos para BOS.",
-     "supports_pick": true
-    },
-    {
-     "label": "Bajas de CHA",
-     "favors": "home",
-     "detail": "Sin Kon Knueppel, Dennis Schroder: CHA pierde 4.3 puntos.",
-     "supports_pick": true
-    }
-   ]
-  },
   {
    "league_game_id": "401910079",
    "espn_game_id": "401910079",
@@ -154,24 +83,24 @@
     "code": "NY"
    },
    "projection": {
-    "home_score": 106.6,
-    "away_score": 116.0
+    "home_score": 106.2,
+    "away_score": 115.5
    },
    "win_probability": {
-    "home": 0.2487,
-    "away": 0.7513
+    "home": 0.2498,
+    "away": 0.7502
    },
    "pick": {
     "market": "moneyline",
     "side": "away",
     "label": "New York Knicks ML"
    },
-   "data_warning": "Jaime Jaquez Jr. está en duda (questionable)",
+   "data_warning": "Josh Hart está en duda (probable)",
    "spread": {
     "home": 9.0,
     "away": -9.0
    },
-   "total_points": 222.6,
+   "total_points": 221.8,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
@@ -179,12 +108,11 @@
      9.0
     ],
     "total": [
-     197.0,
+     196.0,
      248.0
     ]
    },
    "game_warnings": [
-    "Jaime Jaquez Jr. está en duda (questionable)",
     "Josh Hart está en duda (probable)"
    ],
    "warnings": [],
@@ -198,7 +126,7 @@
     {
      "label": "Rotación",
      "favors": "away",
-     "detail": "Con los minutos proyectados, la rotación de NY vale 12.6 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de NY vale 12.5 puntos más por partido.",
      "supports_pick": true
     },
     {
@@ -216,7 +144,7 @@
     {
      "label": "Bajas de NY",
      "favors": "home",
-     "detail": "Sin Andre Drummond, Karl-Anthony Towns: NY pierde 0.7 puntos.",
+     "detail": "Sin Andre Drummond, Karl-Anthony Towns: NY pierde 0.8 puntos.",
      "supports_pick": false
     }
    ]
@@ -376,12 +304,12 @@
     "code": "IND"
    },
    "projection": {
-    "home_score": 118.9,
-    "away_score": 112.0
+    "home_score": 119.0,
+    "away_score": 111.8
    },
    "win_probability": {
-    "home": 0.6868,
-    "away": 0.3132
+    "home": 0.6945,
+    "away": 0.3055
    },
    "pick": {
     "market": "moneyline",
@@ -393,7 +321,7 @@
     "home": -7.0,
     "away": 7.0
    },
-   "total_points": 230.8,
+   "total_points": 230.9,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
@@ -411,13 +339,13 @@
     {
      "label": "Los 4 modelos",
      "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a ATL. Margen de ATL: jugadores +6.4, Elo +9.8, equipo +7.9, cuatro factores +7.3.",
+     "detail": "4 de 4 modelos ven ganar a ATL. Margen de ATL: jugadores +6.8, Elo +9.8, equipo +7.9, cuatro factores +7.3.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "home",
-     "detail": "Con los minutos proyectados, la rotación de ATL vale 4.6 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de ATL vale 5.1 puntos más por partido.",
      "supports_pick": true
     },
     {
@@ -429,7 +357,7 @@
     {
      "label": "Bajas de IND",
      "favors": "home",
-     "detail": "Sin Johnny Furphy, Tyrese Haliburton, T.J. McConnell: IND pierde 5.2 puntos.",
+     "detail": "Sin Johnny Furphy, Tyrese Haliburton, T.J. McConnell: IND pierde 5.6 puntos.",
      "supports_pick": true
     }
    ]
@@ -820,6 +748,77 @@
      "favors": "home",
      "detail": "Jugar en casa vale 1.7 puntos para PHI.",
      "supports_pick": false
+    }
+   ]
+  },
+  {
+   "league_game_id": "401910078",
+   "espn_game_id": "401910078",
+   "starts_at": "2026-12-03T00:30Z",
+   "home": {
+    "name": "Boston Celtics",
+    "code": "BOS"
+   },
+   "away": {
+    "name": "Charlotte Hornets",
+    "code": "CHA"
+   },
+   "projection": {
+    "home_score": 109.8,
+    "away_score": 96.9
+   },
+   "win_probability": {
+    "home": 0.8238,
+    "away": 0.1762
+   },
+   "pick": {
+    "market": "moneyline",
+    "side": "home",
+    "label": "Boston Celtics ML"
+   },
+   "data_warning": null,
+   "spread": {
+    "home": -13.0,
+    "away": 13.0
+   },
+   "total_points": 206.7,
+   "season": 2027,
+   "intervals_80": {
+    "home_margin": [
+     -5.0,
+     31.0
+    ],
+    "total": [
+     181.0,
+     232.0
+    ]
+   },
+   "game_warnings": [],
+   "warnings": [],
+   "key_factors": [
+    {
+     "label": "Los 4 modelos",
+     "favors": "home",
+     "detail": "4 de 4 modelos ven ganar a BOS. Margen de BOS: jugadores +13.8, Elo +10.0, equipo +10.9, cuatro factores +7.7.",
+     "supports_pick": true
+    },
+    {
+     "label": "Rotación",
+     "favors": "home",
+     "detail": "Con los minutos proyectados, la rotación de BOS vale 12.2 puntos más por partido.",
+     "supports_pick": true
+    },
+    {
+     "label": "Localía",
+     "favors": "home",
+     "detail": "Jugar en casa vale 1.6 puntos para BOS.",
+     "supports_pick": true
+    },
+    {
+     "label": "Bajas de CHA",
+     "favors": "home",
+     "detail": "Sin Kon Knueppel, Dennis Schroder: CHA pierde 4.3 puntos.",
+     "supports_pick": true
     }
    ]
   }
