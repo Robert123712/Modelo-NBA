@@ -2,80 +2,9 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-03T02:45:00.000515Z",
+ "generated_at": "2026-12-03T03:45:00.000588Z",
  "date_local": "2026-12-02",
  "games": [
-  {
-   "league_game_id": "401910084",
-   "espn_game_id": "401910084",
-   "starts_at": "2026-12-03T03:30Z",
-   "home": {
-    "name": "LA Clippers",
-    "code": "LAC"
-   },
-   "away": {
-    "name": "Minnesota Timberwolves",
-    "code": "MIN"
-   },
-   "projection": {
-    "home_score": 108.2,
-    "away_score": 114.4
-   },
-   "win_probability": {
-    "home": 0.3257,
-    "away": 0.6743
-   },
-   "pick": {
-    "market": "moneyline",
-    "side": "away",
-    "label": "Minnesota Timberwolves ML"
-   },
-   "data_warning": null,
-   "spread": {
-    "home": 6.0,
-    "away": -6.0
-   },
-   "total_points": 222.6,
-   "season": 2027,
-   "intervals_80": {
-    "home_margin": [
-     -24.0,
-     12.0
-    ],
-    "total": [
-     197.0,
-     248.0
-    ]
-   },
-   "game_warnings": [],
-   "warnings": [],
-   "key_factors": [
-    {
-     "label": "Los 4 modelos",
-     "favors": "away",
-     "detail": "4 de 4 modelos ven ganar a MIN. Margen de MIN: jugadores +5.7, Elo +6.3, equipo +6.7, cuatro factores +3.2.",
-     "supports_pick": true
-    },
-    {
-     "label": "Rotación",
-     "favors": "away",
-     "detail": "Con los minutos proyectados, la rotación de MIN vale 7.4 puntos más por partido.",
-     "supports_pick": true
-    },
-    {
-     "label": "Localía",
-     "favors": "home",
-     "detail": "Jugar en casa vale 1.7 puntos para LAC.",
-     "supports_pick": false
-    },
-    {
-     "label": "Bajas de MIN",
-     "favors": "home",
-     "detail": "Sin LaMelo Ball, Jaylen Clark, Donte DiVincenzo: MIN pierde 1.1 puntos.",
-     "supports_pick": false
-    }
-   ]
-  },
   {
    "league_game_id": "401910076",
    "espn_game_id": "401910076",
@@ -818,6 +747,80 @@
      "label": "Descanso",
      "favors": "away",
      "detail": "PHX juega su segundo partido en dos noches: 1.9 puntos.",
+     "supports_pick": false
+    }
+   ]
+  },
+  {
+   "league_game_id": "401910084",
+   "espn_game_id": "401910084",
+   "starts_at": "2026-12-03T03:30Z",
+   "home": {
+    "name": "LA Clippers",
+    "code": "LAC"
+   },
+   "away": {
+    "name": "Minnesota Timberwolves",
+    "code": "MIN"
+   },
+   "projection": {
+    "home_score": 107.0,
+    "away_score": 113.5
+   },
+   "win_probability": {
+    "home": 0.317,
+    "away": 0.683
+   },
+   "pick": {
+    "market": "moneyline",
+    "side": "away",
+    "label": "Minnesota Timberwolves ML"
+   },
+   "data_warning": "Rui Hachimura está en duda (questionable)",
+   "spread": {
+    "home": 7.0,
+    "away": -7.0
+   },
+   "total_points": 220.5,
+   "season": 2027,
+   "intervals_80": {
+    "home_margin": [
+     -24.0,
+     11.0
+    ],
+    "total": [
+     195.0,
+     246.0
+    ]
+   },
+   "game_warnings": [
+    "Rui Hachimura está en duda (questionable)",
+    "Rudy Gobert está en duda (questionable)"
+   ],
+   "warnings": [],
+   "key_factors": [
+    {
+     "label": "Los 4 modelos",
+     "favors": "away",
+     "detail": "4 de 4 modelos ven ganar a MIN. Margen de MIN: jugadores +6.2, Elo +6.3, equipo +6.7, cuatro factores +3.2.",
+     "supports_pick": true
+    },
+    {
+     "label": "Rotación",
+     "favors": "away",
+     "detail": "Con los minutos proyectados, la rotación de MIN vale 7.9 puntos más por partido.",
+     "supports_pick": true
+    },
+    {
+     "label": "Localía",
+     "favors": "home",
+     "detail": "Jugar en casa vale 1.7 puntos para LAC.",
+     "supports_pick": false
+    },
+    {
+     "label": "Bajas de MIN",
+     "favors": "home",
+     "detail": "Sin LaMelo Ball, Jaylen Clark, Donte DiVincenzo: MIN pierde 0.7 puntos.",
      "supports_pick": false
     }
    ]
