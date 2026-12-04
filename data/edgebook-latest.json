@@ -2,80 +2,9 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-04T01:15:00.000577Z",
+ "generated_at": "2026-12-04T03:15:00.000756Z",
  "date_local": "2026-12-03",
  "games": [
-  {
-   "league_game_id": "401910089",
-   "espn_game_id": "401910089",
-   "starts_at": "2026-12-04T03:00Z",
-   "home": {
-    "name": "Portland Trail Blazers",
-    "code": "POR"
-   },
-   "away": {
-    "name": "Utah Jazz",
-    "code": "UTAH"
-   },
-   "projection": {
-    "home_score": 117.9,
-    "away_score": 107.7
-   },
-   "win_probability": {
-    "home": 0.7691,
-    "away": 0.2309
-   },
-   "pick": {
-    "market": "moneyline",
-    "side": "home",
-    "label": "Portland Trail Blazers ML"
-   },
-   "data_warning": null,
-   "spread": {
-    "home": -10.0,
-    "away": 10.0
-   },
-   "total_points": 225.6,
-   "season": 2027,
-   "intervals_80": {
-    "home_margin": [
-     -8.0,
-     28.0
-    ],
-    "total": [
-     200.0,
-     252.0
-    ]
-   },
-   "game_warnings": [],
-   "warnings": [],
-   "key_factors": [
-    {
-     "label": "Los 4 modelos",
-     "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a POR. Margen de POR: jugadores +10.0, Elo +11.3, equipo +10.6, cuatro factores +9.5.",
-     "supports_pick": true
-    },
-    {
-     "label": "Rotación",
-     "favors": "home",
-     "detail": "Con los minutos proyectados, la rotación de POR vale 8.3 puntos más por partido.",
-     "supports_pick": true
-    },
-    {
-     "label": "Localía",
-     "favors": "home",
-     "detail": "Jugar en casa vale 1.7 puntos para POR.",
-     "supports_pick": true
-    },
-    {
-     "label": "Bajas de UTAH",
-     "favors": "home",
-     "detail": "Sin Josh Green, Jaren Jackson Jr., Lauri Markkanen: UTAH pierde 2.2 puntos.",
-     "supports_pick": true
-    }
-   ]
-  },
   {
    "league_game_id": "401910086",
    "espn_game_id": "401910086",
@@ -217,6 +146,77 @@
      "favors": "home",
      "detail": "Sin Evan Mobley, Nae'Qwan Tomlin: CLE pierde 1.1 puntos.",
      "supports_pick": false
+    }
+   ]
+  },
+  {
+   "league_game_id": "401910089",
+   "espn_game_id": "401910089",
+   "starts_at": "2026-12-04T03:00Z",
+   "home": {
+    "name": "Portland Trail Blazers",
+    "code": "POR"
+   },
+   "away": {
+    "name": "Utah Jazz",
+    "code": "UTAH"
+   },
+   "projection": {
+    "home_score": 117.9,
+    "away_score": 107.7
+   },
+   "win_probability": {
+    "home": 0.7691,
+    "away": 0.2309
+   },
+   "pick": {
+    "market": "moneyline",
+    "side": "home",
+    "label": "Portland Trail Blazers ML"
+   },
+   "data_warning": null,
+   "spread": {
+    "home": -10.0,
+    "away": 10.0
+   },
+   "total_points": 225.6,
+   "season": 2027,
+   "intervals_80": {
+    "home_margin": [
+     -8.0,
+     28.0
+    ],
+    "total": [
+     200.0,
+     252.0
+    ]
+   },
+   "game_warnings": [],
+   "warnings": [],
+   "key_factors": [
+    {
+     "label": "Los 4 modelos",
+     "favors": "home",
+     "detail": "4 de 4 modelos ven ganar a POR. Margen de POR: jugadores +10.0, Elo +11.3, equipo +10.6, cuatro factores +9.5.",
+     "supports_pick": true
+    },
+    {
+     "label": "Rotación",
+     "favors": "home",
+     "detail": "Con los minutos proyectados, la rotación de POR vale 8.3 puntos más por partido.",
+     "supports_pick": true
+    },
+    {
+     "label": "Localía",
+     "favors": "home",
+     "detail": "Jugar en casa vale 1.7 puntos para POR.",
+     "supports_pick": true
+    },
+    {
+     "label": "Bajas de UTAH",
+     "favors": "home",
+     "detail": "Sin Josh Green, Jaren Jackson Jr., Lauri Markkanen: UTAH pierde 2.2 puntos.",
+     "supports_pick": true
     }
    ]
   }
