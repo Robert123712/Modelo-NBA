@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-04T05:15:00.000528Z",
+ "generated_at": "2026-12-04T05:45:00.000569Z",
  "date_local": "2026-12-04",
  "games": [
   {
@@ -53,7 +53,7 @@
     {
      "label": "Los 4 modelos",
      "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a ATL. Margen de ATL: jugadores +1.9, Elo +1.8, equipo +2.9, cuatro factores +3.6.",
+     "detail": "4 de 4 modelos ven ganar a ATL. Margen de ATL: jugadores +2.0, Elo +1.8, equipo +2.9, cuatro factores +3.6.",
      "supports_pick": true
     },
     {
@@ -83,12 +83,12 @@
     "code": "SA"
    },
    "projection": {
-    "home_score": 106.8,
+    "home_score": 106.7,
     "away_score": 113.9
    },
    "win_probability": {
-    "home": 0.3057,
-    "away": 0.6943
+    "home": 0.3061,
+    "away": 0.6939
    },
    "pick": {
     "market": "moneyline",
@@ -100,7 +100,7 @@
     "home": 7.0,
     "away": -7.0
    },
-   "total_points": 220.7,
+   "total_points": 220.6,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
@@ -109,7 +109,7 @@
     ],
     "total": [
      195.0,
-     247.0
+     246.0
     ]
    },
    "game_warnings": [],
