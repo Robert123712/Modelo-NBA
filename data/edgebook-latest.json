@@ -2,80 +2,9 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-04T23:15:00.000584Z",
+ "generated_at": "2026-12-05T00:15:00.000593Z",
  "date_local": "2026-12-04",
  "games": [
-  {
-   "league_game_id": "401909450",
-   "espn_game_id": "401909450",
-   "starts_at": "2026-12-05T00:00Z",
-   "home": {
-    "name": "Atlanta Hawks",
-    "code": "ATL"
-   },
-   "away": {
-    "name": "Philadelphia 76ers",
-    "code": "PHI"
-   },
-   "projection": {
-    "home_score": 114.2,
-    "away_score": 111.7
-   },
-   "win_probability": {
-    "home": 0.5708,
-    "away": 0.4292
-   },
-   "pick": {
-    "market": "moneyline",
-    "side": "home",
-    "label": "Atlanta Hawks ML"
-   },
-   "data_warning": null,
-   "spread": {
-    "home": -3.0,
-    "away": 3.0
-   },
-   "total_points": 225.9,
-   "season": 2027,
-   "intervals_80": {
-    "home_margin": [
-     -15.0,
-     20.0
-    ],
-    "total": [
-     200.0,
-     252.0
-    ]
-   },
-   "game_warnings": [],
-   "warnings": [],
-   "key_factors": [
-    {
-     "label": "Los 4 modelos",
-     "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a ATL. Margen de ATL: jugadores +2.4, Elo +1.8, equipo +2.9, cuatro factores +3.6.",
-     "supports_pick": true
-    },
-    {
-     "label": "Rotación",
-     "favors": "home",
-     "detail": "Con los minutos proyectados, la rotación de ATL vale 0.7 puntos más por partido.",
-     "supports_pick": true
-    },
-    {
-     "label": "Localía",
-     "favors": "home",
-     "detail": "Jugar en casa vale 1.7 puntos para ATL.",
-     "supports_pick": true
-    },
-    {
-     "label": "Bajas de PHI",
-     "favors": "home",
-     "detail": "Sin Jaylen Brown, Dean Wade: PHI pierde 1.3 puntos.",
-     "supports_pick": true
-    }
-   ]
-  },
   {
    "league_game_id": "401909451",
    "espn_game_id": "401909451",
@@ -138,6 +67,71 @@
      "favors": "home",
      "detail": "Jugar en casa vale 1.7 puntos para DAL.",
      "supports_pick": false
+    }
+   ]
+  },
+  {
+   "league_game_id": "401909450",
+   "espn_game_id": "401909450",
+   "starts_at": "2026-12-05T00:00Z",
+   "home": {
+    "name": "Atlanta Hawks",
+    "code": "ATL"
+   },
+   "away": {
+    "name": "Philadelphia 76ers",
+    "code": "PHI"
+   },
+   "projection": {
+    "home_score": 114.0,
+    "away_score": 111.8
+   },
+   "win_probability": {
+    "home": 0.5621,
+    "away": 0.4379
+   },
+   "pick": {
+    "market": "moneyline",
+    "side": "home",
+    "label": "Atlanta Hawks ML"
+   },
+   "data_warning": null,
+   "spread": {
+    "home": -3.0,
+    "away": 3.0
+   },
+   "total_points": 225.8,
+   "season": 2027,
+   "intervals_80": {
+    "home_margin": [
+     -16.0,
+     20.0
+    ],
+    "total": [
+     200.0,
+     252.0
+    ]
+   },
+   "game_warnings": [],
+   "warnings": [],
+   "key_factors": [
+    {
+     "label": "Los 4 modelos",
+     "favors": "home",
+     "detail": "4 de 4 modelos ven ganar a ATL. Margen de ATL: jugadores +2.0, Elo +1.8, equipo +2.9, cuatro factores +3.6.",
+     "supports_pick": true
+    },
+    {
+     "label": "Localía",
+     "favors": "home",
+     "detail": "Jugar en casa vale 1.7 puntos para ATL.",
+     "supports_pick": true
+    },
+    {
+     "label": "Bajas de PHI",
+     "favors": "home",
+     "detail": "Sin Jaylen Brown, Dean Wade: PHI pierde 0.8 puntos.",
+     "supports_pick": true
     }
    ]
   }
