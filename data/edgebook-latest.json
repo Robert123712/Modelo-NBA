@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-05T15:15:00.616637Z",
+ "generated_at": "2026-12-05T21:15:00.000547Z",
  "date_local": "2026-12-05",
  "games": [
   {
@@ -77,24 +77,24 @@
     "code": "MEM"
    },
    "projection": {
-    "home_score": 113.9,
-    "away_score": 111.8
+    "home_score": 113.8,
+    "away_score": 111.7
    },
    "win_probability": {
-    "home": 0.5588,
-    "away": 0.4412
+    "home": 0.5625,
+    "away": 0.4375
    },
    "pick": {
     "market": "moneyline",
     "side": "home",
     "label": "Portland Trail Blazers ML"
    },
-   "data_warning": "Jrue Holiday está en duda (questionable)",
+   "data_warning": null,
    "spread": {
     "home": -3.0,
     "away": 3.0
    },
-   "total_points": 225.7,
+   "total_points": 225.5,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
@@ -106,15 +106,13 @@
      252.0
     ]
    },
-   "game_warnings": [
-    "Jrue Holiday está en duda (questionable)"
-   ],
+   "game_warnings": [],
    "warnings": [],
    "key_factors": [
     {
      "label": "Los 4 modelos",
      "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a POR. Margen de POR: jugadores +1.1, Elo +6.0, equipo +4.0, cuatro factores +5.9.",
+     "detail": "4 de 4 modelos ven ganar a POR. Margen de POR: jugadores +1.3, Elo +6.0, equipo +4.0, cuatro factores +5.9.",
      "supports_pick": true
     },
     {
@@ -122,12 +120,6 @@
      "favors": "home",
      "detail": "Jugar en casa vale 1.7 puntos para POR.",
      "supports_pick": true
-    },
-    {
-     "label": "Rotación",
-     "favors": "away",
-     "detail": "Con los minutos proyectados, la rotación de MEM vale 0.6 puntos más por partido.",
-     "supports_pick": false
     }
    ]
   }
