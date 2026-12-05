@@ -2,40 +2,99 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-05T03:15:00.000589Z",
- "date_local": "2026-12-04",
+ "generated_at": "2026-12-05T05:15:00.000582Z",
+ "date_local": "2026-12-05",
  "games": [
   {
-   "league_game_id": "401909450",
-   "espn_game_id": "401909450",
-   "starts_at": "2026-12-05T00:00Z",
+   "league_game_id": "401909452",
+   "espn_game_id": "401909452",
+   "starts_at": "2026-12-06T00:30Z",
    "home": {
-    "name": "Atlanta Hawks",
-    "code": "ATL"
+    "name": "Detroit Pistons",
+    "code": "DET"
    },
    "away": {
-    "name": "Philadelphia 76ers",
-    "code": "PHI"
+    "name": "Boston Celtics",
+    "code": "BOS"
    },
    "projection": {
-    "home_score": 114.0,
-    "away_score": 111.8
+    "home_score": 105.5,
+    "away_score": 104.5
    },
    "win_probability": {
-    "home": 0.5621,
-    "away": 0.4379
+    "home": 0.5333,
+    "away": 0.4667
    },
    "pick": {
     "market": "moneyline",
     "side": "home",
-    "label": "Atlanta Hawks ML"
+    "label": "Detroit Pistons ML"
    },
    "data_warning": null,
+   "spread": {
+    "home": -2.0,
+    "away": 2.0
+   },
+   "total_points": 210.0,
+   "season": 2027,
+   "intervals_80": {
+    "home_margin": [
+     -17.0,
+     19.0
+    ],
+    "total": [
+     185.0,
+     236.0
+    ]
+   },
+   "game_warnings": [],
+   "warnings": [],
+   "key_factors": [
+    {
+     "label": "Los 4 modelos",
+     "favors": "home",
+     "detail": "4 de 4 modelos ven ganar a DET. Margen de DET: jugadores +1.2, Elo +2.0, equipo +0.2, cuatro factores +1.4.",
+     "supports_pick": true
+    },
+    {
+     "label": "Localía",
+     "favors": "home",
+     "detail": "Jugar en casa vale 1.6 puntos para DET.",
+     "supports_pick": true
+    }
+   ]
+  },
+  {
+   "league_game_id": "401909453",
+   "espn_game_id": "401909453",
+   "starts_at": "2026-12-06T03:00Z",
+   "home": {
+    "name": "Portland Trail Blazers",
+    "code": "POR"
+   },
+   "away": {
+    "name": "Memphis Grizzlies",
+    "code": "MEM"
+   },
+   "projection": {
+    "home_score": 113.9,
+    "away_score": 111.8
+   },
+   "win_probability": {
+    "home": 0.5582,
+    "away": 0.4418
+   },
+   "pick": {
+    "market": "moneyline",
+    "side": "home",
+    "label": "Portland Trail Blazers ML"
+   },
+   "data_warning": "Jrue Holiday está en duda (questionable)",
    "spread": {
     "home": -3.0,
     "away": 3.0
    },
-   "total_points": 225.8,
+   "total_points": 225.7,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
@@ -47,95 +106,34 @@
      252.0
     ]
    },
-   "game_warnings": [],
+   "game_warnings": [
+    "Jrue Holiday está en duda (questionable)"
+   ],
    "warnings": [],
    "key_factors": [
     {
      "label": "Los 4 modelos",
      "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a ATL. Margen de ATL: jugadores +2.0, Elo +1.8, equipo +2.9, cuatro factores +3.6.",
+     "detail": "4 de 4 modelos ven ganar a POR. Margen de POR: jugadores +1.1, Elo +6.0, equipo +4.0, cuatro factores +5.9.",
      "supports_pick": true
     },
     {
      "label": "Localía",
      "favors": "home",
-     "detail": "Jugar en casa vale 1.7 puntos para ATL.",
-     "supports_pick": true
-    },
-    {
-     "label": "Bajas de PHI",
-     "favors": "home",
-     "detail": "Sin Jaylen Brown, Dean Wade: PHI pierde 0.8 puntos.",
-     "supports_pick": true
-    }
-   ]
-  },
-  {
-   "league_game_id": "401909451",
-   "espn_game_id": "401909451",
-   "starts_at": "2026-12-05T02:30Z",
-   "home": {
-    "name": "Dallas Mavericks",
-    "code": "DAL"
-   },
-   "away": {
-    "name": "San Antonio Spurs",
-    "code": "SA"
-   },
-   "projection": {
-    "home_score": 106.7,
-    "away_score": 113.9
-   },
-   "win_probability": {
-    "home": 0.3061,
-    "away": 0.6939
-   },
-   "pick": {
-    "market": "moneyline",
-    "side": "away",
-    "label": "San Antonio Spurs ML"
-   },
-   "data_warning": null,
-   "spread": {
-    "home": 7.0,
-    "away": -7.0
-   },
-   "total_points": 220.6,
-   "season": 2027,
-   "intervals_80": {
-    "home_margin": [
-     -25.0,
-     11.0
-    ],
-    "total": [
-     195.0,
-     246.0
-    ]
-   },
-   "game_warnings": [],
-   "warnings": [],
-   "key_factors": [
-    {
-     "label": "Los 4 modelos",
-     "favors": "away",
-     "detail": "4 de 4 modelos ven ganar a SA. Margen de SA: jugadores +6.7, Elo +6.2, equipo +8.1, cuatro factores +6.3.",
+     "detail": "Jugar en casa vale 1.7 puntos para POR.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "away",
-     "detail": "Con los minutos proyectados, la rotación de SA vale 8.4 puntos más por partido.",
-     "supports_pick": true
-    },
-    {
-     "label": "Localía",
-     "favors": "home",
-     "detail": "Jugar en casa vale 1.7 puntos para DAL.",
+     "detail": "Con los minutos proyectados, la rotación de MEM vale 0.6 puntos más por partido.",
      "supports_pick": false
     }
    ]
   }
  ],
  "skipped_without_id": 0,
- "warnings": []
+ "warnings": [
+  "Sin alineaciones de la NBA (HTTPError); titular del partido anterior"
+ ]
 }
