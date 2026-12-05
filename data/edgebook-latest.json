@@ -2,80 +2,9 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-05T02:15:00.000589Z",
+ "generated_at": "2026-12-05T03:15:00.000589Z",
  "date_local": "2026-12-04",
  "games": [
-  {
-   "league_game_id": "401909451",
-   "espn_game_id": "401909451",
-   "starts_at": "2026-12-05T02:30Z",
-   "home": {
-    "name": "Dallas Mavericks",
-    "code": "DAL"
-   },
-   "away": {
-    "name": "San Antonio Spurs",
-    "code": "SA"
-   },
-   "projection": {
-    "home_score": 107.0,
-    "away_score": 114.0
-   },
-   "win_probability": {
-    "home": 0.3103,
-    "away": 0.6897
-   },
-   "pick": {
-    "market": "moneyline",
-    "side": "away",
-    "label": "San Antonio Spurs ML"
-   },
-   "data_warning": null,
-   "spread": {
-    "home": 7.0,
-    "away": -7.0
-   },
-   "total_points": 221.1,
-   "season": 2027,
-   "intervals_80": {
-    "home_margin": [
-     -25.0,
-     11.0
-    ],
-    "total": [
-     195.0,
-     247.0
-    ]
-   },
-   "game_warnings": [],
-   "warnings": [],
-   "key_factors": [
-    {
-     "label": "Los 4 modelos",
-     "favors": "away",
-     "detail": "4 de 4 modelos ven ganar a SA. Margen de SA: jugadores +6.4, Elo +6.2, equipo +8.1, cuatro factores +6.3.",
-     "supports_pick": true
-    },
-    {
-     "label": "Rotación",
-     "favors": "away",
-     "detail": "Con los minutos proyectados, la rotación de SA vale 8.1 puntos más por partido.",
-     "supports_pick": true
-    },
-    {
-     "label": "Localía",
-     "favors": "home",
-     "detail": "Jugar en casa vale 1.7 puntos para DAL.",
-     "supports_pick": false
-    },
-    {
-     "label": "Bajas de SA",
-     "favors": "home",
-     "detail": "Sin Tobias Harris: SA pierde 0.7 puntos.",
-     "supports_pick": false
-    }
-   ]
-  },
   {
    "league_game_id": "401909450",
    "espn_game_id": "401909450",
@@ -138,6 +67,71 @@
      "favors": "home",
      "detail": "Sin Jaylen Brown, Dean Wade: PHI pierde 0.8 puntos.",
      "supports_pick": true
+    }
+   ]
+  },
+  {
+   "league_game_id": "401909451",
+   "espn_game_id": "401909451",
+   "starts_at": "2026-12-05T02:30Z",
+   "home": {
+    "name": "Dallas Mavericks",
+    "code": "DAL"
+   },
+   "away": {
+    "name": "San Antonio Spurs",
+    "code": "SA"
+   },
+   "projection": {
+    "home_score": 106.7,
+    "away_score": 113.9
+   },
+   "win_probability": {
+    "home": 0.3061,
+    "away": 0.6939
+   },
+   "pick": {
+    "market": "moneyline",
+    "side": "away",
+    "label": "San Antonio Spurs ML"
+   },
+   "data_warning": null,
+   "spread": {
+    "home": 7.0,
+    "away": -7.0
+   },
+   "total_points": 220.6,
+   "season": 2027,
+   "intervals_80": {
+    "home_margin": [
+     -25.0,
+     11.0
+    ],
+    "total": [
+     195.0,
+     246.0
+    ]
+   },
+   "game_warnings": [],
+   "warnings": [],
+   "key_factors": [
+    {
+     "label": "Los 4 modelos",
+     "favors": "away",
+     "detail": "4 de 4 modelos ven ganar a SA. Margen de SA: jugadores +6.7, Elo +6.2, equipo +8.1, cuatro factores +6.3.",
+     "supports_pick": true
+    },
+    {
+     "label": "Rotación",
+     "favors": "away",
+     "detail": "Con los minutos proyectados, la rotación de SA vale 8.4 puntos más por partido.",
+     "supports_pick": true
+    },
+    {
+     "label": "Localía",
+     "favors": "home",
+     "detail": "Jugar en casa vale 1.7 puntos para DAL.",
+     "supports_pick": false
     }
    ]
   }
