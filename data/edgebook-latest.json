@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-06T17:45:00.000545Z",
+ "generated_at": "2026-12-06T18:15:00.000562Z",
  "date_local": "2026-12-06",
  "games": [
   {
@@ -152,11 +152,11 @@
    },
    "projection": {
     "home_score": 111.1,
-    "away_score": 110.4
+    "away_score": 110.3
    },
    "win_probability": {
-    "home": 0.5172,
-    "away": 0.4828
+    "home": 0.5201,
+    "away": 0.4799
    },
    "pick": {
     "market": "moneyline",
@@ -168,7 +168,7 @@
     "home": -1.0,
     "away": 1.0
    },
-   "total_points": 221.6,
+   "total_points": 221.5,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
@@ -181,14 +181,15 @@
     ]
    },
    "game_warnings": [
-    "Jarrett Allen está en duda (questionable)"
+    "Jarrett Allen está en duda (questionable)",
+    "Meleek Thomas está en duda (questionable)"
    ],
    "warnings": [],
    "key_factors": [
     {
      "label": "Los 4 modelos",
      "favors": "home",
-     "detail": "3 de 4 modelos ven ganar a CLE. Margen de CLE: jugadores -0.5, Elo +1.5, equipo +2.8, cuatro factores +2.3.",
+     "detail": "3 de 4 modelos ven ganar a CLE. Margen de CLE: jugadores -0.3, Elo +1.5, equipo +2.8, cuatro factores +2.3.",
      "supports_pick": true
     },
     {
@@ -200,13 +201,13 @@
     {
      "label": "Rotación",
      "favors": "away",
-     "detail": "Con los minutos proyectados, la rotación de ORL vale 2.1 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de ORL vale 2.0 puntos más por partido.",
      "supports_pick": false
     },
     {
      "label": "Bajas de CLE",
      "favors": "away",
-     "detail": "Sin Evan Mobley, Nae'Qwan Tomlin: CLE pierde 1.8 puntos.",
+     "detail": "Sin Evan Mobley, Nae'Qwan Tomlin: CLE pierde 1.7 puntos.",
      "supports_pick": false
     }
    ]
