@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-06T19:45:00.000584Z",
+ "generated_at": "2026-12-06T20:15:00.000566Z",
  "date_local": "2026-12-06",
  "games": [
   {
@@ -18,50 +18,48 @@
     "code": "PHX"
    },
    "projection": {
-    "home_score": 114.9,
-    "away_score": 106.2
+    "home_score": 114.5,
+    "away_score": 106.4
    },
    "win_probability": {
-    "home": 0.731,
-    "away": 0.269
+    "home": 0.7175,
+    "away": 0.2825
    },
    "pick": {
     "market": "moneyline",
     "side": "home",
     "label": "Houston Rockets ML"
    },
-   "data_warning": "Tari Eason está en duda (questionable)",
+   "data_warning": null,
    "spread": {
-    "home": -9.0,
-    "away": 9.0
+    "home": -8.0,
+    "away": 8.0
    },
-   "total_points": 221.1,
+   "total_points": 220.9,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
      -10.0,
-     27.0
+     26.0
     ],
     "total": [
      195.0,
      247.0
     ]
    },
-   "game_warnings": [
-    "Tari Eason está en duda (questionable)"
-   ],
+   "game_warnings": [],
    "warnings": [],
    "key_factors": [
     {
      "label": "Los 4 modelos",
      "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a HOU. Margen de HOU: jugadores +8.5, Elo +8.3, equipo +8.6, cuatro factores +7.6.",
+     "detail": "4 de 4 modelos ven ganar a HOU. Margen de HOU: jugadores +7.7, Elo +8.3, equipo +8.6, cuatro factores +7.6.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "home",
-     "detail": "Con los minutos proyectados, la rotación de HOU vale 6.9 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de HOU vale 6.0 puntos más por partido.",
      "supports_pick": true
     },
     {
@@ -297,50 +295,48 @@
     "code": "LAC"
    },
    "projection": {
-    "home_score": 113.2,
+    "home_score": 113.8,
     "away_score": 104.4
    },
    "win_probability": {
-    "home": 0.741,
-    "away": 0.259
+    "home": 0.7549,
+    "away": 0.2451
    },
    "pick": {
     "market": "moneyline",
     "side": "home",
     "label": "Minnesota Timberwolves ML"
    },
-   "data_warning": "Jaden McDaniels está en duda (questionable)",
+   "data_warning": null,
    "spread": {
     "home": -9.0,
     "away": 9.0
    },
-   "total_points": 217.5,
+   "total_points": 218.2,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
      -9.0,
-     26.0
+     27.0
     ],
     "total": [
      192.0,
      244.0
     ]
    },
-   "game_warnings": [
-    "Jaden McDaniels está en duda (questionable)"
-   ],
+   "game_warnings": [],
    "warnings": [],
    "key_factors": [
     {
      "label": "Los 4 modelos",
      "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a MIN. Margen de MIN: jugadores +8.4, Elo +10.8, equipo +9.4, cuatro factores +7.1.",
+     "detail": "4 de 4 modelos ven ganar a MIN. Margen de MIN: jugadores +9.2, Elo +10.8, equipo +9.4, cuatro factores +7.1.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "home",
-     "detail": "Con los minutos proyectados, la rotación de MIN vale 6.7 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de MIN vale 7.5 puntos más por partido.",
      "supports_pick": true
     },
     {
@@ -352,7 +348,7 @@
     {
      "label": "Bajas de MIN",
      "favors": "away",
-     "detail": "Sin LaMelo Ball, Jaylen Clark, Donte DiVincenzo: MIN pierde 1.7 puntos.",
+     "detail": "Sin LaMelo Ball, Jaylen Clark, Donte DiVincenzo: MIN pierde 0.9 puntos.",
      "supports_pick": false
     }
    ]
@@ -441,12 +437,12 @@
     "code": "SAC"
    },
    "projection": {
-    "home_score": 121.9,
-    "away_score": 108.5
+    "home_score": 122.1,
+    "away_score": 108.4
    },
    "win_probability": {
-    "home": 0.8355,
-    "away": 0.1645
+    "home": 0.8396,
+    "away": 0.1604
    },
    "pick": {
     "market": "moneyline",
@@ -455,14 +451,14 @@
    },
    "data_warning": null,
    "spread": {
-    "home": -13.0,
-    "away": 13.0
+    "home": -14.0,
+    "away": 14.0
    },
-   "total_points": 230.4,
+   "total_points": 230.5,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
-     -5.0,
+     -4.0,
      31.0
     ],
     "total": [
@@ -476,13 +472,13 @@
     {
      "label": "Los 4 modelos",
      "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a DEN. Margen de DEN: jugadores +14.3, Elo +11.2, equipo +11.4, cuatro factores +9.7.",
+     "detail": "4 de 4 modelos ven ganar a DEN. Margen de DEN: jugadores +14.7, Elo +11.2, equipo +11.4, cuatro factores +9.7.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "home",
-     "detail": "Con los minutos proyectados, la rotación de DEN vale 12.6 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de DEN vale 13.0 puntos más por partido.",
      "supports_pick": true
     },
     {
@@ -494,7 +490,7 @@
     {
      "label": "Bajas de SAC",
      "favors": "home",
-     "detail": "Sin Zach LaVine, Ben Simmons: SAC pierde 0.8 puntos.",
+     "detail": "Sin Zach LaVine, Ben Simmons: SAC pierde 1.1 puntos.",
      "supports_pick": true
     }
    ]
