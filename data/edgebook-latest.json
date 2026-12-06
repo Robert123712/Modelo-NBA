@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-06T18:15:00.000562Z",
+ "generated_at": "2026-12-06T19:45:00.000584Z",
  "date_local": "2026-12-06",
  "games": [
   {
@@ -18,12 +18,12 @@
     "code": "PHX"
    },
    "projection": {
-    "home_score": 115.2,
+    "home_score": 114.9,
     "away_score": 106.2
    },
    "win_probability": {
-    "home": 0.7373,
-    "away": 0.2627
+    "home": 0.731,
+    "away": 0.269
    },
    "pick": {
     "market": "moneyline",
@@ -35,34 +35,33 @@
     "home": -9.0,
     "away": 9.0
    },
-   "total_points": 221.4,
+   "total_points": 221.1,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
-     -9.0,
+     -10.0,
      27.0
     ],
     "total": [
-     196.0,
+     195.0,
      247.0
     ]
    },
    "game_warnings": [
-    "Tari Eason está en duda (questionable)",
-    "Dejounte Murray está en duda (questionable)"
+    "Tari Eason está en duda (questionable)"
    ],
    "warnings": [],
    "key_factors": [
     {
      "label": "Los 4 modelos",
      "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a HOU. Margen de HOU: jugadores +8.8, Elo +8.3, equipo +8.6, cuatro factores +7.6.",
+     "detail": "4 de 4 modelos ven ganar a HOU. Margen de HOU: jugadores +8.5, Elo +8.3, equipo +8.6, cuatro factores +7.6.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "home",
-     "detail": "Con los minutos proyectados, la rotación de HOU vale 7.2 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de HOU vale 6.9 puntos más por partido.",
      "supports_pick": true
     },
     {
