@@ -2,68 +2,9 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-05T21:15:00.000547Z",
+ "generated_at": "2026-12-06T00:45:00.000590Z",
  "date_local": "2026-12-05",
  "games": [
-  {
-   "league_game_id": "401909452",
-   "espn_game_id": "401909452",
-   "starts_at": "2026-12-06T00:30Z",
-   "home": {
-    "name": "Detroit Pistons",
-    "code": "DET"
-   },
-   "away": {
-    "name": "Boston Celtics",
-    "code": "BOS"
-   },
-   "projection": {
-    "home_score": 105.5,
-    "away_score": 104.5
-   },
-   "win_probability": {
-    "home": 0.5332,
-    "away": 0.4668
-   },
-   "pick": {
-    "market": "moneyline",
-    "side": "home",
-    "label": "Detroit Pistons ML"
-   },
-   "data_warning": null,
-   "spread": {
-    "home": -2.0,
-    "away": 2.0
-   },
-   "total_points": 210.0,
-   "season": 2027,
-   "intervals_80": {
-    "home_margin": [
-     -17.0,
-     19.0
-    ],
-    "total": [
-     185.0,
-     236.0
-    ]
-   },
-   "game_warnings": [],
-   "warnings": [],
-   "key_factors": [
-    {
-     "label": "Los 4 modelos",
-     "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a DET. Margen de DET: jugadores +1.2, Elo +2.0, equipo +0.2, cuatro factores +1.3.",
-     "supports_pick": true
-    },
-    {
-     "label": "Localía",
-     "favors": "home",
-     "detail": "Jugar en casa vale 1.6 puntos para DET.",
-     "supports_pick": true
-    }
-   ]
-  },
   {
    "league_game_id": "401909453",
    "espn_game_id": "401909453",
@@ -119,6 +60,65 @@
      "label": "Localía",
      "favors": "home",
      "detail": "Jugar en casa vale 1.7 puntos para POR.",
+     "supports_pick": true
+    }
+   ]
+  },
+  {
+   "league_game_id": "401909452",
+   "espn_game_id": "401909452",
+   "starts_at": "2026-12-06T00:30Z",
+   "home": {
+    "name": "Detroit Pistons",
+    "code": "DET"
+   },
+   "away": {
+    "name": "Boston Celtics",
+    "code": "BOS"
+   },
+   "projection": {
+    "home_score": 105.5,
+    "away_score": 104.5
+   },
+   "win_probability": {
+    "home": 0.5332,
+    "away": 0.4668
+   },
+   "pick": {
+    "market": "moneyline",
+    "side": "home",
+    "label": "Detroit Pistons ML"
+   },
+   "data_warning": null,
+   "spread": {
+    "home": -2.0,
+    "away": 2.0
+   },
+   "total_points": 210.0,
+   "season": 2027,
+   "intervals_80": {
+    "home_margin": [
+     -17.0,
+     19.0
+    ],
+    "total": [
+     185.0,
+     236.0
+    ]
+   },
+   "game_warnings": [],
+   "warnings": [],
+   "key_factors": [
+    {
+     "label": "Los 4 modelos",
+     "favors": "home",
+     "detail": "4 de 4 modelos ven ganar a DET. Margen de DET: jugadores +1.2, Elo +2.0, equipo +0.2, cuatro factores +1.3.",
+     "supports_pick": true
+    },
+    {
+     "label": "Localía",
+     "favors": "home",
+     "detail": "Jugar en casa vale 1.6 puntos para DET.",
      "supports_pick": true
     }
    ]
