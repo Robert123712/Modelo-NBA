@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-06T05:45:00.000571Z",
+ "generated_at": "2026-12-06T15:15:00.679135Z",
  "date_local": "2026-12-06",
  "games": [
   {
@@ -368,12 +368,12 @@
     "code": "LAL"
    },
    "projection": {
-    "home_score": 113.1,
-    "away_score": 113.6
+    "home_score": 113.2,
+    "away_score": 113.3
    },
    "win_probability": {
-    "home": 0.4854,
-    "away": 0.5146
+    "home": 0.495,
+    "away": 0.505
    },
    "pick": {
     "market": "moneyline",
@@ -385,12 +385,12 @@
     "home": 1.0,
     "away": -1.0
    },
-   "total_points": 226.7,
+   "total_points": 226.5,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
      -18.0,
-     17.0
+     18.0
     ],
     "total": [
      201.0,
@@ -403,19 +403,19 @@
     {
      "label": "Los 4 modelos",
      "favors": null,
-     "detail": "Los modelos se dividen 2-2. Margen de OKC: jugadores -1.8, Elo -0.4, equipo +2.3, cuatro factores +3.3.",
+     "detail": "Los modelos se dividen 2-2. Margen de OKC: jugadores -1.3, Elo -0.4, equipo +2.3, cuatro factores +3.3.",
      "supports_pick": false
     },
     {
      "label": "Rotación",
      "favors": "away",
-     "detail": "Con los minutos proyectados, la rotación de LAL vale 3.5 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de LAL vale 3.0 puntos más por partido.",
      "supports_pick": true
     },
     {
      "label": "Bajas de OKC",
      "favors": "away",
-     "detail": "Sin Chet Holmgren, Cason Wallace, Jalen Williams: OKC pierde 5.6 puntos.",
+     "detail": "Sin Chet Holmgren, Nikola Topic, Cason Wallace: OKC pierde 5.1 puntos.",
      "supports_pick": true
     },
     {
@@ -499,7 +499,5 @@
   }
  ],
  "skipped_without_id": 0,
- "warnings": [
-  "Sin alineaciones de la NBA (HTTPError); titular del partido anterior"
- ]
+ "warnings": []
 }
