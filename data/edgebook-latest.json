@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-06T20:45:00.000470Z",
+ "generated_at": "2026-12-06T21:15:00.000527Z",
  "date_local": "2026-12-06",
  "games": [
   {
@@ -22,8 +22,8 @@
     "away_score": 114.8
    },
    "win_probability": {
-    "home": 0.5615,
-    "away": 0.4385
+    "home": 0.5624,
+    "away": 0.4376
    },
    "pick": {
     "market": "moneyline",
@@ -35,7 +35,7 @@
     "home": -3.0,
     "away": 3.0
    },
-   "total_points": 231.6,
+   "total_points": 231.7,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
@@ -65,7 +65,7 @@
     {
      "label": "Bajas de UTAH",
      "favors": "away",
-     "detail": "Sin Josh Green, Jaren Jackson Jr., Lauri Markkanen: UTAH pierde 3.3 puntos.",
+     "detail": "Sin Josh Green, Jaren Jackson Jr., Lauri Markkanen: UTAH pierde 3.2 puntos.",
      "supports_pick": false
     }
    ]
