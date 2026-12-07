@@ -2,80 +2,9 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-07T00:15:00.000564Z",
+ "generated_at": "2026-12-07T02:15:00.000574Z",
  "date_local": "2026-12-06",
  "games": [
-  {
-   "league_game_id": "401937102",
-   "espn_game_id": "401937102",
-   "starts_at": "2026-12-07T02:00Z",
-   "home": {
-    "name": "Denver Nuggets",
-    "code": "DEN"
-   },
-   "away": {
-    "name": "Sacramento Kings",
-    "code": "SAC"
-   },
-   "projection": {
-    "home_score": 122.1,
-    "away_score": 108.4
-   },
-   "win_probability": {
-    "home": 0.8396,
-    "away": 0.1604
-   },
-   "pick": {
-    "market": "moneyline",
-    "side": "home",
-    "label": "Denver Nuggets ML"
-   },
-   "data_warning": null,
-   "spread": {
-    "home": -14.0,
-    "away": 14.0
-   },
-   "total_points": 230.5,
-   "season": 2027,
-   "intervals_80": {
-    "home_margin": [
-     -4.0,
-     31.0
-    ],
-    "total": [
-     205.0,
-     256.0
-    ]
-   },
-   "game_warnings": [],
-   "warnings": [],
-   "key_factors": [
-    {
-     "label": "Los 4 modelos",
-     "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a DEN. Margen de DEN: jugadores +14.7, Elo +11.2, equipo +11.4, cuatro factores +9.7.",
-     "supports_pick": true
-    },
-    {
-     "label": "Rotación",
-     "favors": "home",
-     "detail": "Con los minutos proyectados, la rotación de DEN vale 13.0 puntos más por partido.",
-     "supports_pick": true
-    },
-    {
-     "label": "Localía",
-     "favors": "home",
-     "detail": "Jugar en casa vale 1.7 puntos para DEN.",
-     "supports_pick": true
-    },
-    {
-     "label": "Bajas de SAC",
-     "favors": "home",
-     "detail": "Sin Zach LaVine, Ben Simmons: SAC pierde 1.1 puntos.",
-     "supports_pick": true
-    }
-   ]
-  },
   {
    "league_game_id": "401937096",
    "espn_game_id": "401937096",
@@ -493,6 +422,77 @@
      "favors": "home",
      "detail": "Jugar en casa vale 1.7 puntos para OKC.",
      "supports_pick": false
+    }
+   ]
+  },
+  {
+   "league_game_id": "401937102",
+   "espn_game_id": "401937102",
+   "starts_at": "2026-12-07T02:00Z",
+   "home": {
+    "name": "Denver Nuggets",
+    "code": "DEN"
+   },
+   "away": {
+    "name": "Sacramento Kings",
+    "code": "SAC"
+   },
+   "projection": {
+    "home_score": 122.1,
+    "away_score": 108.4
+   },
+   "win_probability": {
+    "home": 0.8396,
+    "away": 0.1604
+   },
+   "pick": {
+    "market": "moneyline",
+    "side": "home",
+    "label": "Denver Nuggets ML"
+   },
+   "data_warning": null,
+   "spread": {
+    "home": -14.0,
+    "away": 14.0
+   },
+   "total_points": 230.5,
+   "season": 2027,
+   "intervals_80": {
+    "home_margin": [
+     -4.0,
+     31.0
+    ],
+    "total": [
+     205.0,
+     256.0
+    ]
+   },
+   "game_warnings": [],
+   "warnings": [],
+   "key_factors": [
+    {
+     "label": "Los 4 modelos",
+     "favors": "home",
+     "detail": "4 de 4 modelos ven ganar a DEN. Margen de DEN: jugadores +14.7, Elo +11.2, equipo +11.4, cuatro factores +9.7.",
+     "supports_pick": true
+    },
+    {
+     "label": "Rotación",
+     "favors": "home",
+     "detail": "Con los minutos proyectados, la rotación de DEN vale 13.0 puntos más por partido.",
+     "supports_pick": true
+    },
+    {
+     "label": "Localía",
+     "favors": "home",
+     "detail": "Jugar en casa vale 1.7 puntos para DEN.",
+     "supports_pick": true
+    },
+    {
+     "label": "Bajas de SAC",
+     "favors": "home",
+     "detail": "Sin Zach LaVine, Ben Simmons: SAC pierde 1.1 puntos.",
+     "supports_pick": true
     }
    ]
   }
