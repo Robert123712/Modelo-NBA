@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-07T15:15:00.462396Z",
+ "generated_at": "2026-12-07T16:45:00.000564Z",
  "date_local": "2026-12-07",
  "games": [
   {
@@ -18,12 +18,12 @@
     "code": "MIA"
    },
    "projection": {
-    "home_score": 120.6,
-    "away_score": 119.1
+    "home_score": 120.7,
+    "away_score": 118.9
    },
    "win_probability": {
-    "home": 0.5447,
-    "away": 0.4553
+    "home": 0.5538,
+    "away": 0.4462
    },
    "pick": {
     "market": "moneyline",
@@ -49,20 +49,20 @@
    },
    "game_warnings": [
     "Giannis Antetokounmpo está en duda (questionable)",
-    "Pelle Larsson está en duda (questionable)"
+    "Pelle Larsson está en duda (probable)"
    ],
    "warnings": [],
    "key_factors": [
     {
      "label": "Los 4 modelos",
      "favors": "away",
-     "detail": "3 de 4 modelos ven ganar a MIA. Margen de MIA: jugadores -3.5, Elo +4.4, equipo +3.3, cuatro factores +2.8.",
+     "detail": "3 de 4 modelos ven ganar a MIA. Margen de MIA: jugadores -4.0, Elo +4.4, equipo +3.3, cuatro factores +2.8.",
      "supports_pick": false
     },
     {
      "label": "Rotación",
      "favors": "home",
-     "detail": "Con los minutos proyectados, la rotación de IND vale 1.8 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de IND vale 2.2 puntos más por partido.",
      "supports_pick": true
     },
     {
