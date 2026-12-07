@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-07T16:45:00.000564Z",
+ "generated_at": "2026-12-07T17:45:00.000625Z",
  "date_local": "2026-12-07",
  "games": [
   {
@@ -172,7 +172,7 @@
     "side": "home",
     "label": "Chicago Bulls ML"
    },
-   "data_warning": "Norman Powell está en duda (doubtful)",
+   "data_warning": "Egor Demin está en duda (probable)",
    "spread": {
     "home": -4.0,
     "away": 4.0
@@ -190,7 +190,6 @@
     ]
    },
    "game_warnings": [
-    "Norman Powell está en duda (doubtful)",
     "Egor Demin está en duda (probable)"
    ],
    "warnings": [],
@@ -216,7 +215,7 @@
     {
      "label": "Bajas de CHI",
      "favors": "away",
-     "detail": "Sin Caleb Wilson: CHI pierde 2.9 puntos.",
+     "detail": "Sin Norman Powell, Caleb Wilson: CHI pierde 2.9 puntos.",
      "supports_pick": false
     }
    ]
@@ -246,7 +245,7 @@
     "side": "away",
     "label": "Golden State Warriors ML"
    },
-   "data_warning": "Bennedict Mathurin está en duda (questionable)",
+   "data_warning": "Stephen Curry está en duda (questionable)",
    "spread": {
     "home": 2.0,
     "away": -2.0
@@ -264,7 +263,6 @@
     ]
    },
    "game_warnings": [
-    "Bennedict Mathurin está en duda (questionable)",
     "Stephen Curry está en duda (questionable)"
    ],
    "warnings": [],
