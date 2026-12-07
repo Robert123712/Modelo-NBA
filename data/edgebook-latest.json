@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-07T17:45:00.000625Z",
+ "generated_at": "2026-12-07T18:45:00.000580Z",
  "date_local": "2026-12-07",
  "games": [
   {
@@ -160,24 +160,24 @@
     "code": "BKN"
    },
    "projection": {
-    "home_score": 119.4,
+    "home_score": 119.5,
     "away_score": 116.2
    },
    "win_probability": {
-    "home": 0.59,
-    "away": 0.41
+    "home": 0.5916,
+    "away": 0.4084
    },
    "pick": {
     "market": "moneyline",
     "side": "home",
     "label": "Chicago Bulls ML"
    },
-   "data_warning": "Egor Demin está en duda (probable)",
+   "data_warning": null,
    "spread": {
     "home": -4.0,
     "away": 4.0
    },
-   "total_points": 235.6,
+   "total_points": 235.7,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
@@ -189,9 +189,7 @@
      262.0
     ]
    },
-   "game_warnings": [
-    "Egor Demin está en duda (probable)"
-   ],
+   "game_warnings": [],
    "warnings": [],
    "key_factors": [
     {
@@ -203,7 +201,7 @@
     {
      "label": "Rotación",
      "favors": "home",
-     "detail": "Con los minutos proyectados, la rotación de CHI vale 0.8 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de CHI vale 0.9 puntos más por partido.",
      "supports_pick": true
     },
     {
@@ -215,7 +213,7 @@
     {
      "label": "Bajas de CHI",
      "favors": "away",
-     "detail": "Sin Norman Powell, Caleb Wilson: CHI pierde 2.9 puntos.",
+     "detail": "Sin Norman Powell, Caleb Wilson: CHI pierde 2.8 puntos.",
      "supports_pick": false
     }
    ]
