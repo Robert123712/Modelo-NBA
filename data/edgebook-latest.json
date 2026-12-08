@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-08T18:15:00.000606Z",
+ "generated_at": "2026-12-08T18:45:00.000557Z",
  "date_local": "2026-12-08",
  "games": [
   {
@@ -89,12 +89,12 @@
     "code": "SA"
    },
    "projection": {
-    "home_score": 106.3,
+    "home_score": 106.7,
     "away_score": 112.2
    },
    "win_probability": {
-    "home": 0.3346,
-    "away": 0.6654
+    "home": 0.3456,
+    "away": 0.6544
    },
    "pick": {
     "market": "moneyline",
@@ -106,16 +106,16 @@
     "home": 6.0,
     "away": -6.0
    },
-   "total_points": 218.6,
+   "total_points": 218.8,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
-     -24.0,
+     -23.0,
      12.0
     ],
     "total": [
      193.0,
-     244.0
+     245.0
     ]
    },
    "game_warnings": [
@@ -128,19 +128,19 @@
     {
      "label": "Los 4 modelos",
      "favors": "away",
-     "detail": "4 de 4 modelos ven ganar a SA. Margen de SA: jugadores +6.5, Elo +4.3, equipo +4.5, cuatro factores +6.1.",
+     "detail": "4 de 4 modelos ven ganar a SA. Margen de SA: jugadores +5.9, Elo +4.3, equipo +4.5, cuatro factores +6.1.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "away",
-     "detail": "Con los minutos proyectados, la rotación de SA vale 8.2 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de SA vale 7.6 puntos más por partido.",
      "supports_pick": true
     },
     {
      "label": "Bajas de MEM",
      "favors": "away",
-     "detail": "Sin Cameron Boozer, GG Jackson, Ty Jerome: MEM pierde 3.5 puntos.",
+     "detail": "Sin Cameron Boozer, GG Jackson, Ty Jerome: MEM pierde 2.9 puntos.",
      "supports_pick": true
     },
     {
