@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-08T18:45:00.000557Z",
+ "generated_at": "2026-12-08T22:15:00.000509Z",
  "date_local": "2026-12-08",
  "games": [
   {
@@ -120,8 +120,7 @@
    },
    "game_warnings": [
     "Cedric Coward está en duda (questionable)",
-    "Jerami Grant está en duda (questionable)",
-    "Scotty Pippen Jr. está en duda (questionable)"
+    "Jerami Grant está en duda (questionable)"
    ],
    "warnings": [],
    "key_factors": [
