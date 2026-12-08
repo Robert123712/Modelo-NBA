@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-08T05:15:00.000591Z",
+ "generated_at": "2026-12-08T15:15:00.753928Z",
  "date_local": "2026-12-08",
  "games": [
   {
@@ -93,8 +93,8 @@
     "away_score": 112.3
    },
    "win_probability": {
-    "home": 0.3614,
-    "away": 0.6386
+    "home": 0.3612,
+    "away": 0.6388
    },
    "pick": {
     "market": "moneyline",
@@ -154,7 +154,5 @@
   }
  ],
  "skipped_without_id": 0,
- "warnings": [
-  "Sin alineaciones de la NBA (HTTPError); titular del partido anterior"
- ]
+ "warnings": []
 }
