@@ -2,80 +2,9 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-08T00:15:00.000540Z",
+ "generated_at": "2026-12-08T00:45:00.000620Z",
  "date_local": "2026-12-07",
  "games": [
-  {
-   "league_game_id": "401937104",
-   "espn_game_id": "401937104",
-   "starts_at": "2026-12-08T00:30Z",
-   "home": {
-    "name": "Toronto Raptors",
-    "code": "TOR"
-   },
-   "away": {
-    "name": "Charlotte Hornets",
-    "code": "CHA"
-   },
-   "projection": {
-    "home_score": 107.6,
-    "away_score": 101.7
-   },
-   "win_probability": {
-    "home": 0.6649,
-    "away": 0.3351
-   },
-   "pick": {
-    "market": "moneyline",
-    "side": "home",
-    "label": "Toronto Raptors ML"
-   },
-   "data_warning": null,
-   "spread": {
-    "home": -6.0,
-    "away": 6.0
-   },
-   "total_points": 209.3,
-   "season": 2027,
-   "intervals_80": {
-    "home_margin": [
-     -12.0,
-     24.0
-    ],
-    "total": [
-     183.0,
-     235.0
-    ]
-   },
-   "game_warnings": [],
-   "warnings": [],
-   "key_factors": [
-    {
-     "label": "Los 4 modelos",
-     "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a TOR. Margen de TOR: jugadores +5.7, Elo +4.8, equipo +5.8, cuatro factores +4.4.",
-     "supports_pick": true
-    },
-    {
-     "label": "Rotación",
-     "favors": "home",
-     "detail": "Con los minutos proyectados, la rotación de TOR vale 4.1 puntos más por partido.",
-     "supports_pick": true
-    },
-    {
-     "label": "Localía",
-     "favors": "home",
-     "detail": "Jugar en casa vale 1.6 puntos para TOR.",
-     "supports_pick": true
-    },
-    {
-     "label": "Bajas de TOR",
-     "favors": "away",
-     "detail": "Sin RJ Barrett, Kawhi Leonard: TOR pierde 2.3 puntos.",
-     "supports_pick": false
-    }
-   ]
-  },
   {
    "league_game_id": "401937105",
    "espn_game_id": "401937105",
@@ -101,7 +30,7 @@
     "side": "home",
     "label": "Chicago Bulls ML"
    },
-   "data_warning": "Josh Giddey está en duda (doubtful)",
+   "data_warning": null,
    "spread": {
     "home": -3.0,
     "away": 3.0
@@ -118,9 +47,7 @@
      261.0
     ]
    },
-   "game_warnings": [
-    "Josh Giddey está en duda (doubtful)"
-   ],
+   "game_warnings": [],
    "warnings": [],
    "key_factors": [
     {
@@ -144,7 +71,7 @@
     {
      "label": "Bajas de CHI",
      "favors": "away",
-     "detail": "Sin Norman Powell, Caleb Wilson: CHI pierde 3.2 puntos.",
+     "detail": "Sin Josh Giddey, Norman Powell, Caleb Wilson: CHI pierde 3.2 puntos.",
      "supports_pick": false
     }
    ]
@@ -284,6 +211,79 @@
      "favors": "home",
      "detail": "Jugar en casa vale 1.7 puntos para IND.",
      "supports_pick": true
+    }
+   ]
+  },
+  {
+   "league_game_id": "401937104",
+   "espn_game_id": "401937104",
+   "starts_at": "2026-12-08T00:30Z",
+   "home": {
+    "name": "Toronto Raptors",
+    "code": "TOR"
+   },
+   "away": {
+    "name": "Charlotte Hornets",
+    "code": "CHA"
+   },
+   "projection": {
+    "home_score": 107.2,
+    "away_score": 101.1
+   },
+   "win_probability": {
+    "home": 0.6694,
+    "away": 0.3306
+   },
+   "pick": {
+    "market": "moneyline",
+    "side": "home",
+    "label": "Toronto Raptors ML"
+   },
+   "data_warning": "Coby White está en duda (questionable)",
+   "spread": {
+    "home": -6.0,
+    "away": 6.0
+   },
+   "total_points": 208.4,
+   "season": 2027,
+   "intervals_80": {
+    "home_margin": [
+     -12.0,
+     24.0
+    ],
+    "total": [
+     182.0,
+     234.0
+    ]
+   },
+   "game_warnings": [
+    "Coby White está en duda (questionable)"
+   ],
+   "warnings": [],
+   "key_factors": [
+    {
+     "label": "Los 4 modelos",
+     "favors": "home",
+     "detail": "4 de 4 modelos ven ganar a TOR. Margen de TOR: jugadores +5.9, Elo +4.8, equipo +5.8, cuatro factores +4.4.",
+     "supports_pick": true
+    },
+    {
+     "label": "Rotación",
+     "favors": "home",
+     "detail": "Con los minutos proyectados, la rotación de TOR vale 4.3 puntos más por partido.",
+     "supports_pick": true
+    },
+    {
+     "label": "Localía",
+     "favors": "home",
+     "detail": "Jugar en casa vale 1.6 puntos para TOR.",
+     "supports_pick": true
+    },
+    {
+     "label": "Bajas de TOR",
+     "favors": "away",
+     "detail": "Sin RJ Barrett, Kawhi Leonard: TOR pierde 2.1 puntos.",
+     "supports_pick": false
     }
    ]
   }
