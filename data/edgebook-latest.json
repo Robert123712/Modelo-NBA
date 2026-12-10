@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-10T22:45:00.000591Z",
+ "generated_at": "2026-12-10T23:15:00.000579Z",
  "date_local": "2026-12-10",
  "games": [
   {
@@ -160,24 +160,24 @@
     "code": "IND"
    },
    "projection": {
-    "home_score": 113.9,
-    "away_score": 119.9
+    "home_score": 113.8,
+    "away_score": 119.3
    },
    "win_probability": {
-    "home": 0.3349,
-    "away": 0.6651
+    "home": 0.3458,
+    "away": 0.6542
    },
    "pick": {
     "market": "moneyline",
     "side": "away",
     "label": "Indiana Pacers ML"
    },
-   "data_warning": "AJ Dybantsa está en duda (questionable)",
+   "data_warning": null,
    "spread": {
     "home": 6.0,
     "away": -6.0
    },
-   "total_points": 233.8,
+   "total_points": 233.1,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
@@ -185,31 +185,29 @@
      12.0
     ],
     "total": [
-     208.0,
-     260.0
+     207.0,
+     259.0
     ]
    },
-   "game_warnings": [
-    "AJ Dybantsa está en duda (questionable)"
-   ],
+   "game_warnings": [],
    "warnings": [],
    "key_factors": [
     {
      "label": "Los 4 modelos",
      "favors": "away",
-     "detail": "4 de 4 modelos ven ganar a IND. Margen de IND: jugadores +7.6, Elo +1.9, equipo +2.7, cuatro factores +2.7.",
+     "detail": "4 de 4 modelos ven ganar a IND. Margen de IND: jugadores +6.9, Elo +1.9, equipo +2.7, cuatro factores +2.7.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "away",
-     "detail": "Con los minutos proyectados, la rotación de IND vale 9.3 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de IND vale 8.6 puntos más por partido.",
      "supports_pick": true
     },
     {
      "label": "Bajas de WSH",
      "favors": "away",
-     "detail": "Sin Justin Champagnie, Tristan Vukcevic, Jamir Watkins: WSH pierde 2.3 puntos.",
+     "detail": "Sin Justin Champagnie, Tristan Vukcevic, Jamir Watkins: WSH pierde 1.6 puntos.",
      "supports_pick": true
     },
     {
