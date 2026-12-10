@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-10T16:15:00.000673Z",
+ "generated_at": "2026-12-10T17:15:00.000598Z",
  "date_local": "2026-12-10",
  "games": [
   {
@@ -91,24 +91,24 @@
     "code": "CHI"
    },
    "projection": {
-    "home_score": 113.2,
-    "away_score": 105.7
+    "home_score": 113.3,
+    "away_score": 105.8
    },
    "win_probability": {
-    "home": 0.7077,
-    "away": 0.2923
+    "home": 0.707,
+    "away": 0.293
    },
    "pick": {
     "market": "moneyline",
     "side": "home",
     "label": "Orlando Magic ML"
    },
-   "data_warning": "Josh Giddey está en duda (probable)",
+   "data_warning": null,
    "spread": {
     "home": -8.0,
     "away": 8.0
    },
-   "total_points": 218.9,
+   "total_points": 219.0,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
@@ -120,21 +120,19 @@
      245.0
     ]
    },
-   "game_warnings": [
-    "Josh Giddey está en duda (probable)"
-   ],
+   "game_warnings": [],
    "warnings": [],
    "key_factors": [
     {
      "label": "Los 4 modelos",
      "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a ORL. Margen de ORL: jugadores +8.3, Elo +7.8, equipo +5.7, cuatro factores +6.8.",
+     "detail": "4 de 4 modelos ven ganar a ORL. Margen de ORL: jugadores +8.2, Elo +7.8, equipo +5.7, cuatro factores +6.8.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "home",
-     "detail": "Con los minutos proyectados, la rotación de ORL vale 6.6 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de ORL vale 6.5 puntos más por partido.",
      "supports_pick": true
     },
     {
@@ -146,7 +144,7 @@
     {
      "label": "Bajas de ORL",
      "favors": "away",
-     "detail": "Sin Paolo Banchero: ORL pierde 0.7 puntos.",
+     "detail": "Sin Paolo Banchero: ORL pierde 0.8 puntos.",
      "supports_pick": false
     }
    ]
