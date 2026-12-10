@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-10T17:45:00.000565Z",
+ "generated_at": "2026-12-10T18:15:00.000536Z",
  "date_local": "2026-12-10",
  "games": [
   {
@@ -369,12 +369,12 @@
     "code": "CLE"
    },
    "projection": {
-    "home_score": 119.8,
-    "away_score": 119.3
+    "home_score": 119.6,
+    "away_score": 119.5
    },
    "win_probability": {
-    "home": 0.5152,
-    "away": 0.4848
+    "home": 0.5037,
+    "away": 0.4963
    },
    "pick": {
     "market": "moneyline",
@@ -390,7 +390,7 @@
    "season": 2027,
    "intervals_80": {
     "home_margin": [
-     -17.0,
+     -18.0,
      18.0
     ],
     "total": [
@@ -400,16 +400,15 @@
    },
    "game_warnings": [
     "Giannis Antetokounmpo está en duda (questionable)",
-    "Klay Thompson está en duda (questionable)",
     "Evan Mobley está en duda (probable)",
-    "Meleek Thomas está en duda (questionable)"
+    "Meleek Thomas está en duda (doubtful)"
    ],
    "warnings": [],
    "key_factors": [
     {
      "label": "Los 4 modelos",
      "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a MIA. Margen de MIA: jugadores +0.1, Elo +4.5, equipo +2.0, cuatro factores +4.0.",
+     "detail": "3 de 4 modelos ven ganar a MIA. Margen de MIA: jugadores -0.6, Elo +4.5, equipo +2.0, cuatro factores +4.0.",
      "supports_pick": true
     },
     {
@@ -421,7 +420,7 @@
     {
      "label": "Rotación",
      "favors": "away",
-     "detail": "Con los minutos proyectados, la rotación de CLE vale 1.7 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de CLE vale 2.3 puntos más por partido.",
      "supports_pick": false
     }
    ]
