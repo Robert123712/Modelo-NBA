@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-10T20:45:00.000527Z",
+ "generated_at": "2026-12-10T22:15:00.000558Z",
  "date_local": "2026-12-10",
  "games": [
   {
@@ -18,24 +18,24 @@
     "code": "NY"
    },
    "projection": {
-    "home_score": 99.5,
-    "away_score": 106.1
+    "home_score": 99.8,
+    "away_score": 106.4
    },
    "win_probability": {
-    "home": 0.3169,
-    "away": 0.6831
+    "home": 0.3182,
+    "away": 0.6818
    },
    "pick": {
     "market": "moneyline",
     "side": "away",
     "label": "New York Knicks ML"
    },
-   "data_warning": "OG Anunoby está en duda (doubtful)",
+   "data_warning": null,
    "spread": {
     "home": 7.0,
     "away": -7.0
    },
-   "total_points": 205.6,
+   "total_points": 206.2,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
@@ -43,13 +43,11 @@
      11.0
     ],
     "total": [
-     180.0,
-     231.0
+     181.0,
+     232.0
     ]
    },
-   "game_warnings": [
-    "OG Anunoby está en duda (doubtful)"
-   ],
+   "game_warnings": [],
    "warnings": [],
    "key_factors": [
     {
@@ -61,7 +59,7 @@
     {
      "label": "Rotación",
      "favors": "away",
-     "detail": "Con los minutos proyectados, la rotación de NY vale 8.6 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de NY vale 8.5 puntos más por partido.",
      "supports_pick": true
     },
     {
