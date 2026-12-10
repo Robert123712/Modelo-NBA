@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-10T15:15:00.487317Z",
+ "generated_at": "2026-12-10T16:15:00.000673Z",
  "date_local": "2026-12-10",
  "games": [
   {
@@ -795,8 +795,8 @@
     "away_score": 115.0
    },
    "win_probability": {
-    "home": 0.1633,
-    "away": 0.8367
+    "home": 0.164,
+    "away": 0.836
    },
    "pick": {
     "market": "moneyline",
@@ -836,12 +836,6 @@
      "label": "Rotación",
      "favors": "away",
      "detail": "Con los minutos proyectados, la rotación de MIN vale 15.7 puntos más por partido.",
-     "supports_pick": true
-    },
-    {
-     "label": "Bajas de SAC",
-     "favors": "away",
-     "detail": "Sin Zach LaVine, Ben Simmons: SAC pierde 0.5 puntos.",
      "supports_pick": true
     },
     {
