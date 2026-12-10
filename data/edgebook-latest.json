@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-10T23:15:00.000579Z",
+ "generated_at": "2026-12-10T23:45:00.000521Z",
  "date_local": "2026-12-10",
  "games": [
   {
@@ -308,7 +308,7 @@
     "side": "home",
     "label": "Brooklyn Nets ML"
    },
-   "data_warning": "Bennedict Mathurin está en duda (questionable)",
+   "data_warning": null,
    "spread": {
     "home": -2.0,
     "away": 2.0
@@ -325,9 +325,7 @@
      257.0
     ]
    },
-   "game_warnings": [
-    "Bennedict Mathurin está en duda (questionable)"
-   ],
+   "game_warnings": [],
    "warnings": [],
    "key_factors": [
     {
@@ -345,7 +343,7 @@
     {
      "label": "Bajas de NO",
      "favors": "home",
-     "detail": "Sin Jaron Pierre Jr.: NO pierde 3.5 puntos.",
+     "detail": "Sin Bennedict Mathurin, Karlo Matkovic, Jaron Pierre Jr.: NO pierde 3.5 puntos.",
      "supports_pick": true
     }
    ]
@@ -363,37 +361,37 @@
     "code": "CLE"
    },
    "projection": {
-    "home_score": 119.6,
+    "home_score": 120.1,
     "away_score": 119.5
    },
    "win_probability": {
-    "home": 0.5037,
-    "away": 0.4963
+    "home": 0.518,
+    "away": 0.482
    },
    "pick": {
     "market": "moneyline",
     "side": "home",
     "label": "Miami Heat ML"
    },
-   "data_warning": "Giannis Antetokounmpo está en duda (questionable)",
+   "data_warning": "Giannis Antetokounmpo está en duda (probable)",
    "spread": {
     "home": -1.0,
     "away": 1.0
    },
-   "total_points": 239.1,
+   "total_points": 239.6,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
-     -18.0,
+     -17.0,
      18.0
     ],
     "total": [
-     213.0,
-     265.0
+     214.0,
+     266.0
     ]
    },
    "game_warnings": [
-    "Giannis Antetokounmpo está en duda (questionable)",
+    "Giannis Antetokounmpo está en duda (probable)",
     "Evan Mobley está en duda (probable)",
     "Meleek Thomas está en duda (doubtful)"
    ],
@@ -402,7 +400,7 @@
     {
      "label": "Los 4 modelos",
      "favors": "home",
-     "detail": "3 de 4 modelos ven ganar a MIA. Margen de MIA: jugadores -0.6, Elo +4.5, equipo +2.0, cuatro factores +4.0.",
+     "detail": "4 de 4 modelos ven ganar a MIA. Margen de MIA: jugadores +0.2, Elo +4.5, equipo +2.0, cuatro factores +4.0.",
      "supports_pick": true
     },
     {
@@ -414,7 +412,7 @@
     {
      "label": "Rotación",
      "favors": "away",
-     "detail": "Con los minutos proyectados, la rotación de CLE vale 2.3 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de CLE vale 1.5 puntos más por partido.",
      "supports_pick": false
     }
    ]
