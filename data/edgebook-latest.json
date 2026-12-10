@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-10T22:15:00.000558Z",
+ "generated_at": "2026-12-10T22:45:00.000591Z",
  "date_local": "2026-12-10",
  "games": [
   {
@@ -233,24 +233,24 @@
     "code": "DET"
    },
    "projection": {
-    "home_score": 106.8,
+    "home_score": 106.7,
     "away_score": 108.9
    },
    "win_probability": {
-    "home": 0.4368,
-    "away": 0.5632
+    "home": 0.4364,
+    "away": 0.5636
    },
    "pick": {
     "market": "moneyline",
     "side": "away",
     "label": "Detroit Pistons ML"
    },
-   "data_warning": "Adem Bona está en duda (probable)",
+   "data_warning": null,
    "spread": {
     "home": 3.0,
     "away": -3.0
    },
-   "total_points": 215.7,
+   "total_points": 215.6,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
@@ -262,9 +262,7 @@
      242.0
     ]
    },
-   "game_warnings": [
-    "Adem Bona está en duda (probable)"
-   ],
+   "game_warnings": [],
    "warnings": [],
    "key_factors": [
     {
