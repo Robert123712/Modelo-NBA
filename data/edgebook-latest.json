@@ -2,139 +2,9 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-11T00:15:00.000533Z",
+ "generated_at": "2026-12-11T00:45:00.000532Z",
  "date_local": "2026-12-10",
  "games": [
-  {
-   "league_game_id": "401937110",
-   "espn_game_id": "401937110",
-   "starts_at": "2026-12-11T00:30Z",
-   "home": {
-    "name": "Brooklyn Nets",
-    "code": "BKN"
-   },
-   "away": {
-    "name": "New Orleans Pelicans",
-    "code": "NO"
-   },
-   "projection": {
-    "home_score": 116.5,
-    "away_score": 115.0
-   },
-   "win_probability": {
-    "home": 0.5468,
-    "away": 0.4532
-   },
-   "pick": {
-    "market": "moneyline",
-    "side": "home",
-    "label": "Brooklyn Nets ML"
-   },
-   "data_warning": null,
-   "spread": {
-    "home": -2.0,
-    "away": 2.0
-   },
-   "total_points": 231.5,
-   "season": 2027,
-   "intervals_80": {
-    "home_margin": [
-     -17.0,
-     19.0
-    ],
-    "total": [
-     206.0,
-     257.0
-    ]
-   },
-   "game_warnings": [],
-   "warnings": [],
-   "key_factors": [
-    {
-     "label": "Los 4 modelos",
-     "favors": "home",
-     "detail": "3 de 4 modelos ven ganar a BKN. Margen de BKN: jugadores +2.1, Elo +2.8, equipo +0.2, cuatro factores -1.8.",
-     "supports_pick": true
-    },
-    {
-     "label": "Localía",
-     "favors": "home",
-     "detail": "Jugar en casa vale 1.7 puntos para BKN.",
-     "supports_pick": true
-    },
-    {
-     "label": "Bajas de NO",
-     "favors": "home",
-     "detail": "Sin Bennedict Mathurin, Karlo Matkovic, Jaron Pierre Jr.: NO pierde 3.5 puntos.",
-     "supports_pick": true
-    }
-   ]
-  },
-  {
-   "league_game_id": "401937111",
-   "espn_game_id": "401937111",
-   "starts_at": "2026-12-11T00:30Z",
-   "home": {
-    "name": "Miami Heat",
-    "code": "MIA"
-   },
-   "away": {
-    "name": "Cleveland Cavaliers",
-    "code": "CLE"
-   },
-   "projection": {
-    "home_score": 120.1,
-    "away_score": 119.4
-   },
-   "win_probability": {
-    "home": 0.5194,
-    "away": 0.4806
-   },
-   "pick": {
-    "market": "moneyline",
-    "side": "home",
-    "label": "Miami Heat ML"
-   },
-   "data_warning": null,
-   "spread": {
-    "home": -1.0,
-    "away": 1.0
-   },
-   "total_points": 239.5,
-   "season": 2027,
-   "intervals_80": {
-    "home_margin": [
-     -17.0,
-     18.0
-    ],
-    "total": [
-     214.0,
-     265.0
-    ]
-   },
-   "game_warnings": [],
-   "warnings": [],
-   "key_factors": [
-    {
-     "label": "Los 4 modelos",
-     "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a MIA. Margen de MIA: jugadores +0.3, Elo +4.5, equipo +2.0, cuatro factores +4.0.",
-     "supports_pick": true
-    },
-    {
-     "label": "Localía",
-     "favors": "home",
-     "detail": "Jugar en casa vale 1.7 puntos para MIA.",
-     "supports_pick": true
-    },
-    {
-     "label": "Rotación",
-     "favors": "away",
-     "detail": "Con los minutos proyectados, la rotación de CLE vale 1.4 puntos más por partido.",
-     "supports_pick": false
-    }
-   ]
-  },
   {
    "league_game_id": "401937112",
    "espn_game_id": "401937112",
@@ -152,8 +22,8 @@
     "away_score": 117.9
    },
    "win_probability": {
-    "home": 0.3079,
-    "away": 0.6921
+    "home": 0.3056,
+    "away": 0.6944
    },
    "pick": {
     "market": "moneyline",
@@ -183,13 +53,13 @@
     {
      "label": "Los 4 modelos",
      "favors": "away",
-     "detail": "4 de 4 modelos ven ganar a TOR. Margen de TOR: jugadores +7.5, Elo +3.2, equipo +6.1, cuatro factores +6.2.",
+     "detail": "4 de 4 modelos ven ganar a TOR. Margen de TOR: jugadores +7.6, Elo +3.2, equipo +6.1, cuatro factores +6.2.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "away",
-     "detail": "Con los minutos proyectados, la rotación de TOR vale 9.2 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de TOR vale 9.3 puntos más por partido.",
      "supports_pick": true
     },
     {
@@ -201,7 +71,7 @@
     {
      "label": "Bajas de TOR",
      "favors": "home",
-     "detail": "Sin Kawhi Leonard, Malachi Smith: TOR pierde 2.6 puntos.",
+     "detail": "Sin Kawhi Leonard, Malachi Smith: TOR pierde 2.4 puntos.",
      "supports_pick": false
     }
    ]
@@ -890,6 +760,142 @@
      "label": "Localía",
      "favors": "home",
      "detail": "Jugar en casa vale 1.6 puntos para PHI.",
+     "supports_pick": false
+    }
+   ]
+  },
+  {
+   "league_game_id": "401937110",
+   "espn_game_id": "401937110",
+   "starts_at": "2026-12-11T00:30Z",
+   "home": {
+    "name": "Brooklyn Nets",
+    "code": "BKN"
+   },
+   "away": {
+    "name": "New Orleans Pelicans",
+    "code": "NO"
+   },
+   "projection": {
+    "home_score": 116.5,
+    "away_score": 115.0
+   },
+   "win_probability": {
+    "home": 0.5468,
+    "away": 0.4532
+   },
+   "pick": {
+    "market": "moneyline",
+    "side": "home",
+    "label": "Brooklyn Nets ML"
+   },
+   "data_warning": "Bennedict Mathurin está en duda (questionable)",
+   "spread": {
+    "home": -2.0,
+    "away": 2.0
+   },
+   "total_points": 231.5,
+   "season": 2027,
+   "intervals_80": {
+    "home_margin": [
+     -17.0,
+     19.0
+    ],
+    "total": [
+     206.0,
+     257.0
+    ]
+   },
+   "game_warnings": [
+    "Bennedict Mathurin está en duda (questionable)"
+   ],
+   "warnings": [],
+   "key_factors": [
+    {
+     "label": "Los 4 modelos",
+     "favors": "home",
+     "detail": "3 de 4 modelos ven ganar a BKN. Margen de BKN: jugadores +2.1, Elo +2.8, equipo +0.2, cuatro factores -1.8.",
+     "supports_pick": true
+    },
+    {
+     "label": "Localía",
+     "favors": "home",
+     "detail": "Jugar en casa vale 1.7 puntos para BKN.",
+     "supports_pick": true
+    },
+    {
+     "label": "Bajas de NO",
+     "favors": "home",
+     "detail": "Sin Jaron Pierre Jr.: NO pierde 3.5 puntos.",
+     "supports_pick": true
+    }
+   ]
+  },
+  {
+   "league_game_id": "401937111",
+   "espn_game_id": "401937111",
+   "starts_at": "2026-12-11T00:30Z",
+   "home": {
+    "name": "Miami Heat",
+    "code": "MIA"
+   },
+   "away": {
+    "name": "Cleveland Cavaliers",
+    "code": "CLE"
+   },
+   "projection": {
+    "home_score": 119.6,
+    "away_score": 119.5
+   },
+   "win_probability": {
+    "home": 0.5037,
+    "away": 0.4963
+   },
+   "pick": {
+    "market": "moneyline",
+    "side": "home",
+    "label": "Miami Heat ML"
+   },
+   "data_warning": "Giannis Antetokounmpo está en duda (questionable)",
+   "spread": {
+    "home": -1.0,
+    "away": 1.0
+   },
+   "total_points": 239.1,
+   "season": 2027,
+   "intervals_80": {
+    "home_margin": [
+     -18.0,
+     18.0
+    ],
+    "total": [
+     213.0,
+     265.0
+    ]
+   },
+   "game_warnings": [
+    "Giannis Antetokounmpo está en duda (questionable)",
+    "Evan Mobley está en duda (probable)",
+    "Meleek Thomas está en duda (doubtful)"
+   ],
+   "warnings": [],
+   "key_factors": [
+    {
+     "label": "Los 4 modelos",
+     "favors": "home",
+     "detail": "3 de 4 modelos ven ganar a MIA. Margen de MIA: jugadores -0.6, Elo +4.5, equipo +2.0, cuatro factores +4.0.",
+     "supports_pick": true
+    },
+    {
+     "label": "Localía",
+     "favors": "home",
+     "detail": "Jugar en casa vale 1.7 puntos para MIA.",
+     "supports_pick": true
+    },
+    {
+     "label": "Rotación",
+     "favors": "away",
+     "detail": "Con los minutos proyectados, la rotación de CLE vale 2.3 puntos más por partido.",
      "supports_pick": false
     }
    ]
