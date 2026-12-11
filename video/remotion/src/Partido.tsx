@@ -699,7 +699,7 @@ const SubtitulosGrandes: React.FC<{d: Datos}> = ({d}) => {
   const size = Math.min(100, Math.floor(840 / (letras * 0.7)));
   const pop = interpolate(t, [g[0].ini - 0.08, g[0].ini + 0.07], [0.85, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
   return (
-    <div style={{position: 'absolute', top: 1385, left: 40, right: 40, height: 140, display: 'flex', alignItems: 'center', justifyContent: 'center', fontFamily: TITULAR, fontWeight: 800, fontSize: size, textTransform: 'uppercase', lineHeight: 1.05, letterSpacing: -1, transform: `scale(${pop})`}}>
+    <div style={{position: 'absolute', top: 1385, left: 120, right: 120, height: 140, display: 'flex', alignItems: 'center', justifyContent: 'center', fontFamily: TITULAR, fontWeight: 800, fontSize: size, textTransform: 'uppercase', lineHeight: 1.05, letterSpacing: -1, transform: `scale(${pop})`}}>
       <div style={{whiteSpace: 'nowrap', WebkitTextStroke: `14px ${FONDO}`, paintOrder: 'stroke fill', filter: `drop-shadow(0 8px 0 ${FONDO})`}}>
         {g.map((p, i) => {
           const sonando = t >= p.ini - 0.04 && t <= p.fin + 0.05;
@@ -847,7 +847,9 @@ export const Partido: React.FC<Datos> = (d) => {
   const v3 = d.formato === 'v3';
   // v3: todo un poco mas chico y mas abajo, para dejar libre la barra de arriba
   // de TikTok y el renglon de subtitulos grandes.
-  const capa: React.CSSProperties = v3 ? {transform: 'translateY(20px)', transformOrigin: 'top center'} : {};
+  // TikTok recorta los lados en pantallas mas altas que 9:16 (~100 px por lado
+  // en iPhone): en v3 todo va escalado al 80% para dejar ese margen.
+  const capa: React.CSSProperties = v3 ? {transform: 'translateY(20px) scale(0.8)', transformOrigin: 'center 42%'} : {};
   return (
     <AbsoluteFill style={{background: FONDO}}>
       <style>{fuentes}</style>
