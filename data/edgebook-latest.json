@@ -2,74 +2,9 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-11T03:15:00.000506Z",
+ "generated_at": "2026-12-11T03:45:00.000507Z",
  "date_local": "2026-12-10",
  "games": [
-  {
-   "league_game_id": "401937117",
-   "espn_game_id": "401937117",
-   "starts_at": "2026-12-11T03:30Z",
-   "home": {
-    "name": "LA Clippers",
-    "code": "LAC"
-   },
-   "away": {
-    "name": "Houston Rockets",
-    "code": "HOU"
-   },
-   "projection": {
-    "home_score": 105.9,
-    "away_score": 113.1
-   },
-   "win_probability": {
-    "home": 0.2998,
-    "away": 0.7002
-   },
-   "pick": {
-    "market": "moneyline",
-    "side": "away",
-    "label": "Houston Rockets ML"
-   },
-   "data_warning": null,
-   "spread": {
-    "home": 7.0,
-    "away": -7.0
-   },
-   "total_points": 219.1,
-   "season": 2027,
-   "intervals_80": {
-    "home_margin": [
-     -25.0,
-     11.0
-    ],
-    "total": [
-     193.0,
-     245.0
-    ]
-   },
-   "game_warnings": [],
-   "warnings": [],
-   "key_factors": [
-    {
-     "label": "Los 4 modelos",
-     "favors": "away",
-     "detail": "4 de 4 modelos ven ganar a HOU. Margen de HOU: jugadores +7.4, Elo +7.2, equipo +7.0, cuatro factores +5.0.",
-     "supports_pick": true
-    },
-    {
-     "label": "Rotación",
-     "favors": "away",
-     "detail": "Con los minutos proyectados, la rotación de HOU vale 9.0 puntos más por partido.",
-     "supports_pick": true
-    },
-    {
-     "label": "Localía",
-     "favors": "home",
-     "detail": "Jugar en casa vale 1.6 puntos para LAC.",
-     "supports_pick": false
-    }
-   ]
-  },
   {
    "league_game_id": "401937107",
    "espn_game_id": "401937107",
@@ -903,6 +838,71 @@
      "label": "Localía",
      "favors": "home",
      "detail": "Jugar en casa vale 1.7 puntos para SAC.",
+     "supports_pick": false
+    }
+   ]
+  },
+  {
+   "league_game_id": "401937117",
+   "espn_game_id": "401937117",
+   "starts_at": "2026-12-11T03:30Z",
+   "home": {
+    "name": "LA Clippers",
+    "code": "LAC"
+   },
+   "away": {
+    "name": "Houston Rockets",
+    "code": "HOU"
+   },
+   "projection": {
+    "home_score": 105.9,
+    "away_score": 113.1
+   },
+   "win_probability": {
+    "home": 0.2998,
+    "away": 0.7002
+   },
+   "pick": {
+    "market": "moneyline",
+    "side": "away",
+    "label": "Houston Rockets ML"
+   },
+   "data_warning": null,
+   "spread": {
+    "home": 7.0,
+    "away": -7.0
+   },
+   "total_points": 219.1,
+   "season": 2027,
+   "intervals_80": {
+    "home_margin": [
+     -25.0,
+     11.0
+    ],
+    "total": [
+     193.0,
+     245.0
+    ]
+   },
+   "game_warnings": [],
+   "warnings": [],
+   "key_factors": [
+    {
+     "label": "Los 4 modelos",
+     "favors": "away",
+     "detail": "4 de 4 modelos ven ganar a HOU. Margen de HOU: jugadores +7.4, Elo +7.2, equipo +7.0, cuatro factores +5.0.",
+     "supports_pick": true
+    },
+    {
+     "label": "Rotación",
+     "favors": "away",
+     "detail": "Con los minutos proyectados, la rotación de HOU vale 9.0 puntos más por partido.",
+     "supports_pick": true
+    },
+    {
+     "label": "Localía",
+     "favors": "home",
+     "detail": "Jugar en casa vale 1.6 puntos para LAC.",
      "supports_pick": false
     }
    ]
