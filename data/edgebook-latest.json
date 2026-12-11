@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-11T01:15:00.000632Z",
+ "generated_at": "2026-12-11T01:45:00.000503Z",
  "date_local": "2026-12-10",
  "games": [
   {
@@ -160,12 +160,12 @@
     "code": "UTAH"
    },
    "projection": {
-    "home_score": 117.7,
-    "away_score": 108.4
+    "home_score": 116.6,
+    "away_score": 108.9
    },
    "win_probability": {
-    "home": 0.7498,
-    "away": 0.2502
+    "home": 0.7127,
+    "away": 0.2873
    },
    "pick": {
     "market": "moneyline",
@@ -174,19 +174,19 @@
    },
    "data_warning": null,
    "spread": {
-    "home": -9.0,
-    "away": 9.0
+    "home": -8.0,
+    "away": 8.0
    },
-   "total_points": 226.1,
+   "total_points": 225.5,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
-     -9.0,
-     27.0
+     -10.0,
+     25.0
     ],
     "total": [
      200.0,
-     252.0
+     251.0
     ]
    },
    "game_warnings": [],
@@ -195,13 +195,13 @@
     {
      "label": "Los 4 modelos",
      "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a LAL. Margen de LAL: jugadores +9.6, Elo +11.0, equipo +8.8, cuatro factores +10.4.",
+     "detail": "4 de 4 modelos ven ganar a LAL. Margen de LAL: jugadores +7.3, Elo +11.0, equipo +8.8, cuatro factores +10.4.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "home",
-     "detail": "Con los minutos proyectados, la rotación de LAL vale 7.9 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de LAL vale 5.7 puntos más por partido.",
      "supports_pick": true
     },
     {
@@ -211,10 +211,10 @@
      "supports_pick": true
     },
     {
-     "label": "Bajas de UTAH",
-     "favors": "home",
-     "detail": "Sin Josh Green, Jaren Jackson Jr., Lauri Markkanen: UTAH pierde 1.0 puntos.",
-     "supports_pick": true
+     "label": "Bajas de LAL",
+     "favors": "away",
+     "detail": "Sin Luka Doncic: LAL pierde 1.3 puntos.",
+     "supports_pick": false
     }
    ]
   },
