@@ -51,6 +51,53 @@ async def _sintetizar(texto: str, mp3: Path) -> list[dict]:
     return eventos
 
 
+# ---- Voz de Rob (2026-12-11) -------------------------------------------------
+# Si existe TOMAS/escenaNN.wav (grabada en el Estudio Edgebook) se usa esa toma
+# en lugar de la voz sintetica. No hay marcas de palabra: se detectan los tramos
+# con voz y las palabras del guion se reparten ahi segun su largo.
+TOMAS = os.environ.get("VIDEO_TOMAS")
+PAUSA_HUMANA = 0.30
+
+
+def _desde_toma(toma: Path, texto: str, limpio: Path) -> list[dict]:
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(toma), "-af",
+                    "highpass=f=80,afftdn=nf=-25,loudnorm=I=-16:TP=-1.5:LRA=11",
+                    "-ar", "44100", "-ac", "1", str(limpio)], check=True)
+    dur = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0",
+                                str(limpio)], capture_output=True, text=True).stdout)
+    log = subprocess.run(["ffmpeg", "-v", "info", "-nostdin", "-i", str(limpio), "-af",
+                          "silencedetect=noise=-38dB:d=0.18", "-f", "null", "-"], capture_output=True, text=True).stderr
+    ini = [float(x) for x in re.findall(r"silence_start: ([\d.]+)", log)]
+    fin = [float(x) for x in re.findall(r"silence_end: ([\d.]+)", log)]
+    tramos, t = [], 0.0
+    for a, b in zip(ini, fin + [dur] * (len(ini) - len(fin))):
+        if a - t > 0.08:
+            tramos.append((t, a))
+        t = b
+    if dur - t > 0.08:
+        tramos.append((t, dur))
+    if not tramos:
+        raise ValueError(f"La toma {toma} no tiene voz")
+    palabras = texto.split()
+    pesos = [len(_norm(w)) + 1 for w in palabras]
+    total_voz, total_peso = sum(b - a for a, b in tramos), sum(pesos)
+
+    def real(x: float) -> float:
+        """Segundos de voz acumulada -> instante en la toma."""
+        for a, b in tramos:
+            if x <= b - a:
+                return a + x
+            x -= b - a
+        return tramos[-1][1]
+    eventos, acum = [], 0.0
+    for w, p in zip(palabras, pesos):
+        x0 = acum / total_peso * total_voz
+        acum += p
+        x1 = acum / total_peso * total_voz
+        eventos.append({"ini": round(real(x0 + 1e-4), 3), "fin": round(real(x1 - 1e-4), 3), "texto": w})
+    return eventos
+
+
 def _palabras(narracion: list[dict], eventos: list[dict]) -> tuple[list[dict], dict]:
     """Reparte los tiempos de lo dicho entre las palabras que se ven."""
     # Cada palabra en pantalla ocupa un tramo de letras de lo que se dice.
@@ -95,14 +142,14 @@ def _palabras(narracion: list[dict], eventos: list[dict]) -> tuple[list[dict], d
     return palabras, cues
 
 
-def _apretar(mp3: Path, eventos: list[dict], wav: Path) -> list[dict]:
+def _apretar(mp3: Path, eventos: list[dict], wav: Path, pausa: float = PAUSA) -> list[dict]:
     """Quita el silencio inicial y deja cada pausa entre palabras en PAUSA como
     maximo. Regresa los eventos con los tiempos del audio recortado."""
     tramos, ini = [], max(0.0, eventos[0]["ini"] - ARRANQUE)
     for a, b in zip(eventos, eventos[1:]):
-        if b["ini"] - a["fin"] > PAUSA:
-            tramos.append((ini, a["fin"] + PAUSA / 2))
-            ini = b["ini"] - PAUSA / 2
+        if b["ini"] - a["fin"] > pausa:
+            tramos.append((ini, a["fin"] + pausa / 2))
+            ini = b["ini"] - pausa / 2
     tramos.append((ini, eventos[-1]["fin"] + 0.05))
     def mover(t: float) -> float:
         """Instante del audio original -> instante del recortado."""
@@ -128,7 +175,12 @@ def construir(guion: dict, salida: Path) -> dict:
         mp3 = salida / f"escena{i:02d}.mp3"
         texto = " ".join(t["voz"] for t in esc["narracion"])
         # El servicio a veces contesta vacio: se reintenta antes de rendirse.
-        for intento in range(4):
+        toma = Path(TOMAS) / f"escena{i:02d}.wav" if TOMAS else None
+        humana = bool(toma and toma.exists())
+        if humana:
+            mp3 = salida / f"escena{i:02d}-toma.wav"
+            eventos = _desde_toma(toma, texto, mp3)
+        for intento in range(0 if humana else 4):
             try:
                 eventos = asyncio.run(_sintetizar(texto, mp3))
                 break
@@ -140,7 +192,7 @@ def construir(guion: dict, salida: Path) -> dict:
         fuente = mp3
         if APRETAR:
             corto = salida / f"escena{i:02d}-corto.wav"
-            eventos = _apretar(mp3, eventos, corto)
+            eventos = _apretar(mp3, eventos, corto, PAUSA_HUMANA if humana else PAUSA)
             fuente = corto
         palabras, cues = _palabras(esc["narracion"], eventos)
         dur = eventos[-1]["fin"] + COLA
