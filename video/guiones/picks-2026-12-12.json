@@ -1,0 +1,24 @@
+{
+ "id": "picks-nba-2026-12-12", "formato": "raro", "liga": "nba", "teaser": true,
+ "titulo": "Picks de hoy", "subtitulo": "NBA · SÁBADO 12 DE DICIEMBRE",
+ "gancho_titular": "El simulador contra las casas",
+ "cierre_titular": "¿Con cuál te vas hoy?",
+ "historias": [
+  {"id": "p1", "nivel": "D", "juego": {"away": "ORL", "home": "PHI", "gana": "ORL"}, "titular": "Orlando en Filadelfia: volado", "etiqueta": "50-50"},
+  {"id": "p2", "nivel": "D", "juego": {"away": "CHA", "home": "WSH", "gana": "CHA"}, "titular": "Charlotte en Washington: volado", "etiqueta": "50-50"},
+  {"id": "p3", "nivel": "C", "juego": {"away": "GS", "home": "CLE", "gana": "CLE"}, "titular": "Cleveland, por un pelito", "etiqueta": "CAVS"},
+  {"id": "p4", "nivel": "B", "juego": {"away": "NY", "home": "MIA", "gana": "NY"}, "titular": "El simulador va contra las casas", "foto": 3934672, "etiqueta": "KNICKS"},
+  {"id": "p5", "nivel": "B", "juego": {"away": "ATL", "home": "POR", "gana": "POR"}, "titular": "Portland, en casa", "etiqueta": "BLAZERS"},
+  {"id": "p6", "nivel": "A", "juego": {"away": "DEN", "home": "UTAH", "gana": "DEN"}, "titular": "Los 4 modelos con Denver", "foto": 3112335, "etiqueta": "NUGGETS"},
+  {"id": "p7", "nivel": "S", "juego": {"away": "MIN", "home": "PHX", "gana": "MIN"}, "titular": "Minnesota, 2 de cada 3", "foto": 4594268, "etiqueta": "WOLVES"}
+ ],
+ "bloques": [
+  {"tipo": "gancho", "fila": null, "trozos": [["Hoy hay un partido que nuestro simulador ve clarísimo…", "titular"], ["y las casas de apuestas lo ven parejo.", null], ["Ese va en la S.", "n_S"], ["Pero vamos de abajo para arriba.", null]]},
+  {"tipo": "nivel", "fila": "D", "trozos": [["En la D, los volados:", "sello"], ["Orlando en Filadelfia", "p1"], ["y Charlotte en Washington.", "p2"], ["El simulador los ve cincuenta y cincuenta. Ahí ni le muevan.", null]]},
+  {"tipo": "nivel", "fila": "C", "trozos": [["En la C:", "sello"], ["Cleveland contra los Warriors. Va Cleveland… pero por un pelito.", "p3"]]},
+  {"tipo": "nivel", "fila": "B", "trozos": [["En la B:", "sello"], ["los Knicks en Miami. Las casas van con Miami, pero el simulador se va con Nueva York.", "p4"], ["Y Portland, en casa, contra Atlanta.", "p5"]]},
+  {"tipo": "nivel", "fila": "A", "trozos": [["En la A:", "sello"], ["Denver en Utah. Los cuatro modelos ven ganar a los Nuggets.", "p6"]]},
+  {"tipo": "nivel", "fila": "S", "trozos": [["Y en la S:", "sello"], ["Minnesota en Phoenix. Las casas lo ven casi parejo…", "p7"], ["y el simulador le da a Minnesota dos de cada tres.", "golpe"]]},
+  {"tipo": "cierre", "fila": null, "trozos": [["¿Con cuál te vas hoy?", "titular"], ["Comenta:", "pregunta"], ["predicción,", "comenta"], ["y te paso el link de las simulaciones, gratis en Edgebook.", "link"]]}
+ ]
+}

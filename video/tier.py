@@ -65,7 +65,9 @@ def construir(g: dict) -> dict:
     return {"game_id": g["id"], "liga": liga, "formato": g.get("formato", "tier"), "titulo": g["titulo"],
             "subtitulo": g["subtitulo"], "simulaciones": 0, "record": None, "fecha": "", "cinta": [],
             "equipos": {a: equipo(a, liga) for a in abbrs}, "juegos": g.get("juegos", {}),
-            "historias": g.get("historias", []), "escenas": escenas}
+            "historias": g.get("historias", []), "escenas": escenas,
+            "gancho_titular": g.get("gancho_titular"), "cierre_titular": g.get("cierre_titular"),
+            "teaser": g.get("teaser", False)}
 
 
 def sonidos(t: dict) -> list[tuple[str, float]]:

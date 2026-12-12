@@ -1151,6 +1151,22 @@ const Raro: React.FC<{d: any}> = ({d}) => {
             <Sello texto={nivelActivo!} t0={sello} t={t} size={230} fondo={nivelDe(nivelActivo!).fondo} />
           </div>
         ) : null}
+        {d.teaser && escena.tipo === 'gancho' ? (() => {
+          const fin = escena.cues.n_S ?? escena.ini + escena.dur;
+          const sale = 1 - avance(t, fin - 0.1, 0.25);
+          return (
+            <>
+              {hs.map((h, i) => {
+                const [x, y] = loc(h.juego.home);
+                const k = interpolate(t, [0.3 + i * 0.12, 0.6 + i * 0.12], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp', easing: Easing.out(Easing.back(2.5))});
+                return <div key={h.id} style={{position: 'absolute', left: x, top: y, transform: `translate(-50%, -50%) scale(${k * sale}) rotate(${Math.sin(t * 3 + i) * 10}deg)`, width: 64, height: 64, borderRadius: '50%', background: TINTA_P, color: PAPEL, fontFamily: ANTON, fontSize: 46, display: 'flex', alignItems: 'center', justifyContent: 'center', border: `3px solid ${PAPEL}`}}>?</div>;
+              })}
+              <div style={{position: 'absolute', inset: 0, display: 'flex', alignItems: 'center', justifyContent: 'center', pointerEvents: 'none'}}>
+                <div style={{fontFamily: ANTON, fontSize: 300, color: ROJO_P, lineHeight: 1, textShadow: `10px 10px 0 ${TINTA_P}`, transform: `scale(${avance(t, 0.15, 0.35) * sale * (1 + 0.04 * Math.sin(t * 5))}) rotate(-6deg)`}}>?</div>
+              </div>
+            </>
+          );
+        })() : null}
         {escena.tipo === 'gancho' ? ['D', 'S'].map((l, i) => {
           const c = escena.cues['n_' + l];
           return c && t < escena.ini + escena.dur ? (
@@ -1163,7 +1179,7 @@ const Raro: React.FC<{d: any}> = ({d}) => {
       {/* Nota principal */}
       <div style={{position: 'absolute', top: 828, left: 110, right: 110, height: 140, borderBottom: `2px solid ${TINTA_P}`, display: 'flex', alignItems: 'center', gap: 20}}>
         {escena.tipo === 'gancho' ? (
-          <Titular texto="Pasaron cosas que no deberían pasar" t0={escena.cues.titular ?? 0.1} t={t} size={58} />
+          <Titular texto={d.gancho_titular ?? "Pasaron cosas que no deberían pasar"} t0={escena.cues.titular ?? 0.1} t={t} size={58} />
         ) : escena.tipo === 'cierre' ? (
           (escena.cues.comenta ?? Infinity) <= t ? (
             <div style={{flex: 1, display: 'flex', alignItems: 'center', gap: 20, background: '#fff', border: `4px solid ${TINTA_P}`, borderRadius: 18, padding: '16px 24px', boxShadow: '8px 8px 0 rgba(23,21,18,0.9)', ...entrada(t, escena.cues.comenta - 0.1)}}>
@@ -1173,7 +1189,7 @@ const Raro: React.FC<{d: any}> = ({d}) => {
                 <span style={{color: ROJO_P, opacity: Math.floor(t * 3) % 2 ? 1 : 0}}>|</span>
               </div>
             </div>
-          ) : <Titular texto="Ni nuestro simulador lo vio venir" t0={escena.cues.titular ?? escena.ini} t={t} size={58} />
+          ) : <Titular texto={d.cierre_titular ?? "Ni nuestro simulador lo vio venir"} t0={escena.cues.titular ?? escena.ini} t={t} size={58} />
         ) : foco ? (
           <React.Fragment key={foco.id}>
             {(() => {
@@ -1183,10 +1199,17 @@ const Raro: React.FC<{d: any}> = ({d}) => {
                   <Img src={foto(foco.foto)} style={{position: 'absolute', width: '138%', left: '-19%', top: '4%'}} />
                 </div>
               ) : (
+                foco.juego.as === undefined ? (
+                <div style={{display: 'flex', flexDirection: 'column', alignItems: 'center', flexShrink: 0, transform: `scale(${k}) rotate(${-6 * (1 - k)}deg)`}}>
+                  <Ficha abbr={foco.juego.gana} size={96} style={{border: `4px solid ${ROJO_P}`, boxShadow: '6px 6px 0 rgba(23,21,18,0.85)'}} />
+                  <div style={{fontFamily: ANTON, fontSize: 24, color: ROJO_P, letterSpacing: 3, marginTop: 4}}>PICK</div>
+                </div>
+                ) : (
                 <div style={{display: 'flex', flexDirection: 'column', alignItems: 'center', flexShrink: 0, transform: `scale(${k})`}}>
                   <div style={{fontFamily: ANTON, fontSize: 56, color: TINTA_P, lineHeight: 1}}>{foco.juego.as}-{foco.juego.hs}</div>
                   <div style={{fontFamily: TEXTO, fontWeight: 700, fontSize: 22, color: GRIS_P, letterSpacing: 2}}>FINAL</div>
                 </div>
+                )
               );
             })()}
             <div style={{flex: 1}}><Titular texto={foco.titular} t0={llega(foco.id) + 0.1} t={t} size={foco.titular.length > 26 ? 54 : 64} /></div>
@@ -1199,13 +1222,19 @@ const Raro: React.FC<{d: any}> = ({d}) => {
         {NIVELES.map((n, i) => {
           const activo = nivelActivo === n.id;
           const enNivel = hs.filter((h) => h.nivel === n.id);
-          const aparece = interpolate(t, [(d.escenas[0].cues.n_D ?? 1) - 0.3 + (4 - i) * 0.06, (d.escenas[0].cues.n_D ?? 1) + (4 - i) * 0.06], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp', easing: Easing.out(Easing.cubic)});
+          const base = d.teaser ? 0.5 : (d.escenas[0].cues.n_D ?? 1);
+          const aparece = interpolate(t, [base - 0.3 + (4 - i) * 0.06, base + (4 - i) * 0.06], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp', easing: Easing.out(Easing.cubic)});
           const t0 = inicioNivel[n.id] ?? Infinity;
           const flash = t >= t0 && t < t0 + 0.6 ? 1 - (t - t0) / 0.6 : 0;
           return (
             <div key={n.id} style={{display: 'flex', height: 72, border: `3px solid ${TINTA_P}`, background: activo ? '#fff' : PAPEL, boxShadow: activo ? '7px 7px 0 rgba(23,21,18,0.9)' : 'none', opacity: aparece, transform: `translateX(${(1 - aparece) * -120}px) scale(${activo ? 1.02 : 1})`}}>
               <div style={{width: 96, background: n.fondo, color: n.texto, fontFamily: ANTON, fontSize: 54, display: 'flex', alignItems: 'center', justifyContent: 'center', flexShrink: 0, borderRight: `3px solid ${TINTA_P}`, transform: `scale(${1 + 0.25 * flash})`}}>{n.id}</div>
               <div style={{flex: 1, display: 'flex', alignItems: 'center', gap: 10, padding: '0 10px', background: flash ? `rgba(212,36,28,${0.25 * flash})` : 'transparent'}}>
+                {d.teaser && t < (inicioNivel[n.id] ?? Infinity) ? (() => {
+                  const sCue = d.escenas[0].cues.n_S ?? Infinity;
+                  const brilla = n.id === 'S' && t >= sCue ? 0.5 + 0.5 * Math.sin((t - sCue) * 8) : 0;
+                  return <div style={{display: 'flex', alignItems: 'center', justifyContent: 'center', width: 58, height: 58, border: `2px dashed ${TINTA_P}`, fontFamily: ANTON, fontSize: 40, color: n.id === 'S' && t >= sCue ? ROJO_P : GRIS_P, transform: `scale(${1 + 0.15 * brilla})`, opacity: 0.4 + 0.6 * avance(t, 0.8 + (4 - i) * 0.1, 0.3)}}>?</div>;
+                })() : null}
                 {enNivel.map((h) => {
                   const k = interpolate(t, [llega(h.id) + 0.8, llega(h.id) + 1.1], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp', easing: Easing.out(Easing.back(2.6))});
                   if (k <= 0) return null;
