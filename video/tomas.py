@@ -35,9 +35,40 @@ def _docs(ruta: Path) -> dict[str, dict]:
     return out
 
 
+def partir(wav: Path, n: int, salida: Path) -> None:
+    """Una grabacion de corrido -> n bloques, cortando en las n-1 pausas mas largas."""
+    import re
+    import subprocess
+    log = subprocess.run(["ffmpeg", "-v", "info", "-nostdin", "-i", str(wav), "-af",
+                          "highpass=f=80,silencedetect=noise=-35dB:d=0.6", "-f", "null", "-"],
+                         capture_output=True, text=True).stderr
+    ini = [float(x) for x in re.findall(r"silence_start: ([\d.]+)", log)]
+    fin = [float(x) for x in re.findall(r"silence_end: ([\d.]+)", log)]
+    pausas = sorted(zip(ini, fin), key=lambda p: p[0] - p[1])[: n - 1]  # las mas largas
+    if len(pausas) < n - 1:
+        raise SystemExit(f"Solo encontre {len(pausas)} pausas para {n} bloques")
+    cortes = [0.0] + sorted((a + b) / 2 for a, b in pausas) + [None]
+    for i in range(n):
+        orden = ["ffmpeg", "-v", "error", "-y", "-i", str(wav), "-ss", f"{cortes[i]:.3f}"]
+        if cortes[i + 1] is not None:
+            orden += ["-to", f"{cortes[i + 1]:.3f}"]
+        subprocess.run(orden + [str(salida / f"escena{i:02d}.wav")], check=True)
+        print(f"escena{i:02d}: {cortes[i]:.2f} - {cortes[i + 1] if cortes[i + 1] is not None else 'fin'}")
+
+
 def armar(audio: Path, tomas: Path, orden: list[str], salida: Path) -> None:
     salida.mkdir(parents=True, exist_ok=True)
     trozos, indice = _docs(audio), _docs(tomas)
+    completa = [k for k in indice if k.startswith("completa-")]
+    if completa:  # grabacion de corrido (Notas de voz): se parte por pausas
+        t = indice[completa[-1]]
+        partes = [trozos.get(f"{completa[-1]}-{k}") for k in range(t["partes"])]
+        if any(p is None or p.get("toma") != t["asset"] for p in partes):
+            raise SystemExit(f"Faltan trozos de la toma {t['asset']}")
+        wav = salida / "completa.wav"
+        wav.write_bytes(base64.b64decode("".join(p["b64"] for p in partes)))
+        partir(wav, len(orden), salida)
+        return
     for i, bloque in enumerate(orden):
         t = indice.get(bloque)
         if not t:
