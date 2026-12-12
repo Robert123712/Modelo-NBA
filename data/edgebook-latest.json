@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-12T18:15:00.000572Z",
+ "generated_at": "2026-12-12T20:45:00.000556Z",
  "date_local": "2026-12-12",
  "games": [
   {
@@ -513,12 +513,12 @@
     "code": "ATL"
    },
    "projection": {
-    "home_score": 113.7,
-    "away_score": 112.0
+    "home_score": 113.9,
+    "away_score": 111.8
    },
    "win_probability": {
-    "home": 0.5501,
-    "away": 0.4499
+    "home": 0.5633,
+    "away": 0.4367
    },
    "pick": {
     "market": "moneyline",
@@ -527,10 +527,10 @@
    },
    "data_warning": "Damian Lillard está en duda (doubtful)",
    "spread": {
-    "home": -2.0,
-    "away": 2.0
+    "home": -3.0,
+    "away": 3.0
    },
-   "total_points": 225.7,
+   "total_points": 225.6,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
@@ -550,7 +550,7 @@
     {
      "label": "Los 4 modelos",
      "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a POR. Margen de POR: jugadores +1.2, Elo +1.5, equipo +2.1, cuatro factores +1.4.",
+     "detail": "4 de 4 modelos ven ganar a POR. Margen de POR: jugadores +1.9, Elo +1.5, equipo +2.1, cuatro factores +1.4.",
      "supports_pick": true
     },
     {
@@ -560,15 +560,9 @@
      "supports_pick": true
     },
     {
-     "label": "Rotación",
-     "favors": "away",
-     "detail": "Con los minutos proyectados, la rotación de ATL vale 0.6 puntos más por partido.",
-     "supports_pick": false
-    },
-    {
      "label": "Bajas de POR",
      "favors": "away",
-     "detail": "Sin Jrue Holiday, Vit Krejci, Shaedon Sharpe: POR pierde 1.9 puntos.",
+     "detail": "Sin Jrue Holiday, Vit Krejci, Shaedon Sharpe: POR pierde 1.2 puntos.",
      "supports_pick": false
     }
    ]
