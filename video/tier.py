@@ -74,9 +74,8 @@ def sonidos(t: dict) -> list[tuple[str, float]]:
     for i, e in enumerate(t["escenas"]):
         if i > 0:
             ev.append(("aire", max(0.0, e["ini"] - 0.3)))
-        for k, v in e["cues"].items():
-            if k.startswith("n_"):  # sello de nivel (formato "raro")
-                ev.append(("impacto", v + 0.1))
+        if "sello" in e["cues"]:  # sello de nivel (formato "raro")
+            ev.append(("impacto", e["cues"]["sello"] + 0.12))
         if e["props"].get("fila") == "S":
             primeros = sorted(v for k, v in e["cues"].items() if k.startswith("g"))
             if primeros:

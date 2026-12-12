@@ -7,7 +7,7 @@
  "historias": [
   {
    "id": "h1",
-   "nivel": "RARO",
+   "nivel": "D",
    "juego": {
     "away": "BKN",
     "home": "CHI",
@@ -20,7 +20,7 @@
   },
   {
    "id": "h2",
-   "nivel": "RARO",
+   "nivel": "D",
    "juego": {
     "away": "MIN",
     "home": "SAC",
@@ -33,7 +33,7 @@
   },
   {
    "id": "h3",
-   "nivel": "MUY RARO",
+   "nivel": "C",
    "juego": {
     "away": "WSH",
     "home": "NY",
@@ -47,7 +47,7 @@
   },
   {
    "id": "h4",
-   "nivel": "MUY RARO",
+   "nivel": "B",
    "juego": {
     "away": "SA",
     "home": "BOS",
@@ -61,7 +61,7 @@
   },
   {
    "id": "h5",
-   "nivel": "RARÍSIMO",
+   "nivel": "A",
    "juego": {
     "away": "GS",
     "home": "NO",
@@ -75,7 +75,7 @@
   },
   {
    "id": "h6",
-   "nivel": "IMPOSIBLE",
+   "nivel": "S",
    "juego": {
     "away": "CHA",
     "home": "TOR",
@@ -89,7 +89,7 @@
   },
   {
    "id": "h7",
-   "nivel": "IMPOSIBLE",
+   "nivel": "S",
    "juego": {
     "away": "CLE",
     "home": "MIA",
@@ -111,21 +111,21 @@
      "titular"
     ],
     [
-     "Las ordené de raro…",
-     "n_RARO"
+     "Las rankee de la D…",
+     "n_D"
     ],
     [
-     "a imposible.",
-     "n_IMPOSIBLE"
+     "a la S.",
+     "n_S"
     ]
    ]
   },
   {
    "tipo": "nivel",
-   "fila": "RARO",
+   "fila": "D",
    "trozos": [
     [
-     "Raro:",
+     "En la D:",
      "sello"
     ],
     [
@@ -140,28 +140,38 @@
   },
   {
    "tipo": "nivel",
-   "fila": "MUY RARO",
+   "fila": "C",
    "trozos": [
     [
-     "Muy raro:",
+     "En la C:",
      "sello"
     ],
     [
      "los Wizards ganaron en el Madison Square Garden, con Anthony Davis en modo estrella.",
      "h3"
+    ]
+   ]
+  },
+  {
+   "tipo": "nivel",
+   "fila": "B",
+   "trozos": [
+    [
+     "En la B:",
+     "sello"
     ],
     [
-     "Y la final de la Copa, que prometía puntos, terminó en un partido de pura defensa. Boston, campeón.",
+     "la final de la Copa prometía puntos, y terminó en un partido de pura defensa. Boston, campeón.",
      "h4"
     ]
    ]
   },
   {
    "tipo": "nivel",
-   "fila": "RARÍSIMO",
+   "fila": "A",
    "trozos": [
     [
-     "Rarísimo:",
+     "En la A:",
      "sello"
     ],
     [
@@ -172,10 +182,10 @@
   },
   {
    "tipo": "nivel",
-   "fila": "IMPOSIBLE",
+   "fila": "S",
    "trozos": [
     [
-     "Y en imposible, dos.",
+     "Y en la S, lo imposible.",
      "sello"
     ],
     [
