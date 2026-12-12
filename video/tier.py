@@ -62,6 +62,8 @@ def construir(g: dict) -> dict:
         escenas.append({"tipo": b["tipo"], "props": {"fila": b.get("fila")}, "narracion": trozos})
     partidos = list(g.get("juegos", {}).values()) + [h["juego"] for h in g.get("historias", [])]
     abbrs = sorted({j[l] for j in partidos for l in ("home", "away")})
+    for h in g.get("historias", []):
+        abbrs = sorted(set(abbrs) | {u["rival"] for u in h.get("ficha", {}).get("ultimos", [])} | ({h["equipo"]} if h.get("equipo") else set()))
     return {"game_id": g["id"], "liga": liga, "formato": g.get("formato", "tier"), "titulo": g["titulo"],
             "subtitulo": g["subtitulo"], "simulaciones": 0, "record": None, "fecha": "", "cinta": [],
             "equipos": {a: equipo(a, liga) for a in abbrs}, "juegos": g.get("juegos", {}),

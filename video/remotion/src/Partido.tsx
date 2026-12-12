@@ -1057,7 +1057,57 @@ const Titular: React.FC<{texto: string; t0: number; t: number; size: number}> = 
   </div>
 );
 
-type Historia = {id: string; nivel: string; juego: {home: string; away: string; hs: number; as: number; gana: string}; titular: string; foto?: number; etiqueta: string};
+type Historia = {id: string; nivel: string; juego: {home: string; away: string; hs: number; as: number; gana: string}; titular: string; foto?: number; etiqueta: string;
+  ficha?: {nombre: string; stat: string; sim: number; ultimos: {rival: string; valor: number}[]}};
+
+// Segundo movimiento: ficha del jugador con sus ultimos partidos contra la proyeccion.
+const FichaJugador: React.FC<{h: Historia; t0: number; t: number}> = ({h, t0, t}) => {
+  const f = h.ficha!;
+  const entra = interpolate(t, [t0, t0 + 0.45], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp', easing: Easing.out(Easing.back(1.4))});
+  const W = 500, H = 230;
+  const tope = Math.max(...f.ultimos.map((u) => u.valor), f.sim) * 1.15 || 1;
+  const paso = W / f.ultimos.length;
+  const linea = avance(t, t0 + 0.45 + f.ultimos.length * 0.12, 0.4);
+  const ySim = H - (f.sim / tope) * H;
+  return (
+    <div style={{position: 'absolute', top: 262, left: 110, right: 110, height: 420, background: '#fff', border: `4px solid ${TINTA_P}`, boxShadow: '10px 10px 0 rgba(23,21,18,0.9)', transform: `translateX(${(1 - entra) * 1000}px) rotate(${(1 - entra) * 4}deg)`, display: 'flex', padding: 22, gap: 22}}>
+      <div style={{width: 250, display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 10, flexShrink: 0}}>
+        <div style={{width: 200, height: 200, borderRadius: '50%', overflow: 'hidden', background: PAPEL2, border: `5px solid ${TINTA_P}`, position: 'relative'}}>
+          {h.foto ? <Img src={foto(h.foto)} style={{position: 'absolute', width: '138%', left: '-19%', top: '4%'}} /> : null}
+        </div>
+        <div style={{fontFamily: ANTON, fontSize: 40, color: TINTA_P, textAlign: 'center', lineHeight: 1.0, textTransform: 'uppercase'}}>{f.nombre}</div>
+        <div style={{display: 'flex', alignItems: 'center', gap: 8}}>
+          <Ficha abbr={(h as any).equipo ?? h.juego.gana} size={44} />
+          <Sello texto={h.nivel} t0={t0 + 0.3} t={t} size={52} fondo={nivelDe(h.nivel).fondo} />
+        </div>
+      </div>
+      <div style={{flex: 1, display: 'flex', flexDirection: 'column'}}>
+        <div style={{display: 'flex', justifyContent: 'space-between', alignItems: 'center'}}>
+          <div style={{fontFamily: TEXTO, fontWeight: 700, fontSize: 22, color: GRIS_P, letterSpacing: 2, whiteSpace: 'nowrap'}}>ÚLTIMOS {f.ultimos.length} · {f.stat}</div>
+          <div style={{opacity: linea, background: ROJO_P, color: '#fff', fontFamily: ANTON, fontSize: 38, padding: '2px 14px', whiteSpace: 'nowrap', transform: `scale(${0.6 + 0.4 * linea}) rotate(-3deg)`}}>HOY: {f.sim}</div>
+        </div>
+        <div style={{position: 'relative', width: W, height: H, marginTop: 44}}>
+          {f.ultimos.map((u, i) => {
+            const k = interpolate(t, [t0 + 0.4 + i * 0.12, t0 + 0.75 + i * 0.12], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp', easing: Easing.out(Easing.back(1.8))});
+            const alto = (u.valor / tope) * H * k;
+            const arriba = u.valor >= f.sim;
+            return (
+              <div key={i} style={{position: 'absolute', left: i * paso + 12, width: paso - 24, bottom: 0, height: alto, background: arriba ? TINTA_P : '#b9b09c', border: `3px solid ${TINTA_P}`}}>
+                <div style={{position: 'absolute', top: -40, left: -10, right: -10, textAlign: 'center', fontFamily: ANTON, fontSize: 34, color: TINTA_P, opacity: k}}>{u.valor}</div>
+              </div>
+            );
+          })}
+          <div style={{position: 'absolute', left: 0, top: ySim, width: W * linea, borderTop: `5px dashed ${ROJO_P}`}} />
+        </div>
+        <div style={{display: 'flex', width: W, marginTop: 10}}>
+          {f.ultimos.map((u, i) => (
+            <div key={i} style={{width: paso, display: 'flex', justifyContent: 'center', opacity: avance(t, t0 + 0.4 + i * 0.12, 0.3)}}><Ficha abbr={u.rival} size={50} /></div>
+          ))}
+        </div>
+      </div>
+    </div>
+  );
+};
 
 const Raro: React.FC<{d: any}> = ({d}) => {
   const t = useT();
@@ -1075,8 +1125,9 @@ const Raro: React.FC<{d: any}> = ({d}) => {
 
   // Mapa grande dentro de un marco; la camara se acerca a cada partido.
   const sinMapa = !!d.sin_mapa;
-  const G = sinMapa ? 1.9 : 1;  // escala de la tabla cuando no hay mapa
-  const TOPE = sinMapa ? 460 : 985;
+  const conFichas = hs.some((h) => h.ficha);
+  const G = sinMapa ? (conFichas ? 1.5 : 1.9) : 1;  // escala de la tabla cuando no hay mapa
+  const TOPE = sinMapa ? (conFichas ? 715 : 460) : 985;
   const BX = 100, BY = sinMapa ? TOPE : 250, BW = 880, BH = sinMapa ? 5 * 72 * G + 4 * 14 : 560;
   const MX = BW / 860;
   const loc = (a: string) => {
@@ -1180,7 +1231,8 @@ const Raro: React.FC<{d: any}> = ({d}) => {
         }) : null}
       </div>
       {/* Nota principal */}
-      <div style={{position: 'absolute', top: sinMapa ? 280 : 828, left: 110, right: 110, height: 140, borderBottom: `2px solid ${TINTA_P}`, display: 'flex', alignItems: 'center', gap: 20}}>
+      {sinMapa && foco && foco.ficha && escena.tipo === 'nivel' && llega(foco.id) >= escena.ini - 0.01 ? <FichaJugador key={foco.id} h={foco} t0={llega(foco.id)} t={t} /> : null}
+      <div style={{position: 'absolute', top: sinMapa ? (conFichas ? 400 : 280) : 828, left: 110, right: 110, height: 140, opacity: sinMapa && foco && foco.ficha && escena.tipo === 'nivel' ? 0 : 1, borderBottom: `2px solid ${TINTA_P}`, display: 'flex', alignItems: 'center', gap: 20}}>
         {escena.tipo === 'gancho' ? (
           <Titular texto={d.gancho_titular ?? "Pasaron cosas que no deberían pasar"} t0={escena.cues.titular ?? 0.1} t={t} size={58} />
         ) : escena.tipo === 'cierre' ? (

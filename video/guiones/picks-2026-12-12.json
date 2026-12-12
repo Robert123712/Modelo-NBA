@@ -1,5 +1,5 @@
 {
- "id": "picks-nba-2026-12-12c",
+ "id": "picks-nba-2026-12-12d",
  "formato": "raro",
  "liga": "nba",
  "teaser": true,
@@ -29,7 +29,35 @@
    },
    "titular": "Davis: 23 puntos y 11 rebotes",
    "etiqueta": "50-50",
-   "foto": 6583
+   "foto": 6583,
+   "ficha": {
+    "nombre": "Anthony Davis",
+    "stat": "PUNTOS",
+    "ultimos": [
+     {
+      "rival": "BOS",
+      "valor": 33
+     },
+     {
+      "rival": "CHA",
+      "valor": 20
+     },
+     {
+      "rival": "MIA",
+      "valor": 19
+     },
+     {
+      "rival": "NY",
+      "valor": 37
+     },
+     {
+      "rival": "IND",
+      "valor": 15
+     }
+    ],
+    "sim": 23
+   },
+   "equipo": "WSH"
   },
   {
    "id": "p3",
@@ -41,7 +69,35 @@
    },
    "titular": "Curry: de 47 a 25",
    "etiqueta": "CAVS",
-   "foto": 3975
+   "foto": 3975,
+   "ficha": {
+    "nombre": "Stephen Curry",
+    "stat": "PUNTOS",
+    "ultimos": [
+     {
+      "rival": "ORL",
+      "valor": 41
+     },
+     {
+      "rival": "NO",
+      "valor": 25
+     },
+     {
+      "rival": "HOU",
+      "valor": 3
+     },
+     {
+      "rival": "NO",
+      "valor": 47
+     },
+     {
+      "rival": "DEN",
+      "valor": 23
+     }
+    ],
+    "sim": 25
+   },
+   "equipo": "GS"
   },
   {
    "id": "p4",
@@ -53,7 +109,35 @@
    },
    "titular": "Bridges, el prop escondido",
    "foto": 3147657,
-   "etiqueta": "KNICKS"
+   "etiqueta": "KNICKS",
+   "ficha": {
+    "nombre": "Mikal Bridges",
+    "stat": "PUNTOS",
+    "ultimos": [
+     {
+      "rival": "ATL",
+      "valor": 6
+     },
+     {
+      "rival": "CHI",
+      "valor": 22
+     },
+     {
+      "rival": "MIL",
+      "valor": 16
+     },
+     {
+      "rival": "WSH",
+      "valor": 11
+     },
+     {
+      "rival": "CHA",
+      "valor": 20
+     }
+    ],
+    "sim": 13
+   },
+   "equipo": "NY"
   },
   {
    "id": "p5",
@@ -65,7 +149,35 @@
    },
    "titular": "Ja Morant: 6 asistencias",
    "etiqueta": "BLAZERS",
-   "foto": 4279888
+   "foto": 4279888,
+   "ficha": {
+    "nombre": "Ja Morant",
+    "stat": "ASISTENCIAS",
+    "ultimos": [
+     {
+      "rival": "NO",
+      "valor": 10
+     },
+     {
+      "rival": "MIN",
+      "valor": 3
+     },
+     {
+      "rival": "UTAH",
+      "valor": 4
+     },
+     {
+      "rival": "MEM",
+      "valor": 1
+     },
+     {
+      "rival": "DAL",
+      "valor": 0
+     }
+    ],
+    "sim": 6
+   },
+   "equipo": "POR"
   },
   {
    "id": "p6",
@@ -77,7 +189,35 @@
    },
    "titular": "Jokic: 25, 12 y 9",
    "foto": 3112335,
-   "etiqueta": "NUGGETS"
+   "etiqueta": "NUGGETS",
+   "ficha": {
+    "nombre": "Nikola Jokic",
+    "stat": "PUNTOS",
+    "ultimos": [
+     {
+      "rival": "TOR",
+      "valor": 24
+     },
+     {
+      "rival": "DET",
+      "valor": 28
+     },
+     {
+      "rival": "PHI",
+      "valor": 18
+     },
+     {
+      "rival": "SAC",
+      "valor": 30
+     },
+     {
+      "rival": "GS",
+      "valor": 18
+     }
+    ],
+    "sim": 25
+   },
+   "equipo": "DEN"
   },
   {
    "id": "p7",
@@ -89,7 +229,35 @@
    },
    "titular": "Wolves: 2 de cada 3",
    "foto": 4433247,
-   "etiqueta": "WOLVES"
+   "etiqueta": "WOLVES",
+   "ficha": {
+    "nombre": "Jonathan Kuminga",
+    "stat": "PUNTOS",
+    "ultimos": [
+     {
+      "rival": "SAC",
+      "valor": 14
+     },
+     {
+      "rival": "POR",
+      "valor": 20
+     },
+     {
+      "rival": "LAC",
+      "valor": 16
+     },
+     {
+      "rival": "LAC",
+      "valor": 21
+     },
+     {
+      "rival": "SAC",
+      "valor": 9
+     }
+    ],
+    "sim": 16
+   },
+   "equipo": "MIN"
   }
  ],
  "bloques": [
@@ -146,7 +314,7 @@
      "sello"
     ],
     [
-     "Cleveland contra los Warriors. Va Cleveland, por un pelito. Y ojo: Curry viene de meter 47… y el simulador lo baja a 25.",
+     "Cleveland contra los Warriors. Va Cleveland, por un pelito. Y ojo: Curry metió 47 esta semana… y el simulador lo ve en 25.",
      "p3"
     ]
    ]
