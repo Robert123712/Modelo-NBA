@@ -1,0 +1,218 @@
+{
+ "id": "raro-nba-2026-12-12",
+ "formato": "raro",
+ "liga": "nba",
+ "titulo": "La semana rara",
+ "subtitulo": "NBA · DEL 5 AL 11 DE DICIEMBRE",
+ "historias": [
+  {
+   "id": "h1",
+   "nivel": "RARO",
+   "juego": {
+    "away": "BKN",
+    "home": "CHI",
+    "as": 118,
+    "hs": 91,
+    "gana": "BKN"
+   },
+   "titular": "Brooklyn se pasea en Chicago",
+   "etiqueta": "PASEO"
+  },
+  {
+   "id": "h2",
+   "nivel": "RARO",
+   "juego": {
+    "away": "MIN",
+    "home": "SAC",
+    "as": 106,
+    "hs": 109,
+    "gana": "SAC"
+   },
+   "titular": "Los Kings tumban al favorito",
+   "etiqueta": "SORPRESA"
+  },
+  {
+   "id": "h3",
+   "nivel": "MUY RARO",
+   "juego": {
+    "away": "WSH",
+    "home": "NY",
+    "as": 115,
+    "hs": 112,
+    "gana": "WSH"
+   },
+   "titular": "Los Wizards conquistan el Garden",
+   "foto": 6583,
+   "etiqueta": "EL GARDEN"
+  },
+  {
+   "id": "h4",
+   "nivel": "MUY RARO",
+   "juego": {
+    "away": "SA",
+    "home": "BOS",
+    "as": 84,
+    "hs": 94,
+    "gana": "BOS"
+   },
+   "titular": "Final a pura defensa: Boston campeón",
+   "foto": 4065648,
+   "etiqueta": "CAMPEÓN"
+  },
+  {
+   "id": "h5",
+   "nivel": "RARÍSIMO",
+   "juego": {
+    "away": "GS",
+    "home": "NO",
+    "as": 120,
+    "hs": 119,
+    "gana": "GS"
+   },
+   "titular": "Curry: 47 en medio partido",
+   "foto": 3975,
+   "etiqueta": "47 PTS"
+  },
+  {
+   "id": "h6",
+   "nivel": "IMPOSIBLE",
+   "juego": {
+    "away": "CHA",
+    "home": "TOR",
+    "as": 111,
+    "hs": 117,
+    "gana": "TOR"
+   },
+   "titular": "Scottie Barnes se va por 54",
+   "foto": 4433134,
+   "etiqueta": "54 PTS"
+  },
+  {
+   "id": "h7",
+   "nivel": "IMPOSIBLE",
+   "juego": {
+    "away": "CLE",
+    "home": "MIA",
+    "as": 89,
+    "hs": 139,
+    "gana": "MIA"
+   },
+   "titular": "Miami gana por 50",
+   "etiqueta": "POR 50"
+  }
+ ],
+ "bloques": [
+  {
+   "tipo": "gancho",
+   "fila": null,
+   "trozos": [
+    [
+     "Esta semana en la NBA pasaron cosas que no deberían pasar.",
+     "titular"
+    ],
+    [
+     "Las ordené de raro…",
+     "n_RARO"
+    ],
+    [
+     "a imposible.",
+     "n_IMPOSIBLE"
+    ]
+   ]
+  },
+  {
+   "tipo": "nivel",
+   "fila": "RARO",
+   "trozos": [
+    [
+     "Raro:",
+     "sello"
+    ],
+    [
+     "Brooklyn fue a Chicago sin ser favorito, y se los paseó por encima.",
+     "h1"
+    ],
+    [
+     "Y Sacramento le ganó a Minnesota, que llegaba como favorito clarísimo.",
+     "h2"
+    ]
+   ]
+  },
+  {
+   "tipo": "nivel",
+   "fila": "MUY RARO",
+   "trozos": [
+    [
+     "Muy raro:",
+     "sello"
+    ],
+    [
+     "los Wizards ganaron en el Madison Square Garden, con Anthony Davis en modo estrella.",
+     "h3"
+    ],
+    [
+     "Y la final de la Copa, que prometía puntos, terminó en un partido de pura defensa. Boston, campeón.",
+     "h4"
+    ]
+   ]
+  },
+  {
+   "tipo": "nivel",
+   "fila": "RARÍSIMO",
+   "trozos": [
+    [
+     "Rarísimo:",
+     "sello"
+    ],
+    [
+     "Stephen Curry metió 47 puntos jugando poco más de medio partido… y aun así Golden State ganó por un solo punto.",
+     "h5"
+    ]
+   ]
+  },
+  {
+   "tipo": "nivel",
+   "fila": "IMPOSIBLE",
+   "trozos": [
+    [
+     "Y en imposible, dos.",
+     "sello"
+    ],
+    [
+     "Scottie Barnes, que normalmente mete la mitad, se fue por 54.",
+     "h6"
+    ],
+    [
+     "Y Heat contra Cavs, un partido que pintaba parejísimo…",
+     "h7"
+    ],
+    [
+     "Miami ganó por 50. Por 50.",
+     "golpe"
+    ]
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "fila": null,
+   "trozos": [
+    [
+     "Ni nuestro simulador lo vio venir.",
+     "titular"
+    ],
+    [
+     "¿Cuál te pareció más loca?",
+     "pregunta"
+    ],
+    [
+     "Comenta: predicción,",
+     "comenta"
+    ],
+    [
+     "y te paso el link de las simulaciones de hoy, gratis en Edgebook.",
+     "link"
+    ]
+   ]
+  }
+ ]
+}

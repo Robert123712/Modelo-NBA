@@ -28,6 +28,7 @@ const TEXTO = "'Space Grotesk', sans-serif";
 
 const fuentes = `
 @font-face { font-family: 'Sora'; font-weight: 800; src: url(${staticFile('fuentes/Sora-800.woff2')}) format('woff2'); }
+@font-face { font-family: 'Anton'; font-weight: 400; src: url(${staticFile('fuentes/Anton.woff2')}) format('woff2'); }
 @font-face { font-family: 'Space Grotesk'; font-weight: 300 700; src: url(${staticFile('fuentes/SpaceGrotesk.woff2')}) format('woff2'); }
 `;
 
@@ -990,8 +991,198 @@ const Tier: React.FC<{d: any}> = ({d}) => {
   );
 };
 
+// ---- "La semana rara": look de periodico, pura narrativa (2026-12-12) -------
+
+const PAPEL = '#ece6d8';
+const PAPEL2 = '#ddd5c3';
+const TINTA_P = '#171512';
+const GRIS_P = '#6d675b';
+const ROJO_P = '#d4241c';
+const ANTON = "Anton, 'Sora', sans-serif";
+const NIVELES: {id: string; fondo: string; texto: string}[] = [
+  {id: 'IMPOSIBLE', fondo: ROJO_P, texto: '#fff'},
+  {id: 'RARÍSIMO', fondo: TINTA_P, texto: '#fff'},
+  {id: 'MUY RARO', fondo: '#5d574c', texto: '#fff'},
+  {id: 'RARO', fondo: '#c3baa5', texto: TINTA_P},
+];
+const nivelDe = (n: string) => NIVELES.find((x) => x.id === n) ?? NIVELES[3];
+const ENFASIS = /^(raro|muy|rarísimo|imposible|imposible\.|raro…|raro:|rarísimo:|raro:|imposible,|50\.)$/i;
+
+const SubtitulosPapel: React.FC<{d: Datos}> = ({d}) => {
+  const t = useT();
+  const grupos = React.useMemo(() => d.escenas.flatMap((e) => trozar(e.palabras, 2, 13)), [d]);
+  let g = grupos[0];
+  for (const x of grupos) if (x[0].ini - 0.08 <= t) g = x;
+  if (!g || t > g[g.length - 1].fin + 0.4) return null;
+  const letras = g.reduce((s, x) => s + x.texto.length, 0) + g.length - 1;
+  const size = Math.min(104, Math.floor(860 / (letras * 0.62)));
+  const pop = interpolate(t, [g[0].ini - 0.08, g[0].ini + 0.07], [0.85, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
+  return (
+    <div style={{position: 'absolute', top: 1390, left: 110, right: 110, height: 140, display: 'flex', alignItems: 'center', justifyContent: 'center', fontFamily: ANTON, fontSize: size, textTransform: 'uppercase', lineHeight: 1.05, transform: `scale(${pop})`}}>
+      <div style={{whiteSpace: 'nowrap', WebkitTextStroke: `12px ${PAPEL}`, paintOrder: 'stroke fill'}}>
+        {g.map((p, i) => {
+          const sonando = t >= p.ini - 0.04 && t <= p.fin + 0.05;
+          const fuerte = ENFASIS.test(p.texto);
+          return (
+            <span key={i} style={{color: fuerte ? (t >= p.ini - 0.04 ? '#fff' : '#b9b09c') : sonando ? ROJO_P : t > p.fin ? TINTA_P : '#a39b89', background: fuerte && t >= p.ini - 0.04 ? ROJO_P : 'transparent', WebkitTextStroke: fuerte ? '0px' : undefined, padding: fuerte ? '0 14px' : 0, margin: '0 10px', borderRadius: 6}}>{p.texto}</span>
+          );
+        })}
+      </div>
+    </div>
+  );
+};
+
+const Sello: React.FC<{texto: string; t0: number; t: number; size?: number}> = ({texto, t0, t, size = 54}) => {
+  const k = interpolate(t, [t0, t0 + 0.22], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp', easing: Easing.out(Easing.cubic)});
+  if (k <= 0) return null;
+  return (
+    <div style={{fontFamily: ANTON, fontSize: size, color: ROJO_P, border: `6px solid ${ROJO_P}`, borderRadius: 10, padding: '0 18px', lineHeight: 1.25, letterSpacing: 2, transform: `rotate(-8deg) scale(${1.8 - 0.8 * k})`, opacity: 0.92 * k, whiteSpace: 'nowrap', background: 'rgba(236,230,216,0.85)'}}>{texto}</div>
+  );
+};
+
+type Historia = {id: string; nivel: string; juego: {home: string; away: string; hs: number; as: number; gana: string}; titular: string; foto?: number; etiqueta: string};
+
+const Raro: React.FC<{d: any}> = ({d}) => {
+  const t = useT();
+  const hs: Historia[] = d.historias;
+  const puntos: Record<string, [number, number]> = (mapa as any)[d.liga ?? 'nba'];
+  const cues: Record<string, number> = Object.assign({}, ...d.escenas.map((e: Escena) => e.cues));
+  const llega = (id: string) => cues[id] ?? Infinity;
+  let foco: Historia | null = null;
+  for (const h of hs) if (llega(h.id) <= t && (!foco || llega(h.id) > llega(foco.id))) foco = h;
+  const escena = [...d.escenas].reverse().find((e: Escena) => e.ini <= t + 0.01) ?? d.escenas[0];
+  const nivelActivo = escena.props?.fila as string | undefined;
+  const inicioNivel: Record<string, number> = {};
+  for (const e of d.escenas) if (e.props?.fila) inicioNivel[e.props.fila] = e.cues.sello ?? e.ini;
+  const MX = 0.84, ML = (1080 - 860 * MX) / 2, MT = 330;
+  const xy = (a: string) => {
+    const p = puntos[a] ?? [430, 270];
+    return [ML + p[0] * MX, MT + p[1] * MX];
+  };
+  const kf = foco ? avance(t, llega(foco.id), 0.6) : 0;
+  const tarjetaTitular = (texto: string, t0: number) => (
+    <div style={{fontFamily: ANTON, fontSize: texto.length > 26 ? 56 : 66, color: TINTA_P, lineHeight: 1.02, textTransform: 'uppercase', ...entrada(t, t0, 0.3, 24)}}>{texto}</div>
+  );
+  return (
+    <AbsoluteFill style={{background: PAPEL, overflow: 'hidden'}}>
+      <AbsoluteFill style={{backgroundImage: 'radial-gradient(rgba(23,21,18,0.07) 1px, transparent 1.2px)', backgroundSize: '7px 7px'}} />
+      {/* Cabezal de periodico */}
+      <div style={{position: 'absolute', top: 105, left: 110, right: 110, ...entrada(t, 0, 0.35, 20)}}>
+        <div style={{height: 6, background: TINTA_P}} />
+        <div style={{display: 'flex', justifyContent: 'space-between', alignItems: 'center', fontFamily: TEXTO, fontWeight: 700, fontSize: 24, color: GRIS_P, letterSpacing: 2, padding: '8px 0'}}>
+          <span>{d.subtitulo}</span>
+          <span style={{color: TINTA_P}}>edgebook</span>
+        </div>
+        <div style={{height: 2, background: TINTA_P}} />
+        <div style={{fontFamily: ANTON, fontSize: 118, color: TINTA_P, lineHeight: 1.02, textAlign: 'center', textTransform: 'uppercase', letterSpacing: 1, marginTop: 6}}>{d.titulo}</div>
+        <div style={{height: 2, background: TINTA_P, marginTop: 4}} />
+      </div>
+      {/* Mapa en tinta */}
+      <svg width={1080} height={1920} style={{position: 'absolute', inset: 0}}>
+        <g transform={`translate(${ML},${MT}) scale(${MX})`}>
+          <path d={(mapa as any).nacion} fill={PAPEL2} stroke={TINTA_P} strokeWidth={2.5} />
+          <path d={(mapa as any).bordes} fill="none" stroke="#b8ae98" strokeWidth={1.2} />
+        </g>
+        {hs.map((h) => {
+          const [x, y] = xy(h.juego.home);
+          const visto = llega(h.id) <= t;
+          return visto ? <circle key={h.id} cx={x} cy={y} r={8} fill={nivelDe(h.nivel).fondo} stroke={TINTA_P} strokeWidth={2} /> : null;
+        })}
+        {foco ? (() => {
+          const [x1, y1] = xy(foco.juego.away);
+          const [x2, y2] = xy(foco.juego.home);
+          const cx = (x1 + x2) / 2, cy = Math.min(y1, y2) - 60 - Math.abs(x2 - x1) * 0.18;
+          const largo = Math.hypot(x2 - x1, y2 - y1) * 1.3 + 40;
+          return <path d={`M${x1},${y1} Q${cx},${cy} ${x2},${y2}`} fill="none" stroke={ROJO_P} strokeWidth={5} strokeDasharray={`${largo}`} strokeDashoffset={largo * (1 - kf)} strokeLinecap="round" />;
+        })() : null}
+      </svg>
+      {foco ? (['away', 'home'] as const).map((lado) => {
+        const a = lado === 'home' ? foco!.juego.home : foco!.juego.away;
+        const [x, y] = xy(a);
+        const gano = foco!.juego.gana === a;
+        const k = avance(t, llega(foco!.id) + (lado === 'home' ? 0.3 : 0), 0.3);
+        return (
+          <div key={foco!.id + lado} style={{position: 'absolute', left: x - 42, top: y - 42 - 10 * k, opacity: k, transform: `scale(${0.6 + 0.4 * k})`}}>
+            <Ficha abbr={a} size={84} style={{border: `4px solid ${gano ? ROJO_P : TINTA_P}`, boxShadow: '6px 6px 0 rgba(23,21,18,0.85)', filter: gano ? 'none' : 'grayscale(0.7)'}} />
+          </div>
+        );
+      }) : null}
+      {/* Nota principal */}
+      <div style={{position: 'absolute', top: 790, left: 110, right: 110, height: 170, borderTop: `4px solid ${TINTA_P}`, borderBottom: `2px solid ${TINTA_P}`, display: 'flex', alignItems: 'center', gap: 22}}>
+        {escena.tipo === 'gancho' ? (
+          <>
+            {tarjetaTitular('Pasaron cosas que no deberían pasar', escena.cues.titular ?? 0)}
+          </>
+        ) : escena.tipo === 'cierre' ? (
+          (escena.cues.comenta ?? Infinity) <= t ? (
+            <div style={{flex: 1, display: 'flex', alignItems: 'center', gap: 20, background: '#fff', border: `4px solid ${TINTA_P}`, borderRadius: 18, padding: '18px 24px', boxShadow: '8px 8px 0 rgba(23,21,18,0.9)', ...entrada(t, escena.cues.comenta - 0.1)}}>
+              <div style={{fontFamily: TEXTO, fontWeight: 700, fontSize: 30, color: GRIS_P}}>TÚ:</div>
+              <div style={{fontFamily: ANTON, fontSize: 72, color: TINTA_P, flex: 1, lineHeight: 1}}>
+                {'PREDICCIÓN'.slice(0, Math.round(10 * avance(t, escena.cues.comenta + 0.15, 0.6)))}
+                <span style={{color: ROJO_P, opacity: Math.floor(t * 3) % 2 ? 1 : 0}}>|</span>
+              </div>
+            </div>
+          ) : tarjetaTitular('Ni nuestro simulador lo vio venir', escena.cues.titular ?? escena.ini)
+        ) : foco ? (
+          <React.Fragment key={foco.id}>
+            {foco.foto ? (
+              <div style={{width: 140, height: 140, borderRadius: '50%', overflow: 'hidden', background: PAPEL2, border: `4px solid ${TINTA_P}`, flexShrink: 0, position: 'relative', ...entrada(t, llega(foco.id), 0.3)}}>
+                <Img src={foto(foco.foto)} style={{position: 'absolute', width: '138%', left: '-19%', top: '4%', filter: 'grayscale(0.25) contrast(1.05)'}} />
+              </div>
+            ) : (
+              <div style={{display: 'flex', flexDirection: 'column', alignItems: 'center', flexShrink: 0, ...entrada(t, llega(foco.id), 0.3)}}>
+                <div style={{fontFamily: ANTON, fontSize: 58, color: TINTA_P, lineHeight: 1}}>{foco.juego.as}-{foco.juego.hs}</div>
+                <div style={{fontFamily: TEXTO, fontWeight: 700, fontSize: 22, color: GRIS_P, letterSpacing: 2}}>FINAL</div>
+              </div>
+            )}
+            <div style={{flex: 1}}>{tarjetaTitular(foco.titular, llega(foco.id))}</div>
+          </React.Fragment>
+        ) : null}
+        {nivelActivo && escena.tipo === 'nivel' ? (
+          <div style={{width: 210, flexShrink: 0, display: 'flex', justifyContent: 'center'}}><Sello texto={nivelActivo} t0={inicioNivel[nivelActivo]} t={t} size={nivelActivo.length > 8 ? 40 : 48} /></div>
+        ) : null}
+      </div>
+      {/* Tabla de niveles */}
+      <div style={{position: 'absolute', top: 985, left: 110, right: 110, display: 'flex', flexDirection: 'column', gap: 10, opacity: avance(t, (d.escenas[0].cues.n_RARO ?? 1) - 0.2, 0.4)}}>
+        {NIVELES.map((n) => {
+          const activo = nivelActivo === n.id;
+          const enNivel = hs.filter((h) => h.nivel === n.id);
+          const encendido = (inicioNivel[n.id] ?? Infinity) <= t || (cues['n_' + n.id] ?? Infinity) <= t;
+          return (
+            <div key={n.id} style={{display: 'flex', height: 86, border: `3px solid ${TINTA_P}`, background: activo ? '#fff' : PAPEL, boxShadow: activo ? '6px 6px 0 rgba(23,21,18,0.9)' : 'none'}}>
+              <div style={{width: 250, background: encendido ? n.fondo : PAPEL2, color: encendido ? n.texto : '#a39b89', fontFamily: ANTON, fontSize: n.id.length > 8 ? 44 : 50, display: 'flex', alignItems: 'center', justifyContent: 'center', flexShrink: 0, borderRight: `3px solid ${TINTA_P}`}}>{n.id}</div>
+              <div style={{flex: 1, display: 'flex', alignItems: 'center', gap: 10, padding: '0 10px'}}>
+                {enNivel.map((h) => {
+                  const k = interpolate(t, [llega(h.id) + 0.6, llega(h.id) + 0.9], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp', easing: Easing.out(Easing.back(2))});
+                  if (k <= 0) return null;
+                  return (
+                    <div key={h.id} style={{display: 'flex', alignItems: 'center', gap: 8, height: 64, padding: '0 12px 0 6px', background: '#fff', border: `2px solid ${TINTA_P}`, transform: `scale(${k}) rotate(${(1 - k) * -6}deg)`}}>
+                      <Ficha abbr={h.juego.gana} size={50} />
+                      <span style={{fontFamily: ANTON, fontSize: 32, color: n.id === 'IMPOSIBLE' ? ROJO_P : TINTA_P, whiteSpace: 'nowrap'}}>{h.etiqueta}</span>
+                    </div>
+                  );
+                })}
+              </div>
+            </div>
+          );
+        })}
+      </div>
+      <SubtitulosPapel d={d} />
+    </AbsoluteFill>
+  );
+};
+
 export const Partido: React.FC<Datos> = (d) => {
   LIGA = d.liga ?? 'nba';
+  if ((d as any).formato === 'raro') {
+    return (
+      <AbsoluteFill style={{background: '#ece6d8'}}>
+        <style>{fuentes}</style>
+        <Audio src={staticFile('voz.wav')} />
+        <Raro d={d} />
+      </AbsoluteFill>
+    );
+  }
   if ((d as any).formato === 'tier') {
     return (
       <AbsoluteFill style={{background: FONDO}}>

@@ -45,7 +45,7 @@ def construir(g: dict) -> dict:
     for b in g["bloques"]:
         trozos = []
         for texto, cue in b["trozos"]:
-            if cue and cue[0] == "g" and cue[1:].isdigit() and cue[1:] not in g["juegos"]:
+            if cue and cue[0] == "g" and cue[1:].isdigit() and cue[1:] not in g.get("juegos", {}):
                 raise ValueError(f"cue {cue} no es un partido del guion")
             # Cada cifra en su propio trozo, como en narracion.aplicar.
             grupo: list[str] = []
@@ -60,10 +60,12 @@ def construir(g: dict) -> dict:
                 else:
                     grupo.append(w)
         escenas.append({"tipo": b["tipo"], "props": {"fila": b.get("fila")}, "narracion": trozos})
-    abbrs = sorted({j[l] for j in g["juegos"].values() for l in ("home", "away")})
-    return {"game_id": g["id"], "liga": liga, "formato": "tier", "titulo": g["titulo"], "subtitulo": g["subtitulo"],
-            "simulaciones": 0, "record": None, "fecha": "", "cinta": [],
-            "equipos": {a: equipo(a, liga) for a in abbrs}, "juegos": g["juegos"], "escenas": escenas}
+    partidos = list(g.get("juegos", {}).values()) + [h["juego"] for h in g.get("historias", [])]
+    abbrs = sorted({j[l] for j in partidos for l in ("home", "away")})
+    return {"game_id": g["id"], "liga": liga, "formato": g.get("formato", "tier"), "titulo": g["titulo"],
+            "subtitulo": g["subtitulo"], "simulaciones": 0, "record": None, "fecha": "", "cinta": [],
+            "equipos": {a: equipo(a, liga) for a in abbrs}, "juegos": g.get("juegos", {}),
+            "historias": g.get("historias", []), "escenas": escenas}
 
 
 def sonidos(t: dict) -> list[tuple[str, float]]:
@@ -72,6 +74,9 @@ def sonidos(t: dict) -> list[tuple[str, float]]:
     for i, e in enumerate(t["escenas"]):
         if i > 0:
             ev.append(("aire", max(0.0, e["ini"] - 0.3)))
+        for k, v in e["cues"].items():
+            if k.startswith("n_"):  # sello de nivel (formato "raro")
+                ev.append(("impacto", v + 0.1))
         if e["props"].get("fila") == "S":
             primeros = sorted(v for k, v in e["cues"].items() if k.startswith("g"))
             if primeros:
@@ -105,6 +110,10 @@ def hacer(ruta: Path, salida: Path) -> Path:
     publico = REMOTION / "public"
     for a in guion["equipos"]:
         _bajar(f"{ESPN}/teamlogos/{guion['liga']}/500/{a.lower()}.png", publico / "logos" / guion["liga"] / f"{a}.png")
+    for h in guion["historias"]:
+        if h.get("foto"):
+            _bajar(f"{ESPN}/headshots/{guion['liga']}/players/full/{h['foto']}.png",
+                   publico / "jugadores" / guion["liga"] / f"{h['foto']}.png")
     audio = mezclar(tiempos, trabajo / "voz.wav", trabajo / "audio.wav")
     shutil.copy(audio, publico / "voz.wav")
     (REMOTION / "src" / "datos.json").write_text(json.dumps(tiempos, ensure_ascii=False))
