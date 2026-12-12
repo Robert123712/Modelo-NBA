@@ -1,5 +1,5 @@
 {
- "id": "picks-nba-2026-12-12b",
+ "id": "picks-nba-2026-12-12c",
  "formato": "raro",
  "liga": "nba",
  "teaser": true,
@@ -27,8 +27,9 @@
     "home": "WSH",
     "gana": "CHA"
    },
-   "titular": "Charlotte en Washington: volado",
-   "etiqueta": "50-50"
+   "titular": "Davis: 23 puntos y 11 rebotes",
+   "etiqueta": "50-50",
+   "foto": 6583
   },
   {
    "id": "p3",
@@ -38,8 +39,9 @@
     "home": "CLE",
     "gana": "CLE"
    },
-   "titular": "Cleveland, por un pelito",
-   "etiqueta": "CAVS"
+   "titular": "Curry: de 47 a 25",
+   "etiqueta": "CAVS",
+   "foto": 3975
   },
   {
    "id": "p4",
@@ -49,8 +51,8 @@
     "home": "MIA",
     "gana": "NY"
    },
-   "titular": "El simulador va contra todos",
-   "foto": 3934672,
+   "titular": "Bridges, el prop escondido",
+   "foto": 3147657,
    "etiqueta": "KNICKS"
   },
   {
@@ -61,8 +63,9 @@
     "home": "POR",
     "gana": "POR"
    },
-   "titular": "Portland, en casa",
-   "etiqueta": "BLAZERS"
+   "titular": "Ja Morant: 6 asistencias",
+   "etiqueta": "BLAZERS",
+   "foto": 4279888
   },
   {
    "id": "p6",
@@ -72,7 +75,7 @@
     "home": "UTAH",
     "gana": "DEN"
    },
-   "titular": "Los 4 modelos con Denver",
+   "titular": "Jokic: 25, 12 y 9",
    "foto": 3112335,
    "etiqueta": "NUGGETS"
   },
@@ -84,8 +87,8 @@
     "home": "PHX",
     "gana": "MIN"
    },
-   "titular": "Minnesota, 2 de cada 3",
-   "foto": 4594268,
+   "titular": "Wolves: 2 de cada 3",
+   "foto": 4433247,
    "etiqueta": "WOLVES"
   }
  ],
@@ -107,7 +110,7 @@
      "n_S"
     ],
     [
-     "Pero vamos de abajo para arriba.",
+     "Pero vamos de abajo para arriba, con un prop en cada uno.",
      null
     ]
    ]
@@ -121,16 +124,16 @@
      "sello"
     ],
     [
-     "Orlando en Filadelfia",
+     "Orlando en Filadelfia,",
      "p1"
     ],
     [
      "y Charlotte en Washington.",
-     "p2"
+     null
     ],
     [
-     "El simulador los ve cincuenta y cincuenta. Ahí ni le muevan.",
-     null
+     "Ahí el prop es Anthony Davis: en este partido, 23 puntos y 11 rebotes.",
+     "p2"
     ]
    ]
   },
@@ -143,7 +146,7 @@
      "sello"
     ],
     [
-     "Cleveland contra los Warriors. Va Cleveland… pero por un pelito.",
+     "Cleveland contra los Warriors. Va Cleveland, por un pelito. Y ojo: Curry viene de meter 47… y el simulador lo baja a 25.",
      "p3"
     ]
    ]
@@ -157,11 +160,11 @@
      "sello"
     ],
     [
-     "los Knicks en Miami. Todos van con Miami, pero el simulador se va con Nueva York.",
+     "los Knicks en Miami. Todos van con Miami, pero el simulador se va con Nueva York, y ve a Mikal Bridges arriba de lo normal: 13 puntos.",
      "p4"
     ],
     [
-     "Y Portland, en casa, contra Atlanta.",
+     "Y Portland en casa contra Atlanta, con Ja Morant repartiendo 6 asistencias.",
      "p5"
     ]
    ]
@@ -175,7 +178,7 @@
      "sello"
     ],
     [
-     "Denver en Utah. Los cuatro modelos ven ganar a los Nuggets.",
+     "Denver en Utah. Y Jokic, casi triple doble: 25 puntos, 12 rebotes y 9 asistencias.",
      "p6"
     ]
    ]
@@ -193,7 +196,7 @@
      "p7"
     ],
     [
-     "y el simulador le da a Minnesota dos de cada tres.",
+     "y el simulador le da a Minnesota dos de cada tres. Con Kuminga arriba de lo normal: 16 puntos.",
      "golpe"
     ]
    ]
@@ -215,7 +218,7 @@
      "comenta"
     ],
     [
-     "y te paso el link de las simulaciones, gratis en Edgebook.",
+     "y te paso el link con todos los props, gratis en Edgebook.",
      "link"
     ]
    ]
