@@ -1,0 +1,243 @@
+{
+ "id": "sorpresas-nba-2026-12-12",
+ "liga": "nba",
+ "titulo": "Las sorpresas de la semana",
+ "subtitulo": "NBA · 5 AL 11 DE DICIEMBRE · 29 PARTIDOS",
+ "juegos": {
+  "401937102": {
+   "home": "DEN",
+   "away": "SAC",
+   "hs": 115,
+   "as": 102,
+   "gana": "DEN",
+   "p_gana": 0.84,
+   "fecha": "12-06",
+   "nota": "",
+   "fila": "F"
+  },
+  "401909456": {
+   "home": "BOS",
+   "away": "SA",
+   "hs": 94,
+   "as": 84,
+   "gana": "BOS",
+   "p_gana": 0.495,
+   "fecha": "12-11",
+   "nota": "NBA Cup Championship",
+   "fila": "C"
+  },
+  "401937111": {
+   "home": "MIA",
+   "away": "CLE",
+   "hs": 139,
+   "as": 89,
+   "gana": "MIA",
+   "p_gana": 0.504,
+   "fecha": "12-10",
+   "nota": "",
+   "fila": "C"
+  },
+  "401937109": {
+   "home": "WSH",
+   "away": "IND",
+   "hs": 106,
+   "as": 105,
+   "gana": "WSH",
+   "p_gana": 0.335,
+   "fecha": "12-10",
+   "nota": "",
+   "fila": "B"
+  },
+  "401937105": {
+   "home": "CHI",
+   "away": "BKN",
+   "hs": 91,
+   "as": 118,
+   "gana": "BKN",
+   "p_gana": 0.41,
+   "fecha": "12-07",
+   "nota": "",
+   "fila": "B"
+  },
+  "401937115": {
+   "home": "LAL",
+   "away": "UTAH",
+   "hs": 119,
+   "as": 120,
+   "gana": "UTAH",
+   "p_gana": 0.287,
+   "fecha": "12-10",
+   "nota": "",
+   "fila": "A"
+  },
+  "401937108": {
+   "home": "ORL",
+   "away": "CHI",
+   "hs": 101,
+   "as": 106,
+   "gana": "CHI",
+   "p_gana": 0.293,
+   "fecha": "12-10",
+   "nota": "",
+   "fila": "A"
+  },
+  "401937116": {
+   "home": "SAC",
+   "away": "MIN",
+   "hs": 109,
+   "as": 106,
+   "gana": "SAC",
+   "p_gana": 0.174,
+   "fecha": "12-10",
+   "nota": "",
+   "fila": "S"
+  },
+  "401937099": {
+   "home": "NY",
+   "away": "WSH",
+   "hs": 112,
+   "as": 115,
+   "gana": "WSH",
+   "p_gana": 0.167,
+   "fecha": "12-06",
+   "nota": "",
+   "fila": "S"
+  }
+ },
+ "bloques": [
+  {
+   "tipo": "gancho",
+   "fila": null,
+   "trozos": [
+    [
+     "29 partidos esta semana en la NBA.",
+     "cuenta"
+    ],
+    [
+     "Estas son las sorpresas, rankeadas por lo poco que les daba la simulación.",
+     "tabla"
+    ]
+   ]
+  },
+  {
+   "tipo": "fila",
+   "fila": "F",
+   "trozos": [
+    [
+     "Empezamos abajo. En la F, lo que la simulación sí vio venir:",
+     "fila"
+    ],
+    [
+     "Denver le ganó a Sacramento,",
+     "g401937102"
+    ],
+    [
+     "y le daba 84%.",
+     null
+    ]
+   ]
+  },
+  {
+   "tipo": "fila",
+   "fila": "C",
+   "trozos": [
+    [
+     "En la C, los volados.",
+     "fila"
+    ],
+    [
+     "La final de la Copa estaba 50 a 50, y Boston se la llevó.",
+     "g401909456"
+    ],
+    [
+     "Heat contra Cavs también era un volado…",
+     "g401937111"
+    ],
+    [
+     "y Miami ganó por 50.",
+     "golpe"
+    ]
+   ]
+  },
+  {
+   "tipo": "fila",
+   "fila": "B",
+   "trozos": [
+    [
+     "En la B:",
+     "fila"
+    ],
+    [
+     "Washington le ganó a Indiana con 34%.",
+     "g401937109"
+    ],
+    [
+     "Y Brooklyn fue a Chicago a ganar por 27, con 41%.",
+     "g401937105"
+    ]
+   ]
+  },
+  {
+   "tipo": "fila",
+   "fila": "A",
+   "trozos": [
+    [
+     "En la A:",
+     "fila"
+    ],
+    [
+     "Utah ganó en Los Ángeles por un punto, con 29%.",
+     "g401937115"
+    ],
+    [
+     "Y los Bulls ganaron en Orlando, también con 29%.",
+     "g401937108"
+    ]
+   ]
+  },
+  {
+   "tipo": "fila",
+   "fila": "S",
+   "trozos": [
+    [
+     "Y en la S, las dos más grandes.",
+     "fila"
+    ],
+    [
+     "Sacramento le ganó a Minnesota con apenas 17%.",
+     "g401937116"
+    ],
+    [
+     "Y Washington tumbó a los Knicks en Nueva York, también con 17%.",
+     "g401937099"
+    ],
+    [
+     "Los Wizards, dos veces en la lista.",
+     "wizards"
+    ]
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "fila": null,
+   "trozos": [
+    [
+     "¿Cuál te sorprendió más?",
+     "pregunta"
+    ],
+    [
+     "Las simulaciones de hoy están gratis en Edgebook.",
+     "marca"
+    ],
+    [
+     "Comenta: predicción,",
+     "comenta"
+    ],
+    [
+     "y te paso el link.",
+     "link"
+    ]
+   ]
+  }
+ ]
+}

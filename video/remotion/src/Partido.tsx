@@ -11,6 +11,7 @@ import {
   useVideoConfig,
 } from 'remotion';
 import type {Datos, Equipo, Escena, Palabra} from './tipos';
+import mapa from './mapa.json';
 
 // Marca Edgebook: los mismos colores de la app (app/globals.css).
 const FONDO = '#0d1419';
@@ -838,8 +839,168 @@ const ESCENAS: Record<string, React.FC<{e: Escena; d: Datos}>> = {
   cta: Cta,
 };
 
+
+// ---- Tier list: "las sorpresas, rankeadas por la simulacion" (2026-12-12) ----
+
+const FILAS: {id: string; color: string; rotulo: string}[] = [
+  {id: 'S', color: '#ff5c6c', rotulo: 'S'},
+  {id: 'A', color: '#ff9f43', rotulo: 'A'},
+  {id: 'B', color: '#ffd166', rotulo: 'B'},
+  {id: 'C', color: '#77c99a', rotulo: 'C'},
+  {id: 'F', color: '#9b8cff', rotulo: 'F'},
+];
+const colorFila = (f: string) => (FILAS.find((x) => x.id === f) ?? FILAS[3]).color;
+
+type Juego = {home: string; away: string; hs: number; as: number; gana: string; p_gana: number; fila: string; nota?: string};
+
+const Tier: React.FC<{d: any}> = ({d}) => {
+  const t = useT();
+  const juegos: Record<string, Juego> = d.juegos;
+  const puntos: Record<string, [number, number]> = (mapa as any)[d.liga ?? 'nba'];
+  const cues: Record<string, number> = Object.assign({}, ...d.escenas.map((e: Escena) => e.cues));
+  const llega = (id: string) => cues['g' + id] ?? Infinity;
+  // Partido en foco: el ultimo mencionado.
+  let foco: string | null = null;
+  for (const id of Object.keys(juegos)) if (llega(id) <= t && (!foco || llega(id) > llega(foco))) foco = id;
+  const escena = [...d.escenas].reverse().find((e: Escena) => e.ini <= t + 0.01) ?? d.escenas[0];
+  const cierre = escena.tipo === 'cierre';
+  const filaActiva = escena.props?.fila as string | undefined;
+  const inicioFila: Record<string, number> = {};
+  for (const e of d.escenas) if (e.props?.fila) inicioFila[e.props.fila] = e.cues.fila ?? e.ini;
+  const wiz = cues.wizards ?? Infinity;
+
+  // Mapa
+  const MX = 0.84, ML = (1080 - 860 * MX) / 2, MT = 285;
+  const xy = (a: string) => {
+    const p = puntos[a] ?? [430, 270];
+    return [ML + p[0] * MX, MT + p[1] * MX];
+  };
+  const g = foco ? juegos[foco] : null;
+  const kf = foco ? avance(t, llega(foco), 0.6) : 0;
+  const ent = avance(t, 0, 0.5);
+
+  return (
+    <AbsoluteFill style={{background: FONDO, overflow: 'hidden'}}>
+      <AbsoluteFill style={{backgroundImage: `linear-gradient(${BORDE} 1px, transparent 1px), linear-gradient(90deg, ${BORDE} 1px, transparent 1px)`, backgroundSize: '90px 90px', opacity: 0.18}} />
+      <div style={{position: 'absolute', width: 1300, height: 1300, left: -400, top: 500, borderRadius: '50%', background: `radial-gradient(circle, ${filaActiva ? colorFila(filaActiva) : MENTA}33 0%, transparent 62%)`}} />
+      {/* Cabecera */}
+      <div style={{position: 'absolute', top: 120, left: 110, right: 110, ...entrada(t, 0, 0.4)}}>
+        <div style={{display: 'flex', alignItems: 'center', justifyContent: 'space-between'}}>
+          <Marca size={50} />
+          <div style={{fontFamily: TEXTO, fontWeight: 700, fontSize: 26, color: GRIS, letterSpacing: 2}}>{d.subtitulo}</div>
+        </div>
+        <div style={{fontFamily: TITULAR, fontWeight: 800, fontSize: 62, color: TINTA, letterSpacing: -2, lineHeight: 1.05, marginTop: 18, textTransform: 'uppercase'}}>
+          {d.titulo}<span style={{color: MENTA}}>, rankeadas</span>
+        </div>
+      </div>
+      {/* Mapa */}
+      <svg width={1080} height={1920} style={{position: 'absolute', inset: 0, opacity: ent}}>
+        <g transform={`translate(${ML},${MT}) scale(${MX})`}>
+          <path d={(mapa as any).nacion} fill="#16222a" stroke={BORDE} strokeWidth={2} />
+          <path d={(mapa as any).bordes} fill="none" stroke="#24333c" strokeWidth={1.2} />
+        </g>
+        {Object.entries(juegos).map(([id, j]) => {
+          const [x, y] = xy(j.home);
+          const visto = llega(id) <= t;
+          return <circle key={id} cx={x} cy={y} r={visto ? 9 : 6} fill={visto ? colorFila(j.fila) : '#3a4a53'} />;
+        })}
+        {g && foco ? (() => {
+          const [x1, y1] = xy(g.away);
+          const [x2, y2] = xy(g.home);
+          const cx = (x1 + x2) / 2, cy = Math.min(y1, y2) - 60 - Math.abs(x2 - x1) * 0.18;
+          const largo = Math.hypot(x2 - x1, y2 - y1) * 1.3 + 40;
+          return (
+            <path d={`M${x1},${y1} Q${cx},${cy} ${x2},${y2}`} fill="none" stroke={colorFila(g.fila)} strokeWidth={5} strokeLinecap="round"
+              strokeDasharray={largo} strokeDashoffset={largo * (1 - kf)} />
+          );
+        })() : null}
+      </svg>
+      {g && foco ? (['away', 'home'] as const).map((lado) => {
+        const a = lado === 'home' ? g.home : g.away;
+        const [x, y] = xy(a);
+        const gano = g.gana === a;
+        const k = avance(t, llega(foco!) + (lado === 'home' ? 0.35 : 0), 0.35);
+        return (
+          <div key={foco + lado} style={{position: 'absolute', left: x - 44, top: y - 44 - 10 * k, opacity: k * (gano ? 1 : 0.75), transform: `scale(${0.6 + 0.4 * k})`}}>
+            <Ficha abbr={a} size={88} style={{boxShadow: gano ? `0 0 40px ${colorFila(g.fila)}` : 'none', border: gano ? `4px solid ${colorFila(g.fila)}` : 'none'}} />
+          </div>
+        );
+      }) : null}
+      {/* Tarjeta del partido en foco / gancho / cierre */}
+      <div style={{position: 'absolute', top: 755, left: 110, right: 110, height: 150}}>
+        {escena.tipo === 'gancho' && !g ? (
+          <div style={{...tarjeta, height: 150, display: 'flex', alignItems: 'center', justifyContent: 'center', gap: 24, ...entrada(t, (escena.cues.cuenta ?? 0) - 0.1)}}>
+            <div style={{fontFamily: TITULAR, fontWeight: 800, fontSize: 104, color: MENTA, letterSpacing: -4}}>{Math.round(29 * avance(t, escena.cues.cuenta ?? 0, 0.9))}</div>
+            <div style={{fontFamily: TEXTO, fontWeight: 700, fontSize: 36, color: TINTA, lineHeight: 1.1}}>PARTIDOS<br /><span style={{color: GRIS}}>UNA SEMANA</span></div>
+          </div>
+        ) : cierre ? (
+          <div style={{...tarjeta, height: 150, border: `4px solid ${MENTA}`, borderRadius: 75, display: 'flex', alignItems: 'center', gap: 22, padding: '0 34px', boxShadow: `0 0 70px ${MENTA}44`, ...entrada(t, (escena.cues.comenta ?? escena.ini + 1) - 0.1)}}>
+            <div style={{width: 84, height: 84, borderRadius: 42, background: APAGADO, color: GRIS, fontFamily: TEXTO, fontWeight: 700, fontSize: 32, display: 'flex', alignItems: 'center', justifyContent: 'center', flexShrink: 0}}>TÚ</div>
+            <div style={{fontFamily: TITULAR, fontWeight: 800, fontSize: 70, color: TINTA, flex: 1}}>
+              {'PREDICCIÓN'.slice(0, Math.round(10 * avance(t, (escena.cues.comenta ?? escena.ini + 1) + 0.15, 0.6)))}
+              <span style={{color: MENTA, opacity: Math.floor(t * 3) % 2 ? 1 : 0}}>|</span>
+            </div>
+            <div style={{width: 84, height: 84, borderRadius: 42, background: MENTA, color: MENTA_OSCURA, fontFamily: TITULAR, fontWeight: 800, fontSize: 50, display: 'flex', alignItems: 'center', justifyContent: 'center', flexShrink: 0}}>↑</div>
+          </div>
+        ) : g && foco ? (
+          <div key={foco} style={{...tarjeta, height: 150, display: 'flex', alignItems: 'center', padding: '0 26px', gap: 18, borderLeft: `10px solid ${colorFila(g.fila)}`, ...entrada(t, llega(foco), 0.3, 30)}}>
+            <Ficha abbr={g.away} size={70} style={{opacity: g.gana === g.away ? 1 : 0.55}} />
+            <div style={{fontFamily: TITULAR, fontWeight: 800, fontSize: 52, color: TINTA, whiteSpace: 'nowrap', letterSpacing: -1}}>
+              <span style={{color: g.gana === g.away ? TINTA : GRIS}}>{g.as}</span>
+              <span style={{color: GRIS}}>-</span>
+              <span style={{color: g.gana === g.home ? TINTA : GRIS}}>{g.hs}</span>
+            </div>
+            <Ficha abbr={g.home} size={70} style={{opacity: g.gana === g.home ? 1 : 0.55}} />
+            <div style={{flex: 1}} />
+            <div style={{textAlign: 'right'}}>
+              <div style={{fontFamily: TEXTO, fontWeight: 700, fontSize: 21, color: GRIS, letterSpacing: 1, lineHeight: 1.15}}>LA SIMULACIÓN<br />LE DABA</div>
+              <div style={{fontFamily: TITULAR, fontWeight: 800, fontSize: 70, color: colorFila(g.fila), lineHeight: 1, letterSpacing: -2}}>{Math.round(g.p_gana * 100 * avance(t, llega(foco) + 0.2, 0.6))}%</div>
+            </div>
+          </div>
+        ) : null}
+      </div>
+      {/* Tabla S a F */}
+      <div style={{position: 'absolute', top: 925, left: 110, right: 110, display: 'flex', flexDirection: 'column', gap: 8, opacity: avance(t, (d.escenas[0].cues.tabla ?? 1) - 0.1, 0.4)}}>
+        {FILAS.map((f) => {
+          const activa = filaActiva === f.id;
+          const enFila = Object.entries(juegos).filter(([, j]) => j.fila === f.id);
+          return (
+            <div key={f.id} style={{display: 'flex', height: 84, borderRadius: 14, overflow: 'hidden', background: activa ? '#1e2c35' : TARJETA, border: `2px solid ${activa ? f.color : BORDE}`}}>
+              <div style={{width: 90, background: f.color, color: FONDO, fontFamily: TITULAR, fontWeight: 800, fontSize: 52, display: 'flex', alignItems: 'center', justifyContent: 'center', flexShrink: 0, opacity: (inicioFila[f.id] ?? Infinity) <= t || activa ? 1 : 0.45}}>{f.rotulo}</div>
+              <div style={{flex: 1, display: 'flex', alignItems: 'center', gap: 10, padding: '0 12px'}}>
+                {enFila.map(([id, j]) => {
+                  const k = interpolate(t, [llega(id) + 0.5, llega(id) + 0.85], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp', easing: Easing.out(Easing.back(2))});
+                  if (k <= 0) return <div key={id} style={{width: 176, height: 64, borderRadius: 12, border: `2px dashed ${BORDE}`}} />;
+                  const brillo = j.gana === 'WSH' && t >= wiz ? 0.5 + 0.5 * Math.sin((t - wiz) * 8) : 0;
+                  return (
+                    <div key={id} style={{display: 'flex', alignItems: 'center', gap: 10, height: 66, padding: '0 14px 0 6px', borderRadius: 12, background: APAGADO, border: `2px solid ${brillo ? f.color : 'transparent'}`, boxShadow: brillo ? `0 0 ${30 * brillo}px ${f.color}` : 'none', transform: `scale(${k}) translateY(${(1 - k) * -40}px)`}}>
+                      <Ficha abbr={j.gana} size={54} />
+                      <span style={{fontFamily: TITULAR, fontWeight: 800, fontSize: 38, color: f.color}}>{Math.round(j.p_gana * 100)}%</span>
+                    </div>
+                  );
+                })}
+              </div>
+            </div>
+          );
+        })}
+      </div>
+      {d.escenas.slice(1).map((e: Escena, i: number) => <Barrido key={i} ini={e.ini} />)}
+      <SubtitulosGrandes d={d} />
+    </AbsoluteFill>
+  );
+};
+
 export const Partido: React.FC<Datos> = (d) => {
   LIGA = d.liga ?? 'nba';
+  if ((d as any).formato === 'tier') {
+    return (
+      <AbsoluteFill style={{background: FONDO}}>
+        <style>{fuentes}</style>
+        <Audio src={staticFile('voz.wav')} />
+        <Tier d={d} />
+      </AbsoluteFill>
+    );
+  }
   const {fps} = useVideoConfig();
   const cuadro = (s: number) => Math.round(s * fps);
   const resultado = d.escenas.find((e) => e.tipo === 'resultado');

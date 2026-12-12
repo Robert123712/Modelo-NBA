@@ -60,8 +60,14 @@ PAUSA_HUMANA = 0.30
 
 
 def _desde_toma(toma: Path, texto: str, limpio: Path) -> list[dict]:
-    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(toma), "-af",
-                    "highpass=f=80,afftdn=nf=-25,loudnorm=I=-16:TP=-1.5:LRA=11",
+    # Quitar ruido como CapCut: red neuronal de voz (RNNoise, modelo en
+    # modelos/voz.rnnn, trabaja a 48 kHz), un repaso suave por FFT, compresion
+    # ligera para que la voz se oiga pareja y volumen estandar de TikTok.
+    modelo = (Path(__file__).parent / "modelos" / "voz.rnnn").as_posix()
+    filtro = (f"aresample=48000,highpass=f=80,arnndn=m='{modelo}':mix=0.95,afftdn=nf=-30:nr=8,"
+              "acompressor=threshold=-20dB:ratio=3:attack=10:release=120:makeup=2,"
+              "loudnorm=I=-15:TP=-1.5:LRA=9")
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(toma), "-af", filtro,
                     "-ar", "44100", "-ac", "1", str(limpio)], check=True)
     dur = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0",
                                 str(limpio)], capture_output=True, text=True).stdout)
