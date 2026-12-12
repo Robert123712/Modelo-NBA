@@ -56,7 +56,25 @@ async def _sintetizar(texto: str, mp3: Path) -> list[dict]:
 # en lugar de la voz sintetica. No hay marcas de palabra: se detectan los tramos
 # con voz y las palabras del guion se reparten ahi segun su largo.
 TOMAS = os.environ.get("VIDEO_TOMAS")
-PAUSA_HUMANA = 0.30
+PAUSA_HUMANA = 0.25
+
+
+def _tramos(wav: Path) -> list[tuple[float, float]]:
+    """Tramos con voz (silencedetect a -38 dB)."""
+    dur = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0",
+                                str(wav)], capture_output=True, text=True).stdout)
+    log = subprocess.run(["ffmpeg", "-v", "info", "-nostdin", "-i", str(wav), "-af",
+                          "silencedetect=noise=-38dB:d=0.18", "-f", "null", "-"], capture_output=True, text=True).stderr
+    ini = [float(x) for x in re.findall(r"silence_start: ([\d.]+)", log)]
+    fin = [float(x) for x in re.findall(r"silence_end: ([\d.]+)", log)]
+    tramos, t = [], 0.0
+    for a, b in zip(ini, fin + [dur] * (len(ini) - len(fin))):
+        if a - t > 0.08:
+            tramos.append((t, a))
+        t = b
+    if dur - t > 0.08:
+        tramos.append((t, dur))
+    return tramos
 
 
 def _desde_toma(toma: Path, texto: str, limpio: Path) -> list[dict]:
@@ -67,7 +85,32 @@ def _desde_toma(toma: Path, texto: str, limpio: Path) -> list[dict]:
     filtro = (f"aresample=48000,highpass=f=80,arnndn=m='{modelo}':mix=0.95,afftdn=nf=-30:nr=8,"
               "acompressor=threshold=-20dB:ratio=3:attack=10:release=120:makeup=2,"
               "loudnorm=I=-15:TP=-1.5:LRA=9")
+    crudo = limpio.with_name(limpio.stem + "-limpio.wav")
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(toma), "-af", filtro,
+                    "-ar", "44100", "-ac", "1", str(crudo)], check=True)
+    tramos = _tramos(crudo)
+    # Rob 2026-12-12: nada de aire muerto en TikTok. Se pegan los tramos con voz
+    # dejando a lo mas PAUSA_HUMANA entre ellos; respiraciones y ruiditos sueltos
+    # (tramos muy cortos y aislados) se tiran.
+    buenos = []
+    for i, (a, b) in enumerate(tramos):
+        cerca = (i > 0 and a - tramos[i - 1][1] < 0.25) or (i + 1 < len(tramos) and tramos[i + 1][0] - b < 0.25)
+        if b - a >= 0.15 or cerca:
+            buenos.append((a, b))
+    if not buenos:
+        raise ValueError(f"La toma {toma} no tiene voz")
+    medio = PAUSA_HUMANA / 2
+    cortes = [(max(0.0, buenos[0][0] - 0.03), buenos[0][1])]
+    for a, b in buenos[1:]:
+        if a - cortes[-1][1] <= PAUSA_HUMANA:
+            cortes[-1] = (cortes[-1][0], b)
+        else:
+            cortes[-1] = (cortes[-1][0], cortes[-1][1] + medio)
+            cortes.append((a - medio, b))
+    cortes[-1] = (cortes[-1][0], cortes[-1][1] + 0.06)
+    filtros = "".join(f"[0:a]atrim={x:.3f}:{y:.3f},asetpts=PTS-STARTPTS[t{i}];" for i, (x, y) in enumerate(cortes))
+    filtros += "".join(f"[t{i}]" for i in range(len(cortes))) + f"concat=n={len(cortes)}:v=0:a=1[s]"
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(crudo), "-filter_complex", filtros, "-map", "[s]",
                     "-ar", "44100", "-ac", "1", str(limpio)], check=True)
     dur = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0",
                                 str(limpio)], capture_output=True, text=True).stdout)
