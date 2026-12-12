@@ -2,80 +2,9 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-12T20:45:00.000556Z",
+ "generated_at": "2026-12-12T22:15:00.000556Z",
  "date_local": "2026-12-12",
  "games": [
-  {
-   "league_game_id": "401910090",
-   "espn_game_id": "401910090",
-   "starts_at": "2026-12-12T22:00Z",
-   "home": {
-    "name": "Memphis Grizzlies",
-    "code": "MEM"
-   },
-   "away": {
-    "name": "Milwaukee Bucks",
-    "code": "MIL"
-   },
-   "projection": {
-    "home_score": 118.4,
-    "away_score": 109.2
-   },
-   "win_probability": {
-    "home": 0.743,
-    "away": 0.257
-   },
-   "pick": {
-    "market": "moneyline",
-    "side": "home",
-    "label": "Memphis Grizzlies ML"
-   },
-   "data_warning": null,
-   "spread": {
-    "home": -9.0,
-    "away": 9.0
-   },
-   "total_points": 227.6,
-   "season": 2027,
-   "intervals_80": {
-    "home_margin": [
-     -9.0,
-     27.0
-    ],
-    "total": [
-     202.0,
-     254.0
-    ]
-   },
-   "game_warnings": [],
-   "warnings": [],
-   "key_factors": [
-    {
-     "label": "Los 4 modelos",
-     "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a MEM. Margen de MEM: jugadores +8.8, Elo +8.9, equipo +9.5, cuatro factores +6.5.",
-     "supports_pick": true
-    },
-    {
-     "label": "Rotación",
-     "favors": "home",
-     "detail": "Con los minutos proyectados, la rotación de MEM vale 7.1 puntos más por partido.",
-     "supports_pick": true
-    },
-    {
-     "label": "Localía",
-     "favors": "home",
-     "detail": "Jugar en casa vale 1.7 puntos para MEM.",
-     "supports_pick": true
-    },
-    {
-     "label": "Bajas de MEM",
-     "favors": "away",
-     "detail": "Sin Cameron Boozer, GG Jackson, Ty Jerome: MEM pierde 3.9 puntos.",
-     "supports_pick": false
-    }
-   ]
-  },
   {
    "league_game_id": "401910091",
    "espn_game_id": "401910091",
@@ -563,6 +492,77 @@
      "label": "Bajas de POR",
      "favors": "away",
      "detail": "Sin Jrue Holiday, Vit Krejci, Shaedon Sharpe: POR pierde 1.2 puntos.",
+     "supports_pick": false
+    }
+   ]
+  },
+  {
+   "league_game_id": "401910090",
+   "espn_game_id": "401910090",
+   "starts_at": "2026-12-12T22:00Z",
+   "home": {
+    "name": "Memphis Grizzlies",
+    "code": "MEM"
+   },
+   "away": {
+    "name": "Milwaukee Bucks",
+    "code": "MIL"
+   },
+   "projection": {
+    "home_score": 118.4,
+    "away_score": 109.2
+   },
+   "win_probability": {
+    "home": 0.743,
+    "away": 0.257
+   },
+   "pick": {
+    "market": "moneyline",
+    "side": "home",
+    "label": "Memphis Grizzlies ML"
+   },
+   "data_warning": null,
+   "spread": {
+    "home": -9.0,
+    "away": 9.0
+   },
+   "total_points": 227.6,
+   "season": 2027,
+   "intervals_80": {
+    "home_margin": [
+     -9.0,
+     27.0
+    ],
+    "total": [
+     202.0,
+     254.0
+    ]
+   },
+   "game_warnings": [],
+   "warnings": [],
+   "key_factors": [
+    {
+     "label": "Los 4 modelos",
+     "favors": "home",
+     "detail": "4 de 4 modelos ven ganar a MEM. Margen de MEM: jugadores +8.8, Elo +8.9, equipo +9.5, cuatro factores +6.5.",
+     "supports_pick": true
+    },
+    {
+     "label": "Rotación",
+     "favors": "home",
+     "detail": "Con los minutos proyectados, la rotación de MEM vale 7.1 puntos más por partido.",
+     "supports_pick": true
+    },
+    {
+     "label": "Localía",
+     "favors": "home",
+     "detail": "Jugar en casa vale 1.7 puntos para MEM.",
+     "supports_pick": true
+    },
+    {
+     "label": "Bajas de MEM",
+     "favors": "away",
+     "detail": "Sin Cameron Boozer, GG Jackson, Ty Jerome: MEM pierde 3.9 puntos.",
      "supports_pick": false
     }
    ]
