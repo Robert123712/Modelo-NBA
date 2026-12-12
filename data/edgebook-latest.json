@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-12T23:15:00.000568Z",
+ "generated_at": "2026-12-12T23:45:00.000572Z",
  "date_local": "2026-12-12",
  "games": [
   {
@@ -160,37 +160,36 @@
     "code": "GS"
    },
    "projection": {
-    "home_score": 116.9,
+    "home_score": 117.0,
     "away_score": 116.3
    },
    "win_probability": {
-    "home": 0.5162,
-    "away": 0.4838
+    "home": 0.518,
+    "away": 0.482
    },
    "pick": {
     "market": "moneyline",
     "side": "home",
     "label": "Cleveland Cavaliers ML"
    },
-   "data_warning": "Meleek Thomas está en duda (questionable)",
+   "data_warning": "Charles Bassey está en duda (questionable)",
    "spread": {
     "home": -1.0,
     "away": 1.0
    },
-   "total_points": 233.1,
+   "total_points": 233.3,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
      -17.0,
-     18.0
+     19.0
     ],
     "total": [
      207.0,
-     259.0
+     260.0
     ]
    },
    "game_warnings": [
-    "Meleek Thomas está en duda (questionable)",
     "Charles Bassey está en duda (questionable)",
     "De'Anthony Melton está en duda (probable)"
    ],
@@ -199,7 +198,7 @@
     {
      "label": "Los 4 modelos",
      "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a CLE. Margen de CLE: jugadores +0.4, Elo +1.6, equipo +0.5, cuatro factores +1.0.",
+     "detail": "4 de 4 modelos ven ganar a CLE. Margen de CLE: jugadores +0.5, Elo +1.6, equipo +0.5, cuatro factores +1.0.",
      "supports_pick": true
     },
     {
@@ -211,13 +210,13 @@
     {
      "label": "Bajas de GS",
      "favors": "home",
-     "detail": "Sin Jimmy Butler III, Draymond Green, Moses Moody: GS pierde 1.9 puntos.",
+     "detail": "Sin Jimmy Butler III, Draymond Green, Moses Moody: GS pierde 2.0 puntos.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "away",
-     "detail": "Con los minutos proyectados, la rotación de GS vale 1.4 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de GS vale 1.2 puntos más por partido.",
      "supports_pick": false
     }
    ]
@@ -308,12 +307,12 @@
     "code": "MIN"
    },
    "projection": {
-    "home_score": 107.3,
+    "home_score": 106.8,
     "away_score": 112.3
    },
    "win_probability": {
-    "home": 0.3574,
-    "away": 0.6426
+    "home": 0.3452,
+    "away": 0.6548
    },
    "pick": {
     "market": "moneyline",
@@ -322,38 +321,43 @@
    },
    "data_warning": "Luke Kennard está en duda (doubtful)",
    "spread": {
-    "home": 5.0,
-    "away": -5.0
+    "home": 6.0,
+    "away": -6.0
    },
-   "total_points": 219.7,
+   "total_points": 219.1,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
      -23.0,
-     13.0
+     12.0
     ],
     "total": [
-     194.0,
-     246.0
+     193.0,
+     245.0
     ]
    },
    "game_warnings": [
     "Luke Kennard está en duda (doubtful)",
-    "Joan Beringer está en duda (questionable)",
-    "Terrence Shannon Jr. está en duda (questionable)"
+    "Joan Beringer está en duda (questionable)"
    ],
    "warnings": [],
    "key_factors": [
     {
      "label": "Los 4 modelos",
      "favors": "away",
-     "detail": "4 de 4 modelos ven ganar a MIN. Margen de MIN: jugadores +5.4, Elo +3.9, equipo +4.5, cuatro factores +3.4.",
+     "detail": "4 de 4 modelos ven ganar a MIN. Margen de MIN: jugadores +6.0, Elo +3.9, equipo +4.5, cuatro factores +3.4.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "away",
-     "detail": "Con los minutos proyectados, la rotación de MIN vale 7.1 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de MIN vale 7.7 puntos más por partido.",
+     "supports_pick": true
+    },
+    {
+     "label": "Bajas de PHX",
+     "favors": "away",
+     "detail": "Sin Mark Williams: PHX pierde 0.8 puntos.",
      "supports_pick": true
     },
     {
