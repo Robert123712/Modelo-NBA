@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-12T22:15:00.000556Z",
+ "generated_at": "2026-12-12T23:15:00.000568Z",
  "date_local": "2026-12-12",
  "games": [
   {
@@ -22,8 +22,8 @@
     "away_score": 108.5
    },
    "win_probability": {
-    "home": 0.4978,
-    "away": 0.5022
+    "home": 0.499,
+    "away": 0.501
    },
    "pick": {
     "market": "moneyline",
@@ -53,7 +53,7 @@
     {
      "label": "Los 4 modelos",
      "favors": null,
-     "detail": "Los modelos se dividen 2-2. Margen de WSH: jugadores +0.3, Elo +0.0, equipo -1.1, cuatro factores -3.3.",
+     "detail": "Los modelos se dividen 2-2. Margen de WSH: jugadores +0.4, Elo +0.0, equipo -1.1, cuatro factores -3.3.",
      "supports_pick": false
     },
     {
