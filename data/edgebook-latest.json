@@ -2,80 +2,9 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-13T02:45:00.000582Z",
+ "generated_at": "2026-12-13T03:15:00.000636Z",
  "date_local": "2026-12-12",
  "games": [
-  {
-   "league_game_id": "401910097",
-   "espn_game_id": "401910097",
-   "starts_at": "2026-12-13T03:00Z",
-   "home": {
-    "name": "Portland Trail Blazers",
-    "code": "POR"
-   },
-   "away": {
-    "name": "Atlanta Hawks",
-    "code": "ATL"
-   },
-   "projection": {
-    "home_score": 113.3,
-    "away_score": 111.8
-   },
-   "win_probability": {
-    "home": 0.5473,
-    "away": 0.4527
-   },
-   "pick": {
-    "market": "moneyline",
-    "side": "home",
-    "label": "Portland Trail Blazers ML"
-   },
-   "data_warning": null,
-   "spread": {
-    "home": -2.0,
-    "away": 2.0
-   },
-   "total_points": 225.2,
-   "season": 2027,
-   "intervals_80": {
-    "home_margin": [
-     -16.0,
-     19.0
-    ],
-    "total": [
-     200.0,
-     251.0
-    ]
-   },
-   "game_warnings": [],
-   "warnings": [],
-   "key_factors": [
-    {
-     "label": "Los 4 modelos",
-     "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a POR. Margen de POR: jugadores +1.0, Elo +1.5, equipo +2.1, cuatro factores +1.4.",
-     "supports_pick": true
-    },
-    {
-     "label": "Localía",
-     "favors": "home",
-     "detail": "Jugar en casa vale 1.8 puntos para POR.",
-     "supports_pick": true
-    },
-    {
-     "label": "Rotación",
-     "favors": "away",
-     "detail": "Con los minutos proyectados, la rotación de ATL vale 0.8 puntos más por partido.",
-     "supports_pick": false
-    },
-    {
-     "label": "Bajas de POR",
-     "favors": "away",
-     "detail": "Sin Jrue Holiday, Vit Krejci, Damian Lillard: POR pierde 2.0 puntos.",
-     "supports_pick": false
-    }
-   ]
-  },
   {
    "league_game_id": "401910090",
    "espn_game_id": "401910090",
@@ -578,6 +507,77 @@
      "label": "Localía",
      "favors": "home",
      "detail": "Jugar en casa vale 1.7 puntos para UTAH.",
+     "supports_pick": false
+    }
+   ]
+  },
+  {
+   "league_game_id": "401910097",
+   "espn_game_id": "401910097",
+   "starts_at": "2026-12-13T03:00Z",
+   "home": {
+    "name": "Portland Trail Blazers",
+    "code": "POR"
+   },
+   "away": {
+    "name": "Atlanta Hawks",
+    "code": "ATL"
+   },
+   "projection": {
+    "home_score": 113.3,
+    "away_score": 111.8
+   },
+   "win_probability": {
+    "home": 0.5473,
+    "away": 0.4527
+   },
+   "pick": {
+    "market": "moneyline",
+    "side": "home",
+    "label": "Portland Trail Blazers ML"
+   },
+   "data_warning": null,
+   "spread": {
+    "home": -2.0,
+    "away": 2.0
+   },
+   "total_points": 225.2,
+   "season": 2027,
+   "intervals_80": {
+    "home_margin": [
+     -16.0,
+     19.0
+    ],
+    "total": [
+     200.0,
+     251.0
+    ]
+   },
+   "game_warnings": [],
+   "warnings": [],
+   "key_factors": [
+    {
+     "label": "Los 4 modelos",
+     "favors": "home",
+     "detail": "4 de 4 modelos ven ganar a POR. Margen de POR: jugadores +1.0, Elo +1.5, equipo +2.1, cuatro factores +1.4.",
+     "supports_pick": true
+    },
+    {
+     "label": "Localía",
+     "favors": "home",
+     "detail": "Jugar en casa vale 1.8 puntos para POR.",
+     "supports_pick": true
+    },
+    {
+     "label": "Rotación",
+     "favors": "away",
+     "detail": "Con los minutos proyectados, la rotación de ATL vale 0.8 puntos más por partido.",
+     "supports_pick": false
+    },
+    {
+     "label": "Bajas de POR",
+     "favors": "away",
+     "detail": "Sin Jrue Holiday, Vit Krejci, Damian Lillard: POR pierde 2.0 puntos.",
      "supports_pick": false
     }
    ]
