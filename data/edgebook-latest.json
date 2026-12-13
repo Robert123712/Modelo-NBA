@@ -2,74 +2,9 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-13T01:45:00.000576Z",
+ "generated_at": "2026-12-13T02:15:00.000602Z",
  "date_local": "2026-12-12",
  "games": [
-  {
-   "league_game_id": "401910095",
-   "espn_game_id": "401910095",
-   "starts_at": "2026-12-13T02:00Z",
-   "home": {
-    "name": "Phoenix Suns",
-    "code": "PHX"
-   },
-   "away": {
-    "name": "Minnesota Timberwolves",
-    "code": "MIN"
-   },
-   "projection": {
-    "home_score": 106.3,
-    "away_score": 111.4
-   },
-   "win_probability": {
-    "home": 0.3562,
-    "away": 0.6438
-   },
-   "pick": {
-    "market": "moneyline",
-    "side": "away",
-    "label": "Minnesota Timberwolves ML"
-   },
-   "data_warning": null,
-   "spread": {
-    "home": 5.0,
-    "away": -5.0
-   },
-   "total_points": 217.6,
-   "season": 2027,
-   "intervals_80": {
-    "home_margin": [
-     -23.0,
-     13.0
-    ],
-    "total": [
-     192.0,
-     244.0
-    ]
-   },
-   "game_warnings": [],
-   "warnings": [],
-   "key_factors": [
-    {
-     "label": "Los 4 modelos",
-     "favors": "away",
-     "detail": "4 de 4 modelos ven ganar a MIN. Margen de MIN: jugadores +5.4, Elo +3.9, equipo +4.5, cuatro factores +3.4.",
-     "supports_pick": true
-    },
-    {
-     "label": "Rotación",
-     "favors": "away",
-     "detail": "Con los minutos proyectados, la rotación de MIN vale 7.1 puntos más por partido.",
-     "supports_pick": true
-    },
-    {
-     "label": "Localía",
-     "favors": "home",
-     "detail": "Jugar en casa vale 1.7 puntos para PHX.",
-     "supports_pick": false
-    }
-   ]
-  },
   {
    "league_game_id": "401910096",
    "espn_game_id": "401910096",
@@ -560,6 +495,80 @@
      "label": "Bajas de NY",
      "favors": "home",
      "detail": "Sin Miles McBride: NY pierde 1.1 puntos.",
+     "supports_pick": false
+    }
+   ]
+  },
+  {
+   "league_game_id": "401910095",
+   "espn_game_id": "401910095",
+   "starts_at": "2026-12-13T02:00Z",
+   "home": {
+    "name": "Phoenix Suns",
+    "code": "PHX"
+   },
+   "away": {
+    "name": "Minnesota Timberwolves",
+    "code": "MIN"
+   },
+   "projection": {
+    "home_score": 106.5,
+    "away_score": 111.9
+   },
+   "win_probability": {
+    "home": 0.3478,
+    "away": 0.6522
+   },
+   "pick": {
+    "market": "moneyline",
+    "side": "away",
+    "label": "Minnesota Timberwolves ML"
+   },
+   "data_warning": "Luke Kennard está en duda (doubtful)",
+   "spread": {
+    "home": 6.0,
+    "away": -6.0
+   },
+   "total_points": 218.4,
+   "season": 2027,
+   "intervals_80": {
+    "home_margin": [
+     -23.0,
+     12.0
+    ],
+    "total": [
+     193.0,
+     244.0
+    ]
+   },
+   "game_warnings": [
+    "Luke Kennard está en duda (doubtful)",
+    "Joan Beringer está en duda (questionable)"
+   ],
+   "warnings": [],
+   "key_factors": [
+    {
+     "label": "Los 4 modelos",
+     "favors": "away",
+     "detail": "4 de 4 modelos ven ganar a MIN. Margen de MIN: jugadores +5.9, Elo +3.9, equipo +4.5, cuatro factores +3.4.",
+     "supports_pick": true
+    },
+    {
+     "label": "Rotación",
+     "favors": "away",
+     "detail": "Con los minutos proyectados, la rotación de MIN vale 7.6 puntos más por partido.",
+     "supports_pick": true
+    },
+    {
+     "label": "Bajas de PHX",
+     "favors": "away",
+     "detail": "Sin Mark Williams: PHX pierde 0.7 puntos.",
+     "supports_pick": true
+    },
+    {
+     "label": "Localía",
+     "favors": "home",
+     "detail": "Jugar en casa vale 1.7 puntos para PHX.",
      "supports_pick": false
     }
    ]
