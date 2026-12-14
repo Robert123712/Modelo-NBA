@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-14T19:15:00.000540Z",
+ "generated_at": "2026-12-14T21:15:00.000631Z",
  "date_local": "2026-12-14",
  "games": [
   {
@@ -750,12 +750,12 @@
     "code": "NO"
    },
    "projection": {
-    "home_score": 119.1,
-    "away_score": 110.0
+    "home_score": 119.0,
+    "away_score": 110.1
    },
    "win_probability": {
-    "home": 0.7429,
-    "away": 0.2571
+    "home": 0.7399,
+    "away": 0.2601
    },
    "pick": {
     "market": "moneyline",
@@ -767,7 +767,7 @@
     "home": -9.0,
     "away": 9.0
    },
-   "total_points": 229.1,
+   "total_points": 229.2,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
@@ -785,13 +785,13 @@
     {
      "label": "Los 4 modelos",
      "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a LAL. Margen de LAL: jugadores +8.8, Elo +11.2, equipo +9.4, cuatro factores +8.7.",
+     "detail": "4 de 4 modelos ven ganar a LAL. Margen de LAL: jugadores +8.6, Elo +11.2, equipo +9.4, cuatro factores +8.7.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "home",
-     "detail": "Con los minutos proyectados, la rotación de LAL vale 5.1 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de LAL vale 5.0 puntos más por partido.",
      "supports_pick": true
     },
     {
@@ -809,7 +809,7 @@
     {
      "label": "Bajas de LAL",
      "favors": "away",
-     "detail": "Sin Luka Doncic: LAL pierde 2.1 puntos.",
+     "detail": "Sin Luka Doncic: LAL pierde 2.3 puntos.",
      "supports_pick": false
     }
    ]
