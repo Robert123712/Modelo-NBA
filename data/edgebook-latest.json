@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-14T15:15:50.756277Z",
+ "generated_at": "2026-12-14T15:45:00.000593Z",
  "date_local": "2026-12-14",
  "games": [
   {
@@ -321,35 +321,36 @@
    },
    "projection": {
     "home_score": 116.3,
-    "away_score": 122.2
+    "away_score": 121.5
    },
    "win_probability": {
-    "home": 0.3326,
-    "away": 0.6674
+    "home": 0.3544,
+    "away": 0.6456
    },
    "pick": {
     "market": "moneyline",
     "side": "away",
     "label": "Miami Heat ML"
    },
-   "data_warning": "Pelle Larsson está en duda (questionable)",
+   "data_warning": "Norman Powell está en duda (day-to-day)",
    "spread": {
     "home": 6.0,
     "away": -6.0
    },
-   "total_points": 238.5,
+   "total_points": 237.9,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
-     -24.0,
-     12.0
+     -23.0,
+     13.0
     ],
     "total": [
-     213.0,
-     265.0
+     212.0,
+     264.0
     ]
    },
    "game_warnings": [
+    "Norman Powell está en duda (day-to-day)",
     "Pelle Larsson está en duda (questionable)"
    ],
    "warnings": [],
@@ -357,25 +358,19 @@
     {
      "label": "Los 4 modelos",
      "favors": "away",
-     "detail": "4 de 4 modelos ven ganar a MIA. Margen de MIA: jugadores +6.7, Elo +3.8, equipo +4.6, cuatro factores +4.3.",
+     "detail": "4 de 4 modelos ven ganar a MIA. Margen de MIA: jugadores +5.6, Elo +3.8, equipo +4.6, cuatro factores +4.3.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "away",
-     "detail": "Con los minutos proyectados, la rotación de MIA vale 6.5 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de MIA vale 5.4 puntos más por partido.",
      "supports_pick": true
     },
     {
      "label": "Descanso",
      "favors": "away",
      "detail": "CHI juega su segundo partido en dos noches: 1.9 puntos.",
-     "supports_pick": true
-    },
-    {
-     "label": "Bajas de CHI",
-     "favors": "away",
-     "detail": "Sin Norman Powell, Caleb Wilson: CHI pierde 0.6 puntos.",
      "supports_pick": true
     },
     {
