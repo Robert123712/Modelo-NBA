@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-14T17:15:00.000527Z",
+ "generated_at": "2026-12-14T17:45:00.000605Z",
  "date_local": "2026-12-14",
  "games": [
   {
@@ -166,11 +166,11 @@
    },
    "projection": {
     "home_score": 107.7,
-    "away_score": 104.2
+    "away_score": 104.1
    },
    "win_probability": {
-    "home": 0.5999,
-    "away": 0.4001
+    "home": 0.6034,
+    "away": 0.3966
    },
    "pick": {
     "market": "moneyline",
@@ -187,28 +187,29 @@
    "intervals_80": {
     "home_margin": [
      -14.0,
-     21.0
+     22.0
     ],
     "total": [
      186.0,
-     238.0
+     237.0
     ]
    },
    "game_warnings": [
-    "Dominick Barlow está en duda (probable)"
+    "Dominick Barlow está en duda (probable)",
+    "Joel Embiid está en duda (probable)"
    ],
    "warnings": [],
    "key_factors": [
     {
      "label": "Los 4 modelos",
      "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a ORL. Margen de ORL: jugadores +4.2, Elo +2.8, equipo +2.0, cuatro factores +3.1.",
+     "detail": "4 de 4 modelos ven ganar a ORL. Margen de ORL: jugadores +4.4, Elo +2.8, equipo +2.0, cuatro factores +3.1.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "home",
-     "detail": "Con los minutos proyectados, la rotación de ORL vale 2.5 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de ORL vale 2.7 puntos más por partido.",
      "supports_pick": true
     },
     {
@@ -220,7 +221,7 @@
     {
      "label": "Bajas de PHI",
      "favors": "home",
-     "detail": "Sin Jaylen Brown, Dean Wade: PHI pierde 0.8 puntos.",
+     "detail": "Sin Jaylen Brown, Dean Wade: PHI pierde 1.0 puntos.",
      "supports_pick": true
     }
    ]
@@ -238,39 +239,36 @@
     "code": "WSH"
    },
    "projection": {
-    "home_score": 116.0,
-    "away_score": 102.4
+    "home_score": 114.6,
+    "away_score": 103.2
    },
    "win_probability": {
-    "home": 0.8389,
-    "away": 0.1611
+    "home": 0.795,
+    "away": 0.205
    },
    "pick": {
     "market": "moneyline",
     "side": "home",
     "label": "Boston Celtics ML"
    },
-   "data_warning": "Paul George está en duda (day-to-day)",
+   "data_warning": "Kyshawn George está en duda (questionable)",
    "spread": {
-    "home": -14.0,
-    "away": 14.0
+    "home": -11.0,
+    "away": 11.0
    },
-   "total_points": 218.4,
+   "total_points": 217.8,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
-     -5.0,
-     32.0
+     -7.0,
+     29.0
     ],
     "total": [
      193.0,
-     244.0
+     243.0
     ]
    },
    "game_warnings": [
-    "Paul George está en duda (day-to-day)",
-    "Payton Pritchard está en duda (day-to-day)",
-    "Neemias Queta está en duda (day-to-day)",
     "Kyshawn George está en duda (questionable)"
    ],
    "warnings": [],
@@ -278,13 +276,13 @@
     {
      "label": "Los 4 modelos",
      "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a BOS. Margen de BOS: jugadores +13.2, Elo +15.1, equipo +14.6, cuatro factores +13.8.",
+     "detail": "4 de 4 modelos ven ganar a BOS. Margen de BOS: jugadores +9.9, Elo +15.1, equipo +14.6, cuatro factores +13.8.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "home",
-     "detail": "Con los minutos proyectados, la rotación de BOS vale 13.4 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de BOS vale 10.1 puntos más por partido.",
      "supports_pick": true
     },
     {
@@ -294,15 +292,15 @@
      "supports_pick": true
     },
     {
-     "label": "Bajas de WSH",
-     "favors": "home",
-     "detail": "Sin Justin Champagnie, Tristan Vukcevic, Jamir Watkins: WSH pierde 1.1 puntos.",
-     "supports_pick": true
-    },
-    {
      "label": "Descanso",
      "favors": "away",
      "detail": "BOS juega su segundo partido en dos noches: 1.8 puntos.",
+     "supports_pick": false
+    },
+    {
+     "label": "Bajas de BOS",
+     "favors": "away",
+     "detail": "Sin Payton Pritchard, Mitchell Robinson, Jayson Tatum: BOS pierde 2.2 puntos.",
      "supports_pick": false
     }
    ]
@@ -320,19 +318,19 @@
     "code": "MIA"
    },
    "projection": {
-    "home_score": 116.3,
-    "away_score": 121.1
+    "home_score": 116.5,
+    "away_score": 120.9
    },
    "win_probability": {
-    "home": 0.3632,
-    "away": 0.6368
+    "home": 0.3745,
+    "away": 0.6255
    },
    "pick": {
     "market": "moneyline",
     "side": "away",
     "label": "Miami Heat ML"
    },
-   "data_warning": "Pelle Larsson está en duda (questionable)",
+   "data_warning": null,
    "spread": {
     "home": 5.0,
     "away": -5.0
@@ -342,28 +340,26 @@
    "intervals_80": {
     "home_margin": [
      -22.0,
-     13.0
+     14.0
     ],
     "total": [
      212.0,
-     263.0
+     264.0
     ]
    },
-   "game_warnings": [
-    "Pelle Larsson está en duda (questionable)"
-   ],
+   "game_warnings": [],
    "warnings": [],
    "key_factors": [
     {
      "label": "Los 4 modelos",
      "favors": "away",
-     "detail": "4 de 4 modelos ven ganar a MIA. Margen de MIA: jugadores +5.1, Elo +3.8, equipo +4.6, cuatro factores +4.3.",
+     "detail": "4 de 4 modelos ven ganar a MIA. Margen de MIA: jugadores +4.5, Elo +3.8, equipo +4.6, cuatro factores +4.3.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "away",
-     "detail": "Con los minutos proyectados, la rotación de MIA vale 4.9 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de MIA vale 4.3 puntos más por partido.",
      "supports_pick": true
     },
     {
@@ -675,24 +671,24 @@
     "code": "MIN"
    },
    "projection": {
-    "home_score": 108.0,
-    "away_score": 115.8
+    "home_score": 108.3,
+    "away_score": 116.3
    },
    "win_probability": {
-    "home": 0.2898,
-    "away": 0.7102
+    "home": 0.2858,
+    "away": 0.7142
    },
    "pick": {
     "market": "moneyline",
     "side": "away",
     "label": "Minnesota Timberwolves ML"
    },
-   "data_warning": "Jaren Jackson Jr. está en duda (questionable)",
+   "data_warning": "LaMelo Ball está en duda (questionable)",
    "spread": {
     "home": 8.0,
     "away": -8.0
    },
-   "total_points": 223.8,
+   "total_points": 224.6,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
@@ -700,12 +696,11 @@
      10.0
     ],
     "total": [
-     198.0,
-     250.0
+     199.0,
+     250.1
     ]
    },
    "game_warnings": [
-    "Jaren Jackson Jr. está en duda (questionable)",
     "LaMelo Ball está en duda (questionable)",
     "Joan Beringer está en duda (questionable)",
     "Terrence Shannon Jr. está en duda (questionable)"
@@ -715,19 +710,19 @@
     {
      "label": "Los 4 modelos",
      "favors": "away",
-     "detail": "4 de 4 modelos ven ganar a MIN. Margen de MIN: jugadores +8.0, Elo +7.4, equipo +7.7, cuatro factores +7.9.",
+     "detail": "4 de 4 modelos ven ganar a MIN. Margen de MIN: jugadores +8.3, Elo +7.4, equipo +7.7, cuatro factores +7.9.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "away",
-     "detail": "Con los minutos proyectados, la rotación de MIN vale 9.7 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de MIN vale 10.0 puntos más por partido.",
      "supports_pick": true
     },
     {
      "label": "Bajas de UTAH",
      "favors": "away",
-     "detail": "Sin Josh Green: UTAH pierde 1.3 puntos.",
+     "detail": "Sin Josh Green, Jaren Jackson Jr.: UTAH pierde 1.6 puntos.",
      "supports_pick": true
     },
     {
