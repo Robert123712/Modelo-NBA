@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-14T15:15:00.641888Z",
+ "generated_at": "2026-12-14T15:15:50.756277Z",
  "date_local": "2026-12-14",
  "games": [
   {
@@ -18,24 +18,24 @@
     "code": "TOR"
    },
    "projection": {
-    "home_score": 105.7,
-    "away_score": 109.6
+    "home_score": 105.3,
+    "away_score": 109.3
    },
    "win_probability": {
-    "home": 0.3887,
-    "away": 0.6113
+    "home": 0.3849,
+    "away": 0.6151
    },
    "pick": {
     "market": "moneyline",
     "side": "away",
     "label": "Toronto Raptors ML"
    },
-   "data_warning": null,
+   "data_warning": "Collin Murray-Boyles está en duda (day-to-day)",
    "spread": {
     "home": 4.0,
     "away": -4.0
    },
-   "total_points": 215.3,
+   "total_points": 214.7,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
@@ -43,29 +43,31 @@
      14.0
     ],
     "total": [
-     190.0,
-     241.0
+     189.0,
+     240.0
     ]
    },
-   "game_warnings": [],
+   "game_warnings": [
+    "Collin Murray-Boyles está en duda (day-to-day)"
+   ],
    "warnings": [],
    "key_factors": [
     {
      "label": "Los 4 modelos",
      "favors": "away",
-     "detail": "4 de 4 modelos ven ganar a TOR. Margen de TOR: jugadores +4.3, Elo +1.0, equipo +2.8, cuatro factores +0.8.",
+     "detail": "4 de 4 modelos ven ganar a TOR. Margen de TOR: jugadores +4.6, Elo +1.0, equipo +2.8, cuatro factores +0.8.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "away",
-     "detail": "Con los minutos proyectados, la rotación de TOR vale 7.7 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de TOR vale 8.0 puntos más por partido.",
      "supports_pick": true
     },
     {
      "label": "Bajas de CHA",
      "favors": "away",
-     "detail": "Sin Kon Knueppel: CHA pierde 1.7 puntos.",
+     "detail": "Sin Kon Knueppel: CHA pierde 2.0 puntos.",
      "supports_pick": true
     },
     {
