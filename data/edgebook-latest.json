@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-14T15:45:00.000593Z",
+ "generated_at": "2026-12-14T16:45:00.000519Z",
  "date_local": "2026-12-14",
  "games": [
   {
@@ -534,12 +534,12 @@
     "code": "NY"
    },
    "projection": {
-    "home_score": 107.9,
-    "away_score": 105.9
+    "home_score": 108.0,
+    "away_score": 106.3
    },
    "win_probability": {
-    "home": 0.5559,
-    "away": 0.4441
+    "home": 0.5507,
+    "away": 0.4493
    },
    "pick": {
     "market": "moneyline",
@@ -548,10 +548,10 @@
    },
    "data_warning": "Jalen Brunson está en duda (questionable)",
    "spread": {
-    "home": -3.0,
-    "away": 3.0
+    "home": -2.0,
+    "away": 2.0
    },
-   "total_points": 213.8,
+   "total_points": 214.4,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
@@ -559,8 +559,8 @@
      20.0
     ],
     "total": [
-     188.0,
-     240.0
+     189.0,
+     241.0
     ]
    },
    "game_warnings": [
@@ -571,25 +571,19 @@
     {
      "label": "Los 4 modelos",
      "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a HOU. Margen de HOU: jugadores +1.1, Elo +4.1, equipo +3.6, cuatro factores +2.8.",
+     "detail": "4 de 4 modelos ven ganar a HOU. Margen de HOU: jugadores +0.8, Elo +4.1, equipo +3.6, cuatro factores +2.8.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "home",
-     "detail": "Con los minutos proyectados, la rotación de HOU vale 1.2 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de HOU vale 0.9 puntos más por partido.",
      "supports_pick": true
     },
     {
      "label": "Localía",
      "favors": "home",
      "detail": "Jugar en casa vale 1.6 puntos para HOU.",
-     "supports_pick": true
-    },
-    {
-     "label": "Bajas de NY",
-     "favors": "home",
-     "detail": "Sin Miles McBride: NY pierde 0.5 puntos.",
      "supports_pick": true
     },
     {
@@ -613,19 +607,19 @@
     "code": "ATL"
    },
    "projection": {
-    "home_score": 114.0,
-    "away_score": 115.5
+    "home_score": 113.9,
+    "away_score": 115.6
    },
    "win_probability": {
-    "home": 0.4593,
-    "away": 0.5407
+    "home": 0.4517,
+    "away": 0.5483
    },
    "pick": {
     "market": "moneyline",
     "side": "away",
     "label": "Atlanta Hawks ML"
    },
-   "data_warning": "Khaman Maluach está en duda (questionable)",
+   "data_warning": "Luguentz Dort está en duda (questionable)",
    "spread": {
     "home": 2.0,
     "away": -2.0
@@ -643,7 +637,6 @@
     ]
    },
    "game_warnings": [
-    "Khaman Maluach está en duda (questionable)",
     "Luguentz Dort está en duda (questionable)"
    ],
    "warnings": [],
@@ -651,13 +644,19 @@
     {
      "label": "Los 4 modelos",
      "favors": "away",
-     "detail": "4 de 4 modelos ven ganar a ATL. Margen de ATL: jugadores +1.0, Elo +2.5, equipo +2.0, cuatro factores +1.3.",
+     "detail": "4 de 4 modelos ven ganar a ATL. Margen de ATL: jugadores +1.4, Elo +2.5, equipo +2.0, cuatro factores +1.3.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "away",
-     "detail": "Con los minutos proyectados, la rotación de ATL vale 2.7 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de ATL vale 3.1 puntos más por partido.",
+     "supports_pick": true
+    },
+    {
+     "label": "Bajas de PHX",
+     "favors": "away",
+     "detail": "Sin Luke Kennard, Mark Williams: PHX pierde 0.6 puntos.",
      "supports_pick": true
     },
     {
