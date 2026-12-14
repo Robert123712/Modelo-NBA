@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-14T16:45:00.000519Z",
+ "generated_at": "2026-12-14T17:15:00.000527Z",
  "date_local": "2026-12-14",
  "games": [
   {
@@ -321,36 +321,35 @@
    },
    "projection": {
     "home_score": 116.3,
-    "away_score": 121.5
+    "away_score": 121.1
    },
    "win_probability": {
-    "home": 0.3544,
-    "away": 0.6456
+    "home": 0.3632,
+    "away": 0.6368
    },
    "pick": {
     "market": "moneyline",
     "side": "away",
     "label": "Miami Heat ML"
    },
-   "data_warning": "Norman Powell está en duda (day-to-day)",
+   "data_warning": "Pelle Larsson está en duda (questionable)",
    "spread": {
-    "home": 6.0,
-    "away": -6.0
+    "home": 5.0,
+    "away": -5.0
    },
-   "total_points": 237.9,
+   "total_points": 237.4,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
-     -23.0,
+     -22.0,
      13.0
     ],
     "total": [
      212.0,
-     264.0
+     263.0
     ]
    },
    "game_warnings": [
-    "Norman Powell está en duda (day-to-day)",
     "Pelle Larsson está en duda (questionable)"
    ],
    "warnings": [],
@@ -358,13 +357,13 @@
     {
      "label": "Los 4 modelos",
      "favors": "away",
-     "detail": "4 de 4 modelos ven ganar a MIA. Margen de MIA: jugadores +5.6, Elo +3.8, equipo +4.6, cuatro factores +4.3.",
+     "detail": "4 de 4 modelos ven ganar a MIA. Margen de MIA: jugadores +5.1, Elo +3.8, equipo +4.6, cuatro factores +4.3.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "away",
-     "detail": "Con los minutos proyectados, la rotación de MIA vale 5.4 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de MIA vale 4.9 puntos más por partido.",
      "supports_pick": true
     },
     {
@@ -394,36 +393,37 @@
     "code": "MIL"
    },
    "projection": {
-    "home_score": 122.0,
-    "away_score": 111.2
+    "home_score": 121.0,
+    "away_score": 112.3
    },
    "win_probability": {
-    "home": 0.7806,
-    "away": 0.2194
+    "home": 0.7331,
+    "away": 0.2669
    },
    "pick": {
     "market": "moneyline",
     "side": "home",
     "label": "Dallas Mavericks ML"
    },
-   "data_warning": "Kyle Kuzma está en duda (questionable)",
+   "data_warning": "Kyrie Irving está en duda (doubtful)",
    "spread": {
-    "home": -11.0,
-    "away": 11.0
+    "home": -9.0,
+    "away": 9.0
    },
-   "total_points": 233.2,
+   "total_points": 233.3,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
-     -8.0,
-     29.0
+     -10.0,
+     27.0
     ],
     "total": [
-     208.0,
+     207.0,
      259.0
     ]
    },
    "game_warnings": [
+    "Kyrie Irving está en duda (doubtful)",
     "Kyle Kuzma está en duda (questionable)"
    ],
    "warnings": [],
@@ -431,13 +431,13 @@
     {
      "label": "Los 4 modelos",
      "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a DAL. Margen de DAL: jugadores +11.9, Elo +8.8, equipo +8.7, cuatro factores +8.3.",
+     "detail": "4 de 4 modelos ven ganar a DAL. Margen de DAL: jugadores +8.7, Elo +8.8, equipo +8.7, cuatro factores +8.3.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "home",
-     "detail": "Con los minutos proyectados, la rotación de DAL vale 10.1 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de DAL vale 6.9 puntos más por partido.",
      "supports_pick": true
     },
     {
@@ -449,7 +449,7 @@
     {
      "label": "Bajas de DAL",
      "favors": "away",
-     "detail": "Sin Sergio de Larrea, Dereck Lively II: DAL pierde 1.0 puntos.",
+     "detail": "Sin Sergio de Larrea, Dereck Lively II: DAL pierde 4.2 puntos.",
      "supports_pick": false
     }
    ]
@@ -607,19 +607,19 @@
     "code": "ATL"
    },
    "projection": {
-    "home_score": 113.9,
-    "away_score": 115.6
+    "home_score": 114.0,
+    "away_score": 115.5
    },
    "win_probability": {
-    "home": 0.4517,
-    "away": 0.5483
+    "home": 0.4593,
+    "away": 0.5407
    },
    "pick": {
     "market": "moneyline",
     "side": "away",
     "label": "Atlanta Hawks ML"
    },
-   "data_warning": "Luguentz Dort está en duda (questionable)",
+   "data_warning": "Khaman Maluach está en duda (questionable)",
    "spread": {
     "home": 2.0,
     "away": -2.0
@@ -637,6 +637,7 @@
     ]
    },
    "game_warnings": [
+    "Khaman Maluach está en duda (questionable)",
     "Luguentz Dort está en duda (questionable)"
    ],
    "warnings": [],
@@ -644,19 +645,13 @@
     {
      "label": "Los 4 modelos",
      "favors": "away",
-     "detail": "4 de 4 modelos ven ganar a ATL. Margen de ATL: jugadores +1.4, Elo +2.5, equipo +2.0, cuatro factores +1.3.",
+     "detail": "4 de 4 modelos ven ganar a ATL. Margen de ATL: jugadores +1.0, Elo +2.5, equipo +2.0, cuatro factores +1.3.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "away",
-     "detail": "Con los minutos proyectados, la rotación de ATL vale 3.1 puntos más por partido.",
-     "supports_pick": true
-    },
-    {
-     "label": "Bajas de PHX",
-     "favors": "away",
-     "detail": "Sin Luke Kennard, Mark Williams: PHX pierde 0.6 puntos.",
+     "detail": "Con los minutos proyectados, la rotación de ATL vale 2.7 puntos más por partido.",
      "supports_pick": true
     },
     {
