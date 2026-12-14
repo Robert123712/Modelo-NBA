@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-14T21:15:00.000631Z",
+ "generated_at": "2026-12-14T22:45:00.000620Z",
  "date_local": "2026-12-14",
  "games": [
   {
@@ -18,24 +18,24 @@
     "code": "TOR"
    },
    "projection": {
-    "home_score": 106.0,
-    "away_score": 107.2
+    "home_score": 106.3,
+    "away_score": 107.3
    },
    "win_probability": {
-    "home": 0.4656,
-    "away": 0.5344
+    "home": 0.4687,
+    "away": 0.5313
    },
    "pick": {
     "market": "moneyline",
     "side": "away",
     "label": "Toronto Raptors ML"
    },
-   "data_warning": "Collin Murray-Boyles está en duda (questionable)",
+   "data_warning": null,
    "spread": {
     "home": 2.0,
     "away": -2.0
    },
-   "total_points": 213.1,
+   "total_points": 213.6,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
@@ -43,25 +43,23 @@
      17.0
     ],
     "total": [
-     187.9,
+     188.0,
      239.0
     ]
    },
-   "game_warnings": [
-    "Collin Murray-Boyles está en duda (questionable)"
-   ],
+   "game_warnings": [],
    "warnings": [],
    "key_factors": [
     {
      "label": "Los 4 modelos",
      "favors": "away",
-     "detail": "4 de 4 modelos ven ganar a TOR. Margen de TOR: jugadores +0.4, Elo +1.0, equipo +2.8, cuatro factores +0.8.",
+     "detail": "4 de 4 modelos ven ganar a TOR. Margen de TOR: jugadores +0.2, Elo +1.0, equipo +2.8, cuatro factores +0.8.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "away",
-     "detail": "Con los minutos proyectados, la rotación de TOR vale 3.8 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de TOR vale 3.7 puntos más por partido.",
      "supports_pick": true
     },
     {
@@ -79,7 +77,7 @@
     {
      "label": "Bajas de TOR",
      "favors": "home",
-     "detail": "Sin RJ Barrett, Kawhi Leonard: TOR pierde 2.2 puntos.",
+     "detail": "Sin RJ Barrett, Kawhi Leonard, Collin Murray-Boyles: TOR pierde 2.3 puntos.",
      "supports_pick": false
     }
    ]
@@ -98,49 +96,47 @@
    },
    "projection": {
     "home_score": 115.3,
-    "away_score": 102.5
+    "away_score": 102.6
    },
    "win_probability": {
-    "home": 0.8239,
-    "away": 0.1761
+    "home": 0.8221,
+    "away": 0.1779
    },
    "pick": {
     "market": "moneyline",
     "side": "home",
     "label": "Detroit Pistons ML"
    },
-   "data_warning": "Jalen Duren está en duda (doubtful)",
+   "data_warning": null,
    "spread": {
     "home": -13.0,
     "away": 13.0
    },
-   "total_points": 217.8,
+   "total_points": 217.9,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
-     -5.0,
-     31.0
+     -6.0,
+     30.0
     ],
     "total": [
      192.0,
      243.0
     ]
    },
-   "game_warnings": [
-    "Jalen Duren está en duda (doubtful)"
-   ],
+   "game_warnings": [],
    "warnings": [],
    "key_factors": [
     {
      "label": "Los 4 modelos",
      "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a DET. Margen de DET: jugadores +13.5, Elo +10.7, equipo +11.2, cuatro factores +12.5.",
+     "detail": "4 de 4 modelos ven ganar a DET. Margen de DET: jugadores +13.3, Elo +10.7, equipo +11.2, cuatro factores +12.5.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "home",
-     "detail": "Con los minutos proyectados, la rotación de DET vale 11.8 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de DET vale 11.7 puntos más por partido.",
      "supports_pick": true
     },
     {
