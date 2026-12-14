@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-14T05:15:00.000539Z",
+ "generated_at": "2026-12-14T15:15:00.641888Z",
  "date_local": "2026-12-14",
  "games": [
   {
@@ -96,47 +96,50 @@
    },
    "projection": {
     "home_score": 114.8,
-    "away_score": 103.2
+    "away_score": 102.3
    },
    "win_probability": {
-    "home": 0.8003,
-    "away": 0.1997
+    "home": 0.8186,
+    "away": 0.1814
    },
    "pick": {
     "market": "moneyline",
     "side": "home",
     "label": "Detroit Pistons ML"
    },
-   "data_warning": null,
+   "data_warning": "Javonte Green está en duda (day-to-day)",
    "spread": {
     "home": -12.0,
     "away": 12.0
    },
-   "total_points": 218.0,
+   "total_points": 217.1,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
-     -7.0,
-     29.0
+     -6.0,
+     30.0
     ],
     "total": [
-     192.0,
-     244.0
+     191.0,
+     243.0
     ]
    },
-   "game_warnings": [],
+   "game_warnings": [
+    "Javonte Green está en duda (day-to-day)",
+    "Paul Reed está en duda (day-to-day)"
+   ],
    "warnings": [],
    "key_factors": [
     {
      "label": "Los 4 modelos",
      "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a DET. Margen de DET: jugadores +11.7, Elo +10.7, equipo +11.2, cuatro factores +12.5.",
+     "detail": "4 de 4 modelos ven ganar a DET. Margen de DET: jugadores +13.1, Elo +10.7, equipo +11.2, cuatro factores +12.5.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "home",
-     "detail": "Con los minutos proyectados, la rotación de DET vale 10.1 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de DET vale 11.4 puntos más por partido.",
      "supports_pick": true
     },
     {
@@ -144,12 +147,6 @@
      "favors": "home",
      "detail": "Jugar en casa vale 1.7 puntos para DET.",
      "supports_pick": true
-    },
-    {
-     "label": "Bajas de DET",
-     "favors": "away",
-     "detail": "Sin Cade Cunningham, Jalen Duren, Javonte Green: DET pierde 1.8 puntos.",
-     "supports_pick": false
     }
    ]
   },
@@ -239,36 +236,39 @@
     "code": "WSH"
    },
    "projection": {
-    "home_score": 116.2,
-    "away_score": 102.8
+    "home_score": 116.0,
+    "away_score": 102.4
    },
    "win_probability": {
-    "home": 0.8346,
-    "away": 0.1654
+    "home": 0.8389,
+    "away": 0.1611
    },
    "pick": {
     "market": "moneyline",
     "side": "home",
     "label": "Boston Celtics ML"
    },
-   "data_warning": "Kyshawn George está en duda (questionable)",
+   "data_warning": "Paul George está en duda (day-to-day)",
    "spread": {
-    "home": -13.0,
-    "away": 13.0
+    "home": -14.0,
+    "away": 14.0
    },
-   "total_points": 219.0,
+   "total_points": 218.4,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
      -5.0,
-     31.0
+     32.0
     ],
     "total": [
-     194.0,
+     193.0,
      244.0
     ]
    },
    "game_warnings": [
+    "Paul George está en duda (day-to-day)",
+    "Payton Pritchard está en duda (day-to-day)",
+    "Neemias Queta está en duda (day-to-day)",
     "Kyshawn George está en duda (questionable)"
    ],
    "warnings": [],
@@ -276,13 +276,13 @@
     {
      "label": "Los 4 modelos",
      "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a BOS. Margen de BOS: jugadores +12.9, Elo +15.1, equipo +14.6, cuatro factores +13.8.",
+     "detail": "4 de 4 modelos ven ganar a BOS. Margen de BOS: jugadores +13.2, Elo +15.1, equipo +14.6, cuatro factores +13.8.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "home",
-     "detail": "Con los minutos proyectados, la rotación de BOS vale 13.0 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de BOS vale 13.4 puntos más por partido.",
      "supports_pick": true
     },
     {
@@ -294,7 +294,7 @@
     {
      "label": "Bajas de WSH",
      "favors": "home",
-     "detail": "Sin Justin Champagnie, Tristan Vukcevic, Jamir Watkins: WSH pierde 0.8 puntos.",
+     "detail": "Sin Justin Champagnie, Tristan Vukcevic, Jamir Watkins: WSH pierde 1.1 puntos.",
      "supports_pick": true
     },
     {
@@ -322,8 +322,8 @@
     "away_score": 122.2
    },
    "win_probability": {
-    "home": 0.3327,
-    "away": 0.6673
+    "home": 0.3326,
+    "away": 0.6674
    },
    "pick": {
     "market": "moneyline",
@@ -344,7 +344,7 @@
     ],
     "total": [
      213.0,
-     264.0
+     265.0
     ]
    },
    "game_warnings": [
@@ -355,7 +355,7 @@
     {
      "label": "Los 4 modelos",
      "favors": "away",
-     "detail": "4 de 4 modelos ven ganar a MIA. Margen de MIA: jugadores +6.7, Elo +3.8, equipo +4.6, cuatro factores +4.2.",
+     "detail": "4 de 4 modelos ven ganar a MIA. Margen de MIA: jugadores +6.7, Elo +3.8, equipo +4.6, cuatro factores +4.3.",
      "supports_pick": true
     },
     {
@@ -537,12 +537,12 @@
     "code": "NY"
    },
    "projection": {
-    "home_score": 107.8,
+    "home_score": 107.9,
     "away_score": 105.9
    },
    "win_probability": {
-    "home": 0.5556,
-    "away": 0.4444
+    "home": 0.5559,
+    "away": 0.4441
    },
    "pick": {
     "market": "moneyline",
@@ -620,8 +620,8 @@
     "away_score": 115.5
    },
    "win_probability": {
-    "home": 0.4592,
-    "away": 0.5408
+    "home": 0.4593,
+    "away": 0.5407
    },
    "pick": {
     "market": "moneyline",
@@ -688,8 +688,8 @@
     "away_score": 115.8
    },
    "win_probability": {
-    "home": 0.2895,
-    "away": 0.7105
+    "home": 0.2898,
+    "away": 0.7102
    },
    "pick": {
     "market": "moneyline",
@@ -826,7 +826,5 @@
   }
  ],
  "skipped_without_id": 0,
- "warnings": [
-  "Sin alineaciones de la NBA (HTTPError); titular del partido anterior"
- ]
+ "warnings": []
 }
