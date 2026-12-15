@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-15T18:15:00.000542Z",
+ "generated_at": "2026-12-15T23:45:00.000565Z",
  "date_local": "2026-12-15",
  "games": [
   {
@@ -18,12 +18,12 @@
     "code": "SA"
    },
    "projection": {
-    "home_score": 108.5,
-    "away_score": 115.2
+    "home_score": 108.6,
+    "away_score": 114.8
    },
    "win_probability": {
-    "home": 0.3136,
-    "away": 0.6864
+    "home": 0.3265,
+    "away": 0.6735
    },
    "pick": {
     "market": "moneyline",
@@ -32,37 +32,36 @@
    },
    "data_warning": "Evan Mobley está en duda (questionable)",
    "spread": {
-    "home": 7.0,
-    "away": -7.0
+    "home": 6.0,
+    "away": -6.0
    },
-   "total_points": 223.7,
+   "total_points": 223.4,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
      -24.0,
-     11.0
+     12.0
     ],
     "total": [
      198.0,
-     250.0
+     249.0
     ]
    },
    "game_warnings": [
-    "Evan Mobley está en duda (questionable)",
-    "Dylan Harper está en duda (questionable)"
+    "Evan Mobley está en duda (questionable)"
    ],
    "warnings": [],
    "key_factors": [
     {
      "label": "Los 4 modelos",
      "favors": "away",
-     "detail": "4 de 4 modelos ven ganar a SA. Margen de SA: jugadores +6.0, Elo +7.3, equipo +7.7, cuatro factores +5.6.",
+     "detail": "4 de 4 modelos ven ganar a SA. Margen de SA: jugadores +5.3, Elo +7.3, equipo +7.7, cuatro factores +5.6.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "away",
-     "detail": "Con los minutos proyectados, la rotación de SA vale 7.8 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de SA vale 7.0 puntos más por partido.",
      "supports_pick": true
     },
     {
@@ -74,7 +73,7 @@
     {
      "label": "Bajas de SA",
      "favors": "home",
-     "detail": "Sin De'Aaron Fox, Keldon Johnson, Luke Kornet: SA pierde 1.1 puntos.",
+     "detail": "Sin De'Aaron Fox, Dylan Harper, Keldon Johnson: SA pierde 1.9 puntos.",
      "supports_pick": false
     }
    ]
