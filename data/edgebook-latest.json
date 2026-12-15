@@ -2,222 +2,9 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-14T23:45:00.000596Z",
+ "generated_at": "2026-12-15T00:15:00.000629Z",
  "date_local": "2026-12-14",
  "games": [
-  {
-   "league_game_id": "401910104",
-   "espn_game_id": "401910104",
-   "starts_at": "2026-12-15T00:00Z",
-   "home": {
-    "name": "Charlotte Hornets",
-    "code": "CHA"
-   },
-   "away": {
-    "name": "Toronto Raptors",
-    "code": "TOR"
-   },
-   "projection": {
-    "home_score": 106.3,
-    "away_score": 107.3
-   },
-   "win_probability": {
-    "home": 0.4687,
-    "away": 0.5313
-   },
-   "pick": {
-    "market": "moneyline",
-    "side": "away",
-    "label": "Toronto Raptors ML"
-   },
-   "data_warning": null,
-   "spread": {
-    "home": 2.0,
-    "away": -2.0
-   },
-   "total_points": 213.6,
-   "season": 2027,
-   "intervals_80": {
-    "home_margin": [
-     -19.0,
-     17.0
-    ],
-    "total": [
-     188.0,
-     239.0
-    ]
-   },
-   "game_warnings": [],
-   "warnings": [],
-   "key_factors": [
-    {
-     "label": "Los 4 modelos",
-     "favors": "away",
-     "detail": "4 de 4 modelos ven ganar a TOR. Margen de TOR: jugadores +0.2, Elo +1.0, equipo +2.8, cuatro factores +0.8.",
-     "supports_pick": true
-    },
-    {
-     "label": "Rotación",
-     "favors": "away",
-     "detail": "Con los minutos proyectados, la rotación de TOR vale 3.7 puntos más por partido.",
-     "supports_pick": true
-    },
-    {
-     "label": "Localía",
-     "favors": "home",
-     "detail": "Jugar en casa vale 1.6 puntos para CHA.",
-     "supports_pick": false
-    },
-    {
-     "label": "Descanso",
-     "favors": "home",
-     "detail": "TOR juega su segundo partido en dos noches: 1.8 puntos.",
-     "supports_pick": false
-    },
-    {
-     "label": "Bajas de TOR",
-     "favors": "home",
-     "detail": "Sin RJ Barrett, Kawhi Leonard, Collin Murray-Boyles: TOR pierde 2.3 puntos.",
-     "supports_pick": false
-    }
-   ]
-  },
-  {
-   "league_game_id": "401910105",
-   "espn_game_id": "401910105",
-   "starts_at": "2026-12-15T00:00Z",
-   "home": {
-    "name": "Detroit Pistons",
-    "code": "DET"
-   },
-   "away": {
-    "name": "Brooklyn Nets",
-    "code": "BKN"
-   },
-   "projection": {
-    "home_score": 115.3,
-    "away_score": 102.6
-   },
-   "win_probability": {
-    "home": 0.8221,
-    "away": 0.1779
-   },
-   "pick": {
-    "market": "moneyline",
-    "side": "home",
-    "label": "Detroit Pistons ML"
-   },
-   "data_warning": null,
-   "spread": {
-    "home": -13.0,
-    "away": 13.0
-   },
-   "total_points": 217.9,
-   "season": 2027,
-   "intervals_80": {
-    "home_margin": [
-     -6.0,
-     30.0
-    ],
-    "total": [
-     192.0,
-     243.0
-    ]
-   },
-   "game_warnings": [],
-   "warnings": [],
-   "key_factors": [
-    {
-     "label": "Los 4 modelos",
-     "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a DET. Margen de DET: jugadores +13.3, Elo +10.7, equipo +11.2, cuatro factores +12.5.",
-     "supports_pick": true
-    },
-    {
-     "label": "Rotación",
-     "favors": "home",
-     "detail": "Con los minutos proyectados, la rotación de DET vale 11.7 puntos más por partido.",
-     "supports_pick": true
-    },
-    {
-     "label": "Localía",
-     "favors": "home",
-     "detail": "Jugar en casa vale 1.7 puntos para DET.",
-     "supports_pick": true
-    }
-   ]
-  },
-  {
-   "league_game_id": "401910106",
-   "espn_game_id": "401910106",
-   "starts_at": "2026-12-15T00:00Z",
-   "home": {
-    "name": "Orlando Magic",
-    "code": "ORL"
-   },
-   "away": {
-    "name": "Philadelphia 76ers",
-    "code": "PHI"
-   },
-   "projection": {
-    "home_score": 107.6,
-    "away_score": 104.2
-   },
-   "win_probability": {
-    "home": 0.601,
-    "away": 0.399
-   },
-   "pick": {
-    "market": "moneyline",
-    "side": "home",
-    "label": "Orlando Magic ML"
-   },
-   "data_warning": null,
-   "spread": {
-    "home": -4.0,
-    "away": 4.0
-   },
-   "total_points": 211.8,
-   "season": 2027,
-   "intervals_80": {
-    "home_margin": [
-     -14.0,
-     21.0
-    ],
-    "total": [
-     186.0,
-     237.0
-    ]
-   },
-   "game_warnings": [],
-   "warnings": [],
-   "key_factors": [
-    {
-     "label": "Los 4 modelos",
-     "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a ORL. Margen de ORL: jugadores +4.2, Elo +2.8, equipo +2.0, cuatro factores +3.1.",
-     "supports_pick": true
-    },
-    {
-     "label": "Rotación",
-     "favors": "home",
-     "detail": "Con los minutos proyectados, la rotación de ORL vale 2.6 puntos más por partido.",
-     "supports_pick": true
-    },
-    {
-     "label": "Localía",
-     "favors": "home",
-     "detail": "Jugar en casa vale 1.7 puntos para ORL.",
-     "supports_pick": true
-    },
-    {
-     "label": "Bajas de PHI",
-     "favors": "home",
-     "detail": "Sin Jaylen Brown, Dean Wade: PHI pierde 0.9 puntos.",
-     "supports_pick": true
-    }
-   ]
-  },
   {
    "league_game_id": "401910107",
    "espn_game_id": "401910107",
@@ -379,50 +166,48 @@
     "code": "MIL"
    },
    "projection": {
-    "home_score": 122.2,
-    "away_score": 113.3
+    "home_score": 121.8,
+    "away_score": 113.8
    },
    "win_probability": {
-    "home": 0.7391,
-    "away": 0.2609
+    "home": 0.7178,
+    "away": 0.2822
    },
    "pick": {
     "market": "moneyline",
     "side": "home",
     "label": "Dallas Mavericks ML"
    },
-   "data_warning": "Kyrie Irving está en duda (doubtful)",
+   "data_warning": null,
    "spread": {
-    "home": -9.0,
-    "away": 9.0
+    "home": -8.0,
+    "away": 8.0
    },
    "total_points": 235.5,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
-     -10.0,
-     27.0
+     -11.0,
+     26.0
     ],
     "total": [
      210.0,
      261.0
     ]
    },
-   "game_warnings": [
-    "Kyrie Irving está en duda (doubtful)"
-   ],
+   "game_warnings": [],
    "warnings": [],
    "key_factors": [
     {
      "label": "Los 4 modelos",
      "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a DAL. Margen de DAL: jugadores +9.1, Elo +8.8, equipo +8.7, cuatro factores +8.3.",
+     "detail": "4 de 4 modelos ven ganar a DAL. Margen de DAL: jugadores +7.7, Elo +8.8, equipo +8.7, cuatro factores +8.3.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "home",
-     "detail": "Con los minutos proyectados, la rotación de DAL vale 7.3 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de DAL vale 5.9 puntos más por partido.",
      "supports_pick": true
     },
     {
@@ -434,7 +219,7 @@
     {
      "label": "Bajas de DAL",
      "favors": "away",
-     "detail": "Sin Sergio de Larrea, Dereck Lively II: DAL pierde 3.8 puntos.",
+     "detail": "Sin Sergio de Larrea, Kyrie Irving, Dereck Lively II: DAL pierde 5.2 puntos.",
      "supports_pick": false
     }
    ]
@@ -452,12 +237,12 @@
     "code": "GS"
    },
    "projection": {
-    "home_score": 111.7,
-    "away_score": 109.7
+    "home_score": 112.0,
+    "away_score": 110.0
    },
    "win_probability": {
-    "home": 0.5606,
-    "away": 0.4394
+    "home": 0.5592,
+    "away": 0.4408
    },
    "pick": {
     "market": "moneyline",
@@ -469,7 +254,7 @@
     "home": -3.0,
     "away": 3.0
    },
-   "total_points": 221.4,
+   "total_points": 221.9,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
@@ -477,8 +262,8 @@
      20.0
     ],
     "total": [
-     195.0,
-     247.0
+     196.0,
+     248.0
     ]
    },
    "game_warnings": [
@@ -520,11 +305,11 @@
    },
    "projection": {
     "home_score": 107.2,
-    "away_score": 106.6
+    "away_score": 106.7
    },
    "win_probability": {
-    "home": 0.5188,
-    "away": 0.4812
+    "home": 0.5148,
+    "away": 0.4852
    },
    "pick": {
     "market": "moneyline",
@@ -536,7 +321,7 @@
     "home": -1.0,
     "away": 1.0
    },
-   "total_points": 213.9,
+   "total_points": 213.8,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
@@ -549,15 +334,14 @@
     ]
    },
    "game_warnings": [
-    "Alperen Sengun está en duda (questionable)",
-    "Jalen Brunson está en duda (questionable)"
+    "Alperen Sengun está en duda (questionable)"
    ],
    "warnings": [],
    "key_factors": [
     {
      "label": "Los 4 modelos",
      "favors": "home",
-     "detail": "3 de 4 modelos ven ganar a HOU. Margen de HOU: jugadores -0.9, Elo +4.1, equipo +3.6, cuatro factores +2.8.",
+     "detail": "3 de 4 modelos ven ganar a HOU. Margen de HOU: jugadores -1.1, Elo +4.1, equipo +3.6, cuatro factores +2.8.",
      "supports_pick": true
     },
     {
@@ -569,7 +353,7 @@
     {
      "label": "Rotación",
      "favors": "away",
-     "detail": "Con los minutos proyectados, la rotación de NY vale 0.7 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de NY vale 0.9 puntos más por partido.",
      "supports_pick": false
     },
     {
@@ -581,7 +365,7 @@
     {
      "label": "Bajas de HOU",
      "favors": "away",
-     "detail": "Sin Fred VanVleet: HOU pierde 1.4 puntos.",
+     "detail": "Sin Fred VanVleet: HOU pierde 1.6 puntos.",
      "supports_pick": false
     }
    ]
@@ -803,6 +587,221 @@
      "favors": "away",
      "detail": "Sin Luka Doncic: LAL pierde 2.3 puntos.",
      "supports_pick": false
+    }
+   ]
+  },
+  {
+   "league_game_id": "401910104",
+   "espn_game_id": "401910104",
+   "starts_at": "2026-12-15T00:00Z",
+   "home": {
+    "name": "Charlotte Hornets",
+    "code": "CHA"
+   },
+   "away": {
+    "name": "Toronto Raptors",
+    "code": "TOR"
+   },
+   "projection": {
+    "home_score": 106.3,
+    "away_score": 107.3
+   },
+   "win_probability": {
+    "home": 0.4687,
+    "away": 0.5313
+   },
+   "pick": {
+    "market": "moneyline",
+    "side": "away",
+    "label": "Toronto Raptors ML"
+   },
+   "data_warning": null,
+   "spread": {
+    "home": 2.0,
+    "away": -2.0
+   },
+   "total_points": 213.6,
+   "season": 2027,
+   "intervals_80": {
+    "home_margin": [
+     -19.0,
+     17.0
+    ],
+    "total": [
+     188.0,
+     239.0
+    ]
+   },
+   "game_warnings": [],
+   "warnings": [],
+   "key_factors": [
+    {
+     "label": "Los 4 modelos",
+     "favors": "away",
+     "detail": "4 de 4 modelos ven ganar a TOR. Margen de TOR: jugadores +0.2, Elo +1.0, equipo +2.8, cuatro factores +0.8.",
+     "supports_pick": true
+    },
+    {
+     "label": "Rotación",
+     "favors": "away",
+     "detail": "Con los minutos proyectados, la rotación de TOR vale 3.7 puntos más por partido.",
+     "supports_pick": true
+    },
+    {
+     "label": "Localía",
+     "favors": "home",
+     "detail": "Jugar en casa vale 1.6 puntos para CHA.",
+     "supports_pick": false
+    },
+    {
+     "label": "Descanso",
+     "favors": "home",
+     "detail": "TOR juega su segundo partido en dos noches: 1.8 puntos.",
+     "supports_pick": false
+    },
+    {
+     "label": "Bajas de TOR",
+     "favors": "home",
+     "detail": "Sin RJ Barrett, Kawhi Leonard, Collin Murray-Boyles: TOR pierde 2.3 puntos.",
+     "supports_pick": false
+    }
+   ]
+  },
+  {
+   "league_game_id": "401910105",
+   "espn_game_id": "401910105",
+   "starts_at": "2026-12-15T00:00Z",
+   "home": {
+    "name": "Detroit Pistons",
+    "code": "DET"
+   },
+   "away": {
+    "name": "Brooklyn Nets",
+    "code": "BKN"
+   },
+   "projection": {
+    "home_score": 115.3,
+    "away_score": 102.6
+   },
+   "win_probability": {
+    "home": 0.8221,
+    "away": 0.1779
+   },
+   "pick": {
+    "market": "moneyline",
+    "side": "home",
+    "label": "Detroit Pistons ML"
+   },
+   "data_warning": null,
+   "spread": {
+    "home": -13.0,
+    "away": 13.0
+   },
+   "total_points": 217.9,
+   "season": 2027,
+   "intervals_80": {
+    "home_margin": [
+     -6.0,
+     30.0
+    ],
+    "total": [
+     192.0,
+     243.0
+    ]
+   },
+   "game_warnings": [],
+   "warnings": [],
+   "key_factors": [
+    {
+     "label": "Los 4 modelos",
+     "favors": "home",
+     "detail": "4 de 4 modelos ven ganar a DET. Margen de DET: jugadores +13.3, Elo +10.7, equipo +11.2, cuatro factores +12.5.",
+     "supports_pick": true
+    },
+    {
+     "label": "Rotación",
+     "favors": "home",
+     "detail": "Con los minutos proyectados, la rotación de DET vale 11.7 puntos más por partido.",
+     "supports_pick": true
+    },
+    {
+     "label": "Localía",
+     "favors": "home",
+     "detail": "Jugar en casa vale 1.7 puntos para DET.",
+     "supports_pick": true
+    }
+   ]
+  },
+  {
+   "league_game_id": "401910106",
+   "espn_game_id": "401910106",
+   "starts_at": "2026-12-15T00:00Z",
+   "home": {
+    "name": "Orlando Magic",
+    "code": "ORL"
+   },
+   "away": {
+    "name": "Philadelphia 76ers",
+    "code": "PHI"
+   },
+   "projection": {
+    "home_score": 107.7,
+    "away_score": 104.2
+   },
+   "win_probability": {
+    "home": 0.5999,
+    "away": 0.4001
+   },
+   "pick": {
+    "market": "moneyline",
+    "side": "home",
+    "label": "Orlando Magic ML"
+   },
+   "data_warning": "Dominick Barlow está en duda (probable)",
+   "spread": {
+    "home": -4.0,
+    "away": 4.0
+   },
+   "total_points": 211.8,
+   "season": 2027,
+   "intervals_80": {
+    "home_margin": [
+     -14.0,
+     21.0
+    ],
+    "total": [
+     186.0,
+     238.0
+    ]
+   },
+   "game_warnings": [
+    "Dominick Barlow está en duda (probable)"
+   ],
+   "warnings": [],
+   "key_factors": [
+    {
+     "label": "Los 4 modelos",
+     "favors": "home",
+     "detail": "4 de 4 modelos ven ganar a ORL. Margen de ORL: jugadores +4.2, Elo +2.8, equipo +2.0, cuatro factores +3.1.",
+     "supports_pick": true
+    },
+    {
+     "label": "Rotación",
+     "favors": "home",
+     "detail": "Con los minutos proyectados, la rotación de ORL vale 2.5 puntos más por partido.",
+     "supports_pick": true
+    },
+    {
+     "label": "Localía",
+     "favors": "home",
+     "detail": "Jugar en casa vale 1.7 puntos para ORL.",
+     "supports_pick": true
+    },
+    {
+     "label": "Bajas de PHI",
+     "favors": "home",
+     "detail": "Sin Jaylen Brown, Dean Wade: PHI pierde 0.8 puntos.",
+     "supports_pick": true
     }
    ]
   }
