@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-15T05:15:00.000490Z",
+ "generated_at": "2026-12-15T05:45:00.000613Z",
  "date_local": "2026-12-15",
  "games": [
   {
@@ -95,8 +95,8 @@
     "away_score": 116.4
    },
    "win_probability": {
-    "home": 0.5068,
-    "away": 0.4932
+    "home": 0.507,
+    "away": 0.493
    },
    "pick": {
     "market": "moneyline",
@@ -108,15 +108,15 @@
     "home": -1.0,
     "away": 1.0
    },
-   "total_points": 233.0,
+   "total_points": 233.1,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
-     -17.0,
+     -18.0,
      18.0
     ],
     "total": [
-     207.0,
+     208.0,
      259.0
     ]
    },
@@ -147,7 +147,7 @@
     {
      "label": "Bajas de POR",
      "favors": "away",
-     "detail": "Sin Jrue Holiday, Vit Krejci, Shaedon Sharpe: POR pierde 2.5 puntos.",
+     "detail": "Sin Jrue Holiday, Vit Krejci, Shaedon Sharpe: POR pierde 2.4 puntos.",
      "supports_pick": false
     }
    ]
