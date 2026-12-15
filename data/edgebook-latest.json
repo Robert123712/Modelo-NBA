@@ -2,86 +2,9 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-15T01:15:00.000565Z",
+ "generated_at": "2026-12-15T01:45:00.000606Z",
  "date_local": "2026-12-14",
  "games": [
-  {
-   "league_game_id": "401910111",
-   "espn_game_id": "401910111",
-   "starts_at": "2026-12-15T01:30Z",
-   "home": {
-    "name": "Houston Rockets",
-    "code": "HOU"
-   },
-   "away": {
-    "name": "New York Knicks",
-    "code": "NY"
-   },
-   "projection": {
-    "home_score": 106.9,
-    "away_score": 106.9
-   },
-   "win_probability": {
-    "home": 0.503,
-    "away": 0.497
-   },
-   "pick": {
-    "market": "moneyline",
-    "side": "home",
-    "label": "Houston Rockets ML"
-   },
-   "data_warning": null,
-   "spread": {
-    "home": -1.0,
-    "away": 1.0
-   },
-   "total_points": 213.8,
-   "season": 2027,
-   "intervals_80": {
-    "home_margin": [
-     -18.0,
-     18.0
-    ],
-    "total": [
-     188.0,
-     240.0
-    ]
-   },
-   "game_warnings": [],
-   "warnings": [],
-   "key_factors": [
-    {
-     "label": "Los 4 modelos",
-     "favors": "home",
-     "detail": "3 de 4 modelos ven ganar a HOU. Margen de HOU: jugadores -1.7, Elo +4.1, equipo +3.6, cuatro factores +2.8.",
-     "supports_pick": true
-    },
-    {
-     "label": "Localía",
-     "favors": "home",
-     "detail": "Jugar en casa vale 1.6 puntos para HOU.",
-     "supports_pick": true
-    },
-    {
-     "label": "Rotación",
-     "favors": "away",
-     "detail": "Con los minutos proyectados, la rotación de NY vale 1.6 puntos más por partido.",
-     "supports_pick": false
-    },
-    {
-     "label": "Descanso",
-     "favors": "away",
-     "detail": "HOU juega su segundo partido en dos noches: 1.8 puntos.",
-     "supports_pick": false
-    },
-    {
-     "label": "Bajas de HOU",
-     "favors": "away",
-     "detail": "Sin Alperen Sengun, Fred VanVleet: HOU pierde 2.2 puntos.",
-     "supports_pick": false
-    }
-   ]
-  },
   {
    "league_game_id": "401910112",
    "espn_game_id": "401910112",
@@ -160,24 +83,24 @@
     "code": "MIN"
    },
    "projection": {
-    "home_score": 108.0,
-    "away_score": 116.2
+    "home_score": 107.7,
+    "away_score": 116.0
    },
    "win_probability": {
-    "home": 0.2804,
-    "away": 0.7196
+    "home": 0.2782,
+    "away": 0.7218
    },
    "pick": {
     "market": "moneyline",
     "side": "away",
     "label": "Minnesota Timberwolves ML"
    },
-   "data_warning": "Jaren Jackson Jr. está en duda (questionable)",
+   "data_warning": null,
    "spread": {
     "home": 8.0,
     "away": -8.0
    },
-   "total_points": 224.3,
+   "total_points": 223.8,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
@@ -185,31 +108,29 @@
      10.0
     ],
     "total": [
-     199.0,
+     198.0,
      250.0
     ]
    },
-   "game_warnings": [
-    "Jaren Jackson Jr. está en duda (questionable)"
-   ],
+   "game_warnings": [],
    "warnings": [],
    "key_factors": [
     {
      "label": "Los 4 modelos",
      "favors": "away",
-     "detail": "4 de 4 modelos ven ganar a MIN. Margen de MIN: jugadores +8.6, Elo +7.4, equipo +7.7, cuatro factores +7.9.",
+     "detail": "4 de 4 modelos ven ganar a MIN. Margen de MIN: jugadores +8.7, Elo +7.4, equipo +7.7, cuatro factores +7.9.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "away",
-     "detail": "Con los minutos proyectados, la rotación de MIN vale 10.3 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de MIN vale 10.4 puntos más por partido.",
      "supports_pick": true
     },
     {
      "label": "Bajas de UTAH",
      "favors": "away",
-     "detail": "Sin Josh Green: UTAH pierde 1.9 puntos.",
+     "detail": "Sin Josh Green: UTAH pierde 2.0 puntos.",
      "supports_pick": true
     },
     {
@@ -798,6 +719,85 @@
      "label": "Bajas de MEM",
      "favors": "away",
      "detail": "Sin Cameron Boozer, GG Jackson, Ty Jerome: MEM pierde 1.2 puntos.",
+     "supports_pick": false
+    }
+   ]
+  },
+  {
+   "league_game_id": "401910111",
+   "espn_game_id": "401910111",
+   "starts_at": "2026-12-15T01:30Z",
+   "home": {
+    "name": "Houston Rockets",
+    "code": "HOU"
+   },
+   "away": {
+    "name": "New York Knicks",
+    "code": "NY"
+   },
+   "projection": {
+    "home_score": 107.2,
+    "away_score": 106.7
+   },
+   "win_probability": {
+    "home": 0.5148,
+    "away": 0.4852
+   },
+   "pick": {
+    "market": "moneyline",
+    "side": "home",
+    "label": "Houston Rockets ML"
+   },
+   "data_warning": "Alperen Sengun está en duda (questionable)",
+   "spread": {
+    "home": -1.0,
+    "away": 1.0
+   },
+   "total_points": 213.8,
+   "season": 2027,
+   "intervals_80": {
+    "home_margin": [
+     -17.0,
+     18.0
+    ],
+    "total": [
+     188.0,
+     240.0
+    ]
+   },
+   "game_warnings": [
+    "Alperen Sengun está en duda (questionable)"
+   ],
+   "warnings": [],
+   "key_factors": [
+    {
+     "label": "Los 4 modelos",
+     "favors": "home",
+     "detail": "3 de 4 modelos ven ganar a HOU. Margen de HOU: jugadores -1.1, Elo +4.1, equipo +3.6, cuatro factores +2.8.",
+     "supports_pick": true
+    },
+    {
+     "label": "Localía",
+     "favors": "home",
+     "detail": "Jugar en casa vale 1.6 puntos para HOU.",
+     "supports_pick": true
+    },
+    {
+     "label": "Rotación",
+     "favors": "away",
+     "detail": "Con los minutos proyectados, la rotación de NY vale 0.9 puntos más por partido.",
+     "supports_pick": false
+    },
+    {
+     "label": "Descanso",
+     "favors": "away",
+     "detail": "HOU juega su segundo partido en dos noches: 1.8 puntos.",
+     "supports_pick": false
+    },
+    {
+     "label": "Bajas de HOU",
+     "favors": "away",
+     "detail": "Sin Fred VanVleet: HOU pierde 1.6 puntos.",
      "supports_pick": false
     }
    ]
