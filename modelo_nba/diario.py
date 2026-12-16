@@ -452,7 +452,7 @@ def registrar(salida: Path, fecha: str, registro: list[dict], ahora: pd.Timestam
     return oficiales
 
 
-def registrar_pregame(salida: Path, fecha: str, detalle: list[dict], ahora: pd.Timestamp, hora_reporte=None) -> dict:
+def registrar_pregame(salida: Path, fecha: str, detalle: list[dict], ahora: pd.Timestamp, hora_reporte=None, *, reloj=None) -> dict:
     """Registro independiente: primera simulacion completa dentro de T-15, nunca en vivo.
 
     No modifica las oficiales historicas de T-60. Si no hay una corrida elegible,
@@ -470,7 +470,7 @@ def registrar_pregame(salida: Path, fecha: str, detalle: list[dict], ahora: pd.T
             continue
         if not all(juego.get("props", {}).get(lado) for lado in ("home", "away")):
             continue
-        finalizado = pd.Timestamp.now(tz="UTC")
+        finalizado = reloj() if reloj is not None else pd.Timestamp.now(tz="UTC")
         if finalizado >= inicio:
             continue
         guardado[gid] = {"model_version": VERSION, "generated_at": ahora.isoformat(),
