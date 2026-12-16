@@ -2,80 +2,9 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-16T03:45:00.000583Z",
+ "generated_at": "2026-12-16T04:15:00.000570Z",
  "date_local": "2026-12-15",
  "games": [
-  {
-   "league_game_id": "401910116",
-   "espn_game_id": "401910116",
-   "starts_at": "2026-12-16T04:00Z",
-   "home": {
-    "name": "Portland Trail Blazers",
-    "code": "POR"
-   },
-   "away": {
-    "name": "Denver Nuggets",
-    "code": "DEN"
-   },
-   "projection": {
-    "home_score": 115.9,
-    "away_score": 116.1
-   },
-   "win_probability": {
-    "home": 0.4931,
-    "away": 0.5069
-   },
-   "pick": {
-    "market": "moneyline",
-    "side": "away",
-    "label": "Denver Nuggets ML"
-   },
-   "data_warning": null,
-   "spread": {
-    "home": 1.0,
-    "away": -1.0
-   },
-   "total_points": 232.0,
-   "season": 2027,
-   "intervals_80": {
-    "home_margin": [
-     -18.0,
-     18.0
-    ],
-    "total": [
-     206.0,
-     258.0
-    ]
-   },
-   "game_warnings": [],
-   "warnings": [],
-   "key_factors": [
-    {
-     "label": "Los 4 modelos",
-     "favors": "home",
-     "detail": "3 de 4 modelos ven ganar a POR. Margen de POR: jugadores -1.7, Elo +3.1, equipo +3.1, cuatro factores +1.4.",
-     "supports_pick": false
-    },
-    {
-     "label": "Rotación",
-     "favors": "away",
-     "detail": "Con los minutos proyectados, la rotación de DEN vale 3.5 puntos más por partido.",
-     "supports_pick": true
-    },
-    {
-     "label": "Bajas de POR",
-     "favors": "away",
-     "detail": "Sin Jrue Holiday, Vit Krejci, Damian Lillard: POR pierde 3.2 puntos.",
-     "supports_pick": true
-    },
-    {
-     "label": "Localía",
-     "favors": "home",
-     "detail": "Jugar en casa vale 1.8 puntos para POR.",
-     "supports_pick": false
-    }
-   ]
-  },
   {
    "league_game_id": "401910115",
    "espn_game_id": "401910115",
@@ -145,6 +74,79 @@
      "label": "Bajas de SA",
      "favors": "home",
      "detail": "Sin De'Aaron Fox, Dylan Harper, Keldon Johnson: SA pierde 1.9 puntos.",
+     "supports_pick": false
+    }
+   ]
+  },
+  {
+   "league_game_id": "401910116",
+   "espn_game_id": "401910116",
+   "starts_at": "2026-12-16T04:00Z",
+   "home": {
+    "name": "Portland Trail Blazers",
+    "code": "POR"
+   },
+   "away": {
+    "name": "Denver Nuggets",
+    "code": "DEN"
+   },
+   "projection": {
+    "home_score": 116.1,
+    "away_score": 116.5
+   },
+   "win_probability": {
+    "home": 0.4899,
+    "away": 0.5101
+   },
+   "pick": {
+    "market": "moneyline",
+    "side": "away",
+    "label": "Denver Nuggets ML"
+   },
+   "data_warning": "Toumani Camara está en duda (questionable)",
+   "spread": {
+    "home": 1.0,
+    "away": -1.0
+   },
+   "total_points": 232.6,
+   "season": 2027,
+   "intervals_80": {
+    "home_margin": [
+     -18.0,
+     18.0
+    ],
+    "total": [
+     207.0,
+     258.0
+    ]
+   },
+   "game_warnings": [
+    "Toumani Camara está en duda (questionable)"
+   ],
+   "warnings": [],
+   "key_factors": [
+    {
+     "label": "Los 4 modelos",
+     "favors": "home",
+     "detail": "3 de 4 modelos ven ganar a POR. Margen de POR: jugadores -1.9, Elo +3.1, equipo +3.1, cuatro factores +1.4.",
+     "supports_pick": false
+    },
+    {
+     "label": "Rotación",
+     "favors": "away",
+     "detail": "Con los minutos proyectados, la rotación de DEN vale 3.7 puntos más por partido.",
+     "supports_pick": true
+    },
+    {
+     "label": "Bajas de POR",
+     "favors": "away",
+     "detail": "Sin Jrue Holiday, Vit Krejci, Damian Lillard: POR pierde 3.3 puntos.",
+     "supports_pick": true
+    },
+    {
+     "label": "Localía",
+     "favors": "home",
+     "detail": "Jugar en casa vale 1.8 puntos para POR.",
      "supports_pick": false
     }
    ]
