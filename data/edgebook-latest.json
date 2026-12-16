@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-16T18:15:00.000572Z",
+ "generated_at": "2026-12-16T18:45:00.000622Z",
  "date_local": "2026-12-16",
  "games": [
   {
@@ -379,15 +379,15 @@
     "away_score": 114.0
    },
    "win_probability": {
-    "home": 0.4009,
-    "away": 0.5991
+    "home": 0.4011,
+    "away": 0.5989
    },
    "pick": {
     "market": "moneyline",
     "side": "away",
     "label": "Dallas Mavericks ML"
    },
-   "data_warning": "Day'Ron Sharpe está en duda (probable)",
+   "data_warning": null,
    "spread": {
     "home": 4.0,
     "away": -4.0
@@ -404,9 +404,7 @@
      251.0
     ]
    },
-   "game_warnings": [
-    "Day'Ron Sharpe está en duda (probable)"
-   ],
+   "game_warnings": [],
    "warnings": [],
    "key_factors": [
     {
@@ -418,7 +416,7 @@
     {
      "label": "Rotación",
      "favors": "away",
-     "detail": "Con los minutos proyectados, la rotación de DAL vale 5.5 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de DAL vale 5.4 puntos más por partido.",
      "supports_pick": true
     },
     {
@@ -448,12 +446,12 @@
     "code": "SA"
    },
    "projection": {
-    "home_score": 106.8,
-    "away_score": 110.6
+    "home_score": 108.8,
+    "away_score": 110.9
    },
    "win_probability": {
-    "home": 0.3852,
-    "away": 0.6148
+    "home": 0.4355,
+    "away": 0.5645
    },
    "pick": {
     "market": "moneyline",
@@ -462,44 +460,39 @@
    },
    "data_warning": "Jamison Battle está en duda (questionable)",
    "spread": {
-    "home": 4.0,
-    "away": -4.0
+    "home": 3.0,
+    "away": -3.0
    },
-   "total_points": 217.5,
+   "total_points": 219.7,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
-     -22.0,
-     14.0
+     -20.0,
+     16.0
     ],
     "total": [
-     192.0,
-     243.0
+     194.0,
+     246.0
     ]
    },
    "game_warnings": [
     "Jamison Battle está en duda (questionable)",
     "Collin Murray-Boyles está en duda (questionable)",
-    "Dylan Harper está en duda (day-to-day)"
+    "Dylan Harper está en duda (questionable)",
+    "Victor Wembanyama está en duda (questionable)"
    ],
    "warnings": [],
    "key_factors": [
     {
      "label": "Los 4 modelos",
      "favors": "away",
-     "detail": "4 de 4 modelos ven ganar a SA. Margen de SA: jugadores +3.1, Elo +6.3, equipo +5.2, cuatro factores +2.5.",
+     "detail": "4 de 4 modelos ven ganar a SA. Margen de SA: jugadores +0.5, Elo +6.3, equipo +5.2, cuatro factores +2.5.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "away",
-     "detail": "Con los minutos proyectados, la rotación de SA vale 6.6 puntos más por partido.",
-     "supports_pick": true
-    },
-    {
-     "label": "Bajas de TOR",
-     "favors": "away",
-     "detail": "Sin Kawhi Leonard: TOR pierde 2.3 puntos.",
+     "detail": "Con los minutos proyectados, la rotación de SA vale 4.1 puntos más por partido.",
      "supports_pick": true
     },
     {
@@ -742,12 +735,12 @@
     "code": "SAC"
    },
    "projection": {
-    "home_score": 118.1,
-    "away_score": 104.1
+    "home_score": 117.8,
+    "away_score": 103.8
    },
    "win_probability": {
-    "home": 0.8477,
-    "away": 0.1523
+    "home": 0.8466,
+    "away": 0.1534
    },
    "pick": {
     "market": "moneyline",
@@ -759,7 +752,7 @@
     "home": -14.0,
     "away": 14.0
    },
-   "total_points": 222.2,
+   "total_points": 221.6,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
@@ -767,26 +760,25 @@
      31.0
     ],
     "total": [
-     197.0,
-     248.0
+     196.0,
+     247.0
     ]
    },
    "game_warnings": [
-    "Isaiah Hartenstein está en duda (questionable)",
-    "Keegan Murray está en duda (questionable)"
+    "Isaiah Hartenstein está en duda (questionable)"
    ],
    "warnings": [],
    "key_factors": [
     {
      "label": "Los 4 modelos",
      "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a OKC. Margen de OKC: jugadores +13.8, Elo +12.7, equipo +14.5, cuatro factores +14.0.",
+     "detail": "4 de 4 modelos ven ganar a OKC. Margen de OKC: jugadores +13.7, Elo +12.7, equipo +14.5, cuatro factores +14.0.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "home",
-     "detail": "Con los minutos proyectados, la rotación de OKC vale 12.0 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de OKC vale 11.9 puntos más por partido.",
      "supports_pick": true
     },
     {
@@ -798,7 +790,7 @@
     {
      "label": "Bajas de OKC",
      "favors": "away",
-     "detail": "Sin Chet Holmgren, Cason Wallace, Jalen Williams: OKC pierde 3.7 puntos.",
+     "detail": "Sin Chet Holmgren, Cason Wallace, Jalen Williams: OKC pierde 3.8 puntos.",
      "supports_pick": false
     }
    ]
@@ -816,12 +808,12 @@
     "code": "MIL"
    },
    "projection": {
-    "home_score": 123.9,
-    "away_score": 108.4
+    "home_score": 124.0,
+    "away_score": 108.3
    },
    "win_probability": {
-    "home": 0.8725,
-    "away": 0.1275
+    "home": 0.8743,
+    "away": 0.1257
    },
    "pick": {
     "market": "moneyline",
@@ -833,7 +825,7 @@
     "home": -16.0,
     "away": 16.0
    },
-   "total_points": 232.3,
+   "total_points": 232.4,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
@@ -846,22 +838,20 @@
     ]
    },
    "game_warnings": [
-    "Alperen Sengun está en duda (questionable)",
-    "Nate Ament está en duda (questionable)",
-    "Kyle Kuzma está en duda (probable)"
+    "Alperen Sengun está en duda (questionable)"
    ],
    "warnings": [],
    "key_factors": [
     {
      "label": "Los 4 modelos",
      "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a HOU. Margen de HOU: jugadores +15.9, Elo +13.5, equipo +15.0, cuatro factores +14.2.",
+     "detail": "4 de 4 modelos ven ganar a HOU. Margen de HOU: jugadores +16.0, Elo +13.5, equipo +15.0, cuatro factores +14.2.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "home",
-     "detail": "Con los minutos proyectados, la rotación de HOU vale 14.1 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de HOU vale 14.3 puntos más por partido.",
      "supports_pick": true
     },
     {
