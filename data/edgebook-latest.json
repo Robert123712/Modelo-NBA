@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-16T18:45:00.000622Z",
+ "generated_at": "2026-12-16T19:45:00.000568Z",
  "date_local": "2026-12-16",
  "games": [
   {
@@ -875,37 +875,37 @@
     "code": "LAL"
    },
    "projection": {
-    "home_score": 113.9,
-    "away_score": 109.5
+    "home_score": 114.1,
+    "away_score": 109.0
    },
    "win_probability": {
-    "home": 0.6224,
-    "away": 0.3776
+    "home": 0.638,
+    "away": 0.362
    },
    "pick": {
     "market": "moneyline",
     "side": "home",
     "label": "Minnesota Timberwolves ML"
    },
-   "data_warning": "Terrence Shannon Jr. está en duda (questionable)",
+   "data_warning": "Bones Hyland está en duda (questionable)",
    "spread": {
     "home": -5.0,
     "away": 5.0
    },
-   "total_points": 223.4,
+   "total_points": 223.1,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
-     -14.0,
-     22.0
+     -13.0,
+     23.0
     ],
     "total": [
-     198.0,
+     197.0,
      249.0
     ]
    },
    "game_warnings": [
-    "Terrence Shannon Jr. está en duda (questionable)",
+    "Bones Hyland está en duda (questionable)",
     "Luka Doncic está en duda (questionable)"
    ],
    "warnings": [],
@@ -913,13 +913,13 @@
     {
      "label": "Los 4 modelos",
      "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a MIN. Margen de MIN: jugadores +4.5, Elo +3.2, equipo +3.7, cuatro factores +2.8.",
+     "detail": "4 de 4 modelos ven ganar a MIN. Margen de MIN: jugadores +5.4, Elo +3.2, equipo +3.7, cuatro factores +2.8.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "home",
-     "detail": "Con los minutos proyectados, la rotación de MIN vale 2.7 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de MIN vale 3.7 puntos más por partido.",
      "supports_pick": true
     },
     {
