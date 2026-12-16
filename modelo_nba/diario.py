@@ -26,6 +26,7 @@ from .simulador import simular
 
 ET = "America/New_York"
 ANTICIPACION_OFICIAL = dt.timedelta(minutes=60)
+VENTANA_PREGAME = dt.timedelta(minutes=15)
 DATA = Path("data")
 BAJA_RECIENTE = pd.Timedelta(days=15)
 # Sin historial y sin draft (two-way, contrato de 10 dias): casi no juegan.
@@ -384,6 +385,8 @@ def predecir(
 
     fecha_s = fecha.isoformat()
     if registrar_oficial:
+        registrar_pregame(salida, fecha_s, detalle, ahora, hora_reporte)
+    if registrar_oficial:
         oficiales = registrar(salida, fecha_s, registro, ahora)
     # Seguimiento de props: las oficiales de dias pasados contra su box score.
     try:
@@ -447,3 +450,32 @@ def registrar(salida: Path, fecha: str, registro: list[dict], ahora: pd.Timestam
             oficiales[gid] = dict(r, tardia=True)
     emitir.escribir_si_cambia(ruta, oficiales)
     return oficiales
+
+
+def registrar_pregame(salida: Path, fecha: str, detalle: list[dict], ahora: pd.Timestamp, hora_reporte=None) -> dict:
+    """Registro independiente: primera simulacion completa dentro de T-15, nunca en vivo.
+
+    No modifica las oficiales historicas de T-60. Si no hay una corrida elegible,
+    no se fabrica una prediccion ni se reutiliza una corrida vieja.
+    """
+    ruta = salida / "pregame" / f"{fecha}.json"
+    guardado = json.loads(ruta.read_text()) if ruta.exists() else {}
+    for juego in detalle:
+        gid = str(juego["game_id"])
+        inicio = pd.Timestamp(juego["starts_at"])
+        restante = inicio - ahora
+        if gid in guardado or not dt.timedelta(0) < restante <= VENTANA_PREGAME:
+            continue
+        if not all(juego.get("alineacion", {}).get(lado) == "Confirmed" for lado in ("home", "away")):
+            continue
+        if not all(juego.get("props", {}).get(lado) for lado in ("home", "away")):
+            continue
+        finalizado = pd.Timestamp.now(tz="UTC")
+        if finalizado >= inicio:
+            continue
+        guardado[gid] = {"model_version": VERSION, "generated_at": ahora.isoformat(),
+                          "locked_at": finalizado.isoformat(), "reporte_lesiones": hora_reporte,
+                          "game": juego}
+    if guardado:
+        emitir.escribir_si_cambia(ruta, guardado, compacto=True)
+    return guardado
