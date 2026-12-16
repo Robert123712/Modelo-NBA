@@ -1,4 +1,4 @@
-"""Vigilante: corre la prediccion a :15 y :45 dentro de un mismo job de Actions.
+"""Vigilante: corre la prediccion cada cinco minutos dentro de un mismo job de Actions.
 
 GitHub no garantiza los cron: en este repo dispara el programado solo 3-4 veces
 al dia, a horas irregulares, y la regla de la oficial (ultima corrida con 60
@@ -27,12 +27,12 @@ import pandas as pd
 
 ET = "America/New_York"
 DURACION = dt.timedelta(hours=5, minutes=15)
-TURNOS = (15, 45)
+TURNOS = tuple(range(0, 60, 5))
 FALLAS_MAXIMAS = 3
 
 
 def siguiente_turno(ahora: pd.Timestamp) -> pd.Timestamp:
-    """El siguiente :15 o :45 estrictamente despues de `ahora`."""
+    """El siguiente turno de cinco minutos estrictamente despues de `ahora`."""
     base = ahora.floor("h")
     for h in (0, 1):
         for m in TURNOS:

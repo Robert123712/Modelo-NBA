@@ -32,10 +32,10 @@ def test_turnos_del_vigilante():
     from modelo_nba.vigilante import en_ventana, siguiente_turno
 
     t = lambda s: pd.Timestamp(s)
-    assert siguiente_turno(t("2026-10-21T22:00Z")) == t("2026-10-21T22:15Z")
-    assert siguiente_turno(t("2026-10-21T22:15Z")) == t("2026-10-21T22:45Z")
-    assert siguiente_turno(t("2026-10-21T22:50Z")) == t("2026-10-21T23:15Z")
-    assert siguiente_turno(t("2026-10-21T23:59Z")) == t("2026-10-22T00:15Z")
+    assert siguiente_turno(t("2026-10-21T22:00Z")) == t("2026-10-21T22:05Z")
+    assert siguiente_turno(t("2026-10-21T22:15Z")) == t("2026-10-21T22:20Z")
+    assert siguiente_turno(t("2026-10-21T22:50Z")) == t("2026-10-21T22:55Z")
+    assert siguiente_turno(t("2026-10-21T23:59Z")) == t("2026-10-22T00:00Z")
     # 19:00 ET dentro; 05:00 ET fuera; 01:30 ET (noche del partido tardio) dentro.
     assert en_ventana(t("2026-10-21T23:00Z"))
     assert not en_ventana(t("2026-10-22T09:00Z"))
