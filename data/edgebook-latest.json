@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-16T15:15:00.563611Z",
+ "generated_at": "2026-12-16T15:45:00.000511Z",
  "date_local": "2026-12-16",
  "games": [
   {
@@ -817,12 +817,12 @@
     "code": "MIL"
    },
    "projection": {
-    "home_score": 124.4,
-    "away_score": 108.5
+    "home_score": 124.5,
+    "away_score": 108.3
    },
    "win_probability": {
-    "home": 0.8772,
-    "away": 0.1228
+    "home": 0.8829,
+    "away": 0.1171
    },
    "pick": {
     "market": "moneyline",
@@ -834,7 +834,7 @@
     "home": -16.0,
     "away": 16.0
    },
-   "total_points": 232.9,
+   "total_points": 232.8,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
@@ -843,7 +843,7 @@
     ],
     "total": [
      207.0,
-     259.0
+     258.0
     ]
    },
    "game_warnings": [
@@ -856,19 +856,25 @@
     {
      "label": "Los 4 modelos",
      "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a HOU. Margen de HOU: jugadores +16.3, Elo +13.5, equipo +15.0, cuatro factores +14.2.",
+     "detail": "4 de 4 modelos ven ganar a HOU. Margen de HOU: jugadores +16.9, Elo +13.5, equipo +15.0, cuatro factores +14.2.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "home",
-     "detail": "Con los minutos proyectados, la rotación de HOU vale 14.5 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de HOU vale 15.1 puntos más por partido.",
      "supports_pick": true
     },
     {
      "label": "Localía",
      "favors": "home",
      "detail": "Jugar en casa vale 1.8 puntos para HOU.",
+     "supports_pick": true
+    },
+    {
+     "label": "Bajas de MIL",
+     "favors": "home",
+     "detail": "Sin Kasparas Jakucionis, Jaime Jaquez Jr., Myles Turner: MIL pierde 0.7 puntos.",
      "supports_pick": true
     }
    ]
