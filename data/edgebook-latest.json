@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-16T17:15:00.000555Z",
+ "generated_at": "2026-12-16T17:45:00.000623Z",
  "date_local": "2026-12-16",
  "games": [
   {
@@ -18,12 +18,12 @@
     "code": "WSH"
    },
    "projection": {
-    "home_score": 116.4,
-    "away_score": 101.0
+    "home_score": 116.1,
+    "away_score": 100.8
    },
    "win_probability": {
-    "home": 0.8681,
-    "away": 0.1319
+    "home": 0.868,
+    "away": 0.132
    },
    "pick": {
     "market": "moneyline",
@@ -35,7 +35,7 @@
     "home": -15.0,
     "away": 15.0
    },
-   "total_points": 217.4,
+   "total_points": 216.9,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
@@ -44,20 +44,19 @@
     ],
     "total": [
      192.0,
-     243.0
+     242.0
     ]
    },
    "game_warnings": [
     "Payton Pritchard está en duda (day-to-day)",
-    "Derrick White está en duda (day-to-day)",
-    "Alex Sarr está en duda (day-to-day)"
+    "Derrick White está en duda (day-to-day)"
    ],
    "warnings": [],
    "key_factors": [
     {
      "label": "Los 4 modelos",
      "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a BOS. Margen de BOS: jugadores +15.1, Elo +15.3, equipo +15.6, cuatro factores +14.7.",
+     "detail": "4 de 4 modelos ven ganar a BOS. Margen de BOS: jugadores +15.2, Elo +15.3, equipo +15.6, cuatro factores +14.7.",
      "supports_pick": true
     },
     {
@@ -375,12 +374,12 @@
     "code": "DAL"
    },
    "projection": {
-    "home_score": 110.5,
-    "away_score": 113.9
+    "home_score": 110.2,
+    "away_score": 114.5
    },
    "win_probability": {
-    "home": 0.4048,
-    "away": 0.5952
+    "home": 0.3806,
+    "away": 0.6194
    },
    "pick": {
     "market": "moneyline",
@@ -389,10 +388,10 @@
    },
    "data_warning": "Day'Ron Sharpe está en duda (day-to-day)",
    "spread": {
-    "home": 4.0,
-    "away": -4.0
+    "home": 5.0,
+    "away": -5.0
    },
-   "total_points": 224.4,
+   "total_points": 224.6,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
@@ -405,22 +404,20 @@
     ]
    },
    "game_warnings": [
-    "Day'Ron Sharpe está en duda (day-to-day)",
-    "Kyrie Irving está en duda (day-to-day)",
-    "P.J. Washington está en duda (day-to-day)"
+    "Day'Ron Sharpe está en duda (day-to-day)"
    ],
    "warnings": [],
    "key_factors": [
     {
      "label": "Los 4 modelos",
      "favors": "away",
-     "detail": "4 de 4 modelos ven ganar a DAL. Margen de DAL: jugadores +3.5, Elo +2.5, equipo +3.7, cuatro factores +4.7.",
+     "detail": "4 de 4 modelos ven ganar a DAL. Margen de DAL: jugadores +4.7, Elo +2.5, equipo +3.7, cuatro factores +4.7.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "away",
-     "detail": "Con los minutos proyectados, la rotación de DAL vale 5.2 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de DAL vale 6.5 puntos más por partido.",
      "supports_pick": true
     },
     {
@@ -432,7 +429,7 @@
     {
      "label": "Bajas de DAL",
      "favors": "home",
-     "detail": "Sin Sergio de Larrea, Dereck Lively II: DAL pierde 4.0 puntos.",
+     "detail": "Sin Sergio de Larrea, Dereck Lively II, P.J. Washington: DAL pierde 2.8 puntos.",
      "supports_pick": false
     }
    ]
@@ -892,22 +889,22 @@
     "code": "LAL"
    },
    "projection": {
-    "home_score": 113.9,
-    "away_score": 109.7
+    "home_score": 113.8,
+    "away_score": 109.8
    },
    "win_probability": {
-    "home": 0.6193,
-    "away": 0.3807
+    "home": 0.6115,
+    "away": 0.3885
    },
    "pick": {
     "market": "moneyline",
     "side": "home",
     "label": "Minnesota Timberwolves ML"
    },
-   "data_warning": "Joan Beringer está en duda (day-to-day)",
+   "data_warning": "Terrence Shannon Jr. está en duda (day-to-day)",
    "spread": {
-    "home": -5.0,
-    "away": 5.0
+    "home": -4.0,
+    "away": 4.0
    },
    "total_points": 223.6,
    "season": 2027,
@@ -918,11 +915,10 @@
     ],
     "total": [
      198.0,
-     249.0
+     250.0
     ]
    },
    "game_warnings": [
-    "Joan Beringer está en duda (day-to-day)",
     "Terrence Shannon Jr. está en duda (day-to-day)",
     "Luka Doncic está en duda (day-to-day)"
    ],
@@ -931,13 +927,13 @@
     {
      "label": "Los 4 modelos",
      "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a MIN. Margen de MIN: jugadores +4.3, Elo +3.2, equipo +3.7, cuatro factores +2.8.",
+     "detail": "4 de 4 modelos ven ganar a MIN. Margen de MIN: jugadores +3.9, Elo +3.2, equipo +3.7, cuatro factores +2.8.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "home",
-     "detail": "Con los minutos proyectados, la rotación de MIN vale 2.5 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de MIN vale 2.1 puntos más por partido.",
      "supports_pick": true
     },
     {
