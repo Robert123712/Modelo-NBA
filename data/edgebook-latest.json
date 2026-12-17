@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-17T05:00:00.000672Z",
+ "generated_at": "2026-12-17T05:15:00.000524Z",
  "date_local": "2026-12-17",
  "games": [
   {
@@ -102,8 +102,8 @@
     "away_score": 111.2
    },
    "win_probability": {
-    "home": 0.547,
-    "away": 0.453
+    "home": 0.5465,
+    "away": 0.4535
    },
    "pick": {
     "market": "moneyline",
@@ -182,8 +182,8 @@
     "away_score": 114.8
    },
    "win_probability": {
-    "home": 0.6124,
-    "away": 0.3876
+    "home": 0.612,
+    "away": 0.388
    },
    "pick": {
     "market": "moneyline",
