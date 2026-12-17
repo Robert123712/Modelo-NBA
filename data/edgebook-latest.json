@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-17T22:50:00.000567Z",
+ "generated_at": "2026-12-17T23:40:00.000563Z",
  "date_local": "2026-12-17",
  "games": [
   {
@@ -95,51 +95,48 @@
     "code": "DAL"
    },
    "projection": {
-    "home_score": 113.7,
-    "away_score": 109.7
+    "home_score": 114.3,
+    "away_score": 109.8
    },
    "win_probability": {
-    "home": 0.6172,
-    "away": 0.3828
+    "home": 0.633,
+    "away": 0.367
    },
    "pick": {
     "market": "moneyline",
     "side": "home",
     "label": "Philadelphia 76ers ML"
    },
-   "data_warning": "Jaylen Brown está en duda (questionable)",
+   "data_warning": null,
    "spread": {
-    "home": -4.0,
-    "away": 4.0
+    "home": -5.0,
+    "away": 5.0
    },
-   "total_points": 223.4,
+   "total_points": 224.1,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
-     -14.0,
+     -13.0,
      22.0
     ],
     "total": [
-     197.0,
-     249.0
+     198.0,
+     250.0
     ]
    },
-   "game_warnings": [
-    "Jaylen Brown está en duda (questionable)",
-    "Dean Wade está en duda (questionable)"
-   ],
+   "game_warnings": [],
    "warnings": [],
    "key_factors": [
     {
      "label": "Los 4 modelos",
      "favors": "home",
-     "detail": "3 de 4 modelos ven ganar a PHI. Margen de PHI: jugadores +5.7, Elo +1.7, equipo +0.2, cuatro factores -0.8.",
+     "detail": "3 de 4 modelos ven ganar a PHI. Margen de PHI: jugadores +6.4, Elo +1.7, equipo +0.2, cuatro factores -0.8.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "home",
-     "detail": "Con los minutos proyectados, la rotación de PHI vale 2.2 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de PHI vale 3.0 puntos más por partido.",
      "supports_pick": true
     },
     {
@@ -157,7 +154,7 @@
     {
      "label": "Bajas de DAL",
      "favors": "home",
-     "detail": "Sin Sergio de Larrea, Kyrie Irving, Dereck Lively II: DAL pierde 4.3 puntos.",
+     "detail": "Sin Sergio de Larrea, Kyrie Irving, Dereck Lively II: DAL pierde 5.1 puntos.",
      "supports_pick": true
     }
    ]
