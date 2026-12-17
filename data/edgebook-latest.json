@@ -2,157 +2,9 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-17T00:35:00.000578Z",
+ "generated_at": "2026-12-17T00:45:00.000573Z",
  "date_local": "2026-12-16",
  "games": [
-  {
-   "league_game_id": "401910122",
-   "espn_game_id": "401910122",
-   "starts_at": "2026-12-17T00:30Z",
-   "home": {
-    "name": "Brooklyn Nets",
-    "code": "BKN"
-   },
-   "away": {
-    "name": "Dallas Mavericks",
-    "code": "DAL"
-   },
-   "projection": {
-    "home_score": 110.4,
-    "away_score": 114.0
-   },
-   "win_probability": {
-    "home": 0.4011,
-    "away": 0.5989
-   },
-   "pick": {
-    "market": "moneyline",
-    "side": "away",
-    "label": "Dallas Mavericks ML"
-   },
-   "data_warning": null,
-   "spread": {
-    "home": 4.0,
-    "away": -4.0
-   },
-   "total_points": 224.4,
-   "season": 2027,
-   "intervals_80": {
-    "home_margin": [
-     -22.0,
-     14.0
-    ],
-    "total": [
-     199.0,
-     251.0
-    ]
-   },
-   "game_warnings": [],
-   "warnings": [],
-   "key_factors": [
-    {
-     "label": "Los 4 modelos",
-     "favors": "away",
-     "detail": "4 de 4 modelos ven ganar a DAL. Margen de DAL: jugadores +3.7, Elo +2.5, equipo +3.7, cuatro factores +4.7.",
-     "supports_pick": true
-    },
-    {
-     "label": "Rotación",
-     "favors": "away",
-     "detail": "Con los minutos proyectados, la rotación de DAL vale 5.4 puntos más por partido.",
-     "supports_pick": true
-    },
-    {
-     "label": "Localía",
-     "favors": "home",
-     "detail": "Jugar en casa vale 1.7 puntos para BKN.",
-     "supports_pick": false
-    },
-    {
-     "label": "Bajas de DAL",
-     "favors": "home",
-     "detail": "Sin Sergio de Larrea, Dereck Lively II, P.J. Washington: DAL pierde 3.8 puntos.",
-     "supports_pick": false
-    }
-   ]
-  },
-  {
-   "league_game_id": "401910123",
-   "espn_game_id": "401910123",
-   "starts_at": "2026-12-17T00:30Z",
-   "home": {
-    "name": "Toronto Raptors",
-    "code": "TOR"
-   },
-   "away": {
-    "name": "San Antonio Spurs",
-    "code": "SA"
-   },
-   "projection": {
-    "home_score": 107.3,
-    "away_score": 110.9
-   },
-   "win_probability": {
-    "home": 0.391,
-    "away": 0.609
-   },
-   "pick": {
-    "market": "moneyline",
-    "side": "away",
-    "label": "San Antonio Spurs ML"
-   },
-   "data_warning": null,
-   "spread": {
-    "home": 4.0,
-    "away": -4.0
-   },
-   "total_points": 218.2,
-   "season": 2027,
-   "intervals_80": {
-    "home_margin": [
-     -21.0,
-     14.0
-    ],
-    "total": [
-     193.0,
-     244.0
-    ]
-   },
-   "game_warnings": [],
-   "warnings": [],
-   "key_factors": [
-    {
-     "label": "Los 4 modelos",
-     "favors": "away",
-     "detail": "4 de 4 modelos ven ganar a SA. Margen de SA: jugadores +2.8, Elo +6.3, equipo +5.2, cuatro factores +2.5.",
-     "supports_pick": true
-    },
-    {
-     "label": "Rotación",
-     "favors": "away",
-     "detail": "Con los minutos proyectados, la rotación de SA vale 6.3 puntos más por partido.",
-     "supports_pick": true
-    },
-    {
-     "label": "Bajas de TOR",
-     "favors": "away",
-     "detail": "Sin Jamison Battle, Kawhi Leonard, Collin Murray-Boyles: TOR pierde 2.0 puntos.",
-     "supports_pick": true
-    },
-    {
-     "label": "Localía",
-     "favors": "home",
-     "detail": "Jugar en casa vale 1.7 puntos para TOR.",
-     "supports_pick": false
-    },
-    {
-     "label": "Descanso",
-     "favors": "home",
-     "detail": "SA juega su segundo partido en dos noches: 1.8 puntos.",
-     "supports_pick": false
-    }
-   ]
-  },
   {
    "league_game_id": "401910124",
    "espn_game_id": "401910124",
@@ -927,6 +779,153 @@
      "label": "Bajas de ORL",
      "favors": "away",
      "detail": "Sin Paolo Banchero, Franz Wagner: ORL pierde 0.8 puntos.",
+     "supports_pick": false
+    }
+   ]
+  },
+  {
+   "league_game_id": "401910122",
+   "espn_game_id": "401910122",
+   "starts_at": "2026-12-17T00:30Z",
+   "home": {
+    "name": "Brooklyn Nets",
+    "code": "BKN"
+   },
+   "away": {
+    "name": "Dallas Mavericks",
+    "code": "DAL"
+   },
+   "projection": {
+    "home_score": 110.4,
+    "away_score": 114.0
+   },
+   "win_probability": {
+    "home": 0.4011,
+    "away": 0.5989
+   },
+   "pick": {
+    "market": "moneyline",
+    "side": "away",
+    "label": "Dallas Mavericks ML"
+   },
+   "data_warning": null,
+   "spread": {
+    "home": 4.0,
+    "away": -4.0
+   },
+   "total_points": 224.4,
+   "season": 2027,
+   "intervals_80": {
+    "home_margin": [
+     -22.0,
+     14.0
+    ],
+    "total": [
+     199.0,
+     251.0
+    ]
+   },
+   "game_warnings": [],
+   "warnings": [],
+   "key_factors": [
+    {
+     "label": "Los 4 modelos",
+     "favors": "away",
+     "detail": "4 de 4 modelos ven ganar a DAL. Margen de DAL: jugadores +3.7, Elo +2.5, equipo +3.7, cuatro factores +4.7.",
+     "supports_pick": true
+    },
+    {
+     "label": "Rotación",
+     "favors": "away",
+     "detail": "Con los minutos proyectados, la rotación de DAL vale 5.4 puntos más por partido.",
+     "supports_pick": true
+    },
+    {
+     "label": "Localía",
+     "favors": "home",
+     "detail": "Jugar en casa vale 1.7 puntos para BKN.",
+     "supports_pick": false
+    },
+    {
+     "label": "Bajas de DAL",
+     "favors": "home",
+     "detail": "Sin Sergio de Larrea, Dereck Lively II, P.J. Washington: DAL pierde 3.8 puntos.",
+     "supports_pick": false
+    }
+   ]
+  },
+  {
+   "league_game_id": "401910123",
+   "espn_game_id": "401910123",
+   "starts_at": "2026-12-17T00:30Z",
+   "home": {
+    "name": "Toronto Raptors",
+    "code": "TOR"
+   },
+   "away": {
+    "name": "San Antonio Spurs",
+    "code": "SA"
+   },
+   "projection": {
+    "home_score": 108.8,
+    "away_score": 110.9
+   },
+   "win_probability": {
+    "home": 0.4355,
+    "away": 0.5645
+   },
+   "pick": {
+    "market": "moneyline",
+    "side": "away",
+    "label": "San Antonio Spurs ML"
+   },
+   "data_warning": "Jamison Battle está en duda (questionable)",
+   "spread": {
+    "home": 3.0,
+    "away": -3.0
+   },
+   "total_points": 219.7,
+   "season": 2027,
+   "intervals_80": {
+    "home_margin": [
+     -20.0,
+     16.0
+    ],
+    "total": [
+     194.0,
+     246.0
+    ]
+   },
+   "game_warnings": [
+    "Jamison Battle está en duda (questionable)",
+    "Collin Murray-Boyles está en duda (questionable)",
+    "Dylan Harper está en duda (questionable)",
+    "Victor Wembanyama está en duda (questionable)"
+   ],
+   "warnings": [],
+   "key_factors": [
+    {
+     "label": "Los 4 modelos",
+     "favors": "away",
+     "detail": "4 de 4 modelos ven ganar a SA. Margen de SA: jugadores +0.5, Elo +6.3, equipo +5.2, cuatro factores +2.5.",
+     "supports_pick": true
+    },
+    {
+     "label": "Rotación",
+     "favors": "away",
+     "detail": "Con los minutos proyectados, la rotación de SA vale 4.1 puntos más por partido.",
+     "supports_pick": true
+    },
+    {
+     "label": "Localía",
+     "favors": "home",
+     "detail": "Jugar en casa vale 1.7 puntos para TOR.",
+     "supports_pick": false
+    },
+    {
+     "label": "Descanso",
+     "favors": "home",
+     "detail": "SA juega su segundo partido en dos noches: 1.8 puntos.",
      "supports_pick": false
     }
    ]
