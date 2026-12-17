@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-17T00:20:00.000572Z",
+ "generated_at": "2026-12-17T00:35:00.000578Z",
  "date_local": "2026-12-16",
  "games": [
   {
@@ -450,51 +450,48 @@
     "code": "MIL"
    },
    "projection": {
-    "home_score": 124.2,
+    "home_score": 124.6,
     "away_score": 108.7
    },
    "win_probability": {
-    "home": 0.8722,
-    "away": 0.1278
+    "home": 0.8784,
+    "away": 0.1216
    },
    "pick": {
     "market": "moneyline",
     "side": "home",
     "label": "Houston Rockets ML"
    },
-   "data_warning": "Alperen Sengun está en duda (questionable)",
+   "data_warning": null,
    "spread": {
     "home": -16.0,
     "away": 16.0
    },
-   "total_points": 232.8,
+   "total_points": 233.2,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
-     -3.0,
-     33.0
+     -2.0,
+     34.0
     ],
     "total": [
-     207.0,
+     208.0,
      259.0
     ]
    },
-   "game_warnings": [
-    "Alperen Sengun está en duda (questionable)",
-    "Kyle Kuzma está en duda (questionable)"
-   ],
+   "game_warnings": [],
    "warnings": [],
    "key_factors": [
     {
      "label": "Los 4 modelos",
      "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a HOU. Margen de HOU: jugadores +15.8, Elo +13.5, equipo +15.0, cuatro factores +14.2.",
+     "detail": "4 de 4 modelos ven ganar a HOU. Margen de HOU: jugadores +16.4, Elo +13.5, equipo +15.0, cuatro factores +14.2.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "home",
-     "detail": "Con los minutos proyectados, la rotación de HOU vale 14.1 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de HOU vale 14.6 puntos más por partido.",
      "supports_pick": true
     },
     {
