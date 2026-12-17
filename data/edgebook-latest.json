@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-16T23:45:00.000597Z",
+ "generated_at": "2026-12-17T00:10:35.377176Z",
  "date_local": "2026-12-16",
  "games": [
   {
@@ -373,12 +373,12 @@
     "code": "DAL"
    },
    "projection": {
-    "home_score": 110.0,
-    "away_score": 114.3
+    "home_score": 110.4,
+    "away_score": 114.0
    },
    "win_probability": {
-    "home": 0.3825,
-    "away": 0.6175
+    "home": 0.4011,
+    "away": 0.5989
    },
    "pick": {
     "market": "moneyline",
@@ -387,10 +387,10 @@
    },
    "data_warning": null,
    "spread": {
-    "home": 5.0,
-    "away": -5.0
+    "home": 4.0,
+    "away": -4.0
    },
-   "total_points": 224.3,
+   "total_points": 224.4,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
@@ -399,7 +399,7 @@
     ],
     "total": [
      199.0,
-     250.0
+     251.0
     ]
    },
    "game_warnings": [],
@@ -408,13 +408,13 @@
     {
      "label": "Los 4 modelos",
      "favors": "away",
-     "detail": "4 de 4 modelos ven ganar a DAL. Margen de DAL: jugadores +4.6, Elo +2.5, equipo +3.7, cuatro factores +4.7.",
+     "detail": "4 de 4 modelos ven ganar a DAL. Margen de DAL: jugadores +3.7, Elo +2.5, equipo +3.7, cuatro factores +4.7.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "away",
-     "detail": "Con los minutos proyectados, la rotación de DAL vale 6.3 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de DAL vale 5.4 puntos más por partido.",
      "supports_pick": true
     },
     {
@@ -426,7 +426,7 @@
     {
      "label": "Bajas de DAL",
      "favors": "home",
-     "detail": "Sin Sergio de Larrea, Dereck Lively II, P.J. Washington: DAL pierde 2.9 puntos.",
+     "detail": "Sin Sergio de Larrea, Dereck Lively II, P.J. Washington: DAL pierde 3.8 puntos.",
      "supports_pick": false
     }
    ]
@@ -444,51 +444,54 @@
     "code": "SA"
    },
    "projection": {
-    "home_score": 108.7,
-    "away_score": 111.2
+    "home_score": 107.3,
+    "away_score": 110.9
    },
    "win_probability": {
-    "home": 0.4242,
-    "away": 0.5758
+    "home": 0.391,
+    "away": 0.609
    },
    "pick": {
     "market": "moneyline",
     "side": "away",
     "label": "San Antonio Spurs ML"
    },
-   "data_warning": "Dylan Harper está en duda (questionable)",
+   "data_warning": null,
    "spread": {
-    "home": 3.0,
-    "away": -3.0
+    "home": 4.0,
+    "away": -4.0
    },
-   "total_points": 219.9,
+   "total_points": 218.2,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
-     -20.0,
-     16.0
+     -21.0,
+     14.0
     ],
     "total": [
-     194.0,
-     246.0
+     193.0,
+     244.0
     ]
    },
-   "game_warnings": [
-    "Dylan Harper está en duda (questionable)",
-    "Victor Wembanyama está en duda (questionable)"
-   ],
+   "game_warnings": [],
    "warnings": [],
    "key_factors": [
     {
      "label": "Los 4 modelos",
      "favors": "away",
-     "detail": "4 de 4 modelos ven ganar a SA. Margen de SA: jugadores +1.1, Elo +6.3, equipo +5.2, cuatro factores +2.5.",
+     "detail": "4 de 4 modelos ven ganar a SA. Margen de SA: jugadores +2.8, Elo +6.3, equipo +5.2, cuatro factores +2.5.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "away",
-     "detail": "Con los minutos proyectados, la rotación de SA vale 4.6 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de SA vale 6.3 puntos más por partido.",
+     "supports_pick": true
+    },
+    {
+     "label": "Bajas de TOR",
+     "favors": "away",
+     "detail": "Sin Jamison Battle, Kawhi Leonard, Collin Murray-Boyles: TOR pierde 2.0 puntos.",
      "supports_pick": true
     },
     {
@@ -661,11 +664,11 @@
    },
    "projection": {
     "home_score": 106.0,
-    "away_score": 113.2
+    "away_score": 113.1
    },
    "win_probability": {
-    "home": 0.2965,
-    "away": 0.7035
+    "home": 0.3008,
+    "away": 0.6992
    },
    "pick": {
     "market": "moneyline",
@@ -695,19 +698,25 @@
     {
      "label": "Los 4 modelos",
      "favors": "away",
-     "detail": "4 de 4 modelos ven ganar a NY. Margen de NY: jugadores +7.1, Elo +6.9, equipo +6.9, cuatro factores +5.3.",
+     "detail": "4 de 4 modelos ven ganar a NY. Margen de NY: jugadores +6.9, Elo +6.9, equipo +6.9, cuatro factores +5.3.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "away",
-     "detail": "Con los minutos proyectados, la rotación de NY vale 8.9 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de NY vale 8.7 puntos más por partido.",
      "supports_pick": true
     },
     {
      "label": "Localía",
      "favors": "home",
      "detail": "Jugar en casa vale 1.7 puntos para NO.",
+     "supports_pick": false
+    },
+    {
+     "label": "Bajas de NY",
+     "favors": "home",
+     "detail": "Sin Miles McBride: NY pierde 0.5 puntos.",
      "supports_pick": false
     }
    ]
