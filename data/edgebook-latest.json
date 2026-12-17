@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-17T18:05:00.000585Z",
+ "generated_at": "2026-12-17T19:20:00.000566Z",
  "date_local": "2026-12-17",
  "games": [
   {
@@ -178,12 +178,12 @@
     "code": "ATL"
    },
    "projection": {
-    "home_score": 118.7,
-    "away_score": 114.8
+    "home_score": 120.0,
+    "away_score": 116.9
    },
    "win_probability": {
-    "home": 0.612,
-    "away": 0.388
+    "home": 0.59,
+    "away": 0.41
    },
    "pick": {
     "market": "moneyline",
@@ -195,16 +195,16 @@
     "home": -4.0,
     "away": 4.0
    },
-   "total_points": 233.5,
+   "total_points": 236.9,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
-     -14.0,
-     22.0
+     -15.0,
+     21.0
     ],
     "total": [
-     208.0,
-     259.0
+     211.0,
+     263.0
     ]
    },
    "game_warnings": [],
@@ -213,13 +213,13 @@
     {
      "label": "Los 4 modelos",
      "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a DEN. Margen de DEN: jugadores +5.3, Elo +1.1, equipo +1.1, cuatro factores +1.9.",
+     "detail": "4 de 4 modelos ven ganar a DEN. Margen de DEN: jugadores +4.0, Elo +1.1, equipo +1.1, cuatro factores +1.9.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "home",
-     "detail": "Con los minutos proyectados, la rotación de DEN vale 3.5 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de DEN vale 2.2 puntos más por partido.",
      "supports_pick": true
     },
     {
@@ -229,10 +229,10 @@
      "supports_pick": true
     },
     {
-     "label": "Bajas de ATL",
-     "favors": "home",
-     "detail": "Sin Mouhamed Gueye, Jalen Johnson, CJ McCollum: ATL pierde 0.5 puntos.",
-     "supports_pick": true
+     "label": "Bajas de DEN",
+     "favors": "away",
+     "detail": "Sin Kris Dunn, Rui Hachimura, Spencer Jones: DEN pierde 0.7 puntos.",
+     "supports_pick": false
     }
    ]
   }
