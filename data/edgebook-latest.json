@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-17T22:35:00.000617Z",
+ "generated_at": "2026-12-17T22:50:00.000567Z",
  "date_local": "2026-12-17",
  "games": [
   {
@@ -18,50 +18,48 @@
     "code": "POR"
    },
    "projection": {
-    "home_score": 114.7,
-    "away_score": 113.3
+    "home_score": 115.8,
+    "away_score": 114.1
    },
    "win_probability": {
-    "home": 0.5384,
-    "away": 0.4616
+    "home": 0.5484,
+    "away": 0.4516
    },
    "pick": {
     "market": "moneyline",
     "side": "home",
     "label": "Indiana Pacers ML"
    },
-   "data_warning": "T.J. McConnell está en duda (questionable)",
+   "data_warning": null,
    "spread": {
     "home": -2.0,
     "away": 2.0
    },
-   "total_points": 228.0,
+   "total_points": 229.8,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
-     -17.0,
-     19.0
+     -16.0,
+     20.0
     ],
     "total": [
-     202.0,
-     254.0
+     204.0,
+     256.0
     ]
    },
-   "game_warnings": [
-    "T.J. McConnell está en duda (questionable)"
-   ],
+   "game_warnings": [],
    "warnings": [],
    "key_factors": [
     {
      "label": "Los 4 modelos",
      "favors": "home",
-     "detail": "3 de 4 modelos ven ganar a IND. Margen de IND: jugadores +2.7, Elo +0.8, equipo -1.1, cuatro factores +0.8.",
+     "detail": "3 de 4 modelos ven ganar a IND. Margen de IND: jugadores +3.2, Elo +0.8, equipo -1.1, cuatro factores +0.8.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "home",
-     "detail": "Con los minutos proyectados, la rotación de IND vale 2.7 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de IND vale 3.2 puntos más por partido.",
      "supports_pick": true
     },
     {
@@ -73,7 +71,7 @@
     {
      "label": "Bajas de POR",
      "favors": "home",
-     "detail": "Sin Jrue Holiday, Vit Krejci, Damian Lillard: POR pierde 1.4 puntos.",
+     "detail": "Sin Jrue Holiday, Vit Krejci, Damian Lillard: POR pierde 1.9 puntos.",
      "supports_pick": true
     },
     {
@@ -97,12 +95,12 @@
     "code": "DAL"
    },
    "projection": {
-    "home_score": 113.9,
-    "away_score": 109.8
+    "home_score": 113.7,
+    "away_score": 109.7
    },
    "win_probability": {
-    "home": 0.6186,
-    "away": 0.3814
+    "home": 0.6172,
+    "away": 0.3828
    },
    "pick": {
     "market": "moneyline",
@@ -111,10 +109,10 @@
    },
    "data_warning": "Jaylen Brown está en duda (questionable)",
    "spread": {
-    "home": -5.0,
-    "away": 5.0
+    "home": -4.0,
+    "away": 4.0
    },
-   "total_points": 223.6,
+   "total_points": 223.4,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
@@ -122,8 +120,8 @@
      22.0
     ],
     "total": [
-     198.0,
-     250.0
+     197.0,
+     249.0
     ]
    },
    "game_warnings": [
@@ -135,13 +133,13 @@
     {
      "label": "Los 4 modelos",
      "favors": "home",
-     "detail": "3 de 4 modelos ven ganar a PHI. Margen de PHI: jugadores +5.8, Elo +1.7, equipo +0.2, cuatro factores -0.8.",
+     "detail": "3 de 4 modelos ven ganar a PHI. Margen de PHI: jugadores +5.7, Elo +1.7, equipo +0.2, cuatro factores -0.8.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "home",
-     "detail": "Con los minutos proyectados, la rotación de PHI vale 2.3 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de PHI vale 2.2 puntos más por partido.",
      "supports_pick": true
     },
     {
@@ -159,7 +157,7 @@
     {
      "label": "Bajas de DAL",
      "favors": "home",
-     "detail": "Sin Kyrie Irving, Dereck Lively II, P.J. Washington: DAL pierde 4.4 puntos.",
+     "detail": "Sin Sergio de Larrea, Kyrie Irving, Dereck Lively II: DAL pierde 4.3 puntos.",
      "supports_pick": true
     }
    ]
