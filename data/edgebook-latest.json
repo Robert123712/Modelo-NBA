@@ -2,74 +2,9 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-17T01:15:00.000550Z",
+ "generated_at": "2026-12-17T01:45:00.000577Z",
  "date_local": "2026-12-16",
  "games": [
-  {
-   "league_game_id": "401910128",
-   "espn_game_id": "401910128",
-   "starts_at": "2026-12-17T01:30Z",
-   "home": {
-    "name": "Houston Rockets",
-    "code": "HOU"
-   },
-   "away": {
-    "name": "Milwaukee Bucks",
-    "code": "MIL"
-   },
-   "projection": {
-    "home_score": 124.6,
-    "away_score": 108.7
-   },
-   "win_probability": {
-    "home": 0.8784,
-    "away": 0.1216
-   },
-   "pick": {
-    "market": "moneyline",
-    "side": "home",
-    "label": "Houston Rockets ML"
-   },
-   "data_warning": null,
-   "spread": {
-    "home": -16.0,
-    "away": 16.0
-   },
-   "total_points": 233.2,
-   "season": 2027,
-   "intervals_80": {
-    "home_margin": [
-     -2.0,
-     34.0
-    ],
-    "total": [
-     208.0,
-     259.0
-    ]
-   },
-   "game_warnings": [],
-   "warnings": [],
-   "key_factors": [
-    {
-     "label": "Los 4 modelos",
-     "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a HOU. Margen de HOU: jugadores +16.4, Elo +13.5, equipo +15.0, cuatro factores +14.2.",
-     "supports_pick": true
-    },
-    {
-     "label": "Rotación",
-     "favors": "home",
-     "detail": "Con los minutos proyectados, la rotación de HOU vale 14.6 puntos más por partido.",
-     "supports_pick": true
-    },
-    {
-     "label": "Localía",
-     "favors": "home",
-     "detail": "Jugar en casa vale 1.8 puntos para HOU.",
-     "supports_pick": true
-    }
-   ]
-  },
   {
    "league_game_id": "401910129",
    "espn_game_id": "401910129",
@@ -921,6 +856,74 @@
      "favors": "away",
      "detail": "Sin Chet Holmgren, Cason Wallace, Jalen Williams: OKC pierde 3.8 puntos.",
      "supports_pick": false
+    }
+   ]
+  },
+  {
+   "league_game_id": "401910128",
+   "espn_game_id": "401910128",
+   "starts_at": "2026-12-17T01:30Z",
+   "home": {
+    "name": "Houston Rockets",
+    "code": "HOU"
+   },
+   "away": {
+    "name": "Milwaukee Bucks",
+    "code": "MIL"
+   },
+   "projection": {
+    "home_score": 124.2,
+    "away_score": 108.7
+   },
+   "win_probability": {
+    "home": 0.8722,
+    "away": 0.1278
+   },
+   "pick": {
+    "market": "moneyline",
+    "side": "home",
+    "label": "Houston Rockets ML"
+   },
+   "data_warning": "Alperen Sengun está en duda (questionable)",
+   "spread": {
+    "home": -16.0,
+    "away": 16.0
+   },
+   "total_points": 232.8,
+   "season": 2027,
+   "intervals_80": {
+    "home_margin": [
+     -3.0,
+     33.0
+    ],
+    "total": [
+     207.0,
+     259.0
+    ]
+   },
+   "game_warnings": [
+    "Alperen Sengun está en duda (questionable)",
+    "Kyle Kuzma está en duda (questionable)"
+   ],
+   "warnings": [],
+   "key_factors": [
+    {
+     "label": "Los 4 modelos",
+     "favors": "home",
+     "detail": "4 de 4 modelos ven ganar a HOU. Margen de HOU: jugadores +15.8, Elo +13.5, equipo +15.0, cuatro factores +14.2.",
+     "supports_pick": true
+    },
+    {
+     "label": "Rotación",
+     "favors": "home",
+     "detail": "Con los minutos proyectados, la rotación de HOU vale 14.1 puntos más por partido.",
+     "supports_pick": true
+    },
+    {
+     "label": "Localía",
+     "favors": "home",
+     "detail": "Jugar en casa vale 1.8 puntos para HOU.",
+     "supports_pick": true
     }
    ]
   }
