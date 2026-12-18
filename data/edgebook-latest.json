@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-18T05:05:00.000565Z",
+ "generated_at": "2026-12-18T15:00:00.529515Z",
  "date_local": "2026-12-18",
  "games": [
   {
@@ -22,8 +22,8 @@
     "away_score": 107.1
    },
    "win_probability": {
-    "home": 0.3891,
-    "away": 0.6109
+    "home": 0.3893,
+    "away": 0.6107
    },
    "pick": {
     "market": "moneyline",
@@ -35,7 +35,7 @@
     "home": 4.0,
     "away": -4.0
    },
-   "total_points": 210.4,
+   "total_points": 210.3,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
@@ -164,8 +164,8 @@
     "away_score": 111.1
    },
    "win_probability": {
-    "home": 0.5674,
-    "away": 0.4326
+    "home": 0.5677,
+    "away": 0.4323
    },
    "pick": {
     "market": "moneyline",
@@ -234,8 +234,8 @@
     "away_score": 104.6
    },
    "win_probability": {
-    "home": 0.8467,
-    "away": 0.1533
+    "home": 0.8468,
+    "away": 0.1532
    },
    "pick": {
     "market": "moneyline",
@@ -267,7 +267,7 @@
     {
      "label": "Los 4 modelos",
      "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a BOS. Margen de BOS: jugadores +14.1, Elo +14.6, equipo +13.8, cuatro factores +14.3.",
+     "detail": "4 de 4 modelos ven ganar a BOS. Margen de BOS: jugadores +14.2, Elo +14.6, equipo +13.8, cuatro factores +14.3.",
      "supports_pick": true
     },
     {
@@ -307,8 +307,8 @@
     "away_score": 110.8
    },
    "win_probability": {
-    "home": 0.3676,
-    "away": 0.6324
+    "home": 0.3675,
+    "away": 0.6325
    },
    "pick": {
     "market": "moneyline",
@@ -378,8 +378,8 @@
     "away_score": 110.0
    },
    "win_probability": {
-    "home": 0.6083,
-    "away": 0.3917
+    "home": 0.6084,
+    "away": 0.3916
    },
    "pick": {
     "market": "moneyline",
@@ -448,11 +448,11 @@
    },
    "projection": {
     "home_score": 119.1,
-    "away_score": 111.0
+    "away_score": 110.9
    },
    "win_probability": {
-    "home": 0.7245,
-    "away": 0.2755
+    "home": 0.7242,
+    "away": 0.2758
    },
    "pick": {
     "market": "moneyline",
@@ -464,7 +464,7 @@
     "home": -8.0,
     "away": 8.0
    },
-   "total_points": 230.1,
+   "total_points": 230.0,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
@@ -522,8 +522,8 @@
     "away_score": 111.9
    },
    "win_probability": {
-    "home": 0.4306,
-    "away": 0.5694
+    "home": 0.4313,
+    "away": 0.5687
    },
    "pick": {
     "market": "moneyline",
@@ -535,7 +535,7 @@
     "home": 3.0,
     "away": -3.0
    },
-   "total_points": 221.1,
+   "total_points": 221.2,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
@@ -593,8 +593,8 @@
     "away_score": 120.8
    },
    "win_probability": {
-    "home": 0.3523,
-    "away": 0.6477
+    "home": 0.3524,
+    "away": 0.6476
    },
    "pick": {
     "market": "moneyline",
@@ -730,8 +730,8 @@
     "away_score": 109.8
    },
    "win_probability": {
-    "home": 0.7137,
-    "away": 0.2863
+    "home": 0.714,
+    "away": 0.286
    },
    "pick": {
     "market": "moneyline",
@@ -743,7 +743,7 @@
     "home": -8.0,
     "away": 8.0
    },
-   "total_points": 227.3,
+   "total_points": 227.4,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
@@ -801,8 +801,8 @@
     "away_score": 104.5
    },
    "win_probability": {
-    "home": 0.823,
-    "away": 0.177
+    "home": 0.8231,
+    "away": 0.1769
    },
    "pick": {
     "market": "moneyline",
@@ -857,7 +857,5 @@
   }
  ],
  "skipped_without_id": 0,
- "warnings": [
-  "Sin alineaciones de la NBA (HTTPError); titular del partido anterior"
- ]
+ "warnings": []
 }
