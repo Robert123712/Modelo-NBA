@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-18T23:35:00.000558Z",
+ "generated_at": "2026-12-18T23:40:00.000533Z",
  "date_local": "2026-12-18",
  "games": [
   {
@@ -231,12 +231,12 @@
     "code": "UTAH"
    },
    "projection": {
-    "home_score": 119.0,
-    "away_score": 104.7
+    "home_score": 119.3,
+    "away_score": 104.5
    },
    "win_probability": {
-    "home": 0.8489,
-    "away": 0.1511
+    "home": 0.8571,
+    "away": 0.1429
    },
    "pick": {
     "market": "moneyline",
@@ -245,19 +245,19 @@
    },
    "data_warning": null,
    "spread": {
-    "home": -14.0,
-    "away": 14.0
+    "home": -15.0,
+    "away": 15.0
    },
-   "total_points": 223.7,
+   "total_points": 223.9,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
      -4.0,
-     32.0
+     33.0
     ],
     "total": [
-     198.0,
-     249.0
+     199.0,
+     250.0
     ]
    },
    "game_warnings": [],
@@ -266,13 +266,13 @@
     {
      "label": "Los 4 modelos",
      "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a BOS. Margen de BOS: jugadores +14.4, Elo +14.6, equipo +13.8, cuatro factores +14.3.",
+     "detail": "4 de 4 modelos ven ganar a BOS. Margen de BOS: jugadores +15.1, Elo +14.6, equipo +13.8, cuatro factores +14.3.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "home",
-     "detail": "Con los minutos proyectados, la rotación de BOS vale 12.6 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de BOS vale 13.4 puntos más por partido.",
      "supports_pick": true
     },
     {
@@ -284,7 +284,7 @@
     {
      "label": "Bajas de UTAH",
      "favors": "home",
-     "detail": "Sin Josh Green, Darryn Peterson: UTAH pierde 1.0 puntos.",
+     "detail": "Sin Josh Green, Darryn Peterson: UTAH pierde 1.7 puntos.",
      "supports_pick": true
     }
    ]
