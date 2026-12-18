@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-18T05:00:00.000557Z",
+ "generated_at": "2026-12-18T05:05:00.000565Z",
  "date_local": "2026-12-18",
  "games": [
   {
@@ -93,8 +93,8 @@
     "away_score": 113.8
    },
    "win_probability": {
-    "home": 0.2535,
-    "away": 0.7465
+    "home": 0.2532,
+    "away": 0.7468
    },
    "pick": {
     "market": "moneyline",
@@ -124,7 +124,7 @@
     {
      "label": "Los 4 modelos",
      "favors": "away",
-     "detail": "4 de 4 modelos ven ganar a NY. Margen de NY: jugadores +9.6, Elo +8.0, equipo +8.5, cuatro factores +8.5.",
+     "detail": "4 de 4 modelos ven ganar a NY. Margen de NY: jugadores +9.7, Elo +8.0, equipo +8.5, cuatro factores +8.5.",
      "supports_pick": true
     },
     {
@@ -161,23 +161,23 @@
    },
    "projection": {
     "home_score": 113.5,
-    "away_score": 110.8
+    "away_score": 111.1
    },
    "win_probability": {
-    "home": 0.574,
-    "away": 0.426
+    "home": 0.5674,
+    "away": 0.4326
    },
    "pick": {
     "market": "moneyline",
     "side": "home",
     "label": "Toronto Raptors ML"
    },
-   "data_warning": "Jamison Battle está en duda (questionable)",
+   "data_warning": "Jamison Battle está en duda (day-to-day)",
    "spread": {
     "home": -3.0,
     "away": 3.0
    },
-   "total_points": 224.3,
+   "total_points": 224.6,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
@@ -190,23 +190,17 @@
     ]
    },
    "game_warnings": [
-    "Jamison Battle está en duda (questionable)",
-    "Stephen Curry está en duda (questionable)",
-    "Draymond Green está en duda (questionable)",
-    "De'Anthony Melton está en duda (questionable)"
+    "Jamison Battle está en duda (day-to-day)",
+    "Stephen Curry está en duda (day-to-day)",
+    "Draymond Green está en duda (day-to-day)",
+    "De'Anthony Melton está en duda (day-to-day)"
    ],
    "warnings": [],
    "key_factors": [
     {
      "label": "Los 4 modelos",
      "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a TOR. Margen de TOR: jugadores +2.4, Elo +2.3, equipo +2.9, cuatro factores +4.3.",
-     "supports_pick": true
-    },
-    {
-     "label": "Rotación",
-     "favors": "home",
-     "detail": "Con los minutos proyectados, la rotación de TOR vale 0.7 puntos más por partido.",
+     "detail": "4 de 4 modelos ven ganar a TOR. Margen de TOR: jugadores +2.1, Elo +2.3, equipo +2.9, cuatro factores +4.3.",
      "supports_pick": true
     },
     {
@@ -214,6 +208,12 @@
      "favors": "home",
      "detail": "Jugar en casa vale 1.7 puntos para TOR.",
      "supports_pick": true
+    },
+    {
+     "label": "Bajas de TOR",
+     "favors": "away",
+     "detail": "Sin Scottie Barnes, Kawhi Leonard, Collin Murray-Boyles: TOR pierde 0.6 puntos.",
+     "supports_pick": false
     }
    ]
   },
@@ -230,51 +230,50 @@
     "code": "UTAH"
    },
    "projection": {
-    "home_score": 119.0,
-    "away_score": 103.7
+    "home_score": 118.8,
+    "away_score": 104.6
    },
    "win_probability": {
-    "home": 0.8661,
-    "away": 0.1339
+    "home": 0.8467,
+    "away": 0.1533
    },
    "pick": {
     "market": "moneyline",
     "side": "home",
     "label": "Boston Celtics ML"
    },
-   "data_warning": "Payton Pritchard está en duda (questionable)",
+   "data_warning": "Baylor Scheierman está en duda (day-to-day)",
    "spread": {
-    "home": -15.0,
-    "away": 15.0
+    "home": -14.0,
+    "away": 14.0
    },
-   "total_points": 222.7,
+   "total_points": 223.4,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
-     -3.0,
-     33.0
+     -4.0,
+     32.0
     ],
     "total": [
-     197.0,
-     248.0
+     198.0,
+     249.0
     ]
    },
    "game_warnings": [
-    "Payton Pritchard está en duda (questionable)",
-    "Baylor Scheierman está en duda (questionable)"
+    "Baylor Scheierman está en duda (day-to-day)"
    ],
    "warnings": [],
    "key_factors": [
     {
      "label": "Los 4 modelos",
      "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a BOS. Margen de BOS: jugadores +15.8, Elo +14.6, equipo +13.8, cuatro factores +14.3.",
+     "detail": "4 de 4 modelos ven ganar a BOS. Margen de BOS: jugadores +14.1, Elo +14.6, equipo +13.8, cuatro factores +14.3.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "home",
-     "detail": "Con los minutos proyectados, la rotación de BOS vale 14.1 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de BOS vale 12.4 puntos más por partido.",
      "supports_pick": true
     },
     {
@@ -286,7 +285,7 @@
     {
      "label": "Bajas de UTAH",
      "favors": "home",
-     "detail": "Sin Josh Green, Darryn Peterson: UTAH pierde 2.4 puntos.",
+     "detail": "Sin Josh Green, Darryn Peterson: UTAH pierde 0.8 puntos.",
      "supports_pick": true
     }
    ]
@@ -304,12 +303,12 @@
     "code": "ORL"
    },
    "projection": {
-    "home_score": 106.8,
-    "away_score": 110.5
+    "home_score": 106.2,
+    "away_score": 110.8
    },
    "win_probability": {
-    "home": 0.3935,
-    "away": 0.6065
+    "home": 0.3676,
+    "away": 0.6324
    },
    "pick": {
     "market": "moneyline",
@@ -318,18 +317,18 @@
    },
    "data_warning": null,
    "spread": {
-    "home": 4.0,
-    "away": -4.0
+    "home": 5.0,
+    "away": -5.0
    },
-   "total_points": 217.3,
+   "total_points": 217.0,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
      -22.0,
-     14.0
+     13.0
     ],
     "total": [
-     192.0,
+     191.0,
      243.0
     ]
    },
@@ -339,13 +338,13 @@
     {
      "label": "Los 4 modelos",
      "favors": "away",
-     "detail": "4 de 4 modelos ven ganar a ORL. Margen de ORL: jugadores +3.9, Elo +3.6, equipo +3.5, cuatro factores +5.2.",
+     "detail": "4 de 4 modelos ven ganar a ORL. Margen de ORL: jugadores +5.2, Elo +3.6, equipo +3.5, cuatro factores +5.2.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "away",
-     "detail": "Con los minutos proyectados, la rotación de ORL vale 5.6 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de ORL vale 6.9 puntos más por partido.",
      "supports_pick": true
     },
     {
@@ -357,7 +356,7 @@
     {
      "label": "Bajas de ORL",
      "favors": "home",
-     "detail": "Sin Paolo Banchero, Franz Wagner: ORL pierde 3.4 puntos.",
+     "detail": "Sin Paolo Banchero, Franz Wagner: ORL pierde 2.0 puntos.",
      "supports_pick": false
     }
    ]
@@ -375,19 +374,19 @@
     "code": "CLE"
    },
    "projection": {
-    "home_score": 113.8,
-    "away_score": 110.1
+    "home_score": 113.9,
+    "away_score": 110.0
    },
    "win_probability": {
-    "home": 0.605,
-    "away": 0.395
+    "home": 0.6083,
+    "away": 0.3917
    },
    "pick": {
     "market": "moneyline",
     "side": "home",
     "label": "Detroit Pistons ML"
    },
-   "data_warning": "Javonte Green está en duda (doubtful)",
+   "data_warning": "Isaiah Joe está en duda (day-to-day)",
    "spread": {
     "home": -4.0,
     "away": 4.0
@@ -405,22 +404,20 @@
     ]
    },
    "game_warnings": [
-    "Javonte Green está en duda (doubtful)",
-    "Isaiah Joe está en duda (questionable)",
-    "Paul Reed está en duda (doubtful)"
+    "Isaiah Joe está en duda (day-to-day)"
    ],
    "warnings": [],
    "key_factors": [
     {
      "label": "Los 4 modelos",
      "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a DET. Margen de DET: jugadores +2.7, Elo +5.4, equipo +5.9, cuatro factores +6.2.",
+     "detail": "4 de 4 modelos ven ganar a DET. Margen de DET: jugadores +2.9, Elo +5.4, equipo +5.9, cuatro factores +6.2.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "home",
-     "detail": "Con los minutos proyectados, la rotación de DET vale 1.0 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de DET vale 1.2 puntos más por partido.",
      "supports_pick": true
     },
     {
@@ -432,7 +429,7 @@
     {
      "label": "Bajas de DET",
      "favors": "away",
-     "detail": "Sin Cade Cunningham: DET pierde 3.1 puntos.",
+     "detail": "Sin Cade Cunningham, Javonte Green, Paul Reed: DET pierde 2.9 puntos.",
      "supports_pick": false
     }
    ]
@@ -521,12 +518,12 @@
     "code": "HOU"
    },
    "projection": {
-    "home_score": 109.5,
+    "home_score": 109.3,
     "away_score": 111.9
    },
    "win_probability": {
-    "home": 0.4355,
-    "away": 0.5645
+    "home": 0.4306,
+    "away": 0.5694
    },
    "pick": {
     "market": "moneyline",
@@ -538,7 +535,7 @@
     "home": 3.0,
     "away": -3.0
    },
-   "total_points": 221.4,
+   "total_points": 221.1,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
@@ -556,19 +553,19 @@
     {
      "label": "Los 4 modelos",
      "favors": "away",
-     "detail": "4 de 4 modelos ven ganar a HOU. Margen de HOU: jugadores +2.7, Elo +1.0, equipo +1.7, cuatro factores +3.8.",
+     "detail": "4 de 4 modelos ven ganar a HOU. Margen de HOU: jugadores +3.0, Elo +1.0, equipo +1.7, cuatro factores +3.8.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "away",
-     "detail": "Con los minutos proyectados, la rotación de HOU vale 4.5 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de HOU vale 4.7 puntos más por partido.",
      "supports_pick": true
     },
     {
      "label": "Bajas de MEM",
      "favors": "away",
-     "detail": "Sin Cameron Boozer, GG Jackson, Ty Jerome: MEM pierde 2.7 puntos.",
+     "detail": "Sin Cameron Boozer, GG Jackson, Ty Jerome: MEM pierde 3.0 puntos.",
      "supports_pick": true
     },
     {
@@ -592,65 +589,57 @@
     "code": "PHX"
    },
    "projection": {
-    "home_score": 115.4,
-    "away_score": 119.8
+    "home_score": 115.6,
+    "away_score": 120.8
    },
    "win_probability": {
-    "home": 0.3752,
-    "away": 0.6248
+    "home": 0.3523,
+    "away": 0.6477
    },
    "pick": {
     "market": "moneyline",
     "side": "away",
     "label": "Phoenix Suns ML"
    },
-   "data_warning": "Nate Ament está en duda (doubtful)",
+   "data_warning": "Nate Ament está en duda (day-to-day)",
    "spread": {
     "home": 5.0,
     "away": -5.0
    },
-   "total_points": 235.2,
+   "total_points": 236.3,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
-     -22.0,
+     -23.0,
      13.0
     ],
     "total": [
-     209.9,
-     261.0
+     211.0,
+     262.0
     ]
    },
    "game_warnings": [
-    "Nate Ament está en duda (doubtful)",
-    "Tyler Herro está en duda (questionable)",
-    "Kyle Kuzma está en duda (probable)",
-    "Luke Kennard está en duda (questionable)"
+    "Nate Ament está en duda (day-to-day)",
+    "Tyler Herro está en duda (day-to-day)"
    ],
    "warnings": [],
    "key_factors": [
     {
      "label": "Los 4 modelos",
      "favors": "away",
-     "detail": "4 de 4 modelos ven ganar a PHX. Margen de PHX: jugadores +4.1, Elo +4.5, equipo +5.0, cuatro factores +4.6.",
+     "detail": "4 de 4 modelos ven ganar a PHX. Margen de PHX: jugadores +5.3, Elo +4.5, equipo +5.0, cuatro factores +4.6.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "away",
-     "detail": "Con los minutos proyectados, la rotación de PHX vale 5.8 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de PHX vale 7.0 puntos más por partido.",
      "supports_pick": true
     },
     {
      "label": "Localía",
      "favors": "home",
      "detail": "Jugar en casa vale 1.7 puntos para MIL.",
-     "supports_pick": false
-    },
-    {
-     "label": "Bajas de PHX",
-     "favors": "home",
-     "detail": "Sin Collin Gillespie, Mark Williams: PHX pierde 1.6 puntos.",
      "supports_pick": false
     }
    ]
@@ -668,24 +657,24 @@
     "code": "LAL"
    },
    "projection": {
-    "home_score": 114.7,
-    "away_score": 110.6
+    "home_score": 115.2,
+    "away_score": 111.0
    },
    "win_probability": {
-    "home": 0.6164,
-    "away": 0.3836
+    "home": 0.6209,
+    "away": 0.3791
    },
    "pick": {
     "market": "moneyline",
     "side": "home",
     "label": "Minnesota Timberwolves ML"
    },
-   "data_warning": "Luka Doncic está en duda (questionable)",
+   "data_warning": "Bones Hyland está en duda (day-to-day)",
    "spread": {
     "home": -5.0,
     "away": 5.0
    },
-   "total_points": 225.2,
+   "total_points": 226.2,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
@@ -693,25 +682,27 @@
      22.0
     ],
     "total": [
-     199.0,
-     251.0
+     201.0,
+     252.0
     ]
    },
    "game_warnings": [
-    "Luka Doncic está en duda (questionable)"
+    "Bones Hyland está en duda (day-to-day)",
+    "Jonathan Kuminga está en duda (day-to-day)",
+    "Luka Doncic está en duda (day-to-day)"
    ],
    "warnings": [],
    "key_factors": [
     {
      "label": "Los 4 modelos",
      "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a MIN. Margen de MIN: jugadores +4.4, Elo +2.5, equipo +3.4, cuatro factores +2.9.",
+     "detail": "4 de 4 modelos ven ganar a MIN. Margen de MIN: jugadores +4.6, Elo +2.5, equipo +3.4, cuatro factores +2.9.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "home",
-     "detail": "Con los minutos proyectados, la rotación de MIN vale 2.6 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de MIN vale 2.8 puntos más por partido.",
      "supports_pick": true
     },
     {
@@ -735,12 +726,12 @@
     "code": "SAC"
    },
    "projection": {
-    "home_score": 117.6,
+    "home_score": 117.5,
     "away_score": 109.8
    },
    "win_probability": {
-    "home": 0.718,
-    "away": 0.282
+    "home": 0.7137,
+    "away": 0.2863
    },
    "pick": {
     "market": "moneyline",
@@ -752,7 +743,7 @@
     "home": -8.0,
     "away": 8.0
    },
-   "total_points": 227.4,
+   "total_points": 227.3,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
@@ -770,13 +761,13 @@
     {
      "label": "Los 4 modelos",
      "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a NO. Margen de NO: jugadores +8.8, Elo +5.3, equipo +5.7, cuatro factores +6.8.",
+     "detail": "4 de 4 modelos ven ganar a NO. Margen de NO: jugadores +8.6, Elo +5.3, equipo +5.7, cuatro factores +6.8.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "home",
-     "detail": "Con los minutos proyectados, la rotación de NO vale 7.0 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de NO vale 6.8 puntos más por partido.",
      "supports_pick": true
     },
     {
@@ -788,7 +779,7 @@
     {
      "label": "Bajas de SAC",
      "favors": "home",
-     "detail": "Sin Keegan Murray, Ben Simmons: SAC pierde 0.9 puntos.",
+     "detail": "Sin Keegan Murray, Ben Simmons: SAC pierde 0.7 puntos.",
      "supports_pick": true
     }
    ]
@@ -810,8 +801,8 @@
     "away_score": 104.5
    },
    "win_probability": {
-    "home": 0.8222,
-    "away": 0.1778
+    "home": 0.823,
+    "away": 0.177
    },
    "pick": {
     "market": "moneyline",
@@ -841,13 +832,13 @@
     {
      "label": "Los 4 modelos",
      "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a SA. Margen de SA: jugadores +12.8, Elo +12.5, equipo +12.7, cuatro factores +10.7.",
+     "detail": "4 de 4 modelos ven ganar a SA. Margen de SA: jugadores +12.9, Elo +12.5, equipo +12.7, cuatro factores +10.7.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "home",
-     "detail": "Con los minutos proyectados, la rotación de SA vale 11.1 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de SA vale 11.2 puntos más por partido.",
      "supports_pick": true
     },
     {
@@ -859,7 +850,7 @@
     {
      "label": "Bajas de SA",
      "favors": "away",
-     "detail": "Sin De'Aaron Fox, Keldon Johnson: SA pierde 1.5 puntos.",
+     "detail": "Sin De'Aaron Fox, Keldon Johnson: SA pierde 1.4 puntos.",
      "supports_pick": false
     }
    ]
