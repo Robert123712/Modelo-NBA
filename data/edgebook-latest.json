@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-18T15:35:00.000622Z",
+ "generated_at": "2026-12-18T15:40:00.000622Z",
  "date_local": "2026-12-18",
  "games": [
   {
@@ -303,48 +303,50 @@
     "code": "ORL"
    },
    "projection": {
-    "home_score": 106.8,
-    "away_score": 110.5
+    "home_score": 106.1,
+    "away_score": 110.2
    },
    "win_probability": {
-    "home": 0.3942,
-    "away": 0.6058
+    "home": 0.3834,
+    "away": 0.6166
    },
    "pick": {
     "market": "moneyline",
     "side": "away",
     "label": "Orlando Magic ML"
    },
-   "data_warning": null,
+   "data_warning": "Egor Demin está en duda (day-to-day)",
    "spread": {
     "home": 4.0,
     "away": -4.0
    },
-   "total_points": 217.3,
+   "total_points": 216.4,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
-     -21.0,
+     -22.0,
      14.0
     ],
     "total": [
-     192.0,
-     243.0
+     191.0,
+     242.0
     ]
    },
-   "game_warnings": [],
+   "game_warnings": [
+    "Egor Demin está en duda (day-to-day)"
+   ],
    "warnings": [],
    "key_factors": [
     {
      "label": "Los 4 modelos",
      "favors": "away",
-     "detail": "4 de 4 modelos ven ganar a ORL. Margen de ORL: jugadores +3.9, Elo +3.6, equipo +3.5, cuatro factores +5.2.",
+     "detail": "4 de 4 modelos ven ganar a ORL. Margen de ORL: jugadores +4.4, Elo +3.6, equipo +3.5, cuatro factores +5.2.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "away",
-     "detail": "Con los minutos proyectados, la rotación de ORL vale 5.6 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de ORL vale 6.1 puntos más por partido.",
      "supports_pick": true
     },
     {
@@ -356,7 +358,7 @@
     {
      "label": "Bajas de ORL",
      "favors": "home",
-     "detail": "Sin Paolo Banchero, Franz Wagner: ORL pierde 3.4 puntos.",
+     "detail": "Sin Paolo Banchero, Franz Wagner: ORL pierde 2.8 puntos.",
      "supports_pick": false
     }
    ]
