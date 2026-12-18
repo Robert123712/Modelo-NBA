@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-18T19:05:00.000533Z",
+ "generated_at": "2026-12-18T19:10:00.000545Z",
  "date_local": "2026-12-18",
  "games": [
   {
@@ -590,23 +590,23 @@
    },
    "projection": {
     "home_score": 115.4,
-    "away_score": 120.2
+    "away_score": 120.3
    },
    "win_probability": {
-    "home": 0.3642,
-    "away": 0.6358
+    "home": 0.3632,
+    "away": 0.6368
    },
    "pick": {
     "market": "moneyline",
     "side": "away",
     "label": "Phoenix Suns ML"
    },
-   "data_warning": "Nate Ament está en duda (day-to-day)",
+   "data_warning": "Tyler Herro está en duda (day-to-day)",
    "spread": {
     "home": 5.0,
     "away": -5.0
    },
-   "total_points": 235.6,
+   "total_points": 235.8,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
@@ -619,7 +619,6 @@
     ]
    },
    "game_warnings": [
-    "Nate Ament está en duda (day-to-day)",
     "Tyler Herro está en duda (day-to-day)"
    ],
    "warnings": [],
@@ -627,13 +626,13 @@
     {
      "label": "Los 4 modelos",
      "favors": "away",
-     "detail": "4 de 4 modelos ven ganar a PHX. Margen de PHX: jugadores +4.7, Elo +4.5, equipo +5.0, cuatro factores +4.6.",
+     "detail": "4 de 4 modelos ven ganar a PHX. Margen de PHX: jugadores +4.8, Elo +4.5, equipo +5.0, cuatro factores +4.6.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "away",
-     "detail": "Con los minutos proyectados, la rotación de PHX vale 6.4 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de PHX vale 6.5 puntos más por partido.",
      "supports_pick": true
     },
     {
@@ -645,7 +644,7 @@
     {
      "label": "Bajas de PHX",
      "favors": "home",
-     "detail": "Sin Collin Gillespie, Luke Kennard, Mark Williams: PHX pierde 0.9 puntos.",
+     "detail": "Sin Collin Gillespie, Luke Kennard, Mark Williams: PHX pierde 0.8 puntos.",
      "supports_pick": false
     }
    ]
