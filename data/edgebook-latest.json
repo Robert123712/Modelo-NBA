@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-18T22:25:00.000529Z",
+ "generated_at": "2026-12-18T22:30:00.000570Z",
  "date_local": "2026-12-18",
  "games": [
   {
@@ -156,24 +156,24 @@
     "code": "GS"
    },
    "projection": {
-    "home_score": 113.8,
-    "away_score": 111.6
+    "home_score": 113.3,
+    "away_score": 110.7
    },
    "win_probability": {
-    "home": 0.5625,
-    "away": 0.4375
+    "home": 0.5733,
+    "away": 0.4267
    },
    "pick": {
     "market": "moneyline",
     "side": "home",
     "label": "Toronto Raptors ML"
    },
-   "data_warning": "Jamison Battle está en duda (day-to-day)",
+   "data_warning": "Stephen Curry está en duda (day-to-day)",
    "spread": {
     "home": -3.0,
     "away": 3.0
    },
-   "total_points": 225.4,
+   "total_points": 224.0,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
@@ -181,12 +181,11 @@
      20.0
     ],
     "total": [
-     199.0,
-     251.0
+     198.0,
+     250.0
     ]
    },
    "game_warnings": [
-    "Jamison Battle está en duda (day-to-day)",
     "Stephen Curry está en duda (day-to-day)"
    ],
    "warnings": [],
@@ -194,7 +193,13 @@
     {
      "label": "Los 4 modelos",
      "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a TOR. Margen de TOR: jugadores +1.8, Elo +2.3, equipo +2.9, cuatro factores +4.3.",
+     "detail": "4 de 4 modelos ven ganar a TOR. Margen de TOR: jugadores +2.3, Elo +2.3, equipo +2.9, cuatro factores +4.3.",
+     "supports_pick": true
+    },
+    {
+     "label": "Rotación",
+     "favors": "home",
+     "detail": "Con los minutos proyectados, la rotación de TOR vale 0.6 puntos más por partido.",
      "supports_pick": true
     },
     {
@@ -202,12 +207,6 @@
      "favors": "home",
      "detail": "Jugar en casa vale 1.7 puntos para TOR.",
      "supports_pick": true
-    },
-    {
-     "label": "Bajas de TOR",
-     "favors": "away",
-     "detail": "Sin Scottie Barnes, Kawhi Leonard, Collin Murray-Boyles: TOR pierde 0.9 puntos.",
-     "supports_pick": false
     }
    ]
   },
