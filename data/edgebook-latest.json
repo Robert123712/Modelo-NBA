@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-18T23:40:00.000533Z",
+ "generated_at": "2026-12-18T23:50:00.000598Z",
  "date_local": "2026-12-18",
  "games": [
   {
@@ -517,12 +517,12 @@
     "code": "HOU"
    },
    "projection": {
-    "home_score": 109.3,
+    "home_score": 109.5,
     "away_score": 111.9
    },
    "win_probability": {
-    "home": 0.4313,
-    "away": 0.5687
+    "home": 0.4359,
+    "away": 0.5641
    },
    "pick": {
     "market": "moneyline",
@@ -534,7 +534,7 @@
     "home": 3.0,
     "away": -3.0
    },
-   "total_points": 221.2,
+   "total_points": 221.5,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
@@ -552,19 +552,19 @@
     {
      "label": "Los 4 modelos",
      "favors": "away",
-     "detail": "4 de 4 modelos ven ganar a HOU. Margen de HOU: jugadores +3.0, Elo +1.0, equipo +1.7, cuatro factores +3.8.",
+     "detail": "4 de 4 modelos ven ganar a HOU. Margen de HOU: jugadores +2.7, Elo +1.0, equipo +1.7, cuatro factores +3.8.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "away",
-     "detail": "Con los minutos proyectados, la rotación de HOU vale 4.7 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de HOU vale 4.5 puntos más por partido.",
      "supports_pick": true
     },
     {
      "label": "Bajas de MEM",
      "favors": "away",
-     "detail": "Sin Cameron Boozer, GG Jackson, Ty Jerome: MEM pierde 3.0 puntos.",
+     "detail": "Sin Cameron Boozer, GG Jackson, Ty Jerome: MEM pierde 2.7 puntos.",
      "supports_pick": true
     },
     {
