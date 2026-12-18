@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-18T15:00:00.529515Z",
+ "generated_at": "2026-12-18T15:20:00.000676Z",
  "date_local": "2026-12-18",
  "games": [
   {
@@ -93,8 +93,8 @@
     "away_score": 113.8
    },
    "win_probability": {
-    "home": 0.2532,
-    "away": 0.7468
+    "home": 0.2534,
+    "away": 0.7466
    },
    "pick": {
     "market": "moneyline",
@@ -124,7 +124,7 @@
     {
      "label": "Los 4 modelos",
      "favors": "away",
-     "detail": "4 de 4 modelos ven ganar a NY. Margen de NY: jugadores +9.7, Elo +8.0, equipo +8.5, cuatro factores +8.5.",
+     "detail": "4 de 4 modelos ven ganar a NY. Margen de NY: jugadores +9.6, Elo +8.0, equipo +8.5, cuatro factores +8.5.",
      "supports_pick": true
     },
     {
