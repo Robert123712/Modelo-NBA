@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-18T18:35:00.000567Z",
+ "generated_at": "2026-12-18T19:05:00.000533Z",
  "date_local": "2026-12-18",
  "games": [
   {
@@ -589,12 +589,12 @@
     "code": "PHX"
    },
    "projection": {
-    "home_score": 115.6,
-    "away_score": 120.8
+    "home_score": 115.4,
+    "away_score": 120.2
    },
    "win_probability": {
-    "home": 0.3524,
-    "away": 0.6476
+    "home": 0.3642,
+    "away": 0.6358
    },
    "pick": {
     "market": "moneyline",
@@ -606,7 +606,7 @@
     "home": 5.0,
     "away": -5.0
    },
-   "total_points": 236.3,
+   "total_points": 235.6,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
@@ -614,7 +614,7 @@
      13.0
     ],
     "total": [
-     211.0,
+     210.0,
      262.0
     ]
    },
@@ -627,19 +627,25 @@
     {
      "label": "Los 4 modelos",
      "favors": "away",
-     "detail": "4 de 4 modelos ven ganar a PHX. Margen de PHX: jugadores +5.3, Elo +4.5, equipo +5.0, cuatro factores +4.6.",
+     "detail": "4 de 4 modelos ven ganar a PHX. Margen de PHX: jugadores +4.7, Elo +4.5, equipo +5.0, cuatro factores +4.6.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "away",
-     "detail": "Con los minutos proyectados, la rotación de PHX vale 7.0 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de PHX vale 6.4 puntos más por partido.",
      "supports_pick": true
     },
     {
      "label": "Localía",
      "favors": "home",
      "detail": "Jugar en casa vale 1.7 puntos para MIL.",
+     "supports_pick": false
+    },
+    {
+     "label": "Bajas de PHX",
+     "favors": "home",
+     "detail": "Sin Collin Gillespie, Luke Kennard, Mark Williams: PHX pierde 0.9 puntos.",
      "supports_pick": false
     }
    ]
