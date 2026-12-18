@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-18T17:35:00.000652Z",
+ "generated_at": "2026-12-18T17:55:00.000600Z",
  "date_local": "2026-12-18",
  "games": [
   {
@@ -160,12 +160,12 @@
     "code": "GS"
    },
    "projection": {
-    "home_score": 113.5,
-    "away_score": 111.1
+    "home_score": 113.7,
+    "away_score": 111.7
    },
    "win_probability": {
-    "home": 0.5677,
-    "away": 0.4323
+    "home": 0.5574,
+    "away": 0.4426
    },
    "pick": {
     "market": "moneyline",
@@ -177,22 +177,21 @@
     "home": -3.0,
     "away": 3.0
    },
-   "total_points": 224.6,
+   "total_points": 225.3,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
-     -15.0,
+     -16.0,
      20.0
     ],
     "total": [
-     198.0,
-     250.0
+     199.0,
+     251.0
     ]
    },
    "game_warnings": [
     "Jamison Battle está en duda (day-to-day)",
     "Stephen Curry está en duda (day-to-day)",
-    "Draymond Green está en duda (day-to-day)",
     "De'Anthony Melton está en duda (day-to-day)"
    ],
    "warnings": [],
@@ -200,7 +199,7 @@
     {
      "label": "Los 4 modelos",
      "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a TOR. Margen de TOR: jugadores +2.1, Elo +2.3, equipo +2.9, cuatro factores +4.3.",
+     "detail": "4 de 4 modelos ven ganar a TOR. Margen de TOR: jugadores +1.5, Elo +2.3, equipo +2.9, cuatro factores +4.3.",
      "supports_pick": true
     },
     {
@@ -212,7 +211,7 @@
     {
      "label": "Bajas de TOR",
      "favors": "away",
-     "detail": "Sin Scottie Barnes, Kawhi Leonard, Collin Murray-Boyles: TOR pierde 0.6 puntos.",
+     "detail": "Sin Scottie Barnes, Kawhi Leonard, Collin Murray-Boyles: TOR pierde 1.2 puntos.",
      "supports_pick": false
     }
    ]
