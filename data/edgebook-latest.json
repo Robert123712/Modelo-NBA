@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-18T22:50:00.000551Z",
+ "generated_at": "2026-12-18T22:55:00.000568Z",
  "date_local": "2026-12-18",
  "games": [
   {
@@ -89,12 +89,12 @@
     "code": "NY"
    },
    "projection": {
-    "home_score": 104.9,
-    "away_score": 114.0
+    "home_score": 106.1,
+    "away_score": 115.3
    },
    "win_probability": {
-    "home": 0.2552,
-    "away": 0.7448
+    "home": 0.2495,
+    "away": 0.7505
    },
    "pick": {
     "market": "moneyline",
@@ -106,7 +106,7 @@
     "home": 9.0,
     "away": -9.0
    },
-   "total_points": 218.9,
+   "total_points": 221.4,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
@@ -114,8 +114,8 @@
      9.0
     ],
     "total": [
-     193.0,
-     245.0
+     196.0,
+     247.0
     ]
    },
    "game_warnings": [
@@ -126,13 +126,19 @@
     {
      "label": "Los 4 modelos",
      "favors": "away",
-     "detail": "4 de 4 modelos ven ganar a NY. Margen de NY: jugadores +9.6, Elo +8.0, equipo +8.5, cuatro factores +8.5.",
+     "detail": "4 de 4 modelos ven ganar a NY. Margen de NY: jugadores +9.8, Elo +8.0, equipo +8.5, cuatro factores +8.5.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "away",
-     "detail": "Con los minutos proyectados, la rotación de NY vale 11.3 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de NY vale 11.5 puntos más por partido.",
+     "supports_pick": true
+    },
+    {
+     "label": "Bajas de WSH",
+     "favors": "away",
+     "detail": "Sin Justin Champagnie, Tristan Vukcevic, Jamir Watkins: WSH pierde 0.7 puntos.",
      "supports_pick": true
     },
     {
