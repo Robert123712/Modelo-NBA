@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-18T15:40:00.000622Z",
+ "generated_at": "2026-12-18T17:35:00.000652Z",
  "date_local": "2026-12-18",
  "games": [
   {
@@ -303,12 +303,12 @@
     "code": "ORL"
    },
    "projection": {
-    "home_score": 106.1,
-    "away_score": 110.2
+    "home_score": 106.4,
+    "away_score": 110.5
    },
    "win_probability": {
-    "home": 0.3834,
-    "away": 0.6166
+    "home": 0.3847,
+    "away": 0.6153
    },
    "pick": {
     "market": "moneyline",
@@ -320,7 +320,7 @@
     "home": 4.0,
     "away": -4.0
    },
-   "total_points": 216.4,
+   "total_points": 216.9,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
@@ -329,11 +329,12 @@
     ],
     "total": [
      191.0,
-     242.0
+     243.0
     ]
    },
    "game_warnings": [
-    "Egor Demin está en duda (day-to-day)"
+    "Egor Demin está en duda (day-to-day)",
+    "Wendell Carter Jr. está en duda (day-to-day)"
    ],
    "warnings": [],
    "key_factors": [
@@ -358,7 +359,7 @@
     {
      "label": "Bajas de ORL",
      "favors": "home",
-     "detail": "Sin Paolo Banchero, Franz Wagner: ORL pierde 2.8 puntos.",
+     "detail": "Sin Paolo Banchero, Franz Wagner: ORL pierde 2.9 puntos.",
      "supports_pick": false
     }
    ]
