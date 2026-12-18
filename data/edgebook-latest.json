@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-18T23:10:00.000493Z",
+ "generated_at": "2026-12-18T23:15:00.000512Z",
  "date_local": "2026-12-18",
  "games": [
   {
@@ -300,24 +300,24 @@
     "code": "ORL"
    },
    "projection": {
-    "home_score": 106.4,
-    "away_score": 110.5
+    "home_score": 107.0,
+    "away_score": 110.9
    },
    "win_probability": {
-    "home": 0.3847,
-    "away": 0.6153
+    "home": 0.3892,
+    "away": 0.6108
    },
    "pick": {
     "market": "moneyline",
     "side": "away",
     "label": "Orlando Magic ML"
    },
-   "data_warning": "Wendell Carter Jr. está en duda (day-to-day)",
+   "data_warning": null,
    "spread": {
     "home": 4.0,
     "away": -4.0
    },
-   "total_points": 216.9,
+   "total_points": 217.9,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
@@ -325,25 +325,23 @@
      14.0
     ],
     "total": [
-     191.0,
-     243.0
+     192.0,
+     244.0
     ]
    },
-   "game_warnings": [
-    "Wendell Carter Jr. está en duda (day-to-day)"
-   ],
+   "game_warnings": [],
    "warnings": [],
    "key_factors": [
     {
      "label": "Los 4 modelos",
      "favors": "away",
-     "detail": "4 de 4 modelos ven ganar a ORL. Margen de ORL: jugadores +4.4, Elo +3.6, equipo +3.5, cuatro factores +5.2.",
+     "detail": "4 de 4 modelos ven ganar a ORL. Margen de ORL: jugadores +4.1, Elo +3.6, equipo +3.5, cuatro factores +5.2.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "away",
-     "detail": "Con los minutos proyectados, la rotación de ORL vale 6.1 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de ORL vale 5.8 puntos más por partido.",
      "supports_pick": true
     },
     {
@@ -355,7 +353,7 @@
     {
      "label": "Bajas de ORL",
      "favors": "home",
-     "detail": "Sin Paolo Banchero, Franz Wagner: ORL pierde 2.9 puntos.",
+     "detail": "Sin Paolo Banchero, Wendell Carter Jr., Franz Wagner: ORL pierde 3.2 puntos.",
      "supports_pick": false
     }
    ]
