@@ -2,80 +2,9 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-18T00:15:00.000567Z",
+ "generated_at": "2026-12-18T02:15:00.000538Z",
  "date_local": "2026-12-17",
  "games": [
-  {
-   "league_game_id": "401910132",
-   "espn_game_id": "401910132",
-   "starts_at": "2026-12-18T02:00Z",
-   "home": {
-    "name": "Denver Nuggets",
-    "code": "DEN"
-   },
-   "away": {
-    "name": "Atlanta Hawks",
-    "code": "ATL"
-   },
-   "projection": {
-    "home_score": 120.0,
-    "away_score": 116.9
-   },
-   "win_probability": {
-    "home": 0.59,
-    "away": 0.41
-   },
-   "pick": {
-    "market": "moneyline",
-    "side": "home",
-    "label": "Denver Nuggets ML"
-   },
-   "data_warning": null,
-   "spread": {
-    "home": -4.0,
-    "away": 4.0
-   },
-   "total_points": 236.9,
-   "season": 2027,
-   "intervals_80": {
-    "home_margin": [
-     -15.0,
-     21.0
-    ],
-    "total": [
-     211.0,
-     263.0
-    ]
-   },
-   "game_warnings": [],
-   "warnings": [],
-   "key_factors": [
-    {
-     "label": "Los 4 modelos",
-     "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a DEN. Margen de DEN: jugadores +4.0, Elo +1.1, equipo +1.1, cuatro factores +1.9.",
-     "supports_pick": true
-    },
-    {
-     "label": "Rotación",
-     "favors": "home",
-     "detail": "Con los minutos proyectados, la rotación de DEN vale 2.2 puntos más por partido.",
-     "supports_pick": true
-    },
-    {
-     "label": "Localía",
-     "favors": "home",
-     "detail": "Jugar en casa vale 1.8 puntos para DEN.",
-     "supports_pick": true
-    },
-    {
-     "label": "Bajas de DEN",
-     "favors": "away",
-     "detail": "Sin Kris Dunn, Rui Hachimura, Spencer Jones: DEN pierde 0.7 puntos.",
-     "supports_pick": false
-    }
-   ]
-  },
   {
    "league_game_id": "401910130",
    "espn_game_id": "401910130",
@@ -230,6 +159,77 @@
      "favors": "home",
      "detail": "Sin Sergio de Larrea, Kyrie Irving, Dereck Lively II: DAL pierde 4.3 puntos.",
      "supports_pick": true
+    }
+   ]
+  },
+  {
+   "league_game_id": "401910132",
+   "espn_game_id": "401910132",
+   "starts_at": "2026-12-18T02:00Z",
+   "home": {
+    "name": "Denver Nuggets",
+    "code": "DEN"
+   },
+   "away": {
+    "name": "Atlanta Hawks",
+    "code": "ATL"
+   },
+   "projection": {
+    "home_score": 120.0,
+    "away_score": 116.9
+   },
+   "win_probability": {
+    "home": 0.59,
+    "away": 0.41
+   },
+   "pick": {
+    "market": "moneyline",
+    "side": "home",
+    "label": "Denver Nuggets ML"
+   },
+   "data_warning": null,
+   "spread": {
+    "home": -4.0,
+    "away": 4.0
+   },
+   "total_points": 236.9,
+   "season": 2027,
+   "intervals_80": {
+    "home_margin": [
+     -15.0,
+     21.0
+    ],
+    "total": [
+     211.0,
+     263.0
+    ]
+   },
+   "game_warnings": [],
+   "warnings": [],
+   "key_factors": [
+    {
+     "label": "Los 4 modelos",
+     "favors": "home",
+     "detail": "4 de 4 modelos ven ganar a DEN. Margen de DEN: jugadores +4.0, Elo +1.1, equipo +1.1, cuatro factores +1.9.",
+     "supports_pick": true
+    },
+    {
+     "label": "Rotación",
+     "favors": "home",
+     "detail": "Con los minutos proyectados, la rotación de DEN vale 2.2 puntos más por partido.",
+     "supports_pick": true
+    },
+    {
+     "label": "Localía",
+     "favors": "home",
+     "detail": "Jugar en casa vale 1.8 puntos para DEN.",
+     "supports_pick": true
+    },
+    {
+     "label": "Bajas de DEN",
+     "favors": "away",
+     "detail": "Sin Kris Dunn, Rui Hachimura, Spencer Jones: DEN pierde 0.7 puntos.",
+     "supports_pick": false
     }
    ]
   }
