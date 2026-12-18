@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-18T17:55:00.000600Z",
+ "generated_at": "2026-12-18T18:00:00.000622Z",
  "date_local": "2026-12-18",
  "games": [
   {
@@ -89,24 +89,24 @@
     "code": "NY"
    },
    "projection": {
-    "home_score": 104.7,
-    "away_score": 113.8
+    "home_score": 104.9,
+    "away_score": 114.0
    },
    "win_probability": {
-    "home": 0.2534,
-    "away": 0.7466
+    "home": 0.2552,
+    "away": 0.7448
    },
    "pick": {
     "market": "moneyline",
     "side": "away",
     "label": "New York Knicks ML"
    },
-   "data_warning": null,
+   "data_warning": "Alex Sarr está en duda (day-to-day)",
    "spread": {
     "home": 9.0,
     "away": -9.0
    },
-   "total_points": 218.5,
+   "total_points": 218.9,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
@@ -115,10 +115,12 @@
     ],
     "total": [
      193.0,
-     244.0
+     245.0
     ]
    },
-   "game_warnings": [],
+   "game_warnings": [
+    "Alex Sarr está en duda (day-to-day)"
+   ],
    "warnings": [],
    "key_factors": [
     {
@@ -131,12 +133,6 @@
      "label": "Rotación",
      "favors": "away",
      "detail": "Con los minutos proyectados, la rotación de NY vale 11.3 puntos más por partido.",
-     "supports_pick": true
-    },
-    {
-     "label": "Bajas de WSH",
-     "favors": "away",
-     "detail": "Sin Justin Champagnie, Tristan Vukcevic, Jamir Watkins: WSH pierde 0.5 puntos.",
      "supports_pick": true
     },
     {
@@ -659,12 +655,12 @@
     "code": "LAL"
    },
    "projection": {
-    "home_score": 115.2,
-    "away_score": 111.0
+    "home_score": 114.9,
+    "away_score": 110.7
    },
    "win_probability": {
-    "home": 0.6209,
-    "away": 0.3791
+    "home": 0.6186,
+    "away": 0.3814
    },
    "pick": {
     "market": "moneyline",
@@ -676,7 +672,7 @@
     "home": -5.0,
     "away": 5.0
    },
-   "total_points": 226.2,
+   "total_points": 225.6,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
@@ -684,13 +680,12 @@
      22.0
     ],
     "total": [
-     201.0,
+     200.0,
      252.0
     ]
    },
    "game_warnings": [
     "Bones Hyland está en duda (day-to-day)",
-    "Jonathan Kuminga está en duda (day-to-day)",
     "Luka Doncic está en duda (day-to-day)"
    ],
    "warnings": [],
@@ -698,13 +693,13 @@
     {
      "label": "Los 4 modelos",
      "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a MIN. Margen de MIN: jugadores +4.6, Elo +2.5, equipo +3.4, cuatro factores +2.9.",
+     "detail": "4 de 4 modelos ven ganar a MIN. Margen de MIN: jugadores +4.5, Elo +2.5, equipo +3.4, cuatro factores +2.9.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "home",
-     "detail": "Con los minutos proyectados, la rotación de MIN vale 2.8 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de MIN vale 2.7 puntos más por partido.",
      "supports_pick": true
     },
     {
