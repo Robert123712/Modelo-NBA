@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-19T05:05:00.000474Z",
+ "generated_at": "2026-12-19T05:10:00.000537Z",
  "date_local": "2026-12-19",
  "games": [
   {
@@ -18,12 +18,12 @@
     "code": "POR"
    },
    "projection": {
-    "home_score": 105.3,
-    "away_score": 107.0
+    "home_score": 105.2,
+    "away_score": 107.4
    },
    "win_probability": {
-    "home": 0.4518,
-    "away": 0.5482
+    "home": 0.437,
+    "away": 0.563
    },
    "pick": {
     "market": "moneyline",
@@ -32,10 +32,10 @@
    },
    "data_warning": "Brandon Miller está en duda (day-to-day)",
    "spread": {
-    "home": 2.0,
-    "away": -2.0
+    "home": 3.0,
+    "away": -3.0
    },
-   "total_points": 212.3,
+   "total_points": 212.6,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
@@ -43,25 +43,26 @@
      16.0
     ],
     "total": [
-     186.0,
-     238.0
+     187.0,
+     239.0
     ]
    },
    "game_warnings": [
-    "Brandon Miller está en duda (day-to-day)"
+    "Brandon Miller está en duda (day-to-day)",
+    "Jrue Holiday está en duda (questionable)"
    ],
    "warnings": [],
    "key_factors": [
     {
      "label": "Los 4 modelos",
      "favors": "away",
-     "detail": "3 de 4 modelos ven ganar a POR. Margen de POR: jugadores +1.6, Elo +0.6, equipo +1.7, cuatro factores -1.7.",
+     "detail": "3 de 4 modelos ven ganar a POR. Margen de POR: jugadores +2.4, Elo +0.6, equipo +1.7, cuatro factores -1.7.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "away",
-     "detail": "Con los minutos proyectados, la rotación de POR vale 1.5 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de POR vale 2.3 puntos más por partido.",
      "supports_pick": true
     },
     {
@@ -92,11 +93,11 @@
    },
    "projection": {
     "home_score": 110.8,
-    "away_score": 108.8
+    "away_score": 108.7
    },
    "win_probability": {
-    "home": 0.5573,
-    "away": 0.4427
+    "home": 0.559,
+    "away": 0.441
    },
    "pick": {
     "market": "moneyline",
@@ -108,7 +109,7 @@
     "home": -3.0,
     "away": 3.0
    },
-   "total_points": 219.6,
+   "total_points": 219.5,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
@@ -116,7 +117,7 @@
      20.0
     ],
     "total": [
-     194.0,
+     193.0,
      246.0
     ]
    },
@@ -128,7 +129,7 @@
     {
      "label": "Los 4 modelos",
      "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a ATL. Margen de ATL: jugadores +1.4, Elo +3.1, equipo +3.3, cuatro factores +2.4.",
+     "detail": "4 de 4 modelos ven ganar a ATL. Margen de ATL: jugadores +1.5, Elo +3.1, equipo +3.3, cuatro factores +2.4.",
      "supports_pick": true
     },
     {
@@ -146,7 +147,7 @@
     {
      "label": "Rotación",
      "favors": "away",
-     "detail": "Con los minutos proyectados, la rotación de ORL vale 2.1 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de ORL vale 2.0 puntos más por partido.",
      "supports_pick": false
     }
    ]
@@ -164,12 +165,12 @@
     "code": "CHI"
    },
    "projection": {
-    "home_score": 115.8,
-    "away_score": 113.0
+    "home_score": 115.9,
+    "away_score": 113.2
    },
    "win_probability": {
-    "home": 0.5843,
-    "away": 0.4157
+    "home": 0.58,
+    "away": 0.42
    },
    "pick": {
     "market": "moneyline",
@@ -181,12 +182,12 @@
     "home": -3.0,
     "away": 3.0
    },
-   "total_points": 228.8,
+   "total_points": 229.1,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
      -15.0,
-     21.0
+     20.0
     ],
     "total": [
      203.0,
@@ -199,7 +200,7 @@
     {
      "label": "Los 4 modelos",
      "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a DAL. Margen de DAL: jugadores +2.0, Elo +4.4, equipo +4.2, cuatro factores +5.3.",
+     "detail": "4 de 4 modelos ven ganar a DAL. Margen de DAL: jugadores +1.8, Elo +4.4, equipo +4.2, cuatro factores +5.3.",
      "supports_pick": true
     },
     {
@@ -217,13 +218,13 @@
     {
      "label": "Rotación",
      "favors": "away",
-     "detail": "Con los minutos proyectados, la rotación de CHI vale 1.5 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de CHI vale 1.7 puntos más por partido.",
      "supports_pick": false
     },
     {
      "label": "Bajas de DAL",
      "favors": "away",
-     "detail": "Sin Sergio de Larrea, Kyrie Irving, Dereck Lively II: DAL pierde 7.0 puntos.",
+     "detail": "Sin Kyrie Irving, Dereck Lively II, P.J. Washington: DAL pierde 7.2 puntos.",
      "supports_pick": false
     }
    ]
@@ -241,24 +242,24 @@
     "code": "LAL"
    },
    "projection": {
-    "home_score": 119.3,
-    "away_score": 119.2
+    "home_score": 119.4,
+    "away_score": 119.3
    },
    "win_probability": {
-    "home": 0.5039,
-    "away": 0.4961
+    "home": 0.503,
+    "away": 0.497
    },
    "pick": {
     "market": "moneyline",
     "side": "home",
     "label": "Denver Nuggets ML"
    },
-   "data_warning": "Kris Dunn está en duda (day-to-day)",
+   "data_warning": "Kris Dunn está en duda (questionable)",
    "spread": {
     "home": -1.0,
     "away": 1.0
    },
-   "total_points": 238.5,
+   "total_points": 238.7,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
@@ -267,13 +268,13 @@
     ],
     "total": [
      213.0,
-     264.1
+     265.0
     ]
    },
    "game_warnings": [
-    "Kris Dunn está en duda (day-to-day)",
-    "Rui Hachimura está en duda (day-to-day)",
-    "Derrick Jones Jr. está en duda (day-to-day)",
+    "Kris Dunn está en duda (questionable)",
+    "Rui Hachimura está en duda (questionable)",
+    "Derrick Jones Jr. está en duda (questionable)",
     "Matisse Thybulle está en duda (day-to-day)"
    ],
    "warnings": [],
