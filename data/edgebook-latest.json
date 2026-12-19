@@ -2,222 +2,9 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-19T00:30:00.000627Z",
+ "generated_at": "2026-12-19T00:45:00.000548Z",
  "date_local": "2026-12-18",
  "games": [
-  {
-   "league_game_id": "401910136",
-   "espn_game_id": "401910136",
-   "starts_at": "2026-12-19T00:30Z",
-   "home": {
-    "name": "Boston Celtics",
-    "code": "BOS"
-   },
-   "away": {
-    "name": "Utah Jazz",
-    "code": "UTAH"
-   },
-   "projection": {
-    "home_score": 119.3,
-    "away_score": 104.5
-   },
-   "win_probability": {
-    "home": 0.8571,
-    "away": 0.1429
-   },
-   "pick": {
-    "market": "moneyline",
-    "side": "home",
-    "label": "Boston Celtics ML"
-   },
-   "data_warning": null,
-   "spread": {
-    "home": -15.0,
-    "away": 15.0
-   },
-   "total_points": 223.9,
-   "season": 2027,
-   "intervals_80": {
-    "home_margin": [
-     -4.0,
-     33.0
-    ],
-    "total": [
-     199.0,
-     250.0
-    ]
-   },
-   "game_warnings": [],
-   "warnings": [],
-   "key_factors": [
-    {
-     "label": "Los 4 modelos",
-     "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a BOS. Margen de BOS: jugadores +15.1, Elo +14.6, equipo +13.8, cuatro factores +14.3.",
-     "supports_pick": true
-    },
-    {
-     "label": "Rotación",
-     "favors": "home",
-     "detail": "Con los minutos proyectados, la rotación de BOS vale 13.4 puntos más por partido.",
-     "supports_pick": true
-    },
-    {
-     "label": "Localía",
-     "favors": "home",
-     "detail": "Jugar en casa vale 1.7 puntos para BOS.",
-     "supports_pick": true
-    },
-    {
-     "label": "Bajas de UTAH",
-     "favors": "home",
-     "detail": "Sin Josh Green, Darryn Peterson: UTAH pierde 1.7 puntos.",
-     "supports_pick": true
-    }
-   ]
-  },
-  {
-   "league_game_id": "401910137",
-   "espn_game_id": "401910137",
-   "starts_at": "2026-12-19T00:30Z",
-   "home": {
-    "name": "Brooklyn Nets",
-    "code": "BKN"
-   },
-   "away": {
-    "name": "Orlando Magic",
-    "code": "ORL"
-   },
-   "projection": {
-    "home_score": 107.0,
-    "away_score": 110.9
-   },
-   "win_probability": {
-    "home": 0.3892,
-    "away": 0.6108
-   },
-   "pick": {
-    "market": "moneyline",
-    "side": "away",
-    "label": "Orlando Magic ML"
-   },
-   "data_warning": null,
-   "spread": {
-    "home": 4.0,
-    "away": -4.0
-   },
-   "total_points": 217.9,
-   "season": 2027,
-   "intervals_80": {
-    "home_margin": [
-     -22.0,
-     14.0
-    ],
-    "total": [
-     192.0,
-     244.0
-    ]
-   },
-   "game_warnings": [],
-   "warnings": [],
-   "key_factors": [
-    {
-     "label": "Los 4 modelos",
-     "favors": "away",
-     "detail": "4 de 4 modelos ven ganar a ORL. Margen de ORL: jugadores +4.1, Elo +3.6, equipo +3.5, cuatro factores +5.2.",
-     "supports_pick": true
-    },
-    {
-     "label": "Rotación",
-     "favors": "away",
-     "detail": "Con los minutos proyectados, la rotación de ORL vale 5.8 puntos más por partido.",
-     "supports_pick": true
-    },
-    {
-     "label": "Localía",
-     "favors": "home",
-     "detail": "Jugar en casa vale 1.7 puntos para BKN.",
-     "supports_pick": false
-    },
-    {
-     "label": "Bajas de ORL",
-     "favors": "home",
-     "detail": "Sin Paolo Banchero, Wendell Carter Jr., Franz Wagner: ORL pierde 3.2 puntos.",
-     "supports_pick": false
-    }
-   ]
-  },
-  {
-   "league_game_id": "401910138",
-   "espn_game_id": "401910138",
-   "starts_at": "2026-12-19T00:30Z",
-   "home": {
-    "name": "Detroit Pistons",
-    "code": "DET"
-   },
-   "away": {
-    "name": "Cleveland Cavaliers",
-    "code": "CLE"
-   },
-   "projection": {
-    "home_score": 114.1,
-    "away_score": 109.8
-   },
-   "win_probability": {
-    "home": 0.6194,
-    "away": 0.3806
-   },
-   "pick": {
-    "market": "moneyline",
-    "side": "home",
-    "label": "Detroit Pistons ML"
-   },
-   "data_warning": null,
-   "spread": {
-    "home": -5.0,
-    "away": 5.0
-   },
-   "total_points": 223.9,
-   "season": 2027,
-   "intervals_80": {
-    "home_margin": [
-     -14.0,
-     22.0
-    ],
-    "total": [
-     198.0,
-     250.0
-    ]
-   },
-   "game_warnings": [],
-   "warnings": [],
-   "key_factors": [
-    {
-     "label": "Los 4 modelos",
-     "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a DET. Margen de DET: jugadores +3.5, Elo +5.4, equipo +5.9, cuatro factores +6.2.",
-     "supports_pick": true
-    },
-    {
-     "label": "Rotación",
-     "favors": "home",
-     "detail": "Con los minutos proyectados, la rotación de DET vale 1.8 puntos más por partido.",
-     "supports_pick": true
-    },
-    {
-     "label": "Localía",
-     "favors": "home",
-     "detail": "Jugar en casa vale 1.7 puntos para DET.",
-     "supports_pick": true
-    },
-    {
-     "label": "Bajas de DET",
-     "favors": "away",
-     "detail": "Sin Cade Cunningham, Javonte Green, Paul Reed: DET pierde 2.3 puntos.",
-     "supports_pick": false
-    }
-   ]
-  },
   {
    "league_game_id": "401910134",
    "espn_game_id": "401910134",
@@ -840,6 +627,223 @@
      "favors": "home",
      "detail": "Jugar en casa vale 1.7 puntos para TOR.",
      "supports_pick": true
+    }
+   ]
+  },
+  {
+   "league_game_id": "401910136",
+   "espn_game_id": "401910136",
+   "starts_at": "2026-12-19T00:30Z",
+   "home": {
+    "name": "Boston Celtics",
+    "code": "BOS"
+   },
+   "away": {
+    "name": "Utah Jazz",
+    "code": "UTAH"
+   },
+   "projection": {
+    "home_score": 118.8,
+    "away_score": 104.6
+   },
+   "win_probability": {
+    "home": 0.8468,
+    "away": 0.1532
+   },
+   "pick": {
+    "market": "moneyline",
+    "side": "home",
+    "label": "Boston Celtics ML"
+   },
+   "data_warning": "Baylor Scheierman está en duda (day-to-day)",
+   "spread": {
+    "home": -14.0,
+    "away": 14.0
+   },
+   "total_points": 223.4,
+   "season": 2027,
+   "intervals_80": {
+    "home_margin": [
+     -4.0,
+     32.0
+    ],
+    "total": [
+     198.0,
+     249.0
+    ]
+   },
+   "game_warnings": [
+    "Baylor Scheierman está en duda (day-to-day)"
+   ],
+   "warnings": [],
+   "key_factors": [
+    {
+     "label": "Los 4 modelos",
+     "favors": "home",
+     "detail": "4 de 4 modelos ven ganar a BOS. Margen de BOS: jugadores +14.2, Elo +14.6, equipo +13.8, cuatro factores +14.3.",
+     "supports_pick": true
+    },
+    {
+     "label": "Rotación",
+     "favors": "home",
+     "detail": "Con los minutos proyectados, la rotación de BOS vale 12.4 puntos más por partido.",
+     "supports_pick": true
+    },
+    {
+     "label": "Localía",
+     "favors": "home",
+     "detail": "Jugar en casa vale 1.7 puntos para BOS.",
+     "supports_pick": true
+    },
+    {
+     "label": "Bajas de UTAH",
+     "favors": "home",
+     "detail": "Sin Josh Green, Darryn Peterson: UTAH pierde 0.8 puntos.",
+     "supports_pick": true
+    }
+   ]
+  },
+  {
+   "league_game_id": "401910137",
+   "espn_game_id": "401910137",
+   "starts_at": "2026-12-19T00:30Z",
+   "home": {
+    "name": "Brooklyn Nets",
+    "code": "BKN"
+   },
+   "away": {
+    "name": "Orlando Magic",
+    "code": "ORL"
+   },
+   "projection": {
+    "home_score": 107.0,
+    "away_score": 110.9
+   },
+   "win_probability": {
+    "home": 0.3892,
+    "away": 0.6108
+   },
+   "pick": {
+    "market": "moneyline",
+    "side": "away",
+    "label": "Orlando Magic ML"
+   },
+   "data_warning": null,
+   "spread": {
+    "home": 4.0,
+    "away": -4.0
+   },
+   "total_points": 217.9,
+   "season": 2027,
+   "intervals_80": {
+    "home_margin": [
+     -22.0,
+     14.0
+    ],
+    "total": [
+     192.0,
+     244.0
+    ]
+   },
+   "game_warnings": [],
+   "warnings": [],
+   "key_factors": [
+    {
+     "label": "Los 4 modelos",
+     "favors": "away",
+     "detail": "4 de 4 modelos ven ganar a ORL. Margen de ORL: jugadores +4.1, Elo +3.6, equipo +3.5, cuatro factores +5.2.",
+     "supports_pick": true
+    },
+    {
+     "label": "Rotación",
+     "favors": "away",
+     "detail": "Con los minutos proyectados, la rotación de ORL vale 5.8 puntos más por partido.",
+     "supports_pick": true
+    },
+    {
+     "label": "Localía",
+     "favors": "home",
+     "detail": "Jugar en casa vale 1.7 puntos para BKN.",
+     "supports_pick": false
+    },
+    {
+     "label": "Bajas de ORL",
+     "favors": "home",
+     "detail": "Sin Paolo Banchero, Wendell Carter Jr., Franz Wagner: ORL pierde 3.2 puntos.",
+     "supports_pick": false
+    }
+   ]
+  },
+  {
+   "league_game_id": "401910138",
+   "espn_game_id": "401910138",
+   "starts_at": "2026-12-19T00:30Z",
+   "home": {
+    "name": "Detroit Pistons",
+    "code": "DET"
+   },
+   "away": {
+    "name": "Cleveland Cavaliers",
+    "code": "CLE"
+   },
+   "projection": {
+    "home_score": 113.9,
+    "away_score": 110.0
+   },
+   "win_probability": {
+    "home": 0.6084,
+    "away": 0.3916
+   },
+   "pick": {
+    "market": "moneyline",
+    "side": "home",
+    "label": "Detroit Pistons ML"
+   },
+   "data_warning": "Isaiah Joe está en duda (day-to-day)",
+   "spread": {
+    "home": -4.0,
+    "away": 4.0
+   },
+   "total_points": 223.9,
+   "season": 2027,
+   "intervals_80": {
+    "home_margin": [
+     -14.0,
+     22.0
+    ],
+    "total": [
+     198.0,
+     250.0
+    ]
+   },
+   "game_warnings": [
+    "Isaiah Joe está en duda (day-to-day)"
+   ],
+   "warnings": [],
+   "key_factors": [
+    {
+     "label": "Los 4 modelos",
+     "favors": "home",
+     "detail": "4 de 4 modelos ven ganar a DET. Margen de DET: jugadores +2.9, Elo +5.4, equipo +5.9, cuatro factores +6.2.",
+     "supports_pick": true
+    },
+    {
+     "label": "Rotación",
+     "favors": "home",
+     "detail": "Con los minutos proyectados, la rotación de DET vale 1.2 puntos más por partido.",
+     "supports_pick": true
+    },
+    {
+     "label": "Localía",
+     "favors": "home",
+     "detail": "Jugar en casa vale 1.7 puntos para DET.",
+     "supports_pick": true
+    },
+    {
+     "label": "Bajas de DET",
+     "favors": "away",
+     "detail": "Sin Cade Cunningham, Javonte Green, Paul Reed: DET pierde 2.9 puntos.",
+     "supports_pick": false
     }
    ]
   }
