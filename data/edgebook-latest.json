@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-18T23:50:00.000598Z",
+ "generated_at": "2026-12-19T00:10:00.000527Z",
  "date_local": "2026-12-18",
  "games": [
   {
@@ -373,22 +373,22 @@
     "code": "CLE"
    },
    "projection": {
-    "home_score": 113.9,
-    "away_score": 110.0
+    "home_score": 114.1,
+    "away_score": 109.8
    },
    "win_probability": {
-    "home": 0.6084,
-    "away": 0.3916
+    "home": 0.6194,
+    "away": 0.3806
    },
    "pick": {
     "market": "moneyline",
     "side": "home",
     "label": "Detroit Pistons ML"
    },
-   "data_warning": "Isaiah Joe está en duda (day-to-day)",
+   "data_warning": null,
    "spread": {
-    "home": -4.0,
-    "away": 4.0
+    "home": -5.0,
+    "away": 5.0
    },
    "total_points": 223.9,
    "season": 2027,
@@ -402,21 +402,19 @@
      250.0
     ]
    },
-   "game_warnings": [
-    "Isaiah Joe está en duda (day-to-day)"
-   ],
+   "game_warnings": [],
    "warnings": [],
    "key_factors": [
     {
      "label": "Los 4 modelos",
      "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a DET. Margen de DET: jugadores +2.9, Elo +5.4, equipo +5.9, cuatro factores +6.2.",
+     "detail": "4 de 4 modelos ven ganar a DET. Margen de DET: jugadores +3.5, Elo +5.4, equipo +5.9, cuatro factores +6.2.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "home",
-     "detail": "Con los minutos proyectados, la rotación de DET vale 1.2 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de DET vale 1.8 puntos más por partido.",
      "supports_pick": true
     },
     {
@@ -428,7 +426,7 @@
     {
      "label": "Bajas de DET",
      "favors": "away",
-     "detail": "Sin Cade Cunningham, Javonte Green, Paul Reed: DET pierde 2.9 puntos.",
+     "detail": "Sin Cade Cunningham, Javonte Green, Paul Reed: DET pierde 2.3 puntos.",
      "supports_pick": false
     }
    ]
