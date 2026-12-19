@@ -2,222 +2,9 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-19T00:10:00.000527Z",
+ "generated_at": "2026-12-19T00:15:00.000506Z",
  "date_local": "2026-12-18",
  "games": [
-  {
-   "league_game_id": "401910133",
-   "espn_game_id": "401910133",
-   "starts_at": "2026-12-19T00:00Z",
-   "home": {
-    "name": "Charlotte Hornets",
-    "code": "CHA"
-   },
-   "away": {
-    "name": "Oklahoma City Thunder",
-    "code": "OKC"
-   },
-   "projection": {
-    "home_score": 103.2,
-    "away_score": 107.1
-   },
-   "win_probability": {
-    "home": 0.3893,
-    "away": 0.6107
-   },
-   "pick": {
-    "market": "moneyline",
-    "side": "away",
-    "label": "Oklahoma City Thunder ML"
-   },
-   "data_warning": null,
-   "spread": {
-    "home": 4.0,
-    "away": -4.0
-   },
-   "total_points": 210.3,
-   "season": 2027,
-   "intervals_80": {
-    "home_margin": [
-     -22.0,
-     14.0
-    ],
-    "total": [
-     185.0,
-     236.0
-    ]
-   },
-   "game_warnings": [],
-   "warnings": [],
-   "key_factors": [
-    {
-     "label": "Los 4 modelos",
-     "favors": "away",
-     "detail": "4 de 4 modelos ven ganar a OKC. Margen de OKC: jugadores +3.6, Elo +2.3, equipo +4.4, cuatro factores +3.1.",
-     "supports_pick": true
-    },
-    {
-     "label": "Rotación",
-     "favors": "away",
-     "detail": "Con los minutos proyectados, la rotación de OKC vale 5.2 puntos más por partido.",
-     "supports_pick": true
-    },
-    {
-     "label": "Localía",
-     "favors": "home",
-     "detail": "Jugar en casa vale 1.7 puntos para CHA.",
-     "supports_pick": false
-    },
-    {
-     "label": "Bajas de OKC",
-     "favors": "home",
-     "detail": "Sin Alex Caruso, Chet Holmgren, Cason Wallace: OKC pierde 2.1 puntos.",
-     "supports_pick": false
-    }
-   ]
-  },
-  {
-   "league_game_id": "401910135",
-   "espn_game_id": "401910135",
-   "starts_at": "2026-12-19T00:00Z",
-   "home": {
-    "name": "Washington Wizards",
-    "code": "WSH"
-   },
-   "away": {
-    "name": "New York Knicks",
-    "code": "NY"
-   },
-   "projection": {
-    "home_score": 105.1,
-    "away_score": 116.8
-   },
-   "win_probability": {
-    "home": 0.1968,
-    "away": 0.8032
-   },
-   "pick": {
-    "market": "moneyline",
-    "side": "away",
-    "label": "New York Knicks ML"
-   },
-   "data_warning": null,
-   "spread": {
-    "home": 12.0,
-    "away": -12.0
-   },
-   "total_points": 221.9,
-   "season": 2027,
-   "intervals_80": {
-    "home_margin": [
-     -30.0,
-     6.0
-    ],
-    "total": [
-     196.0,
-     248.0
-    ]
-   },
-   "game_warnings": [],
-   "warnings": [],
-   "key_factors": [
-    {
-     "label": "Los 4 modelos",
-     "favors": "away",
-     "detail": "4 de 4 modelos ven ganar a NY. Margen de NY: jugadores +13.5, Elo +8.0, equipo +8.5, cuatro factores +8.5.",
-     "supports_pick": true
-    },
-    {
-     "label": "Rotación",
-     "favors": "away",
-     "detail": "Con los minutos proyectados, la rotación de NY vale 15.2 puntos más por partido.",
-     "supports_pick": true
-    },
-    {
-     "label": "Bajas de WSH",
-     "favors": "away",
-     "detail": "Sin Justin Champagnie, Anthony Davis, Tristan Vukcevic: WSH pierde 4.4 puntos.",
-     "supports_pick": true
-    },
-    {
-     "label": "Localía",
-     "favors": "home",
-     "detail": "Jugar en casa vale 1.7 puntos para WSH.",
-     "supports_pick": false
-    }
-   ]
-  },
-  {
-   "league_game_id": "401910139",
-   "espn_game_id": "401910139",
-   "starts_at": "2026-12-19T00:00Z",
-   "home": {
-    "name": "Toronto Raptors",
-    "code": "TOR"
-   },
-   "away": {
-    "name": "Golden State Warriors",
-    "code": "GS"
-   },
-   "projection": {
-    "home_score": 113.5,
-    "away_score": 111.9
-   },
-   "win_probability": {
-    "home": 0.545,
-    "away": 0.455
-   },
-   "pick": {
-    "market": "moneyline",
-    "side": "home",
-    "label": "Toronto Raptors ML"
-   },
-   "data_warning": null,
-   "spread": {
-    "home": -2.0,
-    "away": 2.0
-   },
-   "total_points": 225.3,
-   "season": 2027,
-   "intervals_80": {
-    "home_margin": [
-     -16.0,
-     19.0
-    ],
-    "total": [
-     199.0,
-     251.0
-    ]
-   },
-   "game_warnings": [],
-   "warnings": [],
-   "key_factors": [
-    {
-     "label": "Los 4 modelos",
-     "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a TOR. Margen de TOR: jugadores +0.9, Elo +2.3, equipo +2.9, cuatro factores +4.3.",
-     "supports_pick": true
-    },
-    {
-     "label": "Localía",
-     "favors": "home",
-     "detail": "Jugar en casa vale 1.7 puntos para TOR.",
-     "supports_pick": true
-    },
-    {
-     "label": "Rotación",
-     "favors": "away",
-     "detail": "Con los minutos proyectados, la rotación de GS vale 0.9 puntos más por partido.",
-     "supports_pick": false
-    },
-    {
-     "label": "Bajas de TOR",
-     "favors": "away",
-     "detail": "Sin Scottie Barnes, Jamison Battle, Kawhi Leonard: TOR pierde 1.8 puntos.",
-     "supports_pick": false
-    }
-   ]
-  },
   {
    "league_game_id": "401910136",
    "espn_game_id": "401910136",
@@ -586,24 +373,24 @@
     "code": "PHX"
    },
    "projection": {
-    "home_score": 115.4,
-    "away_score": 120.3
+    "home_score": 115.1,
+    "away_score": 120.1
    },
    "win_probability": {
-    "home": 0.3632,
-    "away": 0.6368
+    "home": 0.3598,
+    "away": 0.6402
    },
    "pick": {
     "market": "moneyline",
     "side": "away",
     "label": "Phoenix Suns ML"
    },
-   "data_warning": "Tyler Herro está en duda (day-to-day)",
+   "data_warning": null,
    "spread": {
     "home": 5.0,
     "away": -5.0
    },
-   "total_points": 235.8,
+   "total_points": 235.2,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
@@ -612,24 +399,22 @@
     ],
     "total": [
      210.0,
-     262.0
+     261.0
     ]
    },
-   "game_warnings": [
-    "Tyler Herro está en duda (day-to-day)"
-   ],
+   "game_warnings": [],
    "warnings": [],
    "key_factors": [
     {
      "label": "Los 4 modelos",
      "favors": "away",
-     "detail": "4 de 4 modelos ven ganar a PHX. Margen de PHX: jugadores +4.8, Elo +4.5, equipo +5.0, cuatro factores +4.6.",
+     "detail": "4 de 4 modelos ven ganar a PHX. Margen de PHX: jugadores +4.9, Elo +4.5, equipo +5.0, cuatro factores +4.6.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "away",
-     "detail": "Con los minutos proyectados, la rotación de PHX vale 6.5 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de PHX vale 6.7 puntos más por partido.",
      "supports_pick": true
     },
     {
@@ -641,7 +426,7 @@
     {
      "label": "Bajas de PHX",
      "favors": "home",
-     "detail": "Sin Collin Gillespie, Luke Kennard, Mark Williams: PHX pierde 0.8 puntos.",
+     "detail": "Sin Collin Gillespie, Luke Kennard, Mark Williams: PHX pierde 0.7 puntos.",
      "supports_pick": false
     }
    ]
@@ -846,6 +631,217 @@
      "favors": "away",
      "detail": "Sin De'Aaron Fox, Keldon Johnson: SA pierde 1.4 puntos.",
      "supports_pick": false
+    }
+   ]
+  },
+  {
+   "league_game_id": "401910133",
+   "espn_game_id": "401910133",
+   "starts_at": "2026-12-19T00:00Z",
+   "home": {
+    "name": "Charlotte Hornets",
+    "code": "CHA"
+   },
+   "away": {
+    "name": "Oklahoma City Thunder",
+    "code": "OKC"
+   },
+   "projection": {
+    "home_score": 103.2,
+    "away_score": 107.1
+   },
+   "win_probability": {
+    "home": 0.3893,
+    "away": 0.6107
+   },
+   "pick": {
+    "market": "moneyline",
+    "side": "away",
+    "label": "Oklahoma City Thunder ML"
+   },
+   "data_warning": null,
+   "spread": {
+    "home": 4.0,
+    "away": -4.0
+   },
+   "total_points": 210.3,
+   "season": 2027,
+   "intervals_80": {
+    "home_margin": [
+     -22.0,
+     14.0
+    ],
+    "total": [
+     185.0,
+     236.0
+    ]
+   },
+   "game_warnings": [],
+   "warnings": [],
+   "key_factors": [
+    {
+     "label": "Los 4 modelos",
+     "favors": "away",
+     "detail": "4 de 4 modelos ven ganar a OKC. Margen de OKC: jugadores +3.6, Elo +2.3, equipo +4.4, cuatro factores +3.1.",
+     "supports_pick": true
+    },
+    {
+     "label": "Rotación",
+     "favors": "away",
+     "detail": "Con los minutos proyectados, la rotación de OKC vale 5.2 puntos más por partido.",
+     "supports_pick": true
+    },
+    {
+     "label": "Localía",
+     "favors": "home",
+     "detail": "Jugar en casa vale 1.7 puntos para CHA.",
+     "supports_pick": false
+    },
+    {
+     "label": "Bajas de OKC",
+     "favors": "home",
+     "detail": "Sin Alex Caruso, Chet Holmgren, Cason Wallace: OKC pierde 2.1 puntos.",
+     "supports_pick": false
+    }
+   ]
+  },
+  {
+   "league_game_id": "401910135",
+   "espn_game_id": "401910135",
+   "starts_at": "2026-12-19T00:00Z",
+   "home": {
+    "name": "Washington Wizards",
+    "code": "WSH"
+   },
+   "away": {
+    "name": "New York Knicks",
+    "code": "NY"
+   },
+   "projection": {
+    "home_score": 105.5,
+    "away_score": 115.7
+   },
+   "win_probability": {
+    "home": 0.2291,
+    "away": 0.7709
+   },
+   "pick": {
+    "market": "moneyline",
+    "side": "away",
+    "label": "New York Knicks ML"
+   },
+   "data_warning": "Anthony Davis está en duda (day-to-day)",
+   "spread": {
+    "home": 10.0,
+    "away": -10.0
+   },
+   "total_points": 221.3,
+   "season": 2027,
+   "intervals_80": {
+    "home_margin": [
+     -28.0,
+     8.0
+    ],
+    "total": [
+     196.0,
+     247.0
+    ]
+   },
+   "game_warnings": [
+    "Anthony Davis está en duda (day-to-day)"
+   ],
+   "warnings": [],
+   "key_factors": [
+    {
+     "label": "Los 4 modelos",
+     "favors": "away",
+     "detail": "4 de 4 modelos ven ganar a NY. Margen de NY: jugadores +11.2, Elo +8.0, equipo +8.5, cuatro factores +8.5.",
+     "supports_pick": true
+    },
+    {
+     "label": "Rotación",
+     "favors": "away",
+     "detail": "Con los minutos proyectados, la rotación de NY vale 12.9 puntos más por partido.",
+     "supports_pick": true
+    },
+    {
+     "label": "Bajas de WSH",
+     "favors": "away",
+     "detail": "Sin Justin Champagnie, Tristan Vukcevic, Jamir Watkins: WSH pierde 2.0 puntos.",
+     "supports_pick": true
+    },
+    {
+     "label": "Localía",
+     "favors": "home",
+     "detail": "Jugar en casa vale 1.7 puntos para WSH.",
+     "supports_pick": false
+    }
+   ]
+  },
+  {
+   "league_game_id": "401910139",
+   "espn_game_id": "401910139",
+   "starts_at": "2026-12-19T00:00Z",
+   "home": {
+    "name": "Toronto Raptors",
+    "code": "TOR"
+   },
+   "away": {
+    "name": "Golden State Warriors",
+    "code": "GS"
+   },
+   "projection": {
+    "home_score": 113.3,
+    "away_score": 110.7
+   },
+   "win_probability": {
+    "home": 0.5733,
+    "away": 0.4267
+   },
+   "pick": {
+    "market": "moneyline",
+    "side": "home",
+    "label": "Toronto Raptors ML"
+   },
+   "data_warning": "Stephen Curry está en duda (day-to-day)",
+   "spread": {
+    "home": -3.0,
+    "away": 3.0
+   },
+   "total_points": 224.0,
+   "season": 2027,
+   "intervals_80": {
+    "home_margin": [
+     -15.0,
+     20.0
+    ],
+    "total": [
+     198.0,
+     250.0
+    ]
+   },
+   "game_warnings": [
+    "Stephen Curry está en duda (day-to-day)"
+   ],
+   "warnings": [],
+   "key_factors": [
+    {
+     "label": "Los 4 modelos",
+     "favors": "home",
+     "detail": "4 de 4 modelos ven ganar a TOR. Margen de TOR: jugadores +2.3, Elo +2.3, equipo +2.9, cuatro factores +4.3.",
+     "supports_pick": true
+    },
+    {
+     "label": "Rotación",
+     "favors": "home",
+     "detail": "Con los minutos proyectados, la rotación de TOR vale 0.6 puntos más por partido.",
+     "supports_pick": true
+    },
+    {
+     "label": "Localía",
+     "favors": "home",
+     "detail": "Jugar en casa vale 1.7 puntos para TOR.",
+     "supports_pick": true
     }
    ]
   }
