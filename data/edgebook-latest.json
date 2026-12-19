@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-19T00:15:00.000506Z",
+ "generated_at": "2026-12-19T00:30:00.000627Z",
  "date_local": "2026-12-18",
  "games": [
   {
@@ -444,50 +444,48 @@
     "code": "LAL"
    },
    "projection": {
-    "home_score": 114.8,
-    "away_score": 110.8
+    "home_score": 115.2,
+    "away_score": 111.8
    },
    "win_probability": {
-    "home": 0.6135,
-    "away": 0.3865
+    "home": 0.5978,
+    "away": 0.4022
    },
    "pick": {
     "market": "moneyline",
     "side": "home",
     "label": "Minnesota Timberwolves ML"
    },
-   "data_warning": "Luka Doncic está en duda (day-to-day)",
+   "data_warning": null,
    "spread": {
-    "home": -5.0,
-    "away": 5.0
+    "home": -4.0,
+    "away": 4.0
    },
-   "total_points": 225.6,
+   "total_points": 227.0,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
-     -14.0,
-     22.0
+     -15.0,
+     21.0
     ],
     "total": [
-     200.0,
-     252.0
+     201.0,
+     253.0
     ]
    },
-   "game_warnings": [
-    "Luka Doncic está en duda (day-to-day)"
-   ],
+   "game_warnings": [],
    "warnings": [],
    "key_factors": [
     {
      "label": "Los 4 modelos",
      "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a MIN. Margen de MIN: jugadores +4.2, Elo +2.5, equipo +3.4, cuatro factores +2.9.",
+     "detail": "4 de 4 modelos ven ganar a MIN. Margen de MIN: jugadores +3.4, Elo +2.5, equipo +3.4, cuatro factores +2.9.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "home",
-     "detail": "Con los minutos proyectados, la rotación de MIN vale 2.4 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de MIN vale 1.6 puntos más por partido.",
      "supports_pick": true
     },
     {
