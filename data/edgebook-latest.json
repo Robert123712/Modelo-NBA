@@ -2,86 +2,9 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-19T21:20:00.000790Z",
+ "generated_at": "2026-12-19T23:15:00.000566Z",
  "date_local": "2026-12-19",
  "games": [
-  {
-   "league_game_id": "401910145",
-   "espn_game_id": "401910145",
-   "starts_at": "2026-12-19T23:00Z",
-   "home": {
-    "name": "Charlotte Hornets",
-    "code": "CHA"
-   },
-   "away": {
-    "name": "Portland Trail Blazers",
-    "code": "POR"
-   },
-   "projection": {
-    "home_score": 105.1,
-    "away_score": 107.6
-   },
-   "win_probability": {
-    "home": 0.4299,
-    "away": 0.5701
-   },
-   "pick": {
-    "market": "moneyline",
-    "side": "away",
-    "label": "Portland Trail Blazers ML"
-   },
-   "data_warning": null,
-   "spread": {
-    "home": 3.0,
-    "away": -3.0
-   },
-   "total_points": 212.8,
-   "season": 2027,
-   "intervals_80": {
-    "home_margin": [
-     -21.0,
-     15.0
-    ],
-    "total": [
-     187.0,
-     239.0
-    ]
-   },
-   "game_warnings": [],
-   "warnings": [],
-   "key_factors": [
-    {
-     "label": "Los 4 modelos",
-     "favors": "away",
-     "detail": "3 de 4 modelos ven ganar a POR. Margen de POR: jugadores +2.8, Elo +0.6, equipo +1.7, cuatro factores -1.7.",
-     "supports_pick": true
-    },
-    {
-     "label": "Rotación",
-     "favors": "away",
-     "detail": "Con los minutos proyectados, la rotación de POR vale 2.7 puntos más por partido.",
-     "supports_pick": true
-    },
-    {
-     "label": "Descanso",
-     "favors": "away",
-     "detail": "CHA juega su segundo partido en dos noches: 1.7 puntos.",
-     "supports_pick": true
-    },
-    {
-     "label": "Bajas de CHA",
-     "favors": "away",
-     "detail": "Sin Kon Knueppel: CHA pierde 0.8 puntos.",
-     "supports_pick": true
-    },
-    {
-     "label": "Localía",
-     "favors": "home",
-     "detail": "Jugar en casa vale 1.6 puntos para CHA.",
-     "supports_pick": false
-    }
-   ]
-  },
   {
    "league_game_id": "401910146",
    "espn_game_id": "401910146",
@@ -301,6 +224,83 @@
      "favors": "home",
      "detail": "Sin Luka Doncic: LAL pierde 2.3 puntos.",
      "supports_pick": true
+    }
+   ]
+  },
+  {
+   "league_game_id": "401910145",
+   "espn_game_id": "401910145",
+   "starts_at": "2026-12-19T23:00Z",
+   "home": {
+    "name": "Charlotte Hornets",
+    "code": "CHA"
+   },
+   "away": {
+    "name": "Portland Trail Blazers",
+    "code": "POR"
+   },
+   "projection": {
+    "home_score": 105.1,
+    "away_score": 107.6
+   },
+   "win_probability": {
+    "home": 0.4299,
+    "away": 0.5701
+   },
+   "pick": {
+    "market": "moneyline",
+    "side": "away",
+    "label": "Portland Trail Blazers ML"
+   },
+   "data_warning": null,
+   "spread": {
+    "home": 3.0,
+    "away": -3.0
+   },
+   "total_points": 212.8,
+   "season": 2027,
+   "intervals_80": {
+    "home_margin": [
+     -21.0,
+     15.0
+    ],
+    "total": [
+     187.0,
+     239.0
+    ]
+   },
+   "game_warnings": [],
+   "warnings": [],
+   "key_factors": [
+    {
+     "label": "Los 4 modelos",
+     "favors": "away",
+     "detail": "3 de 4 modelos ven ganar a POR. Margen de POR: jugadores +2.8, Elo +0.6, equipo +1.7, cuatro factores -1.7.",
+     "supports_pick": true
+    },
+    {
+     "label": "Rotación",
+     "favors": "away",
+     "detail": "Con los minutos proyectados, la rotación de POR vale 2.7 puntos más por partido.",
+     "supports_pick": true
+    },
+    {
+     "label": "Descanso",
+     "favors": "away",
+     "detail": "CHA juega su segundo partido en dos noches: 1.7 puntos.",
+     "supports_pick": true
+    },
+    {
+     "label": "Bajas de CHA",
+     "favors": "away",
+     "detail": "Sin Kon Knueppel: CHA pierde 0.8 puntos.",
+     "supports_pick": true
+    },
+    {
+     "label": "Localía",
+     "favors": "home",
+     "detail": "Jugar en casa vale 1.6 puntos para CHA.",
+     "supports_pick": false
     }
    ]
   }
