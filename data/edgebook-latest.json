@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-19T23:45:00.000630Z",
+ "generated_at": "2026-12-19T23:50:00.000680Z",
  "date_local": "2026-12-19",
  "games": [
   {
@@ -145,7 +145,7 @@
     {
      "label": "Bajas de DAL",
      "favors": "away",
-     "detail": "Sin Kyrie Irving, Dereck Lively II, P.J. Washington: DAL pierde 5.8 puntos.",
+     "detail": "Sin Sergio de Larrea, Kyrie Irving, Dereck Lively II: DAL pierde 5.8 puntos.",
      "supports_pick": false
     }
    ]
