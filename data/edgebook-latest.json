@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-19T05:00:00.000577Z",
+ "generated_at": "2026-12-19T05:05:00.000474Z",
  "date_local": "2026-12-19",
  "games": [
   {
@@ -241,12 +241,12 @@
     "code": "LAL"
    },
    "projection": {
-    "home_score": 119.5,
-    "away_score": 119.4
+    "home_score": 119.3,
+    "away_score": 119.2
    },
    "win_probability": {
-    "home": 0.5009,
-    "away": 0.4991
+    "home": 0.5039,
+    "away": 0.4961
    },
    "pick": {
     "market": "moneyline",
@@ -258,7 +258,7 @@
     "home": -1.0,
     "away": 1.0
    },
-   "total_points": 238.9,
+   "total_points": 238.5,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
@@ -267,7 +267,7 @@
     ],
     "total": [
      213.0,
-     265.0
+     264.1
     ]
    },
    "game_warnings": [
@@ -281,7 +281,7 @@
     {
      "label": "Los 4 modelos",
      "favors": "away",
-     "detail": "3 de 4 modelos ven ganar a LAL. Margen de LAL: jugadores -0.9, Elo +2.3, equipo +1.2, cuatro factores +1.4.",
+     "detail": "3 de 4 modelos ven ganar a LAL. Margen de LAL: jugadores -1.0, Elo +2.3, equipo +1.2, cuatro factores +1.4.",
      "supports_pick": false
     },
     {
@@ -299,7 +299,7 @@
     {
      "label": "Rotación",
      "favors": "away",
-     "detail": "Con los minutos proyectados, la rotación de LAL vale 2.6 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de LAL vale 2.5 puntos más por partido.",
      "supports_pick": false
     }
    ]
