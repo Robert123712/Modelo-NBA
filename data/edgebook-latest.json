@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-19T19:20:00.000537Z",
+ "generated_at": "2026-12-19T20:05:00.000548Z",
  "date_local": "2026-12-19",
  "games": [
   {
@@ -243,44 +243,42 @@
     "code": "LAL"
    },
    "projection": {
-    "home_score": 119.2,
-    "away_score": 117.7
+    "home_score": 117.2,
+    "away_score": 115.3
    },
    "win_probability": {
-    "home": 0.5427,
-    "away": 0.4573
+    "home": 0.5559,
+    "away": 0.4441
    },
    "pick": {
     "market": "moneyline",
     "side": "home",
     "label": "Denver Nuggets ML"
    },
-   "data_warning": "Matisse Thybulle está en duda (day-to-day)",
+   "data_warning": null,
    "spread": {
     "home": -2.0,
     "away": 2.0
    },
-   "total_points": 236.9,
+   "total_points": 232.5,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
      -16.0,
-     19.0
+     20.0
     ],
     "total": [
-     211.0,
-     263.0
+     207.0,
+     258.0
     ]
    },
-   "game_warnings": [
-    "Matisse Thybulle está en duda (day-to-day)"
-   ],
+   "game_warnings": [],
    "warnings": [],
    "key_factors": [
     {
      "label": "Los 4 modelos",
      "favors": "away",
-     "detail": "3 de 4 modelos ven ganar a LAL. Margen de LAL: jugadores -1.6, Elo +2.3, equipo +1.2, cuatro factores +1.4.",
+     "detail": "3 de 4 modelos ven ganar a LAL. Margen de LAL: jugadores -3.6, Elo +2.3, equipo +1.2, cuatro factores +1.4.",
      "supports_pick": false
     },
     {
@@ -296,10 +294,10 @@
      "supports_pick": true
     },
     {
-     "label": "Rotación",
-     "favors": "away",
-     "detail": "Con los minutos proyectados, la rotación de LAL vale 1.9 puntos más por partido.",
-     "supports_pick": false
+     "label": "Bajas de LAL",
+     "favors": "home",
+     "detail": "Sin Luka Doncic: LAL pierde 2.3 puntos.",
+     "supports_pick": true
     }
    ]
   }
