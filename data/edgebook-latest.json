@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-19T15:00:00.584860Z",
+ "generated_at": "2026-12-19T18:20:00.000661Z",
  "date_local": "2026-12-19",
  "games": [
   {
@@ -96,20 +96,20 @@
     "away_score": 108.7
    },
    "win_probability": {
-    "home": 0.559,
-    "away": 0.441
+    "home": 0.5593,
+    "away": 0.4407
    },
    "pick": {
     "market": "moneyline",
     "side": "home",
     "label": "Atlanta Hawks ML"
    },
-   "data_warning": "Wendell Carter Jr. está en duda (day-to-day)",
+   "data_warning": "Wendell Carter Jr. está en duda (questionable)",
    "spread": {
     "home": -3.0,
     "away": 3.0
    },
-   "total_points": 219.5,
+   "total_points": 219.6,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
@@ -117,12 +117,12 @@
      20.0
     ],
     "total": [
-     193.0,
+     194.0,
      246.0
     ]
    },
    "game_warnings": [
-    "Wendell Carter Jr. está en duda (day-to-day)"
+    "Wendell Carter Jr. está en duda (questionable)"
    ],
    "warnings": [],
    "key_factors": [
@@ -242,39 +242,36 @@
     "code": "LAL"
    },
    "projection": {
-    "home_score": 119.4,
-    "away_score": 119.3
+    "home_score": 119.2,
+    "away_score": 117.7
    },
    "win_probability": {
-    "home": 0.503,
-    "away": 0.497
+    "home": 0.5427,
+    "away": 0.4573
    },
    "pick": {
     "market": "moneyline",
     "side": "home",
     "label": "Denver Nuggets ML"
    },
-   "data_warning": "Kris Dunn está en duda (questionable)",
+   "data_warning": "Matisse Thybulle está en duda (day-to-day)",
    "spread": {
-    "home": -1.0,
-    "away": 1.0
+    "home": -2.0,
+    "away": 2.0
    },
-   "total_points": 238.7,
+   "total_points": 236.9,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
-     -18.0,
-     18.0
+     -16.0,
+     19.0
     ],
     "total": [
-     213.0,
-     265.0
+     211.0,
+     263.0
     ]
    },
    "game_warnings": [
-    "Kris Dunn está en duda (questionable)",
-    "Rui Hachimura está en duda (questionable)",
-    "Derrick Jones Jr. está en duda (questionable)",
     "Matisse Thybulle está en duda (day-to-day)"
    ],
    "warnings": [],
@@ -282,7 +279,7 @@
     {
      "label": "Los 4 modelos",
      "favors": "away",
-     "detail": "3 de 4 modelos ven ganar a LAL. Margen de LAL: jugadores -1.0, Elo +2.3, equipo +1.2, cuatro factores +1.4.",
+     "detail": "3 de 4 modelos ven ganar a LAL. Margen de LAL: jugadores -1.6, Elo +2.3, equipo +1.2, cuatro factores +1.4.",
      "supports_pick": false
     },
     {
@@ -300,7 +297,7 @@
     {
      "label": "Rotación",
      "favors": "away",
-     "detail": "Con los minutos proyectados, la rotación de LAL vale 2.5 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de LAL vale 1.9 puntos más por partido.",
      "supports_pick": false
     }
    ]
