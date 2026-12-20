@@ -2,80 +2,9 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-20T20:45:00.000580Z",
+ "generated_at": "2026-12-20T21:15:00.000558Z",
  "date_local": "2026-12-20",
  "games": [
-  {
-   "league_game_id": "401910151",
-   "espn_game_id": "401910151",
-   "starts_at": "2026-12-20T21:00Z",
-   "home": {
-    "name": "Memphis Grizzlies",
-    "code": "MEM"
-   },
-   "away": {
-    "name": "Phoenix Suns",
-    "code": "PHX"
-   },
-   "projection": {
-    "home_score": 114.1,
-    "away_score": 111.1
-   },
-   "win_probability": {
-    "home": 0.5861,
-    "away": 0.4139
-   },
-   "pick": {
-    "market": "moneyline",
-    "side": "home",
-    "label": "Memphis Grizzlies ML"
-   },
-   "data_warning": null,
-   "spread": {
-    "home": -4.0,
-    "away": 4.0
-   },
-   "total_points": 225.1,
-   "season": 2027,
-   "intervals_80": {
-    "home_margin": [
-     -15.0,
-     21.0
-    ],
-    "total": [
-     199.0,
-     251.0
-    ]
-   },
-   "game_warnings": [],
-   "warnings": [],
-   "key_factors": [
-    {
-     "label": "Los 4 modelos",
-     "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a MEM. Margen de MEM: jugadores +2.5, Elo +2.8, equipo +3.6, cuatro factores +1.2.",
-     "supports_pick": true
-    },
-    {
-     "label": "Rotación",
-     "favors": "home",
-     "detail": "Con los minutos proyectados, la rotación de MEM vale 0.9 puntos más por partido.",
-     "supports_pick": true
-    },
-    {
-     "label": "Localía",
-     "favors": "home",
-     "detail": "Jugar en casa vale 1.7 puntos para MEM.",
-     "supports_pick": true
-    },
-    {
-     "label": "Bajas de MEM",
-     "favors": "away",
-     "detail": "Sin Cameron Boozer, GG Jackson, Ty Jerome: MEM pierde 3.4 puntos.",
-     "supports_pick": false
-    }
-   ]
-  },
   {
    "league_game_id": "401910152",
    "espn_game_id": "401910152",
@@ -720,6 +649,80 @@
      "label": "Localía",
      "favors": "home",
      "detail": "Jugar en casa vale 1.7 puntos para TOR.",
+     "supports_pick": false
+    }
+   ]
+  },
+  {
+   "league_game_id": "401910151",
+   "espn_game_id": "401910151",
+   "starts_at": "2026-12-20T21:00Z",
+   "home": {
+    "name": "Memphis Grizzlies",
+    "code": "MEM"
+   },
+   "away": {
+    "name": "Phoenix Suns",
+    "code": "PHX"
+   },
+   "projection": {
+    "home_score": 114.2,
+    "away_score": 111.1
+   },
+   "win_probability": {
+    "home": 0.5905,
+    "away": 0.4095
+   },
+   "pick": {
+    "market": "moneyline",
+    "side": "home",
+    "label": "Memphis Grizzlies ML"
+   },
+   "data_warning": "Dillon Brooks está en duda (doubtful)",
+   "spread": {
+    "home": -4.0,
+    "away": 4.0
+   },
+   "total_points": 225.3,
+   "season": 2027,
+   "intervals_80": {
+    "home_margin": [
+     -15.0,
+     21.0
+    ],
+    "total": [
+     199.0,
+     251.0
+    ]
+   },
+   "game_warnings": [
+    "Dillon Brooks está en duda (doubtful)",
+    "Luke Kennard está en duda (questionable)"
+   ],
+   "warnings": [],
+   "key_factors": [
+    {
+     "label": "Los 4 modelos",
+     "favors": "home",
+     "detail": "4 de 4 modelos ven ganar a MEM. Margen de MEM: jugadores +2.7, Elo +2.8, equipo +3.6, cuatro factores +1.2.",
+     "supports_pick": true
+    },
+    {
+     "label": "Rotación",
+     "favors": "home",
+     "detail": "Con los minutos proyectados, la rotación de MEM vale 1.1 puntos más por partido.",
+     "supports_pick": true
+    },
+    {
+     "label": "Localía",
+     "favors": "home",
+     "detail": "Jugar en casa vale 1.7 puntos para MEM.",
+     "supports_pick": true
+    },
+    {
+     "label": "Bajas de MEM",
+     "favors": "away",
+     "detail": "Sin Cameron Boozer, GG Jackson, Ty Jerome: MEM pierde 3.2 puntos.",
      "supports_pick": false
     }
    ]
