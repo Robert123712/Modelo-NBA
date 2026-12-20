@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-20T00:15:00.000558Z",
+ "generated_at": "2026-12-20T00:20:00.000621Z",
  "date_local": "2026-12-19",
  "games": [
   {
@@ -18,24 +18,24 @@
     "code": "CHI"
    },
    "projection": {
-    "home_score": 114.8,
-    "away_score": 111.1
+    "home_score": 114.9,
+    "away_score": 111.2
    },
    "win_probability": {
-    "home": 0.6065,
-    "away": 0.3935
+    "home": 0.6051,
+    "away": 0.3949
    },
    "pick": {
     "market": "moneyline",
     "side": "home",
     "label": "Dallas Mavericks ML"
    },
-   "data_warning": "Josh Giddey está en duda (probable)",
+   "data_warning": null,
    "spread": {
     "home": -4.0,
     "away": 4.0
    },
-   "total_points": 225.9,
+   "total_points": 226.1,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
@@ -47,16 +47,13 @@
      252.0
     ]
    },
-   "game_warnings": [
-    "Josh Giddey está en duda (probable)",
-    "Tre Jones está en duda (probable)"
-   ],
+   "game_warnings": [],
    "warnings": [],
    "key_factors": [
     {
      "label": "Los 4 modelos",
      "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a DAL. Margen de DAL: jugadores +3.3, Elo +4.4, equipo +4.2, cuatro factores +5.3.",
+     "detail": "4 de 4 modelos ven ganar a DAL. Margen de DAL: jugadores +3.2, Elo +4.4, equipo +4.2, cuatro factores +5.3.",
      "supports_pick": true
     },
     {
@@ -74,7 +71,7 @@
     {
      "label": "Bajas de DAL",
      "favors": "away",
-     "detail": "Sin Sergio de Larrea, Kyrie Irving, Dereck Lively II: DAL pierde 5.8 puntos.",
+     "detail": "Sin Sergio de Larrea, Kyrie Irving, Dereck Lively II: DAL pierde 5.9 puntos.",
      "supports_pick": false
     }
    ]
