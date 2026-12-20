@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-20T19:05:00.000579Z",
+ "generated_at": "2026-12-20T20:05:00.000542Z",
  "date_local": "2026-12-20",
  "games": [
   {
@@ -160,37 +160,36 @@
     "code": "PHX"
    },
    "projection": {
-    "home_score": 114.2,
-    "away_score": 111.1
+    "home_score": 114.4,
+    "away_score": 111.0
    },
    "win_probability": {
-    "home": 0.5905,
-    "away": 0.4095
+    "home": 0.5978,
+    "away": 0.4022
    },
    "pick": {
     "market": "moneyline",
     "side": "home",
     "label": "Memphis Grizzlies ML"
    },
-   "data_warning": "Dillon Brooks está en duda (doubtful)",
+   "data_warning": "Luke Kennard está en duda (questionable)",
    "spread": {
     "home": -4.0,
     "away": 4.0
    },
-   "total_points": 225.3,
+   "total_points": 225.5,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
-     -15.0,
+     -14.0,
      21.0
     ],
     "total": [
-     199.0,
+     200.0,
      251.0
     ]
    },
    "game_warnings": [
-    "Dillon Brooks está en duda (doubtful)",
     "Luke Kennard está en duda (questionable)"
    ],
    "warnings": [],
@@ -198,13 +197,13 @@
     {
      "label": "Los 4 modelos",
      "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a MEM. Margen de MEM: jugadores +2.7, Elo +2.8, equipo +3.6, cuatro factores +1.2.",
+     "detail": "4 de 4 modelos ven ganar a MEM. Margen de MEM: jugadores +3.1, Elo +2.8, equipo +3.6, cuatro factores +1.2.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "home",
-     "detail": "Con los minutos proyectados, la rotación de MEM vale 1.1 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de MEM vale 1.4 puntos más por partido.",
      "supports_pick": true
     },
     {
@@ -216,7 +215,7 @@
     {
      "label": "Bajas de MEM",
      "favors": "away",
-     "detail": "Sin Cameron Boozer, GG Jackson, Ty Jerome: MEM pierde 3.2 puntos.",
+     "detail": "Sin Cameron Boozer, GG Jackson, Ty Jerome: MEM pierde 2.8 puntos.",
      "supports_pick": false
     }
    ]
