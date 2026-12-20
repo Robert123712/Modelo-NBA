@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-20T23:20:00.000554Z",
+ "generated_at": "2026-12-20T23:50:00.000609Z",
  "date_local": "2026-12-20",
  "games": [
   {
@@ -315,12 +315,12 @@
     "code": "IND"
    },
    "projection": {
-    "home_score": 113.1,
-    "away_score": 115.6
+    "home_score": 113.2,
+    "away_score": 115.4
    },
    "win_probability": {
-    "home": 0.4299,
-    "away": 0.5701
+    "home": 0.4356,
+    "away": 0.5644
    },
    "pick": {
     "market": "moneyline",
@@ -332,12 +332,12 @@
     "home": 3.0,
     "away": -3.0
    },
-   "total_points": 228.7,
+   "total_points": 228.6,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
      -20.0,
-     15.0
+     16.0
     ],
     "total": [
      203.0,
@@ -353,19 +353,25 @@
     {
      "label": "Los 4 modelos",
      "favors": null,
-     "detail": "Los modelos se dividen 2-2. Margen de LAC: jugadores -4.0, Elo -1.4, equipo +0.1, cuatro factores +0.4.",
+     "detail": "Los modelos se dividen 2-2. Margen de LAC: jugadores -3.7, Elo -1.4, equipo +0.1, cuatro factores +0.4.",
      "supports_pick": false
     },
     {
      "label": "Rotación",
      "favors": "away",
-     "detail": "Con los minutos proyectados, la rotación de IND vale 5.7 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de IND vale 5.4 puntos más por partido.",
      "supports_pick": true
     },
     {
      "label": "Localía",
      "favors": "home",
      "detail": "Jugar en casa vale 1.7 puntos para LAC.",
+     "supports_pick": false
+    },
+    {
+     "label": "Bajas de IND",
+     "favors": "home",
+     "detail": "Sin Tyrese Haliburton, Quenton Jackson, Ben Sheppard: IND pierde 0.7 puntos.",
      "supports_pick": false
     }
    ]
