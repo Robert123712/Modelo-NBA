@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-20T16:05:00.000647Z",
+ "generated_at": "2026-12-20T17:55:00.000613Z",
  "date_local": "2026-12-20",
  "games": [
   {
@@ -312,24 +312,24 @@
     "code": "SAC"
    },
    "projection": {
-    "home_score": 122.3,
-    "away_score": 110.0
+    "home_score": 122.4,
+    "away_score": 110.2
    },
    "win_probability": {
-    "home": 0.8122,
-    "away": 0.1878
+    "home": 0.8116,
+    "away": 0.1884
    },
    "pick": {
     "market": "moneyline",
     "side": "home",
     "label": "Miami Heat ML"
    },
-   "data_warning": "Davion Mitchell está en duda (probable)",
+   "data_warning": null,
    "spread": {
     "home": -12.0,
     "away": 12.0
    },
-   "total_points": 232.3,
+   "total_points": 232.6,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
@@ -341,10 +341,7 @@
      258.0
     ]
    },
-   "game_warnings": [
-    "Davion Mitchell está en duda (probable)",
-    "Andrew Wiggins está en duda (questionable)"
-   ],
+   "game_warnings": [],
    "warnings": [],
    "key_factors": [
     {
@@ -356,7 +353,7 @@
     {
      "label": "Rotación",
      "favors": "home",
-     "detail": "Con los minutos proyectados, la rotación de MIA vale 10.7 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de MIA vale 10.6 puntos más por partido.",
      "supports_pick": true
     },
     {
