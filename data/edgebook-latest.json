@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-20T18:05:00.000515Z",
+ "generated_at": "2026-12-20T18:35:00.000590Z",
  "date_local": "2026-12-20",
  "games": [
   {
@@ -528,11 +528,11 @@
    },
    "projection": {
     "home_score": 109.9,
-    "away_score": 103.4
+    "away_score": 103.2
    },
    "win_probability": {
-    "home": 0.6802,
-    "away": 0.3198
+    "home": 0.6897,
+    "away": 0.3103
    },
    "pick": {
     "market": "moneyline",
@@ -544,12 +544,12 @@
     "home": -7.0,
     "away": 7.0
    },
-   "total_points": 213.3,
+   "total_points": 213.1,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
      -11.0,
-     24.0
+     25.0
     ],
     "total": [
      187.0,
@@ -558,7 +558,6 @@
    },
    "game_warnings": [
     "Neemias Queta está en duda (questionable)",
-    "Jalen Duren está en duda (questionable)",
     "Javonte Green está en duda (questionable)"
    ],
    "warnings": [],
@@ -566,13 +565,13 @@
     {
      "label": "Los 4 modelos",
      "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a BOS. Margen de BOS: jugadores +7.0, Elo +6.5, equipo +5.2, cuatro factores +5.6.",
+     "detail": "4 de 4 modelos ven ganar a BOS. Margen de BOS: jugadores +7.5, Elo +6.5, equipo +5.2, cuatro factores +5.6.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "home",
-     "detail": "Con los minutos proyectados, la rotación de BOS vale 5.4 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de BOS vale 5.9 puntos más por partido.",
      "supports_pick": true
     },
     {
@@ -584,7 +583,7 @@
     {
      "label": "Bajas de DET",
      "favors": "home",
-     "detail": "Sin Cade Cunningham, Paul Reed: DET pierde 2.5 puntos.",
+     "detail": "Sin Cade Cunningham, Jalen Duren, Paul Reed: DET pierde 3.0 puntos.",
      "supports_pick": true
     }
    ]
