@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-20T17:55:00.000613Z",
+ "generated_at": "2026-12-20T18:05:00.000515Z",
  "date_local": "2026-12-20",
  "games": [
   {
@@ -378,11 +378,11 @@
    },
    "projection": {
     "home_score": 114.4,
-    "away_score": 112.8
+    "away_score": 112.7
    },
    "win_probability": {
-    "home": 0.5452,
-    "away": 0.4548
+    "home": 0.5474,
+    "away": 0.4526
    },
    "pick": {
     "market": "moneyline",
@@ -394,16 +394,16 @@
     "home": -2.0,
     "away": 2.0
    },
-   "total_points": 227.2,
+   "total_points": 227.1,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
      -16.0,
-     19.0
+     20.0
     ],
     "total": [
      201.0,
-     254.0
+     253.0
     ]
    },
    "game_warnings": [
@@ -414,13 +414,13 @@
     {
      "label": "Los 4 modelos",
      "favors": null,
-     "detail": "Los modelos se dividen 2-2. Margen de ATL: jugadores +2.1, Elo +3.3, equipo -0.1, cuatro factores -1.3.",
+     "detail": "Los modelos se dividen 2-2. Margen de ATL: jugadores +2.2, Elo +3.3, equipo -0.1, cuatro factores -1.3.",
      "supports_pick": false
     },
     {
      "label": "Rotación",
      "favors": "home",
-     "detail": "Con los minutos proyectados, la rotación de ATL vale 2.2 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de ATL vale 2.3 puntos más por partido.",
      "supports_pick": true
     },
     {
@@ -432,7 +432,7 @@
     {
      "label": "Bajas de OKC",
      "favors": "home",
-     "detail": "Sin Alex Caruso, Chet Holmgren, Ajay Mitchell: OKC pierde 7.7 puntos.",
+     "detail": "Sin Alex Caruso, Chet Holmgren, Ajay Mitchell: OKC pierde 7.8 puntos.",
      "supports_pick": true
     },
     {
@@ -456,12 +456,12 @@
     "code": "SA"
    },
    "projection": {
-    "home_score": 105.5,
+    "home_score": 105.7,
     "away_score": 115.5
    },
    "win_probability": {
-    "home": 0.2351,
-    "away": 0.7649
+    "home": 0.2412,
+    "away": 0.7588
    },
    "pick": {
     "market": "moneyline",
@@ -473,7 +473,7 @@
     "home": 10.0,
     "away": -10.0
    },
-   "total_points": 220.9,
+   "total_points": 221.1,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
@@ -491,13 +491,13 @@
     {
      "label": "Los 4 modelos",
      "favors": "away",
-     "detail": "4 de 4 modelos ven ganar a SA. Margen de SA: jugadores +9.6, Elo +11.2, equipo +10.9, cuatro factores +7.3.",
+     "detail": "4 de 4 modelos ven ganar a SA. Margen de SA: jugadores +9.2, Elo +11.2, equipo +10.9, cuatro factores +7.3.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "away",
-     "detail": "Con los minutos proyectados, la rotación de SA vale 11.3 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de SA vale 10.9 puntos más por partido.",
      "supports_pick": true
     },
     {
@@ -509,7 +509,7 @@
     {
      "label": "Bajas de SA",
      "favors": "home",
-     "detail": "Sin De'Aaron Fox, Tobias Harris, Keldon Johnson: SA pierde 1.0 puntos.",
+     "detail": "Sin De'Aaron Fox, Tobias Harris, Keldon Johnson: SA pierde 1.4 puntos.",
      "supports_pick": false
     }
    ]
@@ -527,12 +527,12 @@
     "code": "DET"
    },
    "projection": {
-    "home_score": 109.8,
-    "away_score": 103.5
+    "home_score": 109.9,
+    "away_score": 103.4
    },
    "win_probability": {
-    "home": 0.6778,
-    "away": 0.3222
+    "home": 0.6802,
+    "away": 0.3198
    },
    "pick": {
     "market": "moneyline",
@@ -541,10 +541,10 @@
    },
    "data_warning": "Neemias Queta está en duda (questionable)",
    "spread": {
-    "home": -6.0,
-    "away": 6.0
+    "home": -7.0,
+    "away": 7.0
    },
-   "total_points": 213.4,
+   "total_points": 213.3,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
@@ -559,21 +559,20 @@
    "game_warnings": [
     "Neemias Queta está en duda (questionable)",
     "Jalen Duren está en duda (questionable)",
-    "Javonte Green está en duda (questionable)",
-    "Paul Reed está en duda (questionable)"
+    "Javonte Green está en duda (questionable)"
    ],
    "warnings": [],
    "key_factors": [
     {
      "label": "Los 4 modelos",
      "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a BOS. Margen de BOS: jugadores +6.9, Elo +6.5, equipo +5.2, cuatro factores +5.6.",
+     "detail": "4 de 4 modelos ven ganar a BOS. Margen de BOS: jugadores +7.0, Elo +6.5, equipo +5.2, cuatro factores +5.6.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "home",
-     "detail": "Con los minutos proyectados, la rotación de BOS vale 5.2 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de BOS vale 5.4 puntos más por partido.",
      "supports_pick": true
     },
     {
@@ -585,7 +584,7 @@
     {
      "label": "Bajas de DET",
      "favors": "home",
-     "detail": "Sin Cade Cunningham: DET pierde 2.3 puntos.",
+     "detail": "Sin Cade Cunningham, Paul Reed: DET pierde 2.5 puntos.",
      "supports_pick": true
     }
    ]
@@ -604,23 +603,23 @@
    },
    "projection": {
     "home_score": 114.5,
-    "away_score": 120.6
+    "away_score": 120.7
    },
    "win_probability": {
-    "home": 0.3296,
-    "away": 0.6704
+    "home": 0.3267,
+    "away": 0.6733
    },
    "pick": {
     "market": "moneyline",
     "side": "away",
     "label": "Golden State Warriors ML"
    },
-   "data_warning": "Nate Ament está en duda (questionable)",
+   "data_warning": "Stephen Curry está en duda (questionable)",
    "spread": {
     "home": 6.0,
     "away": -6.0
    },
-   "total_points": 235.1,
+   "total_points": 235.2,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
@@ -633,7 +632,6 @@
     ]
    },
    "game_warnings": [
-    "Nate Ament está en duda (questionable)",
     "Stephen Curry está en duda (questionable)",
     "Draymond Green está en duda (questionable)",
     "De'Anthony Melton está en duda (questionable)",
@@ -644,13 +642,13 @@
     {
      "label": "Los 4 modelos",
      "favors": "away",
-     "detail": "4 de 4 modelos ven ganar a GS. Margen de GS: jugadores +6.4, Elo +3.3, equipo +5.1, cuatro factores +3.5.",
+     "detail": "4 de 4 modelos ven ganar a GS. Margen de GS: jugadores +6.6, Elo +3.3, equipo +5.1, cuatro factores +3.5.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "away",
-     "detail": "Con los minutos proyectados, la rotación de GS vale 8.1 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de GS vale 8.3 puntos más por partido.",
      "supports_pick": true
     },
     {
@@ -662,7 +660,7 @@
     {
      "label": "Bajas de GS",
      "favors": "home",
-     "detail": "Sin Jimmy Butler III, Moses Moody, Kristaps Porzingis: GS pierde 3.1 puntos.",
+     "detail": "Sin Jimmy Butler III, Moses Moody, Kristaps Porzingis: GS pierde 2.9 puntos.",
      "supports_pick": false
     }
    ]
@@ -681,11 +679,11 @@
    },
    "projection": {
     "home_score": 113.3,
-    "away_score": 116.0
+    "away_score": 115.9
    },
    "win_probability": {
-    "home": 0.4233,
-    "away": 0.5767
+    "home": 0.4258,
+    "away": 0.5742
    },
    "pick": {
     "market": "moneyline",
@@ -697,11 +695,11 @@
     "home": 3.0,
     "away": -3.0
    },
-   "total_points": 229.3,
+   "total_points": 229.2,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
-     -20.1,
+     -20.0,
      15.0
     ],
     "total": [
@@ -718,13 +716,13 @@
     {
      "label": "Los 4 modelos",
      "favors": null,
-     "detail": "Los modelos se dividen 2-2. Margen de LAC: jugadores -4.3, Elo -1.4, equipo +0.1, cuatro factores +0.4.",
+     "detail": "Los modelos se dividen 2-2. Margen de LAC: jugadores -4.2, Elo -1.4, equipo +0.1, cuatro factores +0.4.",
      "supports_pick": false
     },
     {
      "label": "Rotación",
      "favors": "away",
-     "detail": "Con los minutos proyectados, la rotación de IND vale 6.0 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de IND vale 5.9 puntos más por partido.",
      "supports_pick": true
     },
     {
