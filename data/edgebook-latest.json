@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-20T20:20:00.000555Z",
+ "generated_at": "2026-12-20T20:35:00.000572Z",
  "date_local": "2026-12-20",
  "games": [
   {
@@ -595,24 +595,24 @@
     "code": "IND"
    },
    "projection": {
-    "home_score": 113.4,
-    "away_score": 116.0
+    "home_score": 113.1,
+    "away_score": 115.6
    },
    "win_probability": {
-    "home": 0.4254,
-    "away": 0.5746
+    "home": 0.4299,
+    "away": 0.5701
    },
    "pick": {
     "market": "moneyline",
     "side": "away",
     "label": "Indiana Pacers ML"
    },
-   "data_warning": "Brandon Ingram está en duda (questionable)",
+   "data_warning": "Brandon Ingram está en duda (probable)",
    "spread": {
     "home": 3.0,
     "away": -3.0
    },
-   "total_points": 229.4,
+   "total_points": 228.7,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
@@ -625,7 +625,7 @@
     ]
    },
    "game_warnings": [
-    "Brandon Ingram está en duda (questionable)",
+    "Brandon Ingram está en duda (probable)",
     "Johnny Furphy está en duda (questionable)"
    ],
    "warnings": [],
@@ -633,13 +633,13 @@
     {
      "label": "Los 4 modelos",
      "favors": null,
-     "detail": "Los modelos se dividen 2-2. Margen de LAC: jugadores -4.2, Elo -1.4, equipo +0.1, cuatro factores +0.4.",
+     "detail": "Los modelos se dividen 2-2. Margen de LAC: jugadores -4.0, Elo -1.4, equipo +0.1, cuatro factores +0.4.",
      "supports_pick": false
     },
     {
      "label": "Rotación",
      "favors": "away",
-     "detail": "Con los minutos proyectados, la rotación de IND vale 5.9 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de IND vale 5.7 puntos más por partido.",
      "supports_pick": true
     },
     {
