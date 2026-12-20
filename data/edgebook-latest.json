@@ -2,80 +2,9 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-20T20:35:00.000572Z",
+ "generated_at": "2026-12-20T20:45:00.000580Z",
  "date_local": "2026-12-20",
  "games": [
-  {
-   "league_game_id": "401910150",
-   "espn_game_id": "401910150",
-   "starts_at": "2026-12-20T20:30Z",
-   "home": {
-    "name": "Toronto Raptors",
-    "code": "TOR"
-   },
-   "away": {
-    "name": "Houston Rockets",
-    "code": "HOU"
-   },
-   "projection": {
-    "home_score": 108.5,
-    "away_score": 113.7
-   },
-   "win_probability": {
-    "home": 0.3554,
-    "away": 0.6446
-   },
-   "pick": {
-    "market": "moneyline",
-    "side": "away",
-    "label": "Houston Rockets ML"
-   },
-   "data_warning": null,
-   "spread": {
-    "home": 5.0,
-    "away": -5.0
-   },
-   "total_points": 222.3,
-   "season": 2027,
-   "intervals_80": {
-    "home_margin": [
-     -23.0,
-     13.0
-    ],
-    "total": [
-     196.0,
-     248.0
-    ]
-   },
-   "game_warnings": [],
-   "warnings": [],
-   "key_factors": [
-    {
-     "label": "Los 4 modelos",
-     "favors": "away",
-     "detail": "4 de 4 modelos ven ganar a HOU. Margen de HOU: jugadores +5.9, Elo +4.3, equipo +4.2, cuatro factores +2.4.",
-     "supports_pick": true
-    },
-    {
-     "label": "Rotación",
-     "favors": "away",
-     "detail": "Con los minutos proyectados, la rotación de HOU vale 7.6 puntos más por partido.",
-     "supports_pick": true
-    },
-    {
-     "label": "Bajas de TOR",
-     "favors": "away",
-     "detail": "Sin Scottie Barnes, Kawhi Leonard, Jakob Poeltl: TOR pierde 5.1 puntos.",
-     "supports_pick": true
-    },
-    {
-     "label": "Localía",
-     "favors": "home",
-     "detail": "Jugar en casa vale 1.7 puntos para TOR.",
-     "supports_pick": false
-    }
-   ]
-  },
   {
    "league_game_id": "401910151",
    "espn_game_id": "401910151",
@@ -721,6 +650,77 @@
      "favors": "home",
      "detail": "Sin Justin Champagnie, Tristan Vukcevic, Jamir Watkins: WSH pierde 4.8 puntos.",
      "supports_pick": true
+    }
+   ]
+  },
+  {
+   "league_game_id": "401910150",
+   "espn_game_id": "401910150",
+   "starts_at": "2026-12-20T20:30Z",
+   "home": {
+    "name": "Toronto Raptors",
+    "code": "TOR"
+   },
+   "away": {
+    "name": "Houston Rockets",
+    "code": "HOU"
+   },
+   "projection": {
+    "home_score": 108.5,
+    "away_score": 113.7
+   },
+   "win_probability": {
+    "home": 0.3554,
+    "away": 0.6446
+   },
+   "pick": {
+    "market": "moneyline",
+    "side": "away",
+    "label": "Houston Rockets ML"
+   },
+   "data_warning": null,
+   "spread": {
+    "home": 5.0,
+    "away": -5.0
+   },
+   "total_points": 222.3,
+   "season": 2027,
+   "intervals_80": {
+    "home_margin": [
+     -23.0,
+     13.0
+    ],
+    "total": [
+     196.0,
+     248.0
+    ]
+   },
+   "game_warnings": [],
+   "warnings": [],
+   "key_factors": [
+    {
+     "label": "Los 4 modelos",
+     "favors": "away",
+     "detail": "4 de 4 modelos ven ganar a HOU. Margen de HOU: jugadores +5.9, Elo +4.3, equipo +4.2, cuatro factores +2.4.",
+     "supports_pick": true
+    },
+    {
+     "label": "Rotación",
+     "favors": "away",
+     "detail": "Con los minutos proyectados, la rotación de HOU vale 7.6 puntos más por partido.",
+     "supports_pick": true
+    },
+    {
+     "label": "Bajas de TOR",
+     "favors": "away",
+     "detail": "Sin Scottie Barnes, Kawhi Leonard, Jakob Poeltl: TOR pierde 5.1 puntos.",
+     "supports_pick": true
+    },
+    {
+     "label": "Localía",
+     "favors": "home",
+     "detail": "Jugar en casa vale 1.7 puntos para TOR.",
+     "supports_pick": false
     }
    ]
   }
