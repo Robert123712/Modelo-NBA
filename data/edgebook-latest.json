@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-21T15:25:00.000591Z",
+ "generated_at": "2026-12-21T15:30:00.000682Z",
  "date_local": "2026-12-21",
  "games": [
   {
@@ -330,15 +330,15 @@
     "away_score": 114.2
    },
    "win_probability": {
-    "home": 0.6506,
-    "away": 0.3494
+    "home": 0.6512,
+    "away": 0.3488
    },
    "pick": {
     "market": "moneyline",
     "side": "home",
     "label": "Miami Heat ML"
    },
-   "data_warning": "Nic Claxton está en duda (probable)",
+   "data_warning": "Andrew Wiggins está en duda (day-to-day)",
    "spread": {
     "home": -6.0,
     "away": 6.0
@@ -356,6 +356,7 @@
     ]
    },
    "game_warnings": [
+    "Andrew Wiggins está en duda (day-to-day)",
     "Nic Claxton está en duda (probable)"
    ],
    "warnings": [],
@@ -363,13 +364,13 @@
     {
      "label": "Los 4 modelos",
      "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a MIA. Margen de MIA: jugadores +4.6, Elo +7.4, equipo +6.8, cuatro factores +7.7.",
+     "detail": "4 de 4 modelos ven ganar a MIA. Margen de MIA: jugadores +4.7, Elo +7.4, equipo +6.8, cuatro factores +7.7.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "home",
-     "detail": "Con los minutos proyectados, la rotación de MIA vale 4.8 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de MIA vale 4.9 puntos más por partido.",
      "supports_pick": true
     },
     {
@@ -478,12 +479,12 @@
     "code": "MEM"
    },
    "projection": {
-    "home_score": 111.8,
-    "away_score": 114.0
+    "home_score": 111.9,
+    "away_score": 113.9
    },
    "win_probability": {
-    "home": 0.4341,
-    "away": 0.5659
+    "home": 0.44,
+    "away": 0.56
    },
    "pick": {
     "market": "moneyline",
@@ -513,13 +514,13 @@
     {
      "label": "Los 4 modelos",
      "favors": "away",
-     "detail": "3 de 4 modelos ven ganar a MEM. Margen de MEM: jugadores +2.1, Elo +4.4, equipo +4.8, cuatro factores -0.5.",
+     "detail": "3 de 4 modelos ven ganar a MEM. Margen de MEM: jugadores +1.9, Elo +4.4, equipo +4.8, cuatro factores -0.5.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "away",
-     "detail": "Con los minutos proyectados, la rotación de MEM vale 3.8 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de MEM vale 3.6 puntos más por partido.",
      "supports_pick": true
     },
     {
@@ -531,7 +532,7 @@
     {
      "label": "Bajas de MEM",
      "favors": "home",
-     "detail": "Sin Cameron Boozer, GG Jackson, Ty Jerome: MEM pierde 3.8 puntos.",
+     "detail": "Sin Cameron Boozer, GG Jackson, Ty Jerome: MEM pierde 4.0 puntos.",
      "supports_pick": false
     }
    ]
@@ -549,24 +550,24 @@
     "code": "MIL"
    },
    "projection": {
-    "home_score": 121.8,
-    "away_score": 103.0
+    "home_score": 122.4,
+    "away_score": 103.4
    },
    "win_probability": {
-    "home": 0.9133,
-    "away": 0.0867
+    "home": 0.915,
+    "away": 0.085
    },
    "pick": {
     "market": "moneyline",
     "side": "home",
     "label": "San Antonio Spurs ML"
    },
-   "data_warning": null,
+   "data_warning": "Tyler Herro está en duda (day-to-day)",
    "spread": {
     "home": -19.0,
     "away": 19.0
    },
-   "total_points": 224.7,
+   "total_points": 225.7,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
@@ -574,29 +575,37 @@
      37.0
     ],
     "total": [
-     200.0,
-     250.0
+     201.0,
+     251.0
     ]
    },
-   "game_warnings": [],
+   "game_warnings": [
+    "Tyler Herro está en duda (day-to-day)"
+   ],
    "warnings": [],
    "key_factors": [
     {
      "label": "Los 4 modelos",
      "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a SA. Margen de SA: jugadores +18.8, Elo +16.8, equipo +16.5, cuatro factores +15.2.",
+     "detail": "4 de 4 modelos ven ganar a SA. Margen de SA: jugadores +19.0, Elo +16.8, equipo +16.5, cuatro factores +15.2.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "home",
-     "detail": "Con los minutos proyectados, la rotación de SA vale 17.1 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de SA vale 17.3 puntos más por partido.",
      "supports_pick": true
     },
     {
      "label": "Localía",
      "favors": "home",
      "detail": "Jugar en casa vale 1.7 puntos para SA.",
+     "supports_pick": true
+    },
+    {
+     "label": "Bajas de MIL",
+     "favors": "home",
+     "detail": "Sin Nate Ament, Jaime Jaquez Jr., Myles Turner: MIL pierde 0.6 puntos.",
      "supports_pick": true
     }
    ]
