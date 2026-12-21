@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-21T20:35:00.000585Z",
+ "generated_at": "2026-12-21T20:40:00.000528Z",
  "date_local": "2026-12-21",
  "games": [
   {
@@ -695,12 +695,12 @@
     "code": "DEN"
    },
    "projection": {
-    "home_score": 111.8,
+    "home_score": 111.6,
     "away_score": 116.9
    },
    "win_probability": {
-    "home": 0.3518,
-    "away": 0.6482
+    "home": 0.3479,
+    "away": 0.6521
    },
    "pick": {
     "market": "moneyline",
@@ -709,10 +709,10 @@
    },
    "data_warning": null,
    "spread": {
-    "home": 5.0,
-    "away": -5.0
+    "home": 6.0,
+    "away": -6.0
    },
-   "total_points": 228.8,
+   "total_points": 228.6,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
@@ -730,13 +730,13 @@
     {
      "label": "Los 4 modelos",
      "favors": "away",
-     "detail": "4 de 4 modelos ven ganar a DEN. Margen de DEN: jugadores +6.5, Elo +3.0, equipo +2.1, cuatro factores +1.0.",
+     "detail": "4 de 4 modelos ven ganar a DEN. Margen de DEN: jugadores +6.7, Elo +3.0, equipo +2.1, cuatro factores +1.0.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "away",
-     "detail": "Con los minutos proyectados, la rotación de DEN vale 6.3 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de DEN vale 6.5 puntos más por partido.",
      "supports_pick": true
     },
     {
