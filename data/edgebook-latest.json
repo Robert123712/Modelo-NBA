@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-21T22:35:00.000590Z",
+ "generated_at": "2026-12-21T22:50:00.000585Z",
  "date_local": "2026-12-21",
  "games": [
   {
@@ -324,15 +324,15 @@
     "away_score": 114.3
    },
    "win_probability": {
-    "home": 0.6495,
-    "away": 0.3505
+    "home": 0.6499,
+    "away": 0.3501
    },
    "pick": {
     "market": "moneyline",
     "side": "home",
     "label": "Miami Heat ML"
    },
-   "data_warning": "Nic Claxton está en duda (probable)",
+   "data_warning": null,
    "spread": {
     "home": -6.0,
     "away": 6.0
@@ -349,15 +349,13 @@
      260.0
     ]
    },
-   "game_warnings": [
-    "Nic Claxton está en duda (probable)"
-   ],
+   "game_warnings": [],
    "warnings": [],
    "key_factors": [
     {
      "label": "Los 4 modelos",
      "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a MIA. Margen de MIA: jugadores +4.6, Elo +7.4, equipo +6.8, cuatro factores +7.7.",
+     "detail": "4 de 4 modelos ven ganar a MIA. Margen de MIA: jugadores +4.7, Elo +7.4, equipo +6.8, cuatro factores +7.7.",
      "supports_pick": true
     },
     {
@@ -467,37 +465,36 @@
     "code": "MEM"
    },
    "projection": {
-    "home_score": 111.7,
-    "away_score": 114.9
+    "home_score": 112.3,
+    "away_score": 114.7
    },
    "win_probability": {
-    "home": 0.4046,
-    "away": 0.5954
+    "home": 0.4303,
+    "away": 0.5697
    },
    "pick": {
     "market": "moneyline",
     "side": "away",
     "label": "Memphis Grizzlies ML"
    },
-   "data_warning": "Michael Porter Jr. está en duda (questionable)",
+   "data_warning": "Cameron Boozer está en duda (questionable)",
    "spread": {
-    "home": 4.0,
-    "away": -4.0
+    "home": 3.0,
+    "away": -3.0
    },
-   "total_points": 226.7,
+   "total_points": 227.0,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
-     -21.0,
-     15.0
+     -20.0,
+     16.0
     ],
     "total": [
      201.0,
-     252.0
+     253.0
     ]
    },
    "game_warnings": [
-    "Michael Porter Jr. está en duda (questionable)",
     "Cameron Boozer está en duda (questionable)",
     "Isaiah Stewart está en duda (questionable)"
    ],
@@ -506,13 +503,13 @@
     {
      "label": "Los 4 modelos",
      "favors": "away",
-     "detail": "3 de 4 modelos ven ganar a MEM. Margen de MEM: jugadores +3.1, Elo +4.4, equipo +4.8, cuatro factores -0.5.",
+     "detail": "3 de 4 modelos ven ganar a MEM. Margen de MEM: jugadores +2.3, Elo +4.4, equipo +4.8, cuatro factores -0.5.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "away",
-     "detail": "Con los minutos proyectados, la rotación de MEM vale 4.8 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de MEM vale 4.0 puntos más por partido.",
      "supports_pick": true
     },
     {
@@ -524,7 +521,7 @@
     {
      "label": "Bajas de MEM",
      "favors": "home",
-     "detail": "Sin GG Jackson, Ty Jerome: MEM pierde 2.8 puntos.",
+     "detail": "Sin GG Jackson, Ty Jerome: MEM pierde 3.7 puntos.",
      "supports_pick": false
     }
    ]
