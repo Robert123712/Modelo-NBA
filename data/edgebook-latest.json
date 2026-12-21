@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-21T21:50:00.000592Z",
+ "generated_at": "2026-12-21T22:35:00.000590Z",
  "date_local": "2026-12-21",
  "games": [
   {
@@ -247,12 +247,12 @@
     "code": "POR"
    },
    "projection": {
-    "home_score": 107.3,
-    "away_score": 114.3
+    "home_score": 107.2,
+    "away_score": 114.7
    },
    "win_probability": {
-    "home": 0.3015,
-    "away": 0.6985
+    "home": 0.2894,
+    "away": 0.7106
    },
    "pick": {
     "market": "moneyline",
@@ -261,15 +261,15 @@
    },
    "data_warning": "Egor Demin está en duda (probable)",
    "spread": {
-    "home": 7.0,
-    "away": -7.0
+    "home": 8.0,
+    "away": -8.0
    },
-   "total_points": 221.6,
+   "total_points": 221.9,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
      -25.0,
-     11.0
+     10.0
     ],
     "total": [
      196.0,
@@ -277,21 +277,20 @@
     ]
    },
    "game_warnings": [
-    "Egor Demin está en duda (probable)",
-    "Jrue Holiday está en duda (questionable)"
+    "Egor Demin está en duda (probable)"
    ],
    "warnings": [],
    "key_factors": [
     {
      "label": "Los 4 modelos",
      "favors": "away",
-     "detail": "4 de 4 modelos ven ganar a POR. Margen de POR: jugadores +7.4, Elo +4.0, equipo +5.7, cuatro factores +4.8.",
+     "detail": "4 de 4 modelos ven ganar a POR. Margen de POR: jugadores +8.1, Elo +4.0, equipo +5.7, cuatro factores +4.8.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "away",
-     "detail": "Con los minutos proyectados, la rotación de POR vale 7.2 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de POR vale 7.9 puntos más por partido.",
      "supports_pick": true
     },
     {
@@ -304,12 +303,6 @@
      "label": "Localía",
      "favors": "home",
      "detail": "Jugar en casa vale 1.7 puntos para BKN.",
-     "supports_pick": false
-    },
-    {
-     "label": "Bajas de POR",
-     "favors": "home",
-     "detail": "Sin Vit Krejci, Damian Lillard, Shaedon Sharpe: POR pierde 0.9 puntos.",
      "supports_pick": false
     }
    ]
@@ -327,24 +320,24 @@
     "code": "CHI"
    },
    "projection": {
-    "home_score": 119.6,
-    "away_score": 114.2
+    "home_score": 119.7,
+    "away_score": 114.3
    },
    "win_probability": {
-    "home": 0.6516,
-    "away": 0.3484
+    "home": 0.6495,
+    "away": 0.3505
    },
    "pick": {
     "market": "moneyline",
     "side": "home",
     "label": "Miami Heat ML"
    },
-   "data_warning": "Andrew Wiggins está en duda (questionable)",
+   "data_warning": "Nic Claxton está en duda (probable)",
    "spread": {
     "home": -6.0,
     "away": 6.0
    },
-   "total_points": 233.7,
+   "total_points": 234.0,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
@@ -357,7 +350,6 @@
     ]
    },
    "game_warnings": [
-    "Andrew Wiggins está en duda (questionable)",
     "Nic Claxton está en duda (probable)"
    ],
    "warnings": [],
@@ -365,13 +357,13 @@
     {
      "label": "Los 4 modelos",
      "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a MIA. Margen de MIA: jugadores +4.7, Elo +7.4, equipo +6.8, cuatro factores +7.7.",
+     "detail": "4 de 4 modelos ven ganar a MIA. Margen de MIA: jugadores +4.6, Elo +7.4, equipo +6.8, cuatro factores +7.7.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "home",
-     "detail": "Con los minutos proyectados, la rotación de MIA vale 4.9 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de MIA vale 4.8 puntos más por partido.",
      "supports_pick": true
     },
     {
