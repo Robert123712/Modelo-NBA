@@ -2,80 +2,9 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-21T01:10:00.000562Z",
+ "generated_at": "2026-12-21T01:15:00.000552Z",
  "date_local": "2026-12-20",
  "games": [
-  {
-   "league_game_id": "401910156",
-   "espn_game_id": "401910156",
-   "starts_at": "2026-12-21T01:00Z",
-   "home": {
-    "name": "Boston Celtics",
-    "code": "BOS"
-   },
-   "away": {
-    "name": "Detroit Pistons",
-    "code": "DET"
-   },
-   "projection": {
-    "home_score": 109.4,
-    "away_score": 103.7
-   },
-   "win_probability": {
-    "home": 0.6606,
-    "away": 0.3394
-   },
-   "pick": {
-    "market": "moneyline",
-    "side": "home",
-    "label": "Boston Celtics ML"
-   },
-   "data_warning": null,
-   "spread": {
-    "home": -6.0,
-    "away": 6.0
-   },
-   "total_points": 213.1,
-   "season": 2027,
-   "intervals_80": {
-    "home_margin": [
-     -12.0,
-     23.0
-    ],
-    "total": [
-     187.0,
-     239.0
-    ]
-   },
-   "game_warnings": [],
-   "warnings": [],
-   "key_factors": [
-    {
-     "label": "Los 4 modelos",
-     "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a BOS. Margen de BOS: jugadores +5.9, Elo +6.5, equipo +5.2, cuatro factores +5.6.",
-     "supports_pick": true
-    },
-    {
-     "label": "Rotación",
-     "favors": "home",
-     "detail": "Con los minutos proyectados, la rotación de BOS vale 4.3 puntos más por partido.",
-     "supports_pick": true
-    },
-    {
-     "label": "Localía",
-     "favors": "home",
-     "detail": "Jugar en casa vale 1.7 puntos para BOS.",
-     "supports_pick": true
-    },
-    {
-     "label": "Bajas de DET",
-     "favors": "home",
-     "detail": "Sin Cade Cunningham, Jalen Duren: DET pierde 1.4 puntos.",
-     "supports_pick": true
-    }
-   ]
-  },
   {
    "league_game_id": "401910158",
    "espn_game_id": "401910158",
@@ -650,6 +579,79 @@
      "favors": "home",
      "detail": "Sin De'Aaron Fox, Tobias Harris, Keldon Johnson: SA pierde 1.6 puntos.",
      "supports_pick": false
+    }
+   ]
+  },
+  {
+   "league_game_id": "401910156",
+   "espn_game_id": "401910156",
+   "starts_at": "2026-12-21T01:00Z",
+   "home": {
+    "name": "Boston Celtics",
+    "code": "BOS"
+   },
+   "away": {
+    "name": "Detroit Pistons",
+    "code": "DET"
+   },
+   "projection": {
+    "home_score": 110.3,
+    "away_score": 103.5
+   },
+   "win_probability": {
+    "home": 0.6893,
+    "away": 0.3107
+   },
+   "pick": {
+    "market": "moneyline",
+    "side": "home",
+    "label": "Boston Celtics ML"
+   },
+   "data_warning": "Javonte Green está en duda (questionable)",
+   "spread": {
+    "home": -7.0,
+    "away": 7.0
+   },
+   "total_points": 213.8,
+   "season": 2027,
+   "intervals_80": {
+    "home_margin": [
+     -11.0,
+     25.0
+    ],
+    "total": [
+     188.0,
+     240.0
+    ]
+   },
+   "game_warnings": [
+    "Javonte Green está en duda (questionable)"
+   ],
+   "warnings": [],
+   "key_factors": [
+    {
+     "label": "Los 4 modelos",
+     "favors": "home",
+     "detail": "4 de 4 modelos ven ganar a BOS. Margen de BOS: jugadores +7.5, Elo +6.5, equipo +5.2, cuatro factores +5.6.",
+     "supports_pick": true
+    },
+    {
+     "label": "Rotación",
+     "favors": "home",
+     "detail": "Con los minutos proyectados, la rotación de BOS vale 5.9 puntos más por partido.",
+     "supports_pick": true
+    },
+    {
+     "label": "Localía",
+     "favors": "home",
+     "detail": "Jugar en casa vale 1.7 puntos para BOS.",
+     "supports_pick": true
+    },
+    {
+     "label": "Bajas de DET",
+     "favors": "home",
+     "detail": "Sin Cade Cunningham, Jalen Duren, Paul Reed: DET pierde 3.0 puntos.",
+     "supports_pick": true
     }
    ]
   },
