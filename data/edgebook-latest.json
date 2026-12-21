@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-21T00:15:00.000610Z",
+ "generated_at": "2026-12-21T00:20:00.000571Z",
  "date_local": "2026-12-20",
  "games": [
   {
@@ -89,52 +89,48 @@
     "code": "GS"
    },
    "projection": {
-    "home_score": 114.8,
-    "away_score": 120.3
+    "home_score": 115.2,
+    "away_score": 121.7
    },
    "win_probability": {
-    "home": 0.3459,
-    "away": 0.6541
+    "home": 0.32,
+    "away": 0.68
    },
    "pick": {
     "market": "moneyline",
     "side": "away",
     "label": "Golden State Warriors ML"
    },
-   "data_warning": "Stephen Curry está en duda (questionable)",
+   "data_warning": null,
    "spread": {
-    "home": 6.0,
-    "away": -6.0
+    "home": 7.0,
+    "away": -7.0
    },
-   "total_points": 235.1,
+   "total_points": 236.8,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
-     -23.0,
-     12.1
+     -24.0,
+     11.0
     ],
     "total": [
-     209.0,
-     261.0
+     211.0,
+     263.0
     ]
    },
-   "game_warnings": [
-    "Stephen Curry está en duda (questionable)",
-    "De'Anthony Melton está en duda (questionable)",
-    "Gui Santos está en duda (probable)"
-   ],
+   "game_warnings": [],
    "warnings": [],
    "key_factors": [
     {
      "label": "Los 4 modelos",
      "favors": "away",
-     "detail": "4 de 4 modelos ven ganar a GS. Margen de GS: jugadores +5.5, Elo +3.3, equipo +5.1, cuatro factores +3.5.",
+     "detail": "4 de 4 modelos ven ganar a GS. Margen de GS: jugadores +7.0, Elo +3.3, equipo +5.1, cuatro factores +3.5.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "away",
-     "detail": "Con los minutos proyectados, la rotación de GS vale 7.2 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de GS vale 8.7 puntos más por partido.",
      "supports_pick": true
     },
     {
@@ -146,7 +142,7 @@
     {
      "label": "Bajas de GS",
      "favors": "home",
-     "detail": "Sin Jimmy Butler III, Draymond Green, Moses Moody: GS pierde 4.0 puntos.",
+     "detail": "Sin Jimmy Butler III, Draymond Green, De'Anthony Melton: GS pierde 2.5 puntos.",
      "supports_pick": false
     }
    ]
