@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-21T23:35:00.000602Z",
+ "generated_at": "2026-12-21T23:50:00.000568Z",
  "date_local": "2026-12-21",
  "games": [
   {
@@ -387,24 +387,24 @@
     "code": "PHX"
    },
    "projection": {
-    "home_score": 116.8,
-    "away_score": 109.5
+    "home_score": 116.6,
+    "away_score": 109.2
    },
    "win_probability": {
-    "home": 0.7046,
-    "away": 0.2954
+    "home": 0.7067,
+    "away": 0.2933
    },
    "pick": {
     "market": "moneyline",
     "side": "home",
     "label": "Minnesota Timberwolves ML"
    },
-   "data_warning": "Collin Gillespie está en duda (doubtful)",
+   "data_warning": null,
    "spread": {
     "home": -8.0,
     "away": 8.0
    },
-   "total_points": 226.3,
+   "total_points": 225.7,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
@@ -412,25 +412,23 @@
      25.0
     ],
     "total": [
-     201.0,
-     252.0
+     200.0,
+     251.0
     ]
    },
-   "game_warnings": [
-    "Collin Gillespie está en duda (doubtful)"
-   ],
+   "game_warnings": [],
    "warnings": [],
    "key_factors": [
     {
      "label": "Los 4 modelos",
      "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a MIN. Margen de MIN: jugadores +8.1, Elo +5.3, equipo +5.8, cuatro factores +6.0.",
+     "detail": "4 de 4 modelos ven ganar a MIN. Margen de MIN: jugadores +8.2, Elo +5.3, equipo +5.8, cuatro factores +6.0.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "home",
-     "detail": "Con los minutos proyectados, la rotación de MIN vale 4.5 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de MIN vale 4.7 puntos más por partido.",
      "supports_pick": true
     },
     {
@@ -444,12 +442,6 @@
      "favors": "home",
      "detail": "PHX juega su segundo partido en dos noches: 1.9 puntos.",
      "supports_pick": true
-    },
-    {
-     "label": "Bajas de MIN",
-     "favors": "away",
-     "detail": "Sin Joan Beringer, Donte DiVincenzo, Anthony Edwards: MIN pierde 0.5 puntos.",
-     "supports_pick": false
     }
    ]
   },
