@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-21T17:50:00.000676Z",
+ "generated_at": "2026-12-21T18:00:00.000631Z",
  "date_local": "2026-12-21",
  "games": [
   {
@@ -547,11 +547,11 @@
    },
    "projection": {
     "home_score": 122.4,
-    "away_score": 103.4
+    "away_score": 102.5
    },
    "win_probability": {
-    "home": 0.915,
-    "away": 0.085
+    "home": 0.9245,
+    "away": 0.0755
    },
    "pick": {
     "market": "moneyline",
@@ -560,19 +560,19 @@
    },
    "data_warning": "Tyler Herro está en duda (day-to-day)",
    "spread": {
-    "home": -19.0,
-    "away": 19.0
+    "home": -20.0,
+    "away": 20.0
    },
-   "total_points": 225.7,
+   "total_points": 224.9,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
-     2.0,
-     37.0
+     3.0,
+     38.0
     ],
     "total": [
-     201.0,
-     251.0
+     200.0,
+     250.0
     ]
    },
    "game_warnings": [
@@ -583,13 +583,13 @@
     {
      "label": "Los 4 modelos",
      "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a SA. Margen de SA: jugadores +19.0, Elo +16.8, equipo +16.5, cuatro factores +15.2.",
+     "detail": "4 de 4 modelos ven ganar a SA. Margen de SA: jugadores +19.9, Elo +16.8, equipo +16.5, cuatro factores +15.2.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "home",
-     "detail": "Con los minutos proyectados, la rotación de SA vale 17.3 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de SA vale 18.2 puntos más por partido.",
      "supports_pick": true
     },
     {
@@ -601,7 +601,7 @@
     {
      "label": "Bajas de MIL",
      "favors": "home",
-     "detail": "Sin Nate Ament, Jaime Jaquez Jr., Myles Turner: MIL pierde 0.6 puntos.",
+     "detail": "Sin Nate Ament, Jaime Jaquez Jr., Myles Turner: MIL pierde 1.5 puntos.",
      "supports_pick": true
     }
    ]
