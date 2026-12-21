@@ -1,10 +1,10 @@
 {
  "401910159": {
-  "generated_at": "2026-12-21T15:35:00.000716Z",
+  "generated_at": "2026-12-21T16:20:00.000631Z",
   "model_version": "nba-0.7.0",
   "game_id": 401910159,
   "starts_at": "2026-12-22T00:00Z",
-  "minutos_antes": 505.0,
+  "minutos_antes": 460.0,
   "proyeccion": {
    "league_game_id": "401910159",
    "espn_game_id": "401910159",
@@ -1531,11 +1531,11 @@
   "tardia": false
  },
  "401910160": {
-  "generated_at": "2026-12-21T15:35:00.000716Z",
+  "generated_at": "2026-12-21T16:20:00.000631Z",
   "model_version": "nba-0.7.0",
   "game_id": 401910160,
   "starts_at": "2026-12-22T00:00Z",
-  "minutos_antes": 505.0,
+  "minutos_antes": 460.0,
   "proyeccion": {
    "league_game_id": "401910160",
    "espn_game_id": "401910160",
@@ -3066,11 +3066,11 @@
   "tardia": false
  },
  "401910161": {
-  "generated_at": "2026-12-21T15:35:00.000716Z",
+  "generated_at": "2026-12-21T16:20:00.000631Z",
   "model_version": "nba-0.7.0",
   "game_id": 401910161,
   "starts_at": "2026-12-22T00:00Z",
-  "minutos_antes": 505.0,
+  "minutos_antes": 460.0,
   "proyeccion": {
    "league_game_id": "401910161",
    "espn_game_id": "401910161",
@@ -4603,11 +4603,11 @@
   "tardia": false
  },
  "401910162": {
-  "generated_at": "2026-12-21T15:35:00.000716Z",
+  "generated_at": "2026-12-21T16:20:00.000631Z",
   "model_version": "nba-0.7.0",
   "game_id": 401910162,
   "starts_at": "2026-12-22T00:30Z",
-  "minutos_antes": 535.0,
+  "minutos_antes": 490.0,
   "proyeccion": {
    "league_game_id": "401910162",
    "espn_game_id": "401910162",
@@ -6140,11 +6140,11 @@
   "tardia": false
  },
  "401910163": {
-  "generated_at": "2026-12-21T15:35:00.000716Z",
+  "generated_at": "2026-12-21T16:20:00.000631Z",
   "model_version": "nba-0.7.0",
   "game_id": 401910163,
   "starts_at": "2026-12-22T00:30Z",
-  "minutos_antes": 535.0,
+  "minutos_antes": 490.0,
   "proyeccion": {
    "league_game_id": "401910163",
    "espn_game_id": "401910163",
@@ -7672,11 +7672,11 @@
   "tardia": false
  },
  "401910164": {
-  "generated_at": "2026-12-21T15:35:00.000716Z",
+  "generated_at": "2026-12-21T16:20:00.000631Z",
   "model_version": "nba-0.7.0",
   "game_id": 401910164,
   "starts_at": "2026-12-22T01:00Z",
-  "minutos_antes": 565.0,
+  "minutos_antes": 520.0,
   "proyeccion": {
    "league_game_id": "401910164",
    "espn_game_id": "401910164",
@@ -9209,11 +9209,11 @@
   "tardia": false
  },
  "401910165": {
-  "generated_at": "2026-12-21T15:35:00.000716Z",
+  "generated_at": "2026-12-21T16:20:00.000631Z",
   "model_version": "nba-0.7.0",
   "game_id": 401910165,
   "starts_at": "2026-12-22T01:00Z",
-  "minutos_antes": 565.0,
+  "minutos_antes": 520.0,
   "proyeccion": {
    "league_game_id": "401910165",
    "espn_game_id": "401910165",
@@ -10250,41 +10250,41 @@
     "a": 4433083,
     "j": "Cam Spencer",
     "lado": "away",
-    "min": 31.9,
+    "min": 32.4,
     "s": {
      "puntos": [
-      17.04,
+      17.11,
       8.0,
       27.0
      ],
      "rebotes": [
-      3.88,
+      3.9,
       1.0,
       7.0
      ],
      "asistencias": [
-      7.16,
+      7.24,
       3.0,
       11.0
      ],
      "pra": [
-      28.08,
+      28.25,
       17.0,
       40.0
      ],
      "puntos_rebotes": [
-      20.91,
+      21.01,
       11.0,
       32.0
      ],
      "puntos_asistencias": [
-      24.2,
+      24.34,
       14.0,
       36.0
      ]
     },
     "ctx": {
-     "min_sano": 32.9,
+     "min_sano": 33.4,
      "rival": {
       "points": 1.0,
       "reb": 1.027,
@@ -10311,41 +10311,41 @@
     "a": 4903027,
     "j": "Cedric Coward",
     "lado": "away",
-    "min": 31.7,
+    "min": 32.2,
     "s": {
      "puntos": [
-      20.17,
+      20.26,
       10.0,
       31.0
      ],
      "rebotes": [
-      8.08,
+      8.17,
       4.0,
-      12.0
+      13.0
      ],
      "asistencias": [
-      3.6,
+      3.63,
       1.0,
       6.0
      ],
      "pra": [
-      31.85,
-      19.0,
+      32.05,
+      20.0,
       45.0
      ],
      "puntos_rebotes": [
-      28.26,
+      28.43,
       17.0,
       41.0
      ],
      "puntos_asistencias": [
-      23.77,
+      23.89,
       13.0,
       36.0
      ]
     },
     "ctx": {
-     "min_sano": 32.6,
+     "min_sano": 33.1,
      "rival": {
       "points": 1.0,
       "reb": 1.027,
@@ -10369,81 +10369,20 @@
     }
    },
    {
-    "a": 4594326,
-    "j": "Kris Murray",
-    "lado": "away",
-    "min": 28.7,
-    "s": {
-     "puntos": [
-      6.76,
-      2.0,
-      13.0
-     ],
-     "rebotes": [
-      4.6,
-      2.0,
-      8.0
-     ],
-     "asistencias": [
-      1.92,
-      0.0,
-      4.0
-     ],
-     "pra": [
-      13.28,
-      6.0,
-      21.0
-     ],
-     "puntos_rebotes": [
-      11.36,
-      5.0,
-      19.0
-     ],
-     "puntos_asistencias": [
-      8.68,
-      3.0,
-      15.0
-     ]
-    },
-    "ctx": {
-     "min_sano": 29.6,
-     "rival": {
-      "points": 1.0,
-      "reb": 1.027,
-      "assists": 1.034
-     },
-     "bajas": {
-      "points": 1.0,
-      "reb": 1.0,
-      "assists": 1.0
-     },
-     "grupo": "F",
-     "duda": false
-    },
-    "prom": {
-     "puntos": 4.35,
-     "rebotes": 3.12,
-     "asistencias": 1.35,
-     "pra": 8.81,
-     "puntos_rebotes": 7.46,
-     "puntos_asistencias": 5.69
-    }
-   },
-   {
     "a": 5112087,
     "j": "Jaylen Wells",
     "lado": "away",
-    "min": 25.8,
+    "min": 26.4,
     "s": {
      "puntos": [
-      11.28,
+      11.24,
       4.0,
       19.0
      ],
      "rebotes": [
-      3.61,
+      3.64,
       1.0,
-      7.0
+      6.0
      ],
      "asistencias": [
       1.45,
@@ -10451,23 +10390,23 @@
       3.0
      ],
      "pra": [
-      16.34,
+      16.33,
       8.0,
       26.0
      ],
      "puntos_rebotes": [
-      14.89,
+      14.88,
       7.0,
       24.0
      ],
      "puntos_asistencias": [
-      12.73,
+      12.69,
       5.0,
       21.0
      ]
     },
     "ctx": {
-     "min_sano": 26.7,
+     "min_sano": 27.2,
      "rival": {
       "points": 1.0,
       "reb": 1.027,
@@ -10494,41 +10433,41 @@
     "a": 4600663,
     "j": "Zach Edey",
     "lado": "away",
-    "min": 24.6,
+    "min": 25.1,
     "s": {
      "puntos": [
-      9.2,
+      9.25,
       3.0,
       17.0
      ],
      "rebotes": [
-      8.42,
+      8.52,
       4.0,
       13.0
      ],
      "asistencias": [
-      1.11,
+      1.14,
       0.0,
       3.0
      ],
      "pra": [
-      18.73,
-      9.0,
+      18.91,
+      10.0,
       29.0
      ],
      "puntos_rebotes": [
-      17.62,
+      17.77,
       9.0,
-      27.0
+      28.0
      ],
      "puntos_asistencias": [
-      10.31,
+      10.39,
       4.0,
       18.0
      ]
     },
     "ctx": {
-     "min_sano": 25.4,
+     "min_sano": 26.0,
      "rival": {
       "points": 1.0,
       "reb": 1.027,
@@ -10552,44 +10491,105 @@
     }
    },
    {
+    "a": 4594326,
+    "j": "Kris Murray",
+    "lado": "away",
+    "min": 23.6,
+    "s": {
+     "puntos": [
+      5.82,
+      1.0,
+      11.0
+     ],
+     "rebotes": [
+      4.16,
+      1.0,
+      7.0
+     ],
+     "asistencias": [
+      1.72,
+      0.0,
+      4.0
+     ],
+     "pra": [
+      11.7,
+      5.0,
+      19.0
+     ],
+     "puntos_rebotes": [
+      9.99,
+      4.0,
+      17.0
+     ],
+     "puntos_asistencias": [
+      7.54,
+      2.0,
+      14.0
+     ]
+    },
+    "ctx": {
+     "min_sano": 24.4,
+     "rival": {
+      "points": 1.0,
+      "reb": 1.027,
+      "assists": 1.034
+     },
+     "bajas": {
+      "points": 1.0,
+      "reb": 1.0,
+      "assists": 1.0
+     },
+     "grupo": "F",
+     "duda": false
+    },
+    "prom": {
+     "puntos": 4.35,
+     "rebotes": 3.12,
+     "asistencias": 1.35,
+     "pra": 8.81,
+     "puntos_rebotes": 7.46,
+     "puntos_asistencias": 5.69
+    }
+   },
+   {
     "a": 4432810,
     "j": "Isaiah Stewart",
     "lado": "away",
-    "min": 18.1,
+    "min": 18.6,
     "s": {
      "puntos": [
-      8.95,
-      2.0,
-      16.0
+      9.02,
+      3.0,
+      17.0
      ],
      "rebotes": [
-      4.84,
+      4.9,
       2.0,
-      8.0
+      9.0
      ],
      "asistencias": [
-      0.7,
+      0.73,
       0.0,
       2.0
      ],
      "pra": [
-      14.49,
+      14.64,
       6.0,
       24.0
      ],
      "puntos_rebotes": [
-      13.79,
+      13.92,
       6.0,
       23.0
      ],
      "puntos_asistencias": [
-      9.65,
+      9.75,
       3.0,
-      17.0
+      18.0
      ]
     },
     "ctx": {
-     "min_sano": 18.3,
+     "min_sano": 18.9,
      "rival": {
       "points": 1.0,
       "reb": 1.027,
@@ -10616,41 +10616,41 @@
     "a": 2991070,
     "j": "Jerami Grant",
     "lado": "away",
-    "min": 17.1,
+    "min": 17.6,
     "s": {
      "puntos": [
-      10.88,
+      10.99,
       3.0,
-      19.0
+      20.0
      ],
      "rebotes": [
-      1.85,
+      1.87,
       0.0,
       4.0
      ],
      "asistencias": [
-      1.48,
+      1.5,
       0.0,
       3.0
      ],
      "pra": [
-      14.21,
-      5.0,
+      14.35,
+      6.0,
       24.0
      ],
      "puntos_rebotes": [
-      12.73,
+      12.86,
       5.0,
       22.0
      ],
      "puntos_asistencias": [
-      12.36,
+      12.48,
       4.0,
-      21.0
+      22.0
      ]
     },
     "ctx": {
-     "min_sano": 17.3,
+     "min_sano": 17.8,
      "rival": {
       "points": 1.0,
       "reb": 1.027,
@@ -10677,41 +10677,41 @@
     "a": 4684806,
     "j": "Taylor Hendricks",
     "lado": "away",
-    "min": 15.6,
+    "min": 16.1,
     "s": {
      "puntos": [
-      7.56,
+      7.7,
       2.0,
       15.0
      ],
      "rebotes": [
-      3.57,
+      3.62,
       1.0,
       7.0
      ],
      "asistencias": [
-      0.73,
+      0.74,
       0.0,
       2.0
      ],
      "pra": [
-      11.85,
+      12.06,
       4.0,
       21.0
      ],
      "puntos_rebotes": [
-      11.13,
+      11.32,
       4.0,
       20.0
      ],
      "puntos_asistencias": [
-      8.29,
+      8.44,
       2.0,
       16.0
      ]
     },
     "ctx": {
-     "min_sano": 15.7,
+     "min_sano": 16.2,
      "rival": {
       "points": 1.0,
       "reb": 1.027,
@@ -10738,11 +10738,11 @@
   "tardia": false
  },
  "401910166": {
-  "generated_at": "2026-12-21T15:35:00.000716Z",
+  "generated_at": "2026-12-21T16:20:00.000631Z",
   "model_version": "nba-0.7.0",
   "game_id": 401910166,
   "starts_at": "2026-12-22T01:00Z",
-  "minutos_antes": 565.0,
+  "minutos_antes": 520.0,
   "proyeccion": {
    "league_game_id": "401910166",
    "espn_game_id": "401910166",
@@ -12269,11 +12269,11 @@
   "tardia": false
  },
  "401910167": {
-  "generated_at": "2026-12-21T15:35:00.000716Z",
+  "generated_at": "2026-12-21T16:20:00.000631Z",
   "model_version": "nba-0.7.0",
   "game_id": 401910167,
   "starts_at": "2026-12-22T03:00Z",
-  "minutos_antes": 685.0,
+  "minutos_antes": 640.0,
   "proyeccion": {
    "league_game_id": "401910167",
    "espn_game_id": "401910167",
@@ -13806,11 +13806,11 @@
   "tardia": false
  },
  "401910168": {
-  "generated_at": "2026-12-21T15:35:00.000716Z",
+  "generated_at": "2026-12-21T16:20:00.000631Z",
   "model_version": "nba-0.7.0",
   "game_id": 401910168,
   "starts_at": "2026-12-22T03:30Z",
-  "minutos_antes": 715.0,
+  "minutos_antes": 670.0,
   "proyeccion": {
    "league_game_id": "401910168",
    "espn_game_id": "401910168",
