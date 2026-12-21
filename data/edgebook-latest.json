@@ -2,157 +2,9 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-21T00:10:00.000551Z",
+ "generated_at": "2026-12-21T00:15:00.000610Z",
  "date_local": "2026-12-20",
  "games": [
-  {
-   "league_game_id": "401910154",
-   "espn_game_id": "401910154",
-   "starts_at": "2026-12-21T00:00Z",
-   "home": {
-    "name": "Atlanta Hawks",
-    "code": "ATL"
-   },
-   "away": {
-    "name": "Oklahoma City Thunder",
-    "code": "OKC"
-   },
-   "projection": {
-    "home_score": 114.7,
-    "away_score": 112.6
-   },
-   "win_probability": {
-    "home": 0.5572,
-    "away": 0.4428
-   },
-   "pick": {
-    "market": "moneyline",
-    "side": "home",
-    "label": "Atlanta Hawks ML"
-   },
-   "data_warning": null,
-   "spread": {
-    "home": -3.0,
-    "away": 3.0
-   },
-   "total_points": 227.3,
-   "season": 2027,
-   "intervals_80": {
-    "home_margin": [
-     -16.0,
-     20.0
-    ],
-    "total": [
-     202.0,
-     254.0
-    ]
-   },
-   "game_warnings": [],
-   "warnings": [],
-   "key_factors": [
-    {
-     "label": "Los 4 modelos",
-     "favors": null,
-     "detail": "Los modelos se dividen 2-2. Margen de ATL: jugadores +2.8, Elo +3.3, equipo -0.1, cuatro factores -1.3.",
-     "supports_pick": false
-    },
-    {
-     "label": "Rotación",
-     "favors": "home",
-     "detail": "Con los minutos proyectados, la rotación de ATL vale 2.9 puntos más por partido.",
-     "supports_pick": true
-    },
-    {
-     "label": "Localía",
-     "favors": "home",
-     "detail": "Jugar en casa vale 1.7 puntos para ATL.",
-     "supports_pick": true
-    },
-    {
-     "label": "Bajas de OKC",
-     "favors": "home",
-     "detail": "Sin Alex Caruso, Chet Holmgren, Ajay Mitchell: OKC pierde 8.4 puntos.",
-     "supports_pick": true
-    },
-    {
-     "label": "Descanso",
-     "favors": "away",
-     "detail": "ATL juega su segundo partido en dos noches: 1.9 puntos.",
-     "supports_pick": false
-    }
-   ]
-  },
-  {
-   "league_game_id": "401910155",
-   "espn_game_id": "401910155",
-   "starts_at": "2026-12-21T00:00Z",
-   "home": {
-    "name": "New Orleans Pelicans",
-    "code": "NO"
-   },
-   "away": {
-    "name": "San Antonio Spurs",
-    "code": "SA"
-   },
-   "projection": {
-    "home_score": 105.8,
-    "away_score": 115.4
-   },
-   "win_probability": {
-    "home": 0.2449,
-    "away": 0.7551
-   },
-   "pick": {
-    "market": "moneyline",
-    "side": "away",
-    "label": "San Antonio Spurs ML"
-   },
-   "data_warning": null,
-   "spread": {
-    "home": 10.0,
-    "away": -10.0
-   },
-   "total_points": 221.2,
-   "season": 2027,
-   "intervals_80": {
-    "home_margin": [
-     -27.0,
-     9.0
-    ],
-    "total": [
-     196.0,
-     247.0
-    ]
-   },
-   "game_warnings": [],
-   "warnings": [],
-   "key_factors": [
-    {
-     "label": "Los 4 modelos",
-     "favors": "away",
-     "detail": "4 de 4 modelos ven ganar a SA. Margen de SA: jugadores +8.9, Elo +11.2, equipo +10.9, cuatro factores +7.3.",
-     "supports_pick": true
-    },
-    {
-     "label": "Rotación",
-     "favors": "away",
-     "detail": "Con los minutos proyectados, la rotación de SA vale 10.6 puntos más por partido.",
-     "supports_pick": true
-    },
-    {
-     "label": "Localía",
-     "favors": "home",
-     "detail": "Jugar en casa vale 1.7 puntos para NO.",
-     "supports_pick": false
-    },
-    {
-     "label": "Bajas de SA",
-     "favors": "home",
-     "detail": "Sin De'Aaron Fox, Tobias Harris, Keldon Johnson: SA pierde 1.6 puntos.",
-     "supports_pick": false
-    }
-   ]
-  },
   {
    "league_game_id": "401910156",
    "espn_game_id": "401910156",
@@ -725,6 +577,154 @@
      "favors": "home",
      "detail": "Jugar en casa vale 1.8 puntos para MIA.",
      "supports_pick": true
+    }
+   ]
+  },
+  {
+   "league_game_id": "401910154",
+   "espn_game_id": "401910154",
+   "starts_at": "2026-12-21T00:00Z",
+   "home": {
+    "name": "Atlanta Hawks",
+    "code": "ATL"
+   },
+   "away": {
+    "name": "Oklahoma City Thunder",
+    "code": "OKC"
+   },
+   "projection": {
+    "home_score": 114.7,
+    "away_score": 112.6
+   },
+   "win_probability": {
+    "home": 0.5572,
+    "away": 0.4428
+   },
+   "pick": {
+    "market": "moneyline",
+    "side": "home",
+    "label": "Atlanta Hawks ML"
+   },
+   "data_warning": null,
+   "spread": {
+    "home": -3.0,
+    "away": 3.0
+   },
+   "total_points": 227.3,
+   "season": 2027,
+   "intervals_80": {
+    "home_margin": [
+     -16.0,
+     20.0
+    ],
+    "total": [
+     202.0,
+     254.0
+    ]
+   },
+   "game_warnings": [],
+   "warnings": [],
+   "key_factors": [
+    {
+     "label": "Los 4 modelos",
+     "favors": null,
+     "detail": "Los modelos se dividen 2-2. Margen de ATL: jugadores +2.8, Elo +3.3, equipo -0.1, cuatro factores -1.3.",
+     "supports_pick": false
+    },
+    {
+     "label": "Rotación",
+     "favors": "home",
+     "detail": "Con los minutos proyectados, la rotación de ATL vale 2.9 puntos más por partido.",
+     "supports_pick": true
+    },
+    {
+     "label": "Localía",
+     "favors": "home",
+     "detail": "Jugar en casa vale 1.7 puntos para ATL.",
+     "supports_pick": true
+    },
+    {
+     "label": "Bajas de OKC",
+     "favors": "home",
+     "detail": "Sin Alex Caruso, Chet Holmgren, Ajay Mitchell: OKC pierde 8.4 puntos.",
+     "supports_pick": true
+    },
+    {
+     "label": "Descanso",
+     "favors": "away",
+     "detail": "ATL juega su segundo partido en dos noches: 1.9 puntos.",
+     "supports_pick": false
+    }
+   ]
+  },
+  {
+   "league_game_id": "401910155",
+   "espn_game_id": "401910155",
+   "starts_at": "2026-12-21T00:00Z",
+   "home": {
+    "name": "New Orleans Pelicans",
+    "code": "NO"
+   },
+   "away": {
+    "name": "San Antonio Spurs",
+    "code": "SA"
+   },
+   "projection": {
+    "home_score": 105.8,
+    "away_score": 115.4
+   },
+   "win_probability": {
+    "home": 0.2449,
+    "away": 0.7551
+   },
+   "pick": {
+    "market": "moneyline",
+    "side": "away",
+    "label": "San Antonio Spurs ML"
+   },
+   "data_warning": null,
+   "spread": {
+    "home": 10.0,
+    "away": -10.0
+   },
+   "total_points": 221.2,
+   "season": 2027,
+   "intervals_80": {
+    "home_margin": [
+     -27.0,
+     9.0
+    ],
+    "total": [
+     196.0,
+     247.0
+    ]
+   },
+   "game_warnings": [],
+   "warnings": [],
+   "key_factors": [
+    {
+     "label": "Los 4 modelos",
+     "favors": "away",
+     "detail": "4 de 4 modelos ven ganar a SA. Margen de SA: jugadores +8.9, Elo +11.2, equipo +10.9, cuatro factores +7.3.",
+     "supports_pick": true
+    },
+    {
+     "label": "Rotación",
+     "favors": "away",
+     "detail": "Con los minutos proyectados, la rotación de SA vale 10.6 puntos más por partido.",
+     "supports_pick": true
+    },
+    {
+     "label": "Localía",
+     "favors": "home",
+     "detail": "Jugar en casa vale 1.7 puntos para NO.",
+     "supports_pick": false
+    },
+    {
+     "label": "Bajas de SA",
+     "favors": "home",
+     "detail": "Sin De'Aaron Fox, Tobias Harris, Keldon Johnson: SA pierde 1.6 puntos.",
+     "supports_pick": false
     }
    ]
   }
