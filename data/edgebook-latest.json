@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-21T17:35:00.000615Z",
+ "generated_at": "2026-12-21T17:50:00.000676Z",
  "date_local": "2026-12-21",
  "games": [
   {
@@ -170,24 +170,24 @@
     "code": "SAC"
    },
    "projection": {
-    "home_score": 113.0,
-    "away_score": 101.6
+    "home_score": 113.4,
+    "away_score": 102.0
    },
    "win_probability": {
-    "home": 0.7941,
-    "away": 0.2059
+    "home": 0.7931,
+    "away": 0.2069
    },
    "pick": {
     "market": "moneyline",
     "side": "home",
     "label": "Orlando Magic ML"
    },
-   "data_warning": "Keegan Murray está en duda (day-to-day)",
+   "data_warning": null,
    "spread": {
     "home": -11.0,
     "away": 11.0
    },
-   "total_points": 214.6,
+   "total_points": 215.4,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
@@ -195,13 +195,11 @@
      29.0
     ],
     "total": [
-     189.0,
-     240.0
+     190.0,
+     241.0
     ]
    },
-   "game_warnings": [
-    "Keegan Murray está en duda (day-to-day)"
-   ],
+   "game_warnings": [],
    "warnings": [],
    "key_factors": [
     {
@@ -328,12 +326,12 @@
     "code": "CHI"
    },
    "projection": {
-    "home_score": 119.7,
+    "home_score": 119.6,
     "away_score": 114.2
    },
    "win_probability": {
-    "home": 0.6532,
-    "away": 0.3468
+    "home": 0.6512,
+    "away": 0.3488
    },
    "pick": {
     "market": "moneyline",
@@ -345,11 +343,11 @@
     "home": -6.0,
     "away": 6.0
    },
-   "total_points": 233.9,
+   "total_points": 233.8,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
-     -12.0,
+     -13.0,
      23.0
     ],
     "total": [
@@ -366,13 +364,13 @@
     {
      "label": "Los 4 modelos",
      "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a MIA. Margen de MIA: jugadores +4.8, Elo +7.4, equipo +6.8, cuatro factores +7.7.",
+     "detail": "4 de 4 modelos ven ganar a MIA. Margen de MIA: jugadores +4.7, Elo +7.4, equipo +6.8, cuatro factores +7.7.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "home",
-     "detail": "Con los minutos proyectados, la rotación de MIA vale 5.0 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de MIA vale 4.9 puntos más por partido.",
      "supports_pick": true
     },
     {
@@ -402,24 +400,24 @@
     "code": "PHX"
    },
    "projection": {
-    "home_score": 116.7,
+    "home_score": 116.6,
     "away_score": 108.7
    },
    "win_probability": {
-    "home": 0.7218,
-    "away": 0.2782
+    "home": 0.7198,
+    "away": 0.2802
    },
    "pick": {
     "market": "moneyline",
     "side": "home",
     "label": "Minnesota Timberwolves ML"
    },
-   "data_warning": "Dillon Brooks está en duda (day-to-day)",
+   "data_warning": "Bones Hyland está en duda (questionable)",
    "spread": {
     "home": -8.0,
     "away": 8.0
    },
-   "total_points": 225.4,
+   "total_points": 225.3,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
@@ -432,6 +430,8 @@
     ]
    },
    "game_warnings": [
+    "Bones Hyland está en duda (questionable)",
+    "Terrence Shannon Jr. está en duda (questionable)",
     "Dillon Brooks está en duda (day-to-day)"
    ],
    "warnings": [],
@@ -439,13 +439,13 @@
     {
      "label": "Los 4 modelos",
      "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a MIN. Margen de MIN: jugadores +9.1, Elo +5.3, equipo +5.8, cuatro factores +6.0.",
+     "detail": "4 de 4 modelos ven ganar a MIN. Margen de MIN: jugadores +9.0, Elo +5.3, equipo +5.8, cuatro factores +6.0.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "home",
-     "detail": "Con los minutos proyectados, la rotación de MIN vale 5.6 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de MIN vale 5.5 puntos más por partido.",
      "supports_pick": true
     },
     {
@@ -458,12 +458,6 @@
      "label": "Descanso",
      "favors": "home",
      "detail": "PHX juega su segundo partido en dos noches: 1.9 puntos.",
-     "supports_pick": true
-    },
-    {
-     "label": "Bajas de PHX",
-     "favors": "home",
-     "detail": "Sin Collin Gillespie, Mark Williams: PHX pierde 0.5 puntos.",
      "supports_pick": true
     }
    ]
