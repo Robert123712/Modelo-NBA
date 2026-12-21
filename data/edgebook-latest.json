@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-21T18:20:00.000627Z",
+ "generated_at": "2026-12-21T18:35:00.000692Z",
  "date_local": "2026-12-21",
  "games": [
   {
@@ -402,24 +402,24 @@
     "code": "PHX"
    },
    "projection": {
-    "home_score": 116.6,
+    "home_score": 116.7,
     "away_score": 108.7
    },
    "win_probability": {
-    "home": 0.7198,
-    "away": 0.2802
+    "home": 0.7205,
+    "away": 0.2795
    },
    "pick": {
     "market": "moneyline",
     "side": "home",
     "label": "Minnesota Timberwolves ML"
    },
-   "data_warning": "Bones Hyland está en duda (questionable)",
+   "data_warning": "Terrence Shannon Jr. está en duda (questionable)",
    "spread": {
     "home": -8.0,
     "away": 8.0
    },
-   "total_points": 225.3,
+   "total_points": 225.4,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
@@ -432,7 +432,6 @@
     ]
    },
    "game_warnings": [
-    "Bones Hyland está en duda (questionable)",
     "Terrence Shannon Jr. está en duda (questionable)",
     "Dillon Brooks está en duda (day-to-day)"
    ],
