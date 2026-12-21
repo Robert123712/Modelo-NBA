@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-21T22:50:00.000585Z",
+ "generated_at": "2026-12-21T23:05:00.000548Z",
  "date_local": "2026-12-21",
  "games": [
   {
@@ -22,20 +22,20 @@
     "away_score": 105.5
    },
    "win_probability": {
-    "home": 0.5106,
-    "away": 0.4894
+    "home": 0.5117,
+    "away": 0.4883
    },
    "pick": {
     "market": "moneyline",
     "side": "home",
     "label": "Charlotte Hornets ML"
    },
-   "data_warning": "Dominick Barlow está en duda (probable)",
+   "data_warning": null,
    "spread": {
     "home": -1.0,
     "away": 1.0
    },
-   "total_points": 211.4,
+   "total_points": 211.3,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
@@ -47,15 +47,13 @@
      237.0
     ]
    },
-   "game_warnings": [
-    "Dominick Barlow está en duda (probable)"
-   ],
+   "game_warnings": [],
    "warnings": [],
    "key_factors": [
     {
      "label": "Los 4 modelos",
      "favors": "home",
-     "detail": "3 de 4 modelos ven ganar a CHA. Margen de CHA: jugadores +0.0, Elo -0.3, equipo +0.8, cuatro factores +3.1.",
+     "detail": "3 de 4 modelos ven ganar a CHA. Margen de CHA: jugadores +0.1, Elo -0.3, equipo +0.8, cuatro factores +3.1.",
      "supports_pick": true
     },
     {
@@ -67,7 +65,7 @@
     {
      "label": "Rotación",
      "favors": "away",
-     "detail": "Con los minutos proyectados, la rotación de PHI vale 1.6 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de PHI vale 1.5 puntos más por partido.",
      "supports_pick": false
     },
     {
