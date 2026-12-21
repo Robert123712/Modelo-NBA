@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-21T18:35:00.000692Z",
+ "generated_at": "2026-12-21T18:50:00.000693Z",
  "date_local": "2026-12-21",
  "games": [
   {
@@ -402,12 +402,12 @@
     "code": "PHX"
    },
    "projection": {
-    "home_score": 116.7,
-    "away_score": 108.7
+    "home_score": 117.0,
+    "away_score": 108.8
    },
    "win_probability": {
-    "home": 0.7205,
-    "away": 0.2795
+    "home": 0.7258,
+    "away": 0.2742
    },
    "pick": {
     "market": "moneyline",
@@ -419,7 +419,7 @@
     "home": -8.0,
     "away": 8.0
    },
-   "total_points": 225.4,
+   "total_points": 225.9,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
@@ -433,20 +433,21 @@
    },
    "game_warnings": [
     "Terrence Shannon Jr. está en duda (questionable)",
-    "Dillon Brooks está en duda (day-to-day)"
+    "Dillon Brooks está en duda (day-to-day)",
+    "Jordan Goodwin está en duda (day-to-day)"
    ],
    "warnings": [],
    "key_factors": [
     {
      "label": "Los 4 modelos",
      "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a MIN. Margen de MIN: jugadores +9.0, Elo +5.3, equipo +5.8, cuatro factores +6.0.",
+     "detail": "4 de 4 modelos ven ganar a MIN. Margen de MIN: jugadores +9.4, Elo +5.3, equipo +5.8, cuatro factores +6.0.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "home",
-     "detail": "Con los minutos proyectados, la rotación de MIN vale 5.5 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de MIN vale 5.8 puntos más por partido.",
      "supports_pick": true
     },
     {
@@ -459,6 +460,12 @@
      "label": "Descanso",
      "favors": "home",
      "detail": "PHX juega su segundo partido en dos noches: 1.9 puntos.",
+     "supports_pick": true
+    },
+    {
+     "label": "Bajas de PHX",
+     "favors": "home",
+     "detail": "Sin Collin Gillespie, Mark Williams: PHX pierde 0.8 puntos.",
      "supports_pick": true
     }
    ]
