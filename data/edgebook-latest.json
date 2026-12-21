@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-21T21:05:00.000599Z",
+ "generated_at": "2026-12-21T21:50:00.000592Z",
  "date_local": "2026-12-21",
  "games": [
   {
@@ -247,12 +247,12 @@
     "code": "POR"
    },
    "projection": {
-    "home_score": 107.2,
-    "away_score": 114.1
+    "home_score": 107.3,
+    "away_score": 114.3
    },
    "win_probability": {
-    "home": 0.3043,
-    "away": 0.6957
+    "home": 0.3015,
+    "away": 0.6985
    },
    "pick": {
     "market": "moneyline",
@@ -264,7 +264,7 @@
     "home": 7.0,
     "away": -7.0
    },
-   "total_points": 221.3,
+   "total_points": 221.6,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
@@ -278,7 +278,6 @@
    },
    "game_warnings": [
     "Egor Demin está en duda (probable)",
-    "Day'Ron Sharpe está en duda (doubtful)",
     "Jrue Holiday está en duda (questionable)"
    ],
    "warnings": [],
@@ -286,13 +285,13 @@
     {
      "label": "Los 4 modelos",
      "favors": "away",
-     "detail": "4 de 4 modelos ven ganar a POR. Margen de POR: jugadores +7.3, Elo +4.0, equipo +5.7, cuatro factores +4.8.",
+     "detail": "4 de 4 modelos ven ganar a POR. Margen de POR: jugadores +7.4, Elo +4.0, equipo +5.7, cuatro factores +4.8.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "away",
-     "detail": "Con los minutos proyectados, la rotación de POR vale 7.1 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de POR vale 7.2 puntos más por partido.",
      "supports_pick": true
     },
     {
@@ -310,7 +309,7 @@
     {
      "label": "Bajas de POR",
      "favors": "home",
-     "detail": "Sin Vit Krejci, Damian Lillard, Shaedon Sharpe: POR pierde 1.1 puntos.",
+     "detail": "Sin Vit Krejci, Damian Lillard, Shaedon Sharpe: POR pierde 0.9 puntos.",
      "supports_pick": false
     }
    ]
