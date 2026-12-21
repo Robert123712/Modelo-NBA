@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-20T23:50:00.000609Z",
+ "generated_at": "2026-12-21T00:05:00.000542Z",
  "date_local": "2026-12-20",
  "games": [
   {
@@ -166,50 +166,48 @@
     "code": "DET"
    },
    "projection": {
-    "home_score": 110.3,
+    "home_score": 110.0,
     "away_score": 103.5
    },
    "win_probability": {
-    "home": 0.6893,
-    "away": 0.3107
+    "home": 0.6837,
+    "away": 0.3163
    },
    "pick": {
     "market": "moneyline",
     "side": "home",
     "label": "Boston Celtics ML"
    },
-   "data_warning": "Javonte Green está en duda (questionable)",
+   "data_warning": null,
    "spread": {
     "home": -7.0,
     "away": 7.0
    },
-   "total_points": 213.8,
+   "total_points": 213.5,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
      -11.0,
-     25.0
+     24.0
     ],
     "total": [
      188.0,
-     240.0
+     239.0
     ]
    },
-   "game_warnings": [
-    "Javonte Green está en duda (questionable)"
-   ],
+   "game_warnings": [],
    "warnings": [],
    "key_factors": [
     {
      "label": "Los 4 modelos",
      "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a BOS. Margen de BOS: jugadores +7.5, Elo +6.5, equipo +5.2, cuatro factores +5.6.",
+     "detail": "4 de 4 modelos ven ganar a BOS. Margen de BOS: jugadores +7.2, Elo +6.5, equipo +5.2, cuatro factores +5.6.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "home",
-     "detail": "Con los minutos proyectados, la rotación de BOS vale 5.9 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de BOS vale 5.6 puntos más por partido.",
      "supports_pick": true
     },
     {
@@ -221,7 +219,7 @@
     {
      "label": "Bajas de DET",
      "favors": "home",
-     "detail": "Sin Cade Cunningham, Jalen Duren, Paul Reed: DET pierde 3.0 puntos.",
+     "detail": "Sin Cade Cunningham, Jalen Duren, Paul Reed: DET pierde 2.7 puntos.",
      "supports_pick": true
     }
    ]
@@ -239,37 +237,36 @@
     "code": "GS"
    },
    "projection": {
-    "home_score": 115.1,
-    "away_score": 120.5
+    "home_score": 114.8,
+    "away_score": 120.3
    },
    "win_probability": {
-    "home": 0.3474,
-    "away": 0.6526
+    "home": 0.3459,
+    "away": 0.6541
    },
    "pick": {
     "market": "moneyline",
     "side": "away",
     "label": "Golden State Warriors ML"
    },
-   "data_warning": "Tyler Herro está en duda (questionable)",
+   "data_warning": "Stephen Curry está en duda (questionable)",
    "spread": {
     "home": 6.0,
     "away": -6.0
    },
-   "total_points": 235.6,
+   "total_points": 235.1,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
      -23.0,
-     13.0
+     12.1
     ],
     "total": [
-     210.0,
-     262.0
+     209.0,
+     261.0
     ]
    },
    "game_warnings": [
-    "Tyler Herro está en duda (questionable)",
     "Stephen Curry está en duda (questionable)",
     "De'Anthony Melton está en duda (questionable)",
     "Gui Santos está en duda (probable)"
@@ -279,13 +276,13 @@
     {
      "label": "Los 4 modelos",
      "favors": "away",
-     "detail": "4 de 4 modelos ven ganar a GS. Margen de GS: jugadores +5.4, Elo +3.3, equipo +5.1, cuatro factores +3.5.",
+     "detail": "4 de 4 modelos ven ganar a GS. Margen de GS: jugadores +5.5, Elo +3.3, equipo +5.1, cuatro factores +3.5.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "away",
-     "detail": "Con los minutos proyectados, la rotación de GS vale 7.1 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de GS vale 7.2 puntos más por partido.",
      "supports_pick": true
     },
     {
@@ -297,7 +294,7 @@
     {
      "label": "Bajas de GS",
      "favors": "home",
-     "detail": "Sin Jimmy Butler III, Draymond Green, Moses Moody: GS pierde 4.1 puntos.",
+     "detail": "Sin Jimmy Butler III, Draymond Green, Moses Moody: GS pierde 4.0 puntos.",
      "supports_pick": false
     }
    ]
