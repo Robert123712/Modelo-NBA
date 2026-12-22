@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-22T15:00:00.764500Z",
+ "generated_at": "2026-12-22T18:50:00.000686Z",
  "date_local": "2026-12-22",
  "games": [
   {
@@ -93,12 +93,12 @@
     "code": "DET"
    },
    "projection": {
-    "home_score": 107.8,
+    "home_score": 107.3,
     "away_score": 110.7
    },
    "win_probability": {
-    "home": 0.414,
-    "away": 0.586
+    "home": 0.4021,
+    "away": 0.5979
    },
    "pick": {
     "market": "moneyline",
@@ -107,10 +107,10 @@
    },
    "data_warning": "Jaylin Williams está en duda (questionable)",
    "spread": {
-    "home": 3.0,
-    "away": -3.0
+    "home": 4.0,
+    "away": -4.0
    },
-   "total_points": 218.5,
+   "total_points": 218.0,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
@@ -118,31 +118,32 @@
      15.0
     ],
     "total": [
-     193.0,
-     245.0
+     192.0,
+     244.0
     ]
    },
    "game_warnings": [
-    "Jaylin Williams está en duda (questionable)"
+    "Jaylin Williams está en duda (questionable)",
+    "John Collins está en duda (questionable)"
    ],
    "warnings": [],
    "key_factors": [
     {
      "label": "Los 4 modelos",
      "favors": "home",
-     "detail": "3 de 4 modelos ven ganar a OKC. Margen de OKC: jugadores -5.0, Elo +1.7, equipo +1.7, cuatro factores +3.9.",
+     "detail": "3 de 4 modelos ven ganar a OKC. Margen de OKC: jugadores -5.7, Elo +1.7, equipo +1.7, cuatro factores +3.9.",
      "supports_pick": false
     },
     {
      "label": "Rotación",
      "favors": "away",
-     "detail": "Con los minutos proyectados, la rotación de DET vale 6.6 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de DET vale 7.3 puntos más por partido.",
      "supports_pick": true
     },
     {
      "label": "Bajas de OKC",
      "favors": "away",
-     "detail": "Sin Alex Caruso, Chet Holmgren, Ajay Mitchell: OKC pierde 8.1 puntos.",
+     "detail": "Sin Alex Caruso, Chet Holmgren, Ajay Mitchell: OKC pierde 8.8 puntos.",
      "supports_pick": true
     },
     {
@@ -166,36 +167,41 @@
     "code": "DAL"
    },
    "projection": {
-    "home_score": 114.4,
-    "away_score": 111.4
+    "home_score": 113.5,
+    "away_score": 111.5
    },
    "win_probability": {
-    "home": 0.5829,
-    "away": 0.4171
+    "home": 0.5585,
+    "away": 0.4415
    },
    "pick": {
     "market": "moneyline",
     "side": "home",
     "label": "Golden State Warriors ML"
    },
-   "data_warning": "Naji Marshall está en duda (questionable)",
+   "data_warning": "Stephen Curry está en duda (questionable)",
    "spread": {
-    "home": -4.0,
-    "away": 4.0
+    "home": -3.0,
+    "away": 3.0
    },
-   "total_points": 225.8,
+   "total_points": 225.0,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
-     -15.0,
-     21.0
+     -16.0,
+     20.0
     ],
     "total": [
-     200.0,
-     252.0
+     199.0,
+     251.0
     ]
    },
    "game_warnings": [
+    "Stephen Curry está en duda (questionable)",
+    "Draymond Green está en duda (questionable)",
+    "Al Horford está en duda (questionable)",
+    "De'Anthony Melton está en duda (questionable)",
+    "Gary Payton II está en duda (questionable)",
     "Naji Marshall está en duda (questionable)"
    ],
    "warnings": [],
@@ -203,13 +209,13 @@
     {
      "label": "Los 4 modelos",
      "favors": "home",
-     "detail": "3 de 4 modelos ven ganar a GS. Margen de GS: jugadores +4.0, Elo +0.2, equipo +0.6, cuatro factores -0.6.",
+     "detail": "3 de 4 modelos ven ganar a GS. Margen de GS: jugadores +2.7, Elo +0.2, equipo +0.6, cuatro factores -0.6.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "home",
-     "detail": "Con los minutos proyectados, la rotación de GS vale 2.3 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de GS vale 1.0 puntos más por partido.",
      "supports_pick": true
     },
     {
@@ -221,7 +227,7 @@
     {
      "label": "Bajas de DAL",
      "favors": "home",
-     "detail": "Sin Kyrie Irving, Dereck Lively II, P.J. Washington: DAL pierde 2.0 puntos.",
+     "detail": "Sin Kyrie Irving, Dereck Lively II, P.J. Washington: DAL pierde 0.6 puntos.",
      "supports_pick": true
     }
    ]
