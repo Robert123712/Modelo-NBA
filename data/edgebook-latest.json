@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-22T22:50:00.000525Z",
+ "generated_at": "2026-12-22T23:05:00.000636Z",
  "date_local": "2026-12-22",
  "games": [
   {
@@ -19,7 +19,7 @@
    },
    "projection": {
     "home_score": 109.8,
-    "away_score": 113.5
+    "away_score": 113.6
    },
    "win_probability": {
     "home": 0.3931,
@@ -30,7 +30,7 @@
     "side": "away",
     "label": "Toronto Raptors ML"
    },
-   "data_warning": "Tre Johnson está en duda (questionable)",
+   "data_warning": null,
    "spread": {
     "home": 4.0,
     "away": -4.0
@@ -47,9 +47,7 @@
      249.0
     ]
    },
-   "game_warnings": [
-    "Tre Johnson está en duda (questionable)"
-   ],
+   "game_warnings": [],
    "warnings": [],
    "key_factors": [
     {
@@ -73,7 +71,7 @@
     {
      "label": "Bajas de TOR",
      "favors": "home",
-     "detail": "Sin Scottie Barnes, Kawhi Leonard, Jakob Poeltl: TOR pierde 4.1 puntos.",
+     "detail": "Sin Scottie Barnes, Kawhi Leonard, Jakob Poeltl: TOR pierde 4.0 puntos.",
      "supports_pick": false
     }
    ]
