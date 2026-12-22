@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-22T19:35:00.000632Z",
+ "generated_at": "2026-12-22T20:20:00.000590Z",
  "date_local": "2026-12-22",
  "games": [
   {
@@ -166,39 +166,37 @@
     "code": "DAL"
    },
    "projection": {
-    "home_score": 113.5,
-    "away_score": 111.5
+    "home_score": 112.0,
+    "away_score": 112.1
    },
    "win_probability": {
-    "home": 0.5585,
-    "away": 0.4415
+    "home": 0.5012,
+    "away": 0.4988
    },
    "pick": {
     "market": "moneyline",
     "side": "home",
     "label": "Golden State Warriors ML"
    },
-   "data_warning": "Stephen Curry está en duda (questionable)",
+   "data_warning": "Charles Bassey está en duda (probable)",
    "spread": {
-    "home": -3.0,
-    "away": 3.0
+    "home": -1.0,
+    "away": 1.0
    },
-   "total_points": 225.0,
+   "total_points": 224.1,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
-     -16.0,
-     20.0
+     -18.0,
+     18.0
     ],
     "total": [
      199.0,
-     251.0
+     250.0
     ]
    },
    "game_warnings": [
-    "Stephen Curry está en duda (questionable)",
-    "Draymond Green está en duda (questionable)",
-    "Al Horford está en duda (questionable)",
+    "Charles Bassey está en duda (probable)",
     "De'Anthony Melton está en duda (questionable)",
     "Gary Payton II está en duda (questionable)",
     "Naji Marshall está en duda (questionable)"
@@ -207,15 +205,9 @@
    "key_factors": [
     {
      "label": "Los 4 modelos",
-     "favors": "home",
-     "detail": "3 de 4 modelos ven ganar a GS. Margen de GS: jugadores +2.7, Elo +0.2, equipo +0.6, cuatro factores -0.6.",
-     "supports_pick": true
-    },
-    {
-     "label": "Rotación",
-     "favors": "home",
-     "detail": "Con los minutos proyectados, la rotación de GS vale 1.0 puntos más por partido.",
-     "supports_pick": true
+     "favors": null,
+     "detail": "Los modelos se dividen 2-2. Margen de GS: jugadores -0.4, Elo +0.2, equipo +0.6, cuatro factores -0.6.",
+     "supports_pick": false
     },
     {
      "label": "Localía",
@@ -224,10 +216,16 @@
      "supports_pick": true
     },
     {
-     "label": "Bajas de DAL",
-     "favors": "home",
-     "detail": "Sin Kyrie Irving, Dereck Lively II, P.J. Washington: DAL pierde 0.6 puntos.",
-     "supports_pick": true
+     "label": "Rotación",
+     "favors": "away",
+     "detail": "Con los minutos proyectados, la rotación de DAL vale 2.0 puntos más por partido.",
+     "supports_pick": false
+    },
+    {
+     "label": "Bajas de GS",
+     "favors": "away",
+     "detail": "Sin Jimmy Butler III, Stephen Curry, Draymond Green: GS pierde 2.4 puntos.",
+     "supports_pick": false
     }
    ]
   }
