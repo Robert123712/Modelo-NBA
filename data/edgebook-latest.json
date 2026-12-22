@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-22T23:05:00.000636Z",
+ "generated_at": "2026-12-22T23:20:00.000636Z",
  "date_local": "2026-12-22",
  "games": [
   {
@@ -90,28 +90,28 @@
    },
    "projection": {
     "home_score": 107.3,
-    "away_score": 110.7
+    "away_score": 111.0
    },
    "win_probability": {
-    "home": 0.4021,
-    "away": 0.5979
+    "home": 0.393,
+    "away": 0.607
    },
    "pick": {
     "market": "moneyline",
     "side": "away",
     "label": "Detroit Pistons ML"
    },
-   "data_warning": "Jaylin Williams está en duda (questionable)",
+   "data_warning": "John Collins está en duda (questionable)",
    "spread": {
     "home": 4.0,
     "away": -4.0
    },
-   "total_points": 218.0,
+   "total_points": 218.3,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
      -21.0,
-     15.0
+     14.0
     ],
     "total": [
      192.0,
@@ -119,7 +119,6 @@
     ]
    },
    "game_warnings": [
-    "Jaylin Williams está en duda (questionable)",
     "John Collins está en duda (questionable)"
    ],
    "warnings": [],
@@ -127,19 +126,19 @@
     {
      "label": "Los 4 modelos",
      "favors": "home",
-     "detail": "3 de 4 modelos ven ganar a OKC. Margen de OKC: jugadores -5.7, Elo +1.7, equipo +1.7, cuatro factores +3.9.",
+     "detail": "3 de 4 modelos ven ganar a OKC. Margen de OKC: jugadores -6.2, Elo +1.7, equipo +1.7, cuatro factores +3.9.",
      "supports_pick": false
     },
     {
      "label": "Rotación",
      "favors": "away",
-     "detail": "Con los minutos proyectados, la rotación de DET vale 7.3 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de DET vale 7.8 puntos más por partido.",
      "supports_pick": true
     },
     {
      "label": "Bajas de OKC",
      "favors": "away",
-     "detail": "Sin Alex Caruso, Chet Holmgren, Ajay Mitchell: OKC pierde 8.8 puntos.",
+     "detail": "Sin Alex Caruso, Chet Holmgren, Ajay Mitchell: OKC pierde 9.3 puntos.",
      "supports_pick": true
     },
     {
