@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-23T15:00:00.472771Z",
+ "generated_at": "2026-12-23T15:05:00.000613Z",
  "date_local": "2026-12-23",
  "games": [
   {
@@ -598,12 +598,12 @@
     "code": "TOR"
    },
    "projection": {
-    "home_score": 111.1,
-    "away_score": 106.8
+    "home_score": 110.8,
+    "away_score": 107.0
    },
    "win_probability": {
-    "home": 0.6252,
-    "away": 0.3748
+    "home": 0.6118,
+    "away": 0.3882
    },
    "pick": {
     "market": "moneyline",
@@ -612,8 +612,8 @@
    },
    "data_warning": "Cedric Coward está en duda (questionable)",
    "spread": {
-    "home": -5.0,
-    "away": 5.0
+    "home": -4.0,
+    "away": 4.0
    },
    "total_points": 217.9,
    "season": 2027,
@@ -629,20 +629,21 @@
    },
    "game_warnings": [
     "Cedric Coward está en duda (questionable)",
-    "Jaylen Wells está en duda (doubtful)"
+    "Jaylen Wells está en duda (doubtful)",
+    "Jakob Poeltl está en duda (day-to-day)"
    ],
    "warnings": [],
    "key_factors": [
     {
      "label": "Los 4 modelos",
      "favors": "home",
-     "detail": "3 de 4 modelos ven ganar a MEM. Margen de MEM: jugadores +5.0, Elo +3.8, equipo +2.3, cuatro factores -1.2.",
+     "detail": "3 de 4 modelos ven ganar a MEM. Margen de MEM: jugadores +4.3, Elo +3.8, equipo +2.3, cuatro factores -1.2.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "home",
-     "detail": "Con los minutos proyectados, la rotación de MEM vale 1.5 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de MEM vale 0.8 puntos más por partido.",
      "supports_pick": true
     },
     {
@@ -660,7 +661,7 @@
     {
      "label": "Bajas de TOR",
      "favors": "home",
-     "detail": "Sin Scottie Barnes, Kawhi Leonard, Jakob Poeltl: TOR pierde 1.9 puntos.",
+     "detail": "Sin Scottie Barnes, Kawhi Leonard: TOR pierde 1.2 puntos.",
      "supports_pick": true
     }
    ]
@@ -746,48 +747,50 @@
     "code": "OKC"
    },
    "projection": {
-    "home_score": 113.8,
+    "home_score": 113.4,
     "away_score": 115.1
    },
    "win_probability": {
-    "home": 0.4608,
-    "away": 0.5392
+    "home": 0.4491,
+    "away": 0.5509
    },
    "pick": {
     "market": "moneyline",
     "side": "away",
     "label": "Oklahoma City Thunder ML"
    },
-   "data_warning": null,
+   "data_warning": "Jaylin Williams está en duda (day-to-day)",
    "spread": {
     "home": 2.0,
     "away": -2.0
    },
-   "total_points": 228.9,
+   "total_points": 228.5,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
      -19.0,
-     17.0
+     16.0
     ],
     "total": [
      203.0,
-     255.0
+     254.0
     ]
    },
-   "game_warnings": [],
+   "game_warnings": [
+    "Jaylin Williams está en duda (day-to-day)"
+   ],
    "warnings": [],
    "key_factors": [
     {
      "label": "Los 4 modelos",
      "favors": "away",
-     "detail": "3 de 4 modelos ven ganar a OKC. Margen de OKC: jugadores -1.4, Elo +6.0, equipo +7.4, cuatro factores +5.9.",
+     "detail": "3 de 4 modelos ven ganar a OKC. Margen de OKC: jugadores -0.8, Elo +6.0, equipo +7.4, cuatro factores +5.9.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "away",
-     "detail": "Con los minutos proyectados, la rotación de OKC vale 2.2 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de OKC vale 2.8 puntos más por partido.",
      "supports_pick": true
     },
     {
@@ -805,7 +808,7 @@
     {
      "label": "Bajas de OKC",
      "favors": "home",
-     "detail": "Sin Alex Caruso, Chet Holmgren, Ajay Mitchell: OKC pierde 9.2 puntos.",
+     "detail": "Sin Alex Caruso, Chet Holmgren, Ajay Mitchell: OKC pierde 8.6 puntos.",
      "supports_pick": false
     }
    ]
@@ -1037,61 +1040,70 @@
     "code": "GS"
    },
    "projection": {
-    "home_score": 114.0,
-    "away_score": 112.4
+    "home_score": 113.6,
+    "away_score": 114.6
    },
    "win_probability": {
-    "home": 0.5505,
-    "away": 0.4495
+    "home": 0.4758,
+    "away": 0.5242
    },
    "pick": {
     "market": "moneyline",
-    "side": "home",
-    "label": "LA Clippers ML"
+    "side": "away",
+    "label": "Golden State Warriors ML"
    },
-   "data_warning": null,
+   "data_warning": "Stephen Curry está en duda (day-to-day)",
    "spread": {
-    "home": -2.0,
-    "away": 2.0
+    "home": 1.0,
+    "away": -1.0
    },
-   "total_points": 226.4,
+   "total_points": 228.2,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
-     -16.0,
-     19.0
+     -19.0,
+     17.0
     ],
     "total": [
-     201.0,
-     252.0
+     203.0,
+     254.0
     ]
    },
-   "game_warnings": [],
+   "game_warnings": [
+    "Stephen Curry está en duda (day-to-day)",
+    "Al Horford está en duda (day-to-day)"
+   ],
    "warnings": [],
    "key_factors": [
     {
      "label": "Los 4 modelos",
-     "favors": null,
-     "detail": "Los modelos se dividen 2-2. Margen de LAC: jugadores +3.4, Elo -2.1, equipo -1.9, cuatro factores +0.0.",
-     "supports_pick": false
+     "favors": "away",
+     "detail": "3 de 4 modelos ven ganar a GS. Margen de GS: jugadores +0.3, Elo +2.1, equipo +1.9, cuatro factores -0.0.",
+     "supports_pick": true
+    },
+    {
+     "label": "Rotación",
+     "favors": "away",
+     "detail": "Con los minutos proyectados, la rotación de GS vale 3.9 puntos más por partido.",
+     "supports_pick": true
     },
     {
      "label": "Localía",
      "favors": "home",
      "detail": "Jugar en casa vale 1.7 puntos para LAC.",
-     "supports_pick": true
+     "supports_pick": false
     },
     {
      "label": "Descanso",
      "favors": "home",
      "detail": "GS juega su segundo partido en dos noches: 1.9 puntos.",
-     "supports_pick": true
+     "supports_pick": false
     },
     {
      "label": "Bajas de GS",
      "favors": "home",
-     "detail": "Sin Jimmy Butler III, Stephen Curry, Draymond Green: GS pierde 8.8 puntos.",
-     "supports_pick": true
+     "detail": "Sin Jimmy Butler III, Draymond Green, De'Anthony Melton: GS pierde 5.0 puntos.",
+     "supports_pick": false
     }
    ]
   }
