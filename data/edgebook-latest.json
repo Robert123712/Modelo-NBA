@@ -2,80 +2,9 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-23T00:35:00.000538Z",
+ "generated_at": "2026-12-23T01:15:00.000584Z",
  "date_local": "2026-12-22",
  "games": [
-  {
-   "league_game_id": "401910170",
-   "espn_game_id": "401910170",
-   "starts_at": "2026-12-23T01:00Z",
-   "home": {
-    "name": "Oklahoma City Thunder",
-    "code": "OKC"
-   },
-   "away": {
-    "name": "Detroit Pistons",
-    "code": "DET"
-   },
-   "projection": {
-    "home_score": 107.7,
-    "away_score": 111.0
-   },
-   "win_probability": {
-    "home": 0.4053,
-    "away": 0.5947
-   },
-   "pick": {
-    "market": "moneyline",
-    "side": "away",
-    "label": "Detroit Pistons ML"
-   },
-   "data_warning": null,
-   "spread": {
-    "home": 4.0,
-    "away": -4.0
-   },
-   "total_points": 218.7,
-   "season": 2027,
-   "intervals_80": {
-    "home_margin": [
-     -21.0,
-     15.0
-    ],
-    "total": [
-     193.0,
-     245.0
-    ]
-   },
-   "game_warnings": [],
-   "warnings": [],
-   "key_factors": [
-    {
-     "label": "Los 4 modelos",
-     "favors": "home",
-     "detail": "3 de 4 modelos ven ganar a OKC. Margen de OKC: jugadores -5.5, Elo +1.7, equipo +1.7, cuatro factores +3.9.",
-     "supports_pick": false
-    },
-    {
-     "label": "Rotación",
-     "favors": "away",
-     "detail": "Con los minutos proyectados, la rotación de DET vale 7.1 puntos más por partido.",
-     "supports_pick": true
-    },
-    {
-     "label": "Bajas de OKC",
-     "favors": "away",
-     "detail": "Sin Alex Caruso, Chet Holmgren, Ajay Mitchell: OKC pierde 8.6 puntos.",
-     "supports_pick": true
-    },
-    {
-     "label": "Localía",
-     "favors": "home",
-     "detail": "Jugar en casa vale 1.7 puntos para OKC.",
-     "supports_pick": false
-    }
-   ]
-  },
   {
    "league_game_id": "401910171",
    "espn_game_id": "401910171",
@@ -221,6 +150,79 @@
      "label": "Bajas de TOR",
      "favors": "home",
      "detail": "Sin Scottie Barnes, Kawhi Leonard, Jakob Poeltl: TOR pierde 4.1 puntos.",
+     "supports_pick": false
+    }
+   ]
+  },
+  {
+   "league_game_id": "401910170",
+   "espn_game_id": "401910170",
+   "starts_at": "2026-12-23T01:00Z",
+   "home": {
+    "name": "Oklahoma City Thunder",
+    "code": "OKC"
+   },
+   "away": {
+    "name": "Detroit Pistons",
+    "code": "DET"
+   },
+   "projection": {
+    "home_score": 107.3,
+    "away_score": 111.0
+   },
+   "win_probability": {
+    "home": 0.393,
+    "away": 0.607
+   },
+   "pick": {
+    "market": "moneyline",
+    "side": "away",
+    "label": "Detroit Pistons ML"
+   },
+   "data_warning": "John Collins está en duda (questionable)",
+   "spread": {
+    "home": 4.0,
+    "away": -4.0
+   },
+   "total_points": 218.3,
+   "season": 2027,
+   "intervals_80": {
+    "home_margin": [
+     -21.0,
+     14.0
+    ],
+    "total": [
+     192.0,
+     244.0
+    ]
+   },
+   "game_warnings": [
+    "John Collins está en duda (questionable)"
+   ],
+   "warnings": [],
+   "key_factors": [
+    {
+     "label": "Los 4 modelos",
+     "favors": "home",
+     "detail": "3 de 4 modelos ven ganar a OKC. Margen de OKC: jugadores -6.2, Elo +1.7, equipo +1.7, cuatro factores +3.9.",
+     "supports_pick": false
+    },
+    {
+     "label": "Rotación",
+     "favors": "away",
+     "detail": "Con los minutos proyectados, la rotación de DET vale 7.8 puntos más por partido.",
+     "supports_pick": true
+    },
+    {
+     "label": "Bajas de OKC",
+     "favors": "away",
+     "detail": "Sin Alex Caruso, Chet Holmgren, Ajay Mitchell: OKC pierde 9.3 puntos.",
+     "supports_pick": true
+    },
+    {
+     "label": "Localía",
+     "favors": "home",
+     "detail": "Jugar en casa vale 1.7 puntos para OKC.",
      "supports_pick": false
     }
    ]
