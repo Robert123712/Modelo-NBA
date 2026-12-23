@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-23T22:50:00.000534Z",
+ "generated_at": "2026-12-23T23:05:00.000512Z",
  "date_local": "2026-12-23",
  "games": [
   {
@@ -166,50 +166,48 @@
     "code": "CLE"
    },
    "projection": {
-    "home_score": 110.9,
-    "away_score": 120.1
+    "home_score": 110.2,
+    "away_score": 121.2
    },
    "win_probability": {
-    "home": 0.2545,
-    "away": 0.7455
+    "home": 0.2144,
+    "away": 0.7856
    },
    "pick": {
     "market": "moneyline",
     "side": "away",
     "label": "Cleveland Cavaliers ML"
    },
-   "data_warning": "Anthony Davis está en duda (questionable)",
+   "data_warning": null,
    "spread": {
-    "home": 9.0,
-    "away": -9.0
+    "home": 11.0,
+    "away": -11.0
    },
-   "total_points": 231.0,
+   "total_points": 231.4,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
-     -27.0,
-     9.0
+     -29.0,
+     7.0
     ],
     "total": [
-     205.0,
+     206.0,
      257.0
     ]
    },
-   "game_warnings": [
-    "Anthony Davis está en duda (questionable)"
-   ],
+   "game_warnings": [],
    "warnings": [],
    "key_factors": [
     {
      "label": "Los 4 modelos",
      "favors": "away",
-     "detail": "4 de 4 modelos ven ganar a CLE. Margen de CLE: jugadores +9.3, Elo +2.8, equipo +3.4, cuatro factores +3.2.",
+     "detail": "4 de 4 modelos ven ganar a CLE. Margen de CLE: jugadores +11.1, Elo +2.8, equipo +3.4, cuatro factores +3.2.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "away",
-     "detail": "Con los minutos proyectados, la rotación de CLE vale 9.1 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de CLE vale 10.9 puntos más por partido.",
      "supports_pick": true
     },
     {
@@ -221,7 +219,7 @@
     {
      "label": "Bajas de WSH",
      "favors": "away",
-     "detail": "Sin Justin Champagnie, Tristan Vukcevic, Jamir Watkins: WSH pierde 2.4 puntos.",
+     "detail": "Sin Justin Champagnie, Anthony Davis, Tristan Vukcevic: WSH pierde 4.2 puntos.",
      "supports_pick": true
     },
     {
