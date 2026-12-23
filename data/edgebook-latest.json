@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-23T01:35:00.000556Z",
+ "generated_at": "2026-12-23T01:50:00.000542Z",
  "date_local": "2026-12-22",
  "games": [
   {
@@ -22,18 +22,18 @@
     "away_score": 112.0
    },
    "win_probability": {
-    "home": 0.4995,
-    "away": 0.5005
+    "home": 0.5002,
+    "away": 0.4998
    },
    "pick": {
     "market": "moneyline",
-    "side": "away",
-    "label": "Dallas Mavericks ML"
+    "side": "home",
+    "label": "Golden State Warriors ML"
    },
    "data_warning": "De'Anthony Melton está en duda (questionable)",
    "spread": {
-    "home": 1.0,
-    "away": -1.0
+    "home": -1.0,
+    "away": 1.0
    },
    "total_points": 224.0,
    "season": 2027,
@@ -43,13 +43,12 @@
      18.0
     ],
     "total": [
-     199.0,
+     198.0,
      250.0
     ]
    },
    "game_warnings": [
     "De'Anthony Melton está en duda (questionable)",
-    "Gary Payton II está en duda (questionable)",
     "Naji Marshall está en duda (questionable)"
    ],
    "warnings": [],
@@ -61,21 +60,21 @@
      "supports_pick": false
     },
     {
+     "label": "Localía",
+     "favors": "home",
+     "detail": "Jugar en casa vale 1.7 puntos para GS.",
+     "supports_pick": true
+    },
+    {
      "label": "Rotación",
      "favors": "away",
      "detail": "Con los minutos proyectados, la rotación de DAL vale 2.1 puntos más por partido.",
-     "supports_pick": true
+     "supports_pick": false
     },
     {
      "label": "Bajas de GS",
      "favors": "away",
-     "detail": "Sin Jimmy Butler III, Stephen Curry, Draymond Green: GS pierde 2.5 puntos.",
-     "supports_pick": true
-    },
-    {
-     "label": "Localía",
-     "favors": "home",
-     "detail": "Jugar en casa vale 1.7 puntos para GS.",
+     "detail": "Sin Jimmy Butler III, Stephen Curry, Draymond Green: GS pierde 2.4 puntos.",
      "supports_pick": false
     }
    ]
