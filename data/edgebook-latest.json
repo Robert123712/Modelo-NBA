@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-23T23:05:00.000512Z",
+ "generated_at": "2026-12-23T23:20:00.000572Z",
  "date_local": "2026-12-23",
  "games": [
   {
@@ -244,11 +244,11 @@
    },
    "projection": {
     "home_score": 113.7,
-    "away_score": 104.1
+    "away_score": 104.2
    },
    "win_probability": {
-    "home": 0.7536,
-    "away": 0.2464
+    "home": 0.7501,
+    "away": 0.2499
    },
    "pick": {
     "market": "moneyline",
@@ -257,14 +257,14 @@
    },
    "data_warning": "Neemias Queta está en duda (probable)",
    "spread": {
-    "home": -10.0,
-    "away": 10.0
+    "home": -9.0,
+    "away": 9.0
    },
-   "total_points": 217.8,
+   "total_points": 217.9,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
-     -8.0,
+     -9.0,
      27.0
     ],
     "total": [
@@ -273,21 +273,20 @@
     ]
    },
    "game_warnings": [
-    "Neemias Queta está en duda (probable)",
-    "Robert Williams III está en duda (questionable)"
+    "Neemias Queta está en duda (probable)"
    ],
    "warnings": [],
    "key_factors": [
     {
      "label": "Los 4 modelos",
      "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a BOS. Margen de BOS: jugadores +10.5, Elo +8.6, equipo +7.5, cuatro factores +8.2.",
+     "detail": "4 de 4 modelos ven ganar a BOS. Margen de BOS: jugadores +10.3, Elo +8.6, equipo +7.5, cuatro factores +8.2.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "home",
-     "detail": "Con los minutos proyectados, la rotación de BOS vale 8.8 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de BOS vale 8.6 puntos más por partido.",
      "supports_pick": true
     },
     {
@@ -299,7 +298,7 @@
     {
      "label": "Bajas de POR",
      "favors": "home",
-     "detail": "Sin Vit Krejci, Damian Lillard, Ja Morant: POR pierde 2.1 puntos.",
+     "detail": "Sin Vit Krejci, Damian Lillard, Ja Morant: POR pierde 1.9 puntos.",
      "supports_pick": true
     }
    ]
@@ -389,23 +388,23 @@
    },
    "projection": {
     "home_score": 120.8,
-    "away_score": 114.3
+    "away_score": 114.5
    },
    "win_probability": {
-    "home": 0.6793,
-    "away": 0.3207
+    "home": 0.6744,
+    "away": 0.3256
    },
    "pick": {
     "market": "moneyline",
     "side": "home",
     "label": "Miami Heat ML"
    },
-   "data_warning": "Patrick Williams está en duda (questionable)",
+   "data_warning": null,
    "spread": {
     "home": -7.0,
     "away": 7.0
    },
-   "total_points": 235.1,
+   "total_points": 235.2,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
@@ -417,21 +416,19 @@
      261.0
     ]
    },
-   "game_warnings": [
-    "Patrick Williams está en duda (questionable)"
-   ],
+   "game_warnings": [],
    "warnings": [],
    "key_factors": [
     {
      "label": "Los 4 modelos",
      "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a MIA. Margen de MIA: jugadores +6.2, Elo +7.7, equipo +6.6, cuatro factores +7.6.",
+     "detail": "4 de 4 modelos ven ganar a MIA. Margen de MIA: jugadores +6.0, Elo +7.7, equipo +6.6, cuatro factores +7.6.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "home",
-     "detail": "Con los minutos proyectados, la rotación de MIA vale 4.5 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de MIA vale 4.2 puntos más por partido.",
      "supports_pick": true
     },
     {
@@ -526,24 +523,24 @@
     "code": "HOU"
    },
    "projection": {
-    "home_score": 108.5,
-    "away_score": 114.8
+    "home_score": 108.1,
+    "away_score": 114.2
    },
    "win_probability": {
-    "home": 0.3282,
-    "away": 0.6718
+    "home": 0.3307,
+    "away": 0.6693
    },
    "pick": {
     "market": "moneyline",
     "side": "away",
     "label": "Houston Rockets ML"
    },
-   "data_warning": "Tari Eason está en duda (questionable)",
+   "data_warning": null,
    "spread": {
     "home": 6.0,
     "away": -6.0
    },
-   "total_points": 223.3,
+   "total_points": 222.2,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
@@ -552,31 +549,28 @@
     ],
     "total": [
      197.0,
-     250.0
+     249.0
     ]
    },
-   "game_warnings": [
-    "Tari Eason está en duda (questionable)",
-    "Marcus Smart está en duda (questionable)"
-   ],
+   "game_warnings": [],
    "warnings": [],
    "key_factors": [
     {
      "label": "Los 4 modelos",
      "favors": "away",
-     "detail": "4 de 4 modelos ven ganar a HOU. Margen de HOU: jugadores +6.4, Elo +3.2, equipo +6.0, cuatro factores +5.4.",
+     "detail": "4 de 4 modelos ven ganar a HOU. Margen de HOU: jugadores +6.3, Elo +3.2, equipo +6.0, cuatro factores +5.4.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "away",
-     "detail": "Con los minutos proyectados, la rotación de HOU vale 8.1 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de HOU vale 7.9 puntos más por partido.",
      "supports_pick": true
     },
     {
      "label": "Bajas de PHI",
      "favors": "away",
-     "detail": "Sin Joel Embiid, LeBron James: PHI pierde 1.5 puntos.",
+     "detail": "Sin Joel Embiid, LeBron James: PHI pierde 1.3 puntos.",
      "supports_pick": true
     },
     {
