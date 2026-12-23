@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-23T23:20:00.000572Z",
+ "generated_at": "2026-12-23T23:40:00.000546Z",
  "date_local": "2026-12-23",
  "games": [
   {
@@ -243,24 +243,24 @@
     "code": "POR"
    },
    "projection": {
-    "home_score": 113.7,
-    "away_score": 104.2
+    "home_score": 113.4,
+    "away_score": 104.7
    },
    "win_probability": {
-    "home": 0.7501,
-    "away": 0.2499
+    "home": 0.7328,
+    "away": 0.2672
    },
    "pick": {
     "market": "moneyline",
     "side": "home",
     "label": "Boston Celtics ML"
    },
-   "data_warning": "Neemias Queta está en duda (probable)",
+   "data_warning": null,
    "spread": {
     "home": -9.0,
     "away": 9.0
    },
-   "total_points": 217.9,
+   "total_points": 218.1,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
@@ -268,25 +268,23 @@
      27.0
     ],
     "total": [
-     192.0,
+     193.0,
      243.0
     ]
    },
-   "game_warnings": [
-    "Neemias Queta está en duda (probable)"
-   ],
+   "game_warnings": [],
    "warnings": [],
    "key_factors": [
     {
      "label": "Los 4 modelos",
      "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a BOS. Margen de BOS: jugadores +10.3, Elo +8.6, equipo +7.5, cuatro factores +8.2.",
+     "detail": "4 de 4 modelos ven ganar a BOS. Margen de BOS: jugadores +9.1, Elo +8.6, equipo +7.5, cuatro factores +8.2.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "home",
-     "detail": "Con los minutos proyectados, la rotación de BOS vale 8.6 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de BOS vale 7.4 puntos más por partido.",
      "supports_pick": true
     },
     {
@@ -298,7 +296,7 @@
     {
      "label": "Bajas de POR",
      "favors": "home",
-     "detail": "Sin Vit Krejci, Damian Lillard, Ja Morant: POR pierde 1.9 puntos.",
+     "detail": "Sin Vit Krejci, Damian Lillard, Ja Morant: POR pierde 0.7 puntos.",
      "supports_pick": true
     }
    ]
