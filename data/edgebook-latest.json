@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-23T16:35:00.000621Z",
+ "generated_at": "2026-12-23T17:05:00.000607Z",
  "date_local": "2026-12-23",
  "games": [
   {
@@ -522,12 +522,12 @@
     "code": "HOU"
    },
    "projection": {
-    "home_score": 109.0,
-    "away_score": 114.8
+    "home_score": 108.6,
+    "away_score": 114.7
    },
    "win_probability": {
-    "home": 0.3396,
-    "away": 0.6604
+    "home": 0.3302,
+    "away": 0.6698
    },
    "pick": {
     "market": "moneyline",
@@ -539,7 +539,7 @@
     "home": 6.0,
     "away": -6.0
    },
-   "total_points": 223.8,
+   "total_points": 223.3,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
@@ -547,7 +547,7 @@
      12.0
     ],
     "total": [
-     198.0,
+     197.0,
      250.0
     ]
    },
@@ -560,19 +560,19 @@
     {
      "label": "Los 4 modelos",
      "favors": "away",
-     "detail": "4 de 4 modelos ven ganar a HOU. Margen de HOU: jugadores +5.7, Elo +3.2, equipo +6.0, cuatro factores +5.4.",
+     "detail": "4 de 4 modelos ven ganar a HOU. Margen de HOU: jugadores +6.3, Elo +3.2, equipo +6.0, cuatro factores +5.4.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "away",
-     "detail": "Con los minutos proyectados, la rotación de HOU vale 7.4 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de HOU vale 8.0 puntos más por partido.",
      "supports_pick": true
     },
     {
      "label": "Bajas de PHI",
      "favors": "away",
-     "detail": "Sin Joel Embiid, LeBron James: PHI pierde 0.8 puntos.",
+     "detail": "Sin Joel Embiid, LeBron James: PHI pierde 1.4 puntos.",
      "supports_pick": true
     },
     {
