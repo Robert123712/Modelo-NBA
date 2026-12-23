@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-23T19:05:00.000528Z",
+ "generated_at": "2026-12-23T19:20:00.000538Z",
  "date_local": "2026-12-23",
  "games": [
   {
@@ -826,12 +826,12 @@
     "code": "IND"
    },
    "projection": {
-    "home_score": 115.9,
-    "away_score": 113.8
+    "home_score": 115.8,
+    "away_score": 113.7
    },
    "win_probability": {
-    "home": 0.5602,
-    "away": 0.4398
+    "home": 0.5588,
+    "away": 0.4412
    },
    "pick": {
     "market": "moneyline",
@@ -843,7 +843,7 @@
     "home": -3.0,
     "away": 3.0
    },
-   "total_points": 229.7,
+   "total_points": 229.4,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
@@ -858,6 +858,7 @@
    "game_warnings": [
     "Miles Bridges está en duda (questionable)",
     "Johnny Furphy está en duda (questionable)",
+    "Kelly Oubre Jr. está en duda (questionable)",
     "Ivica Zubac está en duda (questionable)"
    ],
    "warnings": [],
@@ -865,7 +866,7 @@
     {
      "label": "Los 4 modelos",
      "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a PHX. Margen de PHX: jugadores +1.9, Elo +4.2, equipo +2.5, cuatro factores +3.0.",
+     "detail": "4 de 4 modelos ven ganar a PHX. Margen de PHX: jugadores +1.8, Elo +4.2, equipo +2.5, cuatro factores +3.0.",
      "supports_pick": true
     },
     {
