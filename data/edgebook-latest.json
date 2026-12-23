@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-23T17:50:00.000749Z",
+ "generated_at": "2026-12-23T18:10:00.000572Z",
  "date_local": "2026-12-23",
  "games": [
   {
@@ -245,12 +245,12 @@
     "code": "POR"
    },
    "projection": {
-    "home_score": 113.9,
-    "away_score": 104.4
+    "home_score": 114.5,
+    "away_score": 104.3
    },
    "win_probability": {
-    "home": 0.7518,
-    "away": 0.2482
+    "home": 0.7647,
+    "away": 0.2353
    },
    "pick": {
     "market": "moneyline",
@@ -259,15 +259,15 @@
    },
    "data_warning": "Neemias Queta está en duda (probable)",
    "spread": {
-    "home": -9.0,
-    "away": 9.0
+    "home": -10.0,
+    "away": 10.0
    },
-   "total_points": 218.3,
+   "total_points": 218.8,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
-     -9.0,
-     27.0
+     -8.0,
+     28.0
     ],
     "total": [
      193.0,
@@ -275,21 +275,20 @@
     ]
    },
    "game_warnings": [
-    "Neemias Queta está en duda (probable)",
-    "Ja Morant está en duda (doubtful)"
+    "Neemias Queta está en duda (probable)"
    ],
    "warnings": [],
    "key_factors": [
     {
      "label": "Los 4 modelos",
      "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a BOS. Margen de BOS: jugadores +10.3, Elo +8.6, equipo +7.5, cuatro factores +8.2.",
+     "detail": "4 de 4 modelos ven ganar a BOS. Margen de BOS: jugadores +11.3, Elo +8.6, equipo +7.5, cuatro factores +8.2.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "home",
-     "detail": "Con los minutos proyectados, la rotación de BOS vale 8.7 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de BOS vale 9.6 puntos más por partido.",
      "supports_pick": true
     },
     {
@@ -301,7 +300,7 @@
     {
      "label": "Bajas de POR",
      "favors": "home",
-     "detail": "Sin Vit Krejci, Damian Lillard, Shaedon Sharpe: POR pierde 1.9 puntos.",
+     "detail": "Sin Vit Krejci, Damian Lillard, Shaedon Sharpe: POR pierde 2.8 puntos.",
      "supports_pick": true
     }
    ]
@@ -391,49 +390,47 @@
    },
    "projection": {
     "home_score": 120.8,
-    "away_score": 114.3
+    "away_score": 114.0
    },
    "win_probability": {
-    "home": 0.6793,
-    "away": 0.3207
+    "home": 0.6871,
+    "away": 0.3129
    },
    "pick": {
     "market": "moneyline",
     "side": "home",
     "label": "Miami Heat ML"
    },
-   "data_warning": "Patrick Williams está en duda (questionable)",
+   "data_warning": null,
    "spread": {
     "home": -7.0,
     "away": 7.0
    },
-   "total_points": 235.1,
+   "total_points": 234.9,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
-     -12.0,
-     24.0
+     -11.0,
+     25.0
     ],
     "total": [
      209.0,
      261.0
     ]
    },
-   "game_warnings": [
-    "Patrick Williams está en duda (questionable)"
-   ],
+   "game_warnings": [],
    "warnings": [],
    "key_factors": [
     {
      "label": "Los 4 modelos",
      "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a MIA. Margen de MIA: jugadores +6.2, Elo +7.7, equipo +6.6, cuatro factores +7.6.",
+     "detail": "4 de 4 modelos ven ganar a MIA. Margen de MIA: jugadores +6.7, Elo +7.7, equipo +6.6, cuatro factores +7.6.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "home",
-     "detail": "Con los minutos proyectados, la rotación de MIA vale 4.5 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de MIA vale 4.9 puntos más por partido.",
      "supports_pick": true
     },
     {
