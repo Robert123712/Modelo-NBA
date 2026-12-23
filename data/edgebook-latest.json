@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-23T16:20:00.000650Z",
+ "generated_at": "2026-12-23T16:35:00.000621Z",
  "date_local": "2026-12-23",
  "games": [
   {
@@ -317,24 +317,24 @@
     "code": "SA"
    },
    "projection": {
-    "home_score": 103.3,
-    "away_score": 112.9
+    "home_score": 103.1,
+    "away_score": 112.8
    },
    "win_probability": {
-    "home": 0.2427,
-    "away": 0.7573
+    "home": 0.2419,
+    "away": 0.7581
    },
    "pick": {
     "market": "moneyline",
     "side": "away",
     "label": "San Antonio Spurs ML"
    },
-   "data_warning": "Day'Ron Sharpe está en duda (questionable)",
+   "data_warning": null,
    "spread": {
     "home": 10.0,
     "away": -10.0
    },
-   "total_points": 216.2,
+   "total_points": 216.0,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
@@ -346,21 +346,19 @@
      242.0
     ]
    },
-   "game_warnings": [
-    "Day'Ron Sharpe está en duda (questionable)"
-   ],
+   "game_warnings": [],
    "warnings": [],
    "key_factors": [
     {
      "label": "Los 4 modelos",
      "favors": "away",
-     "detail": "4 de 4 modelos ven ganar a SA. Margen de SA: jugadores +9.4, Elo +8.8, equipo +10.1, cuatro factores +10.0.",
+     "detail": "4 de 4 modelos ven ganar a SA. Margen de SA: jugadores +9.5, Elo +8.8, equipo +10.1, cuatro factores +10.0.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "away",
-     "detail": "Con los minutos proyectados, la rotación de SA vale 11.1 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de SA vale 11.2 puntos más por partido.",
      "supports_pick": true
     },
     {
@@ -372,7 +370,7 @@
     {
      "label": "Bajas de SA",
      "favors": "home",
-     "detail": "Sin De'Aaron Fox, Keldon Johnson: SA pierde 2.8 puntos.",
+     "detail": "Sin De'Aaron Fox, Keldon Johnson: SA pierde 2.7 puntos.",
      "supports_pick": false
     }
    ]
