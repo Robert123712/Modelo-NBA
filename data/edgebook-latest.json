@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-23T23:50:00.000579Z",
+ "generated_at": "2026-12-24T00:05:00.000541Z",
  "date_local": "2026-12-23",
  "games": [
   {
@@ -672,19 +672,19 @@
     "code": "MIN"
    },
    "projection": {
-    "home_score": 109.2,
-    "away_score": 121.5
+    "home_score": 109.3,
+    "away_score": 121.4
    },
    "win_probability": {
-    "home": 0.1853,
-    "away": 0.8147
+    "home": 0.1893,
+    "away": 0.8107
    },
    "pick": {
     "market": "moneyline",
     "side": "away",
     "label": "Minnesota Timberwolves ML"
    },
-   "data_warning": "Nate Ament está en duda (questionable)",
+   "data_warning": null,
    "spread": {
     "home": 12.0,
     "away": -12.0
@@ -701,28 +701,25 @@
      256.0
     ]
    },
-   "game_warnings": [
-    "Nate Ament está en duda (questionable)",
-    "Bones Hyland está en duda (questionable)"
-   ],
+   "game_warnings": [],
    "warnings": [],
    "key_factors": [
     {
      "label": "Los 4 modelos",
      "favors": "away",
-     "detail": "4 de 4 modelos ven ganar a MIN. Margen de MIN: jugadores +12.3, Elo +8.6, equipo +9.8, cuatro factores +9.2.",
+     "detail": "4 de 4 modelos ven ganar a MIN. Margen de MIN: jugadores +12.1, Elo +8.6, equipo +9.8, cuatro factores +9.2.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "away",
-     "detail": "Con los minutos proyectados, la rotación de MIN vale 14.1 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de MIN vale 13.8 puntos más por partido.",
      "supports_pick": true
     },
     {
      "label": "Bajas de MIL",
      "favors": "away",
-     "detail": "Sin Tyler Herro, Jaime Jaquez Jr., Myles Turner: MIL pierde 1.1 puntos.",
+     "detail": "Sin Nate Ament, Tyler Herro, Jaime Jaquez Jr.: MIL pierde 0.8 puntos.",
      "supports_pick": true
     },
     {
