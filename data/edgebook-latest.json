@@ -2,358 +2,9 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-24T00:20:00.000566Z",
+ "generated_at": "2026-12-24T00:45:00.000653Z",
  "date_local": "2026-12-23",
  "games": [
-  {
-   "league_game_id": "401910175",
-   "espn_game_id": "401910175",
-   "starts_at": "2026-12-24T00:30Z",
-   "home": {
-    "name": "Boston Celtics",
-    "code": "BOS"
-   },
-   "away": {
-    "name": "Portland Trail Blazers",
-    "code": "POR"
-   },
-   "projection": {
-    "home_score": 113.4,
-    "away_score": 104.7
-   },
-   "win_probability": {
-    "home": 0.7328,
-    "away": 0.2672
-   },
-   "pick": {
-    "market": "moneyline",
-    "side": "home",
-    "label": "Boston Celtics ML"
-   },
-   "data_warning": null,
-   "spread": {
-    "home": -9.0,
-    "away": 9.0
-   },
-   "total_points": 218.1,
-   "season": 2027,
-   "intervals_80": {
-    "home_margin": [
-     -9.0,
-     27.0
-    ],
-    "total": [
-     193.0,
-     243.0
-    ]
-   },
-   "game_warnings": [],
-   "warnings": [],
-   "key_factors": [
-    {
-     "label": "Los 4 modelos",
-     "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a BOS. Margen de BOS: jugadores +9.1, Elo +8.6, equipo +7.5, cuatro factores +8.2.",
-     "supports_pick": true
-    },
-    {
-     "label": "Rotación",
-     "favors": "home",
-     "detail": "Con los minutos proyectados, la rotación de BOS vale 7.4 puntos más por partido.",
-     "supports_pick": true
-    },
-    {
-     "label": "Localía",
-     "favors": "home",
-     "detail": "Jugar en casa vale 1.7 puntos para BOS.",
-     "supports_pick": true
-    },
-    {
-     "label": "Bajas de POR",
-     "favors": "home",
-     "detail": "Sin Vit Krejci, Damian Lillard, Ja Morant: POR pierde 0.7 puntos.",
-     "supports_pick": true
-    }
-   ]
-  },
-  {
-   "league_game_id": "401910176",
-   "espn_game_id": "401910176",
-   "starts_at": "2026-12-24T00:30Z",
-   "home": {
-    "name": "Brooklyn Nets",
-    "code": "BKN"
-   },
-   "away": {
-    "name": "San Antonio Spurs",
-    "code": "SA"
-   },
-   "projection": {
-    "home_score": 103.1,
-    "away_score": 112.8
-   },
-   "win_probability": {
-    "home": 0.2419,
-    "away": 0.7581
-   },
-   "pick": {
-    "market": "moneyline",
-    "side": "away",
-    "label": "San Antonio Spurs ML"
-   },
-   "data_warning": null,
-   "spread": {
-    "home": 10.0,
-    "away": -10.0
-   },
-   "total_points": 216.0,
-   "season": 2027,
-   "intervals_80": {
-    "home_margin": [
-     -27.0,
-     8.0
-    ],
-    "total": [
-     190.0,
-     242.0
-    ]
-   },
-   "game_warnings": [],
-   "warnings": [],
-   "key_factors": [
-    {
-     "label": "Los 4 modelos",
-     "favors": "away",
-     "detail": "4 de 4 modelos ven ganar a SA. Margen de SA: jugadores +9.5, Elo +8.8, equipo +10.1, cuatro factores +10.0.",
-     "supports_pick": true
-    },
-    {
-     "label": "Rotación",
-     "favors": "away",
-     "detail": "Con los minutos proyectados, la rotación de SA vale 11.2 puntos más por partido.",
-     "supports_pick": true
-    },
-    {
-     "label": "Localía",
-     "favors": "home",
-     "detail": "Jugar en casa vale 1.7 puntos para BKN.",
-     "supports_pick": false
-    },
-    {
-     "label": "Bajas de SA",
-     "favors": "home",
-     "detail": "Sin De'Aaron Fox, Keldon Johnson: SA pierde 2.7 puntos.",
-     "supports_pick": false
-    }
-   ]
-  },
-  {
-   "league_game_id": "401910177",
-   "espn_game_id": "401910177",
-   "starts_at": "2026-12-24T00:30Z",
-   "home": {
-    "name": "Miami Heat",
-    "code": "MIA"
-   },
-   "away": {
-    "name": "Chicago Bulls",
-    "code": "CHI"
-   },
-   "projection": {
-    "home_score": 120.8,
-    "away_score": 114.5
-   },
-   "win_probability": {
-    "home": 0.6744,
-    "away": 0.3256
-   },
-   "pick": {
-    "market": "moneyline",
-    "side": "home",
-    "label": "Miami Heat ML"
-   },
-   "data_warning": null,
-   "spread": {
-    "home": -7.0,
-    "away": 7.0
-   },
-   "total_points": 235.2,
-   "season": 2027,
-   "intervals_80": {
-    "home_margin": [
-     -12.0,
-     24.0
-    ],
-    "total": [
-     209.0,
-     261.0
-    ]
-   },
-   "game_warnings": [],
-   "warnings": [],
-   "key_factors": [
-    {
-     "label": "Los 4 modelos",
-     "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a MIA. Margen de MIA: jugadores +6.0, Elo +7.7, equipo +6.6, cuatro factores +7.6.",
-     "supports_pick": true
-    },
-    {
-     "label": "Rotación",
-     "favors": "home",
-     "detail": "Con los minutos proyectados, la rotación de MIA vale 4.2 puntos más por partido.",
-     "supports_pick": true
-    },
-    {
-     "label": "Localía",
-     "favors": "home",
-     "detail": "Jugar en casa vale 1.8 puntos para MIA.",
-     "supports_pick": true
-    }
-   ]
-  },
-  {
-   "league_game_id": "401910178",
-   "espn_game_id": "401910178",
-   "starts_at": "2026-12-24T00:30Z",
-   "home": {
-    "name": "New York Knicks",
-    "code": "NY"
-   },
-   "away": {
-    "name": "Utah Jazz",
-    "code": "UTAH"
-   },
-   "projection": {
-    "home_score": 118.0,
-    "away_score": 107.2
-   },
-   "win_probability": {
-    "home": 0.7837,
-    "away": 0.2163
-   },
-   "pick": {
-    "market": "moneyline",
-    "side": "home",
-    "label": "New York Knicks ML"
-   },
-   "data_warning": null,
-   "spread": {
-    "home": -11.0,
-    "away": 11.0
-   },
-   "total_points": 225.2,
-   "season": 2027,
-   "intervals_80": {
-    "home_margin": [
-     -7.0,
-     28.0
-    ],
-    "total": [
-     200.0,
-     251.0
-    ]
-   },
-   "game_warnings": [],
-   "warnings": [],
-   "key_factors": [
-    {
-     "label": "Los 4 modelos",
-     "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a NY. Margen de NY: jugadores +11.2, Elo +10.8, equipo +9.9, cuatro factores +11.3.",
-     "supports_pick": true
-    },
-    {
-     "label": "Rotación",
-     "favors": "home",
-     "detail": "Con los minutos proyectados, la rotación de NY vale 9.5 puntos más por partido.",
-     "supports_pick": true
-    },
-    {
-     "label": "Localía",
-     "favors": "home",
-     "detail": "Jugar en casa vale 1.7 puntos para NY.",
-     "supports_pick": true
-    },
-    {
-     "label": "Bajas de UTAH",
-     "favors": "home",
-     "detail": "Sin Josh Green, Darryn Peterson: UTAH pierde 1.0 puntos.",
-     "supports_pick": true
-    }
-   ]
-  },
-  {
-   "league_game_id": "401910179",
-   "espn_game_id": "401910179",
-   "starts_at": "2026-12-24T00:30Z",
-   "home": {
-    "name": "Philadelphia 76ers",
-    "code": "PHI"
-   },
-   "away": {
-    "name": "Houston Rockets",
-    "code": "HOU"
-   },
-   "projection": {
-    "home_score": 108.1,
-    "away_score": 114.2
-   },
-   "win_probability": {
-    "home": 0.3307,
-    "away": 0.6693
-   },
-   "pick": {
-    "market": "moneyline",
-    "side": "away",
-    "label": "Houston Rockets ML"
-   },
-   "data_warning": null,
-   "spread": {
-    "home": 6.0,
-    "away": -6.0
-   },
-   "total_points": 222.2,
-   "season": 2027,
-   "intervals_80": {
-    "home_margin": [
-     -24.0,
-     12.0
-    ],
-    "total": [
-     197.0,
-     249.0
-    ]
-   },
-   "game_warnings": [],
-   "warnings": [],
-   "key_factors": [
-    {
-     "label": "Los 4 modelos",
-     "favors": "away",
-     "detail": "4 de 4 modelos ven ganar a HOU. Margen de HOU: jugadores +6.3, Elo +3.2, equipo +6.0, cuatro factores +5.4.",
-     "supports_pick": true
-    },
-    {
-     "label": "Rotación",
-     "favors": "away",
-     "detail": "Con los minutos proyectados, la rotación de HOU vale 7.9 puntos más por partido.",
-     "supports_pick": true
-    },
-    {
-     "label": "Bajas de PHI",
-     "favors": "away",
-     "detail": "Sin Joel Embiid, LeBron James: PHI pierde 1.3 puntos.",
-     "supports_pick": true
-    },
-    {
-     "label": "Localía",
-     "favors": "home",
-     "detail": "Jugar en casa vale 1.7 puntos para PHI.",
-     "supports_pick": false
-    }
-   ]
-  },
   {
    "league_game_id": "401910180",
    "espn_game_id": "401910180",
@@ -1093,6 +744,357 @@
      "label": "Localía",
      "favors": "home",
      "detail": "Jugar en casa vale 1.7 puntos para WSH.",
+     "supports_pick": false
+    }
+   ]
+  },
+  {
+   "league_game_id": "401910175",
+   "espn_game_id": "401910175",
+   "starts_at": "2026-12-24T00:30Z",
+   "home": {
+    "name": "Boston Celtics",
+    "code": "BOS"
+   },
+   "away": {
+    "name": "Portland Trail Blazers",
+    "code": "POR"
+   },
+   "projection": {
+    "home_score": 113.7,
+    "away_score": 104.2
+   },
+   "win_probability": {
+    "home": 0.7501,
+    "away": 0.2499
+   },
+   "pick": {
+    "market": "moneyline",
+    "side": "home",
+    "label": "Boston Celtics ML"
+   },
+   "data_warning": "Neemias Queta está en duda (probable)",
+   "spread": {
+    "home": -9.0,
+    "away": 9.0
+   },
+   "total_points": 217.9,
+   "season": 2027,
+   "intervals_80": {
+    "home_margin": [
+     -9.0,
+     27.0
+    ],
+    "total": [
+     192.0,
+     243.0
+    ]
+   },
+   "game_warnings": [
+    "Neemias Queta está en duda (probable)"
+   ],
+   "warnings": [],
+   "key_factors": [
+    {
+     "label": "Los 4 modelos",
+     "favors": "home",
+     "detail": "4 de 4 modelos ven ganar a BOS. Margen de BOS: jugadores +10.3, Elo +8.6, equipo +7.5, cuatro factores +8.2.",
+     "supports_pick": true
+    },
+    {
+     "label": "Rotación",
+     "favors": "home",
+     "detail": "Con los minutos proyectados, la rotación de BOS vale 8.6 puntos más por partido.",
+     "supports_pick": true
+    },
+    {
+     "label": "Localía",
+     "favors": "home",
+     "detail": "Jugar en casa vale 1.7 puntos para BOS.",
+     "supports_pick": true
+    },
+    {
+     "label": "Bajas de POR",
+     "favors": "home",
+     "detail": "Sin Vit Krejci, Damian Lillard, Ja Morant: POR pierde 1.9 puntos.",
+     "supports_pick": true
+    }
+   ]
+  },
+  {
+   "league_game_id": "401910176",
+   "espn_game_id": "401910176",
+   "starts_at": "2026-12-24T00:30Z",
+   "home": {
+    "name": "Brooklyn Nets",
+    "code": "BKN"
+   },
+   "away": {
+    "name": "San Antonio Spurs",
+    "code": "SA"
+   },
+   "projection": {
+    "home_score": 103.1,
+    "away_score": 112.8
+   },
+   "win_probability": {
+    "home": 0.2419,
+    "away": 0.7581
+   },
+   "pick": {
+    "market": "moneyline",
+    "side": "away",
+    "label": "San Antonio Spurs ML"
+   },
+   "data_warning": null,
+   "spread": {
+    "home": 10.0,
+    "away": -10.0
+   },
+   "total_points": 216.0,
+   "season": 2027,
+   "intervals_80": {
+    "home_margin": [
+     -27.0,
+     8.0
+    ],
+    "total": [
+     190.0,
+     242.0
+    ]
+   },
+   "game_warnings": [],
+   "warnings": [],
+   "key_factors": [
+    {
+     "label": "Los 4 modelos",
+     "favors": "away",
+     "detail": "4 de 4 modelos ven ganar a SA. Margen de SA: jugadores +9.5, Elo +8.8, equipo +10.1, cuatro factores +10.0.",
+     "supports_pick": true
+    },
+    {
+     "label": "Rotación",
+     "favors": "away",
+     "detail": "Con los minutos proyectados, la rotación de SA vale 11.2 puntos más por partido.",
+     "supports_pick": true
+    },
+    {
+     "label": "Localía",
+     "favors": "home",
+     "detail": "Jugar en casa vale 1.7 puntos para BKN.",
+     "supports_pick": false
+    },
+    {
+     "label": "Bajas de SA",
+     "favors": "home",
+     "detail": "Sin De'Aaron Fox, Keldon Johnson: SA pierde 2.7 puntos.",
+     "supports_pick": false
+    }
+   ]
+  },
+  {
+   "league_game_id": "401910177",
+   "espn_game_id": "401910177",
+   "starts_at": "2026-12-24T00:30Z",
+   "home": {
+    "name": "Miami Heat",
+    "code": "MIA"
+   },
+   "away": {
+    "name": "Chicago Bulls",
+    "code": "CHI"
+   },
+   "projection": {
+    "home_score": 120.8,
+    "away_score": 114.5
+   },
+   "win_probability": {
+    "home": 0.6744,
+    "away": 0.3256
+   },
+   "pick": {
+    "market": "moneyline",
+    "side": "home",
+    "label": "Miami Heat ML"
+   },
+   "data_warning": null,
+   "spread": {
+    "home": -7.0,
+    "away": 7.0
+   },
+   "total_points": 235.2,
+   "season": 2027,
+   "intervals_80": {
+    "home_margin": [
+     -12.0,
+     24.0
+    ],
+    "total": [
+     209.0,
+     261.0
+    ]
+   },
+   "game_warnings": [],
+   "warnings": [],
+   "key_factors": [
+    {
+     "label": "Los 4 modelos",
+     "favors": "home",
+     "detail": "4 de 4 modelos ven ganar a MIA. Margen de MIA: jugadores +6.0, Elo +7.7, equipo +6.6, cuatro factores +7.6.",
+     "supports_pick": true
+    },
+    {
+     "label": "Rotación",
+     "favors": "home",
+     "detail": "Con los minutos proyectados, la rotación de MIA vale 4.2 puntos más por partido.",
+     "supports_pick": true
+    },
+    {
+     "label": "Localía",
+     "favors": "home",
+     "detail": "Jugar en casa vale 1.8 puntos para MIA.",
+     "supports_pick": true
+    }
+   ]
+  },
+  {
+   "league_game_id": "401910178",
+   "espn_game_id": "401910178",
+   "starts_at": "2026-12-24T00:30Z",
+   "home": {
+    "name": "New York Knicks",
+    "code": "NY"
+   },
+   "away": {
+    "name": "Utah Jazz",
+    "code": "UTAH"
+   },
+   "projection": {
+    "home_score": 118.0,
+    "away_score": 107.2
+   },
+   "win_probability": {
+    "home": 0.7837,
+    "away": 0.2163
+   },
+   "pick": {
+    "market": "moneyline",
+    "side": "home",
+    "label": "New York Knicks ML"
+   },
+   "data_warning": null,
+   "spread": {
+    "home": -11.0,
+    "away": 11.0
+   },
+   "total_points": 225.2,
+   "season": 2027,
+   "intervals_80": {
+    "home_margin": [
+     -7.0,
+     28.0
+    ],
+    "total": [
+     200.0,
+     251.0
+    ]
+   },
+   "game_warnings": [],
+   "warnings": [],
+   "key_factors": [
+    {
+     "label": "Los 4 modelos",
+     "favors": "home",
+     "detail": "4 de 4 modelos ven ganar a NY. Margen de NY: jugadores +11.2, Elo +10.8, equipo +9.9, cuatro factores +11.3.",
+     "supports_pick": true
+    },
+    {
+     "label": "Rotación",
+     "favors": "home",
+     "detail": "Con los minutos proyectados, la rotación de NY vale 9.5 puntos más por partido.",
+     "supports_pick": true
+    },
+    {
+     "label": "Localía",
+     "favors": "home",
+     "detail": "Jugar en casa vale 1.7 puntos para NY.",
+     "supports_pick": true
+    },
+    {
+     "label": "Bajas de UTAH",
+     "favors": "home",
+     "detail": "Sin Josh Green, Darryn Peterson: UTAH pierde 1.0 puntos.",
+     "supports_pick": true
+    }
+   ]
+  },
+  {
+   "league_game_id": "401910179",
+   "espn_game_id": "401910179",
+   "starts_at": "2026-12-24T00:30Z",
+   "home": {
+    "name": "Philadelphia 76ers",
+    "code": "PHI"
+   },
+   "away": {
+    "name": "Houston Rockets",
+    "code": "HOU"
+   },
+   "projection": {
+    "home_score": 108.1,
+    "away_score": 114.2
+   },
+   "win_probability": {
+    "home": 0.3307,
+    "away": 0.6693
+   },
+   "pick": {
+    "market": "moneyline",
+    "side": "away",
+    "label": "Houston Rockets ML"
+   },
+   "data_warning": null,
+   "spread": {
+    "home": 6.0,
+    "away": -6.0
+   },
+   "total_points": 222.2,
+   "season": 2027,
+   "intervals_80": {
+    "home_margin": [
+     -24.0,
+     12.0
+    ],
+    "total": [
+     197.0,
+     249.0
+    ]
+   },
+   "game_warnings": [],
+   "warnings": [],
+   "key_factors": [
+    {
+     "label": "Los 4 modelos",
+     "favors": "away",
+     "detail": "4 de 4 modelos ven ganar a HOU. Margen de HOU: jugadores +6.3, Elo +3.2, equipo +6.0, cuatro factores +5.4.",
+     "supports_pick": true
+    },
+    {
+     "label": "Rotación",
+     "favors": "away",
+     "detail": "Con los minutos proyectados, la rotación de HOU vale 7.9 puntos más por partido.",
+     "supports_pick": true
+    },
+    {
+     "label": "Bajas de PHI",
+     "favors": "away",
+     "detail": "Sin Joel Embiid, LeBron James: PHI pierde 1.3 puntos.",
+     "supports_pick": true
+    },
+    {
+     "label": "Localía",
+     "favors": "home",
+     "detail": "Jugar en casa vale 1.7 puntos para PHI.",
      "supports_pick": false
     }
    ]
