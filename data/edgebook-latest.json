@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-24T01:05:00.000573Z",
+ "generated_at": "2026-12-24T01:10:00.000562Z",
  "date_local": "2026-12-23",
  "games": [
   {
@@ -260,7 +260,7 @@
     "home": -3.0,
     "away": 3.0
    },
-   "total_points": 230.4,
+   "total_points": 230.2,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
@@ -268,7 +268,7 @@
      20.0
     ],
     "total": [
-     205.0,
+     204.0,
      256.0
     ]
    },
