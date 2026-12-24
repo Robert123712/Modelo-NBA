@@ -2,151 +2,9 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-24T03:10:00.000533Z",
+ "generated_at": "2026-12-24T03:15:00.000573Z",
  "date_local": "2026-12-23",
  "games": [
-  {
-   "league_game_id": "401910184",
-   "espn_game_id": "401910184",
-   "starts_at": "2026-12-24T03:00Z",
-   "home": {
-    "name": "Los Angeles Lakers",
-    "code": "LAL"
-   },
-   "away": {
-    "name": "Denver Nuggets",
-    "code": "DEN"
-   },
-   "projection": {
-    "home_score": 118.2,
-    "away_score": 115.4
-   },
-   "win_probability": {
-    "home": 0.5816,
-    "away": 0.4184
-   },
-   "pick": {
-    "market": "moneyline",
-    "side": "home",
-    "label": "Los Angeles Lakers ML"
-   },
-   "data_warning": null,
-   "spread": {
-    "home": -3.0,
-    "away": 3.0
-   },
-   "total_points": 233.7,
-   "season": 2027,
-   "intervals_80": {
-    "home_margin": [
-     -15.0,
-     21.0
-    ],
-    "total": [
-     208.0,
-     260.0
-    ]
-   },
-   "game_warnings": [],
-   "warnings": [],
-   "key_factors": [
-    {
-     "label": "Los 4 modelos",
-     "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a LAL. Margen de LAL: jugadores +2.7, Elo +6.5, equipo +3.5, cuatro factores +4.6.",
-     "supports_pick": true
-    },
-    {
-     "label": "Rotación",
-     "favors": "home",
-     "detail": "Con los minutos proyectados, la rotación de LAL vale 1.0 puntos más por partido.",
-     "supports_pick": true
-    },
-    {
-     "label": "Localía",
-     "favors": "home",
-     "detail": "Jugar en casa vale 1.7 puntos para LAL.",
-     "supports_pick": true
-    }
-   ]
-  },
-  {
-   "league_game_id": "401910185",
-   "espn_game_id": "401910185",
-   "starts_at": "2026-12-24T03:00Z",
-   "home": {
-    "name": "Sacramento Kings",
-    "code": "SAC"
-   },
-   "away": {
-    "name": "Dallas Mavericks",
-    "code": "DAL"
-   },
-   "projection": {
-    "home_score": 111.2,
-    "away_score": 116.8
-   },
-   "win_probability": {
-    "home": 0.3449,
-    "away": 0.6551
-   },
-   "pick": {
-    "market": "moneyline",
-    "side": "away",
-    "label": "Dallas Mavericks ML"
-   },
-   "data_warning": null,
-   "spread": {
-    "home": 6.0,
-    "away": -6.0
-   },
-   "total_points": 228.1,
-   "season": 2027,
-   "intervals_80": {
-    "home_margin": [
-     -23.0,
-     12.0
-    ],
-    "total": [
-     202.0,
-     254.0
-    ]
-   },
-   "game_warnings": [],
-   "warnings": [],
-   "key_factors": [
-    {
-     "label": "Los 4 modelos",
-     "favors": "away",
-     "detail": "4 de 4 modelos ven ganar a DAL. Margen de DAL: jugadores +4.5, Elo +7.3, equipo +8.1, cuatro factores +6.8.",
-     "supports_pick": true
-    },
-    {
-     "label": "Rotación",
-     "favors": "away",
-     "detail": "Con los minutos proyectados, la rotación de DAL vale 8.1 puntos más por partido.",
-     "supports_pick": true
-    },
-    {
-     "label": "Localía",
-     "favors": "home",
-     "detail": "Jugar en casa vale 1.7 puntos para SAC.",
-     "supports_pick": false
-    },
-    {
-     "label": "Descanso",
-     "favors": "home",
-     "detail": "DAL juega su segundo partido en dos noches: 1.9 puntos.",
-     "supports_pick": false
-    },
-    {
-     "label": "Bajas de DAL",
-     "favors": "home",
-     "detail": "Sin Kyrie Irving, Dereck Lively II, Naji Marshall: DAL pierde 4.5 puntos.",
-     "supports_pick": false
-    }
-   ]
-  },
   {
    "league_game_id": "401910186",
    "espn_game_id": "401910186",
@@ -1099,6 +957,148 @@
      "favors": "home",
      "detail": "Sin Tyrese Haliburton, Quenton Jackson, Ben Sheppard: IND pierde 1.8 puntos.",
      "supports_pick": true
+    }
+   ]
+  },
+  {
+   "league_game_id": "401910184",
+   "espn_game_id": "401910184",
+   "starts_at": "2026-12-24T03:00Z",
+   "home": {
+    "name": "Los Angeles Lakers",
+    "code": "LAL"
+   },
+   "away": {
+    "name": "Denver Nuggets",
+    "code": "DEN"
+   },
+   "projection": {
+    "home_score": 118.2,
+    "away_score": 115.4
+   },
+   "win_probability": {
+    "home": 0.5816,
+    "away": 0.4184
+   },
+   "pick": {
+    "market": "moneyline",
+    "side": "home",
+    "label": "Los Angeles Lakers ML"
+   },
+   "data_warning": null,
+   "spread": {
+    "home": -3.0,
+    "away": 3.0
+   },
+   "total_points": 233.7,
+   "season": 2027,
+   "intervals_80": {
+    "home_margin": [
+     -15.0,
+     21.0
+    ],
+    "total": [
+     208.0,
+     260.0
+    ]
+   },
+   "game_warnings": [],
+   "warnings": [],
+   "key_factors": [
+    {
+     "label": "Los 4 modelos",
+     "favors": "home",
+     "detail": "4 de 4 modelos ven ganar a LAL. Margen de LAL: jugadores +2.7, Elo +6.5, equipo +3.5, cuatro factores +4.6.",
+     "supports_pick": true
+    },
+    {
+     "label": "Rotación",
+     "favors": "home",
+     "detail": "Con los minutos proyectados, la rotación de LAL vale 1.0 puntos más por partido.",
+     "supports_pick": true
+    },
+    {
+     "label": "Localía",
+     "favors": "home",
+     "detail": "Jugar en casa vale 1.7 puntos para LAL.",
+     "supports_pick": true
+    }
+   ]
+  },
+  {
+   "league_game_id": "401910185",
+   "espn_game_id": "401910185",
+   "starts_at": "2026-12-24T03:00Z",
+   "home": {
+    "name": "Sacramento Kings",
+    "code": "SAC"
+   },
+   "away": {
+    "name": "Dallas Mavericks",
+    "code": "DAL"
+   },
+   "projection": {
+    "home_score": 111.3,
+    "away_score": 116.9
+   },
+   "win_probability": {
+    "home": 0.3447,
+    "away": 0.6553
+   },
+   "pick": {
+    "market": "moneyline",
+    "side": "away",
+    "label": "Dallas Mavericks ML"
+   },
+   "data_warning": null,
+   "spread": {
+    "home": 6.0,
+    "away": -6.0
+   },
+   "total_points": 228.2,
+   "season": 2027,
+   "intervals_80": {
+    "home_margin": [
+     -23.0,
+     12.0
+    ],
+    "total": [
+     202.0,
+     255.0
+    ]
+   },
+   "game_warnings": [],
+   "warnings": [],
+   "key_factors": [
+    {
+     "label": "Los 4 modelos",
+     "favors": "away",
+     "detail": "4 de 4 modelos ven ganar a DAL. Margen de DAL: jugadores +4.5, Elo +7.3, equipo +8.1, cuatro factores +6.8.",
+     "supports_pick": true
+    },
+    {
+     "label": "Rotación",
+     "favors": "away",
+     "detail": "Con los minutos proyectados, la rotación de DAL vale 8.1 puntos más por partido.",
+     "supports_pick": true
+    },
+    {
+     "label": "Localía",
+     "favors": "home",
+     "detail": "Jugar en casa vale 1.7 puntos para SAC.",
+     "supports_pick": false
+    },
+    {
+     "label": "Descanso",
+     "favors": "home",
+     "detail": "DAL juega su segundo partido en dos noches: 1.9 puntos.",
+     "supports_pick": false
+    },
+    {
+     "label": "Bajas de DAL",
+     "favors": "home",
+     "detail": "Sin Kyrie Irving, Dereck Lively II, P.J. Washington: DAL pierde 4.5 puntos.",
+     "supports_pick": false
     }
    ]
   }
