@@ -2,86 +2,9 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-24T03:15:00.000573Z",
+ "generated_at": "2026-12-24T03:45:00.000594Z",
  "date_local": "2026-12-23",
  "games": [
-  {
-   "league_game_id": "401910186",
-   "espn_game_id": "401910186",
-   "starts_at": "2026-12-24T03:30Z",
-   "home": {
-    "name": "LA Clippers",
-    "code": "LAC"
-   },
-   "away": {
-    "name": "Golden State Warriors",
-    "code": "GS"
-   },
-   "projection": {
-    "home_score": 112.9,
-    "away_score": 114.7
-   },
-   "win_probability": {
-    "home": 0.4527,
-    "away": 0.5473
-   },
-   "pick": {
-    "market": "moneyline",
-    "side": "away",
-    "label": "Golden State Warriors ML"
-   },
-   "data_warning": null,
-   "spread": {
-    "home": 2.0,
-    "away": -2.0
-   },
-   "total_points": 227.6,
-   "season": 2027,
-   "intervals_80": {
-    "home_margin": [
-     -20.0,
-     16.0
-    ],
-    "total": [
-     202.0,
-     253.0
-    ]
-   },
-   "game_warnings": [],
-   "warnings": [],
-   "key_factors": [
-    {
-     "label": "Los 4 modelos",
-     "favors": "away",
-     "detail": "3 de 4 modelos ven ganar a GS. Margen de GS: jugadores +1.5, Elo +2.1, equipo +1.9, cuatro factores -0.0.",
-     "supports_pick": true
-    },
-    {
-     "label": "Rotación",
-     "favors": "away",
-     "detail": "Con los minutos proyectados, la rotación de GS vale 5.0 puntos más por partido.",
-     "supports_pick": true
-    },
-    {
-     "label": "Localía",
-     "favors": "home",
-     "detail": "Jugar en casa vale 1.7 puntos para LAC.",
-     "supports_pick": false
-    },
-    {
-     "label": "Descanso",
-     "favors": "home",
-     "detail": "GS juega su segundo partido en dos noches: 1.9 puntos.",
-     "supports_pick": false
-    },
-    {
-     "label": "Bajas de GS",
-     "favors": "home",
-     "detail": "Sin Jimmy Butler III, De'Anthony Melton, Moses Moody: GS pierde 3.9 puntos.",
-     "supports_pick": false
-    }
-   ]
-  },
   {
    "league_game_id": "401910172",
    "espn_game_id": "401910172",
@@ -1098,6 +1021,85 @@
      "label": "Bajas de DAL",
      "favors": "home",
      "detail": "Sin Kyrie Irving, Dereck Lively II, P.J. Washington: DAL pierde 4.5 puntos.",
+     "supports_pick": false
+    }
+   ]
+  },
+  {
+   "league_game_id": "401910186",
+   "espn_game_id": "401910186",
+   "starts_at": "2026-12-24T03:30Z",
+   "home": {
+    "name": "LA Clippers",
+    "code": "LAC"
+   },
+   "away": {
+    "name": "Golden State Warriors",
+    "code": "GS"
+   },
+   "projection": {
+    "home_score": 113.5,
+    "away_score": 115.8
+   },
+   "win_probability": {
+    "home": 0.4355,
+    "away": 0.5645
+   },
+   "pick": {
+    "market": "moneyline",
+    "side": "away",
+    "label": "Golden State Warriors ML"
+   },
+   "data_warning": "Charles Bassey está en duda (probable)",
+   "spread": {
+    "home": 3.0,
+    "away": -3.0
+   },
+   "total_points": 229.2,
+   "season": 2027,
+   "intervals_80": {
+    "home_margin": [
+     -20.0,
+     15.0
+    ],
+    "total": [
+     204.0,
+     255.0
+    ]
+   },
+   "game_warnings": [
+    "Charles Bassey está en duda (probable)"
+   ],
+   "warnings": [],
+   "key_factors": [
+    {
+     "label": "Los 4 modelos",
+     "favors": "away",
+     "detail": "3 de 4 modelos ven ganar a GS. Margen de GS: jugadores +2.3, Elo +2.1, equipo +1.9, cuatro factores -0.0.",
+     "supports_pick": true
+    },
+    {
+     "label": "Rotación",
+     "favors": "away",
+     "detail": "Con los minutos proyectados, la rotación de GS vale 5.9 puntos más por partido.",
+     "supports_pick": true
+    },
+    {
+     "label": "Localía",
+     "favors": "home",
+     "detail": "Jugar en casa vale 1.7 puntos para LAC.",
+     "supports_pick": false
+    },
+    {
+     "label": "Descanso",
+     "favors": "home",
+     "detail": "GS juega su segundo partido en dos noches: 1.9 puntos.",
+     "supports_pick": false
+    },
+    {
+     "label": "Bajas de GS",
+     "favors": "home",
+     "detail": "Sin Jimmy Butler III, Draymond Green, De'Anthony Melton: GS pierde 3.0 puntos.",
      "supports_pick": false
     }
    ]
