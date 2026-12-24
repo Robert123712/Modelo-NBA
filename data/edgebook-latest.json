@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-24T02:15:00.000536Z",
+ "generated_at": "2026-12-24T02:50:00.000594Z",
  "date_local": "2026-12-23",
  "games": [
   {
@@ -83,12 +83,12 @@
     "code": "DAL"
    },
    "projection": {
-    "home_score": 111.3,
-    "away_score": 116.9
+    "home_score": 111.2,
+    "away_score": 116.8
    },
    "win_probability": {
-    "home": 0.3447,
-    "away": 0.6553
+    "home": 0.3449,
+    "away": 0.6551
    },
    "pick": {
     "market": "moneyline",
@@ -100,7 +100,7 @@
     "home": 6.0,
     "away": -6.0
    },
-   "total_points": 228.2,
+   "total_points": 228.1,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
@@ -109,7 +109,7 @@
     ],
     "total": [
      202.0,
-     255.0
+     254.0
     ]
    },
    "game_warnings": [],
@@ -142,7 +142,7 @@
     {
      "label": "Bajas de DAL",
      "favors": "home",
-     "detail": "Sin Kyrie Irving, Dereck Lively II, P.J. Washington: DAL pierde 4.5 puntos.",
+     "detail": "Sin Kyrie Irving, Dereck Lively II, Naji Marshall: DAL pierde 4.5 puntos.",
      "supports_pick": false
     }
    ]
@@ -161,18 +161,18 @@
    },
    "projection": {
     "home_score": 113.5,
-    "away_score": 115.8
+    "away_score": 115.7
    },
    "win_probability": {
-    "home": 0.4355,
-    "away": 0.5645
+    "home": 0.4387,
+    "away": 0.5613
    },
    "pick": {
     "market": "moneyline",
     "side": "away",
     "label": "Golden State Warriors ML"
    },
-   "data_warning": "Charles Bassey está en duda (probable)",
+   "data_warning": null,
    "spread": {
     "home": 3.0,
     "away": -3.0
@@ -182,28 +182,26 @@
    "intervals_80": {
     "home_margin": [
      -20.0,
-     15.0
+     16.0
     ],
     "total": [
      204.0,
      255.0
     ]
    },
-   "game_warnings": [
-    "Charles Bassey está en duda (probable)"
-   ],
+   "game_warnings": [],
    "warnings": [],
    "key_factors": [
     {
      "label": "Los 4 modelos",
      "favors": "away",
-     "detail": "3 de 4 modelos ven ganar a GS. Margen de GS: jugadores +2.3, Elo +2.1, equipo +1.9, cuatro factores -0.0.",
+     "detail": "3 de 4 modelos ven ganar a GS. Margen de GS: jugadores +2.2, Elo +2.1, equipo +1.9, cuatro factores -0.0.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "away",
-     "detail": "Con los minutos proyectados, la rotación de GS vale 5.9 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de GS vale 5.7 puntos más por partido.",
      "supports_pick": true
     },
     {
@@ -221,7 +219,7 @@
     {
      "label": "Bajas de GS",
      "favors": "home",
-     "detail": "Sin Jimmy Butler III, Draymond Green, De'Anthony Melton: GS pierde 3.0 puntos.",
+     "detail": "Sin Jimmy Butler III, Draymond Green, De'Anthony Melton: GS pierde 3.2 puntos.",
      "supports_pick": false
     }
    ]
