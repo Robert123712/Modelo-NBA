@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-25T20:20:00.000591Z",
+ "generated_at": "2026-12-25T20:35:00.000582Z",
  "date_local": "2026-12-25",
  "games": [
   {
@@ -158,12 +158,12 @@
     "code": "DEN"
    },
    "projection": {
-    "home_score": 114.3,
-    "away_score": 117.7
+    "home_score": 115.1,
+    "away_score": 118.0
    },
    "win_probability": {
-    "home": 0.4002,
-    "away": 0.5998
+    "home": 0.4174,
+    "away": 0.5826
    },
    "pick": {
     "market": "moneyline",
@@ -172,19 +172,19 @@
    },
    "data_warning": "Stephen Curry está en duda (questionable)",
    "spread": {
-    "home": 4.0,
-    "away": -4.0
+    "home": 3.0,
+    "away": -3.0
    },
-   "total_points": 232.0,
+   "total_points": 233.0,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
      -21.0,
-     14.0
+     15.0
     ],
     "total": [
-     206.0,
-     258.0
+     207.0,
+     259.0
     ]
    },
    "game_warnings": [
@@ -196,19 +196,19 @@
     {
      "label": "Los 4 modelos",
      "favors": "away",
-     "detail": "4 de 4 modelos ven ganar a DEN. Margen de DEN: jugadores +4.2, Elo +2.1, equipo +1.7, cuatro factores +1.4.",
+     "detail": "4 de 4 modelos ven ganar a DEN. Margen de DEN: jugadores +3.3, Elo +2.1, equipo +1.7, cuatro factores +1.4.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "away",
-     "detail": "Con los minutos proyectados, la rotación de DEN vale 5.9 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de DEN vale 5.0 puntos más por partido.",
      "supports_pick": true
     },
     {
      "label": "Bajas de GS",
      "favors": "away",
-     "detail": "Sin Jimmy Butler III, De'Anthony Melton, Moses Moody: GS pierde 3.8 puntos.",
+     "detail": "Sin Jimmy Butler III, De'Anthony Melton, Moses Moody: GS pierde 2.9 puntos.",
      "supports_pick": true
     },
     {
