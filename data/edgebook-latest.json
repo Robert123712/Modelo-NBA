@@ -2,74 +2,9 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-25T19:20:00.000614Z",
+ "generated_at": "2026-12-25T19:50:00.000608Z",
  "date_local": "2026-12-25",
  "games": [
-  {
-   "league_game_id": "401909098",
-   "espn_game_id": "401909098",
-   "starts_at": "2026-12-25T19:30Z",
-   "home": {
-    "name": "Boston Celtics",
-    "code": "BOS"
-   },
-   "away": {
-    "name": "Miami Heat",
-    "code": "MIA"
-   },
-   "projection": {
-    "home_score": 118.4,
-    "away_score": 109.2
-   },
-   "win_probability": {
-    "home": 0.7462,
-    "away": 0.2538
-   },
-   "pick": {
-    "market": "moneyline",
-    "side": "home",
-    "label": "Boston Celtics ML"
-   },
-   "data_warning": null,
-   "spread": {
-    "home": -9.0,
-    "away": 9.0
-   },
-   "total_points": 227.6,
-   "season": 2027,
-   "intervals_80": {
-    "home_margin": [
-     -9.0,
-     27.0
-    ],
-    "total": [
-     203.0,
-     253.0
-    ]
-   },
-   "game_warnings": [],
-   "warnings": [],
-   "key_factors": [
-    {
-     "label": "Los 4 modelos",
-     "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a BOS. Margen de BOS: jugadores +9.0, Elo +8.1, equipo +7.6, cuatro factores +7.4.",
-     "supports_pick": true
-    },
-    {
-     "label": "Rotación",
-     "favors": "home",
-     "detail": "Con los minutos proyectados, la rotación de BOS vale 7.4 puntos más por partido.",
-     "supports_pick": true
-    },
-    {
-     "label": "Localía",
-     "favors": "home",
-     "detail": "Jugar en casa vale 1.7 puntos para BOS.",
-     "supports_pick": true
-    }
-   ]
-  },
   {
    "league_game_id": "401909099",
    "espn_game_id": "401909099",
@@ -347,6 +282,71 @@
      "favors": "home",
      "detail": "Jugar en casa vale 1.6 puntos para NY.",
      "supports_pick": false
+    }
+   ]
+  },
+  {
+   "league_game_id": "401909098",
+   "espn_game_id": "401909098",
+   "starts_at": "2026-12-25T19:30Z",
+   "home": {
+    "name": "Boston Celtics",
+    "code": "BOS"
+   },
+   "away": {
+    "name": "Miami Heat",
+    "code": "MIA"
+   },
+   "projection": {
+    "home_score": 118.4,
+    "away_score": 109.2
+   },
+   "win_probability": {
+    "home": 0.7462,
+    "away": 0.2538
+   },
+   "pick": {
+    "market": "moneyline",
+    "side": "home",
+    "label": "Boston Celtics ML"
+   },
+   "data_warning": null,
+   "spread": {
+    "home": -9.0,
+    "away": 9.0
+   },
+   "total_points": 227.6,
+   "season": 2027,
+   "intervals_80": {
+    "home_margin": [
+     -9.0,
+     27.0
+    ],
+    "total": [
+     203.0,
+     253.0
+    ]
+   },
+   "game_warnings": [],
+   "warnings": [],
+   "key_factors": [
+    {
+     "label": "Los 4 modelos",
+     "favors": "home",
+     "detail": "4 de 4 modelos ven ganar a BOS. Margen de BOS: jugadores +9.0, Elo +8.1, equipo +7.6, cuatro factores +7.4.",
+     "supports_pick": true
+    },
+    {
+     "label": "Rotación",
+     "favors": "home",
+     "detail": "Con los minutos proyectados, la rotación de BOS vale 7.4 puntos más por partido.",
+     "supports_pick": true
+    },
+    {
+     "label": "Localía",
+     "favors": "home",
+     "detail": "Jugar en casa vale 1.7 puntos para BOS.",
+     "supports_pick": true
     }
    ]
   }
