@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-25T05:00:00.000619Z",
+ "generated_at": "2026-12-25T15:10:44.362072Z",
  "date_local": "2026-12-25",
  "games": [
   {
@@ -18,12 +18,12 @@
     "code": "SA"
    },
    "projection": {
-    "home_score": 104.0,
-    "away_score": 106.0
+    "home_score": 104.3,
+    "away_score": 106.2
    },
    "win_probability": {
-    "home": 0.4389,
-    "away": 0.5611
+    "home": 0.4422,
+    "away": 0.5578
    },
    "pick": {
     "market": "moneyline",
@@ -35,7 +35,7 @@
     "home": 3.0,
     "away": -3.0
    },
-   "total_points": 210.0,
+   "total_points": 210.5,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
@@ -43,8 +43,8 @@
      16.0
     ],
     "total": [
-     184.0,
-     236.0
+     185.0,
+     237.0
     ]
    },
    "game_warnings": [],
@@ -53,13 +53,13 @@
     {
      "label": "Los 4 modelos",
      "favors": "away",
-     "detail": "4 de 4 modelos ven ganar a SA. Margen de SA: jugadores +2.1, Elo +3.6, equipo +2.7, cuatro factores +1.3.",
+     "detail": "4 de 4 modelos ven ganar a SA. Margen de SA: jugadores +2.0, Elo +3.6, equipo +2.7, cuatro factores +1.3.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "away",
-     "detail": "Con los minutos proyectados, la rotación de SA vale 3.7 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de SA vale 3.6 puntos más por partido.",
      "supports_pick": true
     },
     {
@@ -353,7 +353,5 @@
   }
  ],
  "skipped_without_id": 0,
- "warnings": [
-  "Sin alineaciones de la NBA (HTTPError); titular del partido anterior"
- ]
+ "warnings": []
 }
