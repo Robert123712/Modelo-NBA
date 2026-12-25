@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-25T20:35:00.000582Z",
+ "generated_at": "2026-12-25T21:20:00.000626Z",
  "date_local": "2026-12-25",
  "games": [
   {
@@ -22,20 +22,20 @@
     "away_score": 107.5
    },
    "win_probability": {
-    "home": 0.6952,
-    "away": 0.3048
+    "home": 0.694,
+    "away": 0.306
    },
    "pick": {
     "market": "moneyline",
     "side": "home",
     "label": "Los Angeles Lakers ML"
    },
-   "data_warning": "LeBron James está en duda (probable)",
+   "data_warning": null,
    "spread": {
     "home": -7.0,
     "away": 7.0
    },
-   "total_points": 222.0,
+   "total_points": 222.1,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
@@ -47,21 +47,19 @@
      248.0
     ]
    },
-   "game_warnings": [
-    "LeBron James está en duda (probable)"
-   ],
+   "game_warnings": [],
    "warnings": [],
    "key_factors": [
     {
      "label": "Los 4 modelos",
      "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a LAL. Margen de LAL: jugadores +7.0, Elo +6.9, equipo +6.0, cuatro factores +7.2.",
+     "detail": "4 de 4 modelos ven ganar a LAL. Margen de LAL: jugadores +6.9, Elo +6.9, equipo +6.0, cuatro factores +7.2.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "home",
-     "detail": "Con los minutos proyectados, la rotación de LAL vale 5.4 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de LAL vale 5.3 puntos más por partido.",
      "supports_pick": true
     },
     {
