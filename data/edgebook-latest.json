@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-25T22:15:00.000669Z",
+ "generated_at": "2026-12-25T23:20:00.000605Z",
  "date_local": "2026-12-25",
  "games": [
   {
@@ -19,23 +19,23 @@
    },
    "projection": {
     "home_score": 116.3,
-    "away_score": 108.4
+    "away_score": 108.7
    },
    "win_probability": {
-    "home": 0.7138,
-    "away": 0.2862
+    "home": 0.708,
+    "away": 0.292
    },
    "pick": {
     "market": "moneyline",
     "side": "home",
     "label": "Minnesota Timberwolves ML"
    },
-   "data_warning": "Donte DiVincenzo está en duda (questionable)",
+   "data_warning": null,
    "spread": {
     "home": -8.0,
     "away": 8.0
    },
-   "total_points": 224.7,
+   "total_points": 225.0,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
@@ -47,21 +47,19 @@
      251.0
     ]
    },
-   "game_warnings": [
-    "Donte DiVincenzo está en duda (questionable)"
-   ],
+   "game_warnings": [],
    "warnings": [],
    "key_factors": [
     {
      "label": "Los 4 modelos",
      "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a MIN. Margen de MIN: jugadores +7.9, Elo +3.8, equipo +1.4, cuatro factores +1.4.",
+     "detail": "4 de 4 modelos ven ganar a MIN. Margen de MIN: jugadores +7.7, Elo +3.8, equipo +1.4, cuatro factores +1.4.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "home",
-     "detail": "Con los minutos proyectados, la rotación de MIN vale 6.3 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de MIN vale 6.0 puntos más por partido.",
      "supports_pick": true
     },
     {
@@ -73,7 +71,7 @@
     {
      "label": "Bajas de OKC",
      "favors": "home",
-     "detail": "Sin Chet Holmgren, Ajay Mitchell, Cason Wallace: OKC pierde 8.6 puntos.",
+     "detail": "Sin Chet Holmgren, Ajay Mitchell, Cason Wallace: OKC pierde 8.3 puntos.",
      "supports_pick": true
     }
    ]
