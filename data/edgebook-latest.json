@@ -2,80 +2,9 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-26T21:20:00.000555Z",
+ "generated_at": "2026-12-26T22:15:00.000555Z",
  "date_local": "2026-12-26",
  "games": [
-  {
-   "league_game_id": "401910189",
-   "espn_game_id": "401910189",
-   "starts_at": "2026-12-26T22:00Z",
-   "home": {
-    "name": "Utah Jazz",
-    "code": "UTAH"
-   },
-   "away": {
-    "name": "Indiana Pacers",
-    "code": "IND"
-   },
-   "projection": {
-    "home_score": 114.6,
-    "away_score": 120.3
-   },
-   "win_probability": {
-    "home": 0.3375,
-    "away": 0.6625
-   },
-   "pick": {
-    "market": "moneyline",
-    "side": "away",
-    "label": "Indiana Pacers ML"
-   },
-   "data_warning": null,
-   "spread": {
-    "home": 6.0,
-    "away": -6.0
-   },
-   "total_points": 234.9,
-   "season": 2027,
-   "intervals_80": {
-    "home_margin": [
-     -23.0,
-     12.0
-    ],
-    "total": [
-     209.0,
-     261.0
-    ]
-   },
-   "game_warnings": [],
-   "warnings": [],
-   "key_factors": [
-    {
-     "label": "Los 4 modelos",
-     "favors": "away",
-     "detail": "4 de 4 modelos ven ganar a IND. Margen de IND: jugadores +5.6, Elo +3.0, equipo +3.0, cuatro factores +3.9.",
-     "supports_pick": true
-    },
-    {
-     "label": "Rotación",
-     "favors": "away",
-     "detail": "Con los minutos proyectados, la rotación de IND vale 7.2 puntos más por partido.",
-     "supports_pick": true
-    },
-    {
-     "label": "Bajas de UTAH",
-     "favors": "away",
-     "detail": "Sin Josh Green, Jusuf Nurkic, Darryn Peterson: UTAH pierde 1.2 puntos.",
-     "supports_pick": true
-    },
-    {
-     "label": "Localía",
-     "favors": "home",
-     "detail": "Jugar en casa vale 1.7 puntos para UTAH.",
-     "supports_pick": false
-    }
-   ]
-  },
   {
    "league_game_id": "401910190",
    "espn_game_id": "401910190",
@@ -579,6 +508,80 @@
      "favors": "home",
      "detail": "Sin Grayson Allen, Moussa Diabate, Kon Knueppel: CHA pierde 3.9 puntos.",
      "supports_pick": true
+    }
+   ]
+  },
+  {
+   "league_game_id": "401910189",
+   "espn_game_id": "401910189",
+   "starts_at": "2026-12-26T22:00Z",
+   "home": {
+    "name": "Utah Jazz",
+    "code": "UTAH"
+   },
+   "away": {
+    "name": "Indiana Pacers",
+    "code": "IND"
+   },
+   "projection": {
+    "home_score": 114.5,
+    "away_score": 120.5
+   },
+   "win_probability": {
+    "home": 0.3328,
+    "away": 0.6672
+   },
+   "pick": {
+    "market": "moneyline",
+    "side": "away",
+    "label": "Indiana Pacers ML"
+   },
+   "data_warning": "Lauri Markkanen está en duda (questionable)",
+   "spread": {
+    "home": 6.0,
+    "away": -6.0
+   },
+   "total_points": 235.0,
+   "season": 2027,
+   "intervals_80": {
+    "home_margin": [
+     -24.0,
+     12.0
+    ],
+    "total": [
+     209.0,
+     261.0
+    ]
+   },
+   "game_warnings": [
+    "Lauri Markkanen está en duda (questionable)",
+    "Jusuf Nurkic está en duda (questionable)"
+   ],
+   "warnings": [],
+   "key_factors": [
+    {
+     "label": "Los 4 modelos",
+     "favors": "away",
+     "detail": "4 de 4 modelos ven ganar a IND. Margen de IND: jugadores +5.8, Elo +3.0, equipo +3.0, cuatro factores +3.9.",
+     "supports_pick": true
+    },
+    {
+     "label": "Rotación",
+     "favors": "away",
+     "detail": "Con los minutos proyectados, la rotación de IND vale 7.5 puntos más por partido.",
+     "supports_pick": true
+    },
+    {
+     "label": "Bajas de UTAH",
+     "favors": "away",
+     "detail": "Sin Josh Green, Darryn Peterson: UTAH pierde 1.5 puntos.",
+     "supports_pick": true
+    },
+    {
+     "label": "Localía",
+     "favors": "home",
+     "detail": "Jugar en casa vale 1.7 puntos para UTAH.",
+     "supports_pick": false
     }
    ]
   }
