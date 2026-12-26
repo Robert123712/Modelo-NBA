@@ -2,80 +2,9 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-26T19:05:00.000512Z",
+ "generated_at": "2026-12-26T20:45:00.000554Z",
  "date_local": "2026-12-26",
  "games": [
-  {
-   "league_game_id": "401910188",
-   "espn_game_id": "401910188",
-   "starts_at": "2026-12-26T20:30Z",
-   "home": {
-    "name": "Atlanta Hawks",
-    "code": "ATL"
-   },
-   "away": {
-    "name": "Charlotte Hornets",
-    "code": "CHA"
-   },
-   "projection": {
-    "home_score": 110.4,
-    "away_score": 104.7
-   },
-   "win_probability": {
-    "home": 0.6559,
-    "away": 0.3441
-   },
-   "pick": {
-    "market": "moneyline",
-    "side": "home",
-    "label": "Atlanta Hawks ML"
-   },
-   "data_warning": null,
-   "spread": {
-    "home": -6.0,
-    "away": 6.0
-   },
-   "total_points": 215.1,
-   "season": 2027,
-   "intervals_80": {
-    "home_margin": [
-     -12.0,
-     23.0
-    ],
-    "total": [
-     190.0,
-     241.0
-    ]
-   },
-   "game_warnings": [],
-   "warnings": [],
-   "key_factors": [
-    {
-     "label": "Los 4 modelos",
-     "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a ATL. Margen de ATL: jugadores +6.1, Elo +5.6, equipo +4.8, cuatro factores +3.0.",
-     "supports_pick": true
-    },
-    {
-     "label": "Rotación",
-     "favors": "home",
-     "detail": "Con los minutos proyectados, la rotación de ATL vale 4.5 puntos más por partido.",
-     "supports_pick": true
-    },
-    {
-     "label": "Localía",
-     "favors": "home",
-     "detail": "Jugar en casa vale 1.6 puntos para ATL.",
-     "supports_pick": true
-    },
-    {
-     "label": "Bajas de CHA",
-     "favors": "home",
-     "detail": "Sin Grayson Allen, Moussa Diabate, Kon Knueppel: CHA pierde 3.9 puntos.",
-     "supports_pick": true
-    }
-   ]
-  },
   {
    "league_game_id": "401910189",
    "espn_game_id": "401910189",
@@ -582,6 +511,77 @@
      "favors": "home",
      "detail": "Jugar en casa vale 1.6 puntos para WSH.",
      "supports_pick": false
+    }
+   ]
+  },
+  {
+   "league_game_id": "401910188",
+   "espn_game_id": "401910188",
+   "starts_at": "2026-12-26T20:30Z",
+   "home": {
+    "name": "Atlanta Hawks",
+    "code": "ATL"
+   },
+   "away": {
+    "name": "Charlotte Hornets",
+    "code": "CHA"
+   },
+   "projection": {
+    "home_score": 110.4,
+    "away_score": 104.7
+   },
+   "win_probability": {
+    "home": 0.6559,
+    "away": 0.3441
+   },
+   "pick": {
+    "market": "moneyline",
+    "side": "home",
+    "label": "Atlanta Hawks ML"
+   },
+   "data_warning": null,
+   "spread": {
+    "home": -6.0,
+    "away": 6.0
+   },
+   "total_points": 215.1,
+   "season": 2027,
+   "intervals_80": {
+    "home_margin": [
+     -12.0,
+     23.0
+    ],
+    "total": [
+     190.0,
+     241.0
+    ]
+   },
+   "game_warnings": [],
+   "warnings": [],
+   "key_factors": [
+    {
+     "label": "Los 4 modelos",
+     "favors": "home",
+     "detail": "4 de 4 modelos ven ganar a ATL. Margen de ATL: jugadores +6.1, Elo +5.6, equipo +4.8, cuatro factores +3.0.",
+     "supports_pick": true
+    },
+    {
+     "label": "Rotación",
+     "favors": "home",
+     "detail": "Con los minutos proyectados, la rotación de ATL vale 4.5 puntos más por partido.",
+     "supports_pick": true
+    },
+    {
+     "label": "Localía",
+     "favors": "home",
+     "detail": "Jugar en casa vale 1.6 puntos para ATL.",
+     "supports_pick": true
+    },
+    {
+     "label": "Bajas de CHA",
+     "favors": "home",
+     "detail": "Sin Grayson Allen, Moussa Diabate, Kon Knueppel: CHA pierde 3.9 puntos.",
+     "supports_pick": true
     }
    ]
   }
