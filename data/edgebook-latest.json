@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-26T23:15:00.000521Z",
+ "generated_at": "2026-12-26T23:35:00.000554Z",
  "date_local": "2026-12-26",
  "games": [
   {
@@ -18,24 +18,24 @@
     "code": "TOR"
    },
    "projection": {
-    "home_score": 109.5,
+    "home_score": 109.1,
     "away_score": 106.2
    },
    "win_probability": {
-    "home": 0.5947,
-    "away": 0.4053
+    "home": 0.5831,
+    "away": 0.4169
    },
    "pick": {
     "market": "moneyline",
     "side": "home",
     "label": "Orlando Magic ML"
    },
-   "data_warning": "Jakob Poeltl está en duda (questionable)",
+   "data_warning": null,
    "spread": {
-    "home": -4.0,
-    "away": 4.0
+    "home": -3.0,
+    "away": 3.0
    },
-   "total_points": 215.6,
+   "total_points": 215.4,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
@@ -44,24 +44,22 @@
     ],
     "total": [
      190.0,
-     242.0
+     241.0
     ]
    },
-   "game_warnings": [
-    "Jakob Poeltl está en duda (questionable)"
-   ],
+   "game_warnings": [],
    "warnings": [],
    "key_factors": [
     {
      "label": "Los 4 modelos",
      "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a ORL. Margen de ORL: jugadores +3.8, Elo +4.4, equipo +1.8, cuatro factores +1.9.",
+     "detail": "4 de 4 modelos ven ganar a ORL. Margen de ORL: jugadores +3.2, Elo +4.4, equipo +1.8, cuatro factores +1.9.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "home",
-     "detail": "Con los minutos proyectados, la rotación de ORL vale 2.3 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de ORL vale 1.7 puntos más por partido.",
      "supports_pick": true
     },
     {
@@ -73,7 +71,7 @@
     {
      "label": "Bajas de TOR",
      "favors": "home",
-     "detail": "Sin Scottie Barnes, Jamison Battle, Kawhi Leonard: TOR pierde 3.4 puntos.",
+     "detail": "Sin Scottie Barnes, Jamison Battle, Kawhi Leonard: TOR pierde 2.8 puntos.",
      "supports_pick": true
     }
    ]
@@ -91,12 +89,12 @@
     "code": "DET"
    },
    "projection": {
-    "home_score": 109.3,
-    "away_score": 113.4
+    "home_score": 108.2,
+    "away_score": 114.4
    },
    "win_probability": {
-    "home": 0.3881,
-    "away": 0.6119
+    "home": 0.3286,
+    "away": 0.6714
    },
    "pick": {
     "market": "moneyline",
@@ -105,19 +103,19 @@
    },
    "data_warning": null,
    "spread": {
-    "home": 4.0,
-    "away": -4.0
+    "home": 6.0,
+    "away": -6.0
    },
-   "total_points": 222.8,
+   "total_points": 222.7,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
-     -22.0,
-     14.0
+     -24.0,
+     12.0
     ],
     "total": [
      197.0,
-     249.0
+     248.0
     ]
    },
    "game_warnings": [],
@@ -126,25 +124,19 @@
     {
      "label": "Los 4 modelos",
      "favors": "away",
-     "detail": "4 de 4 modelos ven ganar a DET. Margen de DET: jugadores +3.9, Elo +0.6, equipo +3.9, cuatro factores +2.2.",
+     "detail": "4 de 4 modelos ven ganar a DET. Margen de DET: jugadores +6.0, Elo +0.6, equipo +3.9, cuatro factores +2.2.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "away",
-     "detail": "Con los minutos proyectados, la rotación de DET vale 5.6 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de DET vale 7.7 puntos más por partido.",
      "supports_pick": true
     },
     {
      "label": "Localía",
      "favors": "home",
      "detail": "Jugar en casa vale 1.6 puntos para CHI.",
-     "supports_pick": false
-    },
-    {
-     "label": "Bajas de DET",
-     "favors": "home",
-     "detail": "Sin Cade Cunningham, Jalen Duren: DET pierde 1.9 puntos.",
      "supports_pick": false
     }
    ]
