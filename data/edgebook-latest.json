@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-26T17:20:00.000526Z",
+ "generated_at": "2026-12-26T17:35:00.000565Z",
  "date_local": "2026-12-26",
  "games": [
   {
@@ -18,12 +18,12 @@
     "code": "POR"
    },
    "projection": {
-    "home_score": 108.4,
-    "away_score": 116.3
+    "home_score": 108.5,
+    "away_score": 116.2
    },
    "win_probability": {
-    "home": 0.2829,
-    "away": 0.7171
+    "home": 0.2875,
+    "away": 0.7125
    },
    "pick": {
     "market": "moneyline",
@@ -35,7 +35,7 @@
     "home": 8.0,
     "away": -8.0
    },
-   "total_points": 224.6,
+   "total_points": 224.7,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
@@ -53,19 +53,19 @@
     {
      "label": "Los 4 modelos",
      "favors": "away",
-     "detail": "4 de 4 modelos ven ganar a POR. Margen de POR: jugadores +8.1, Elo +4.3, equipo +6.0, cuatro factores +4.7.",
+     "detail": "4 de 4 modelos ven ganar a POR. Margen de POR: jugadores +8.0, Elo +4.3, equipo +6.0, cuatro factores +4.7.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "away",
-     "detail": "Con los minutos proyectados, la rotación de POR vale 9.8 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de POR vale 9.6 puntos más por partido.",
      "supports_pick": true
     },
     {
      "label": "Bajas de WSH",
      "favors": "away",
-     "detail": "Sin Justin Champagnie, Anthony Davis, Kyshawn George: WSH pierde 4.0 puntos.",
+     "detail": "Sin Justin Champagnie, Anthony Davis, Kyshawn George: WSH pierde 3.8 puntos.",
      "supports_pick": true
     },
     {
@@ -240,15 +240,15 @@
     "away_score": 109.9
    },
    "win_probability": {
-    "home": 0.6175,
-    "away": 0.3825
+    "home": 0.6202,
+    "away": 0.3798
    },
    "pick": {
     "market": "moneyline",
     "side": "home",
     "label": "Brooklyn Nets ML"
    },
-   "data_warning": "Bennedict Mathurin está en duda (questionable)",
+   "data_warning": null,
    "spread": {
     "home": -5.0,
     "away": 5.0
@@ -261,25 +261,23 @@
      22.0
     ],
     "total": [
-     198.0,
+     199.0,
      250.0
     ]
    },
-   "game_warnings": [
-    "Bennedict Mathurin está en duda (questionable)"
-   ],
+   "game_warnings": [],
    "warnings": [],
    "key_factors": [
     {
      "label": "Los 4 modelos",
      "favors": "home",
-     "detail": "3 de 4 modelos ven ganar a BKN. Margen de BKN: jugadores +4.2, Elo +5.3, equipo +2.3, cuatro factores -0.4.",
+     "detail": "3 de 4 modelos ven ganar a BKN. Margen de BKN: jugadores +4.3, Elo +5.3, equipo +2.3, cuatro factores -0.4.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "home",
-     "detail": "Con los minutos proyectados, la rotación de BKN vale 2.5 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de BKN vale 2.6 puntos más por partido.",
      "supports_pick": true
     },
     {
@@ -291,7 +289,7 @@
     {
      "label": "Bajas de NO",
      "favors": "home",
-     "detail": "Sin Jaron Pierre Jr.: NO pierde 2.5 puntos.",
+     "detail": "Sin Jaron Pierre Jr.: NO pierde 2.6 puntos.",
      "supports_pick": true
     }
    ]
@@ -383,28 +381,28 @@
     "code": "DET"
    },
    "projection": {
-    "home_score": 108.6,
-    "away_score": 113.8
+    "home_score": 108.4,
+    "away_score": 114.3
    },
    "win_probability": {
-    "home": 0.3564,
-    "away": 0.6436
+    "home": 0.3347,
+    "away": 0.6653
    },
    "pick": {
     "market": "moneyline",
     "side": "away",
     "label": "Detroit Pistons ML"
    },
-   "data_warning": "Patrick Williams está en duda (questionable)",
+   "data_warning": "Caleb Wilson está en duda (probable)",
    "spread": {
-    "home": 5.0,
-    "away": -5.0
+    "home": 6.0,
+    "away": -6.0
    },
-   "total_points": 222.4,
+   "total_points": 222.7,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
-     -23.0,
+     -24.0,
      12.0
     ],
     "total": [
@@ -413,33 +411,26 @@
     ]
    },
    "game_warnings": [
-    "Patrick Williams está en duda (questionable)",
-    "Caleb Wilson está en duda (questionable)"
+    "Caleb Wilson está en duda (probable)"
    ],
    "warnings": [],
    "key_factors": [
     {
      "label": "Los 4 modelos",
      "favors": "away",
-     "detail": "4 de 4 modelos ven ganar a DET. Margen de DET: jugadores +5.0, Elo +0.6, equipo +3.9, cuatro factores +2.2.",
+     "detail": "4 de 4 modelos ven ganar a DET. Margen de DET: jugadores +5.8, Elo +0.6, equipo +3.9, cuatro factores +2.2.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "away",
-     "detail": "Con los minutos proyectados, la rotación de DET vale 6.7 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de DET vale 7.5 puntos más por partido.",
      "supports_pick": true
     },
     {
      "label": "Localía",
      "favors": "home",
      "detail": "Jugar en casa vale 1.6 puntos para CHI.",
-     "supports_pick": false
-    },
-    {
-     "label": "Bajas de DET",
-     "favors": "home",
-     "detail": "Sin Cade Cunningham, Jalen Duren: DET pierde 0.8 puntos.",
      "supports_pick": false
     }
    ]
@@ -457,19 +448,19 @@
     "code": "PHX"
    },
    "projection": {
-    "home_score": 113.8,
+    "home_score": 113.7,
     "away_score": 112.7
    },
    "win_probability": {
-    "home": 0.532,
-    "away": 0.468
+    "home": 0.5304,
+    "away": 0.4696
    },
    "pick": {
     "market": "moneyline",
     "side": "home",
     "label": "Dallas Mavericks ML"
    },
-   "data_warning": "Naji Marshall está en duda (questionable)",
+   "data_warning": "Naji Marshall está en duda (probable)",
    "spread": {
     "home": -2.0,
     "away": 2.0
@@ -487,7 +478,7 @@
     ]
    },
    "game_warnings": [
-    "Naji Marshall está en duda (questionable)",
+    "Naji Marshall está en duda (probable)",
     "Collin Gillespie está en duda (questionable)"
    ],
    "warnings": [],
@@ -495,7 +486,7 @@
     {
      "label": "Los 4 modelos",
      "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a DAL. Margen de DAL: jugadores +0.2, Elo +3.8, equipo +2.8, cuatro factores +4.1.",
+     "detail": "4 de 4 modelos ven ganar a DAL. Margen de DAL: jugadores +0.1, Elo +3.8, equipo +2.8, cuatro factores +4.1.",
      "supports_pick": true
     },
     {
@@ -507,7 +498,7 @@
     {
      "label": "Rotación",
      "favors": "away",
-     "detail": "Con los minutos proyectados, la rotación de PHX vale 1.4 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de PHX vale 1.5 puntos más por partido.",
      "supports_pick": false
     },
     {
