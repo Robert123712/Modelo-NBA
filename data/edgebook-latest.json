@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-26T23:35:00.000554Z",
+ "generated_at": "2026-12-26T23:50:00.000562Z",
  "date_local": "2026-12-26",
  "games": [
   {
@@ -90,11 +90,11 @@
    },
    "projection": {
     "home_score": 108.2,
-    "away_score": 114.4
+    "away_score": 114.5
    },
    "win_probability": {
-    "home": 0.3286,
-    "away": 0.6714
+    "home": 0.3272,
+    "away": 0.6728
    },
    "pick": {
     "market": "moneyline",
@@ -124,7 +124,7 @@
     {
      "label": "Los 4 modelos",
      "favors": "away",
-     "detail": "4 de 4 modelos ven ganar a DET. Margen de DET: jugadores +6.0, Elo +0.6, equipo +3.9, cuatro factores +2.2.",
+     "detail": "4 de 4 modelos ven ganar a DET. Margen de DET: jugadores +6.1, Elo +0.6, equipo +3.9, cuatro factores +2.2.",
      "supports_pick": true
     },
     {
