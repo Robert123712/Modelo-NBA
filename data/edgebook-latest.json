@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-26T05:00:00.000606Z",
+ "generated_at": "2026-12-26T05:05:00.000526Z",
  "date_local": "2026-12-26",
  "games": [
   {
@@ -18,12 +18,12 @@
     "code": "POR"
    },
    "projection": {
-    "home_score": 109.0,
-    "away_score": 113.8
+    "home_score": 109.1,
+    "away_score": 114.2
    },
    "win_probability": {
-    "home": 0.3661,
-    "away": 0.6339
+    "home": 0.3587,
+    "away": 0.6413
    },
    "pick": {
     "market": "moneyline",
@@ -32,42 +32,43 @@
    },
    "data_warning": "Anthony Davis está en duda (questionable)",
    "spread": {
-    "home": 5.0,
-    "away": -5.0
+    "home": 6.0,
+    "away": -6.0
    },
-   "total_points": 222.8,
+   "total_points": 223.3,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
-     -22.0,
+     -23.0,
      13.0
     ],
     "total": [
-     197.0,
-     249.0
+     198.0,
+     250.0
     ]
    },
    "game_warnings": [
-    "Anthony Davis está en duda (questionable)"
+    "Anthony Davis está en duda (questionable)",
+    "Kyshawn George está en duda (questionable)"
    ],
    "warnings": [],
    "key_factors": [
     {
      "label": "Los 4 modelos",
      "favors": "away",
-     "detail": "4 de 4 modelos ven ganar a POR. Margen de POR: jugadores +5.1, Elo +4.3, equipo +6.0, cuatro factores +4.7.",
+     "detail": "4 de 4 modelos ven ganar a POR. Margen de POR: jugadores +5.3, Elo +4.3, equipo +6.0, cuatro factores +4.7.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "away",
-     "detail": "Con los minutos proyectados, la rotación de POR vale 6.7 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de POR vale 7.0 puntos más por partido.",
      "supports_pick": true
     },
     {
      "label": "Bajas de WSH",
      "favors": "away",
-     "detail": "Sin Justin Champagnie, Tristan Vukcevic, Jamir Watkins: WSH pierde 0.9 puntos.",
+     "detail": "Sin Justin Champagnie, Tristan Vukcevic, Jamir Watkins: WSH pierde 1.2 puntos.",
      "supports_pick": true
     },
     {
@@ -311,48 +312,51 @@
     "code": "TOR"
    },
    "projection": {
-    "home_score": 110.0,
-    "away_score": 106.1
+    "home_score": 109.4,
+    "away_score": 106.4
    },
    "win_probability": {
-    "home": 0.6097,
-    "away": 0.3903
+    "home": 0.5866,
+    "away": 0.4134
    },
    "pick": {
     "market": "moneyline",
     "side": "home",
     "label": "Orlando Magic ML"
    },
-   "data_warning": null,
+   "data_warning": "Jamison Battle está en duda (questionable)",
    "spread": {
     "home": -4.0,
     "away": 4.0
    },
-   "total_points": 216.1,
+   "total_points": 215.8,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
-     -14.0,
-     22.0
+     -15.0,
+     21.0
     ],
     "total": [
      190.0,
      242.0
     ]
    },
-   "game_warnings": [],
+   "game_warnings": [
+    "Jamison Battle está en duda (questionable)",
+    "Jakob Poeltl está en duda (questionable)"
+   ],
    "warnings": [],
    "key_factors": [
     {
      "label": "Los 4 modelos",
      "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a ORL. Margen de ORL: jugadores +4.6, Elo +4.4, equipo +1.8, cuatro factores +1.9.",
+     "detail": "4 de 4 modelos ven ganar a ORL. Margen de ORL: jugadores +3.4, Elo +4.4, equipo +1.8, cuatro factores +1.9.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "home",
-     "detail": "Con los minutos proyectados, la rotación de ORL vale 3.0 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de ORL vale 1.8 puntos más por partido.",
      "supports_pick": true
     },
     {
@@ -364,7 +368,7 @@
     {
      "label": "Bajas de TOR",
      "favors": "home",
-     "detail": "Sin Scottie Barnes, Kawhi Leonard, Jakob Poeltl: TOR pierde 4.2 puntos.",
+     "detail": "Sin Scottie Barnes, Kawhi Leonard: TOR pierde 3.0 puntos.",
      "supports_pick": true
     }
    ]
@@ -457,18 +461,18 @@
    },
    "projection": {
     "home_score": 113.7,
-    "away_score": 112.7
+    "away_score": 112.6
    },
    "win_probability": {
-    "home": 0.5304,
-    "away": 0.4696
+    "home": 0.5318,
+    "away": 0.4682
    },
    "pick": {
     "market": "moneyline",
     "side": "home",
     "label": "Dallas Mavericks ML"
    },
-   "data_warning": "Collin Gillespie está en duda (questionable)",
+   "data_warning": "Naji Marshall está en duda (questionable)",
    "spread": {
     "home": -2.0,
     "away": 2.0
@@ -486,6 +490,7 @@
     ]
    },
    "game_warnings": [
+    "Naji Marshall está en duda (questionable)",
     "Collin Gillespie está en duda (questionable)"
    ],
    "warnings": [],
@@ -493,7 +498,7 @@
     {
      "label": "Los 4 modelos",
      "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a DAL. Margen de DAL: jugadores +0.1, Elo +3.8, equipo +2.8, cuatro factores +4.1.",
+     "detail": "4 de 4 modelos ven ganar a DAL. Margen de DAL: jugadores +0.2, Elo +3.8, equipo +2.8, cuatro factores +4.1.",
      "supports_pick": true
     },
     {
@@ -505,13 +510,13 @@
     {
      "label": "Rotación",
      "favors": "away",
-     "detail": "Con los minutos proyectados, la rotación de PHX vale 1.5 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de PHX vale 1.4 puntos más por partido.",
      "supports_pick": false
     },
     {
      "label": "Bajas de DAL",
      "favors": "away",
-     "detail": "Sin Kyrie Irving, Dereck Lively II, P.J. Washington: DAL pierde 5.1 puntos.",
+     "detail": "Sin Kyrie Irving, Dereck Lively II, P.J. Washington: DAL pierde 5.0 puntos.",
      "supports_pick": false
     }
    ]
