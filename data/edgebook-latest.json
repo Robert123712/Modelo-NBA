@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-26T05:05:00.000526Z",
+ "generated_at": "2026-12-26T06:10:00.000505Z",
  "date_local": "2026-12-26",
  "games": [
   {
@@ -22,8 +22,8 @@
     "away_score": 114.2
    },
    "win_probability": {
-    "home": 0.3587,
-    "away": 0.6413
+    "home": 0.3582,
+    "away": 0.6418
    },
    "pick": {
     "market": "moneyline",
@@ -35,7 +35,7 @@
     "home": 6.0,
     "away": -6.0
    },
-   "total_points": 223.3,
+   "total_points": 223.4,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
@@ -44,7 +44,7 @@
     ],
     "total": [
      198.0,
-     250.0
+     249.0
     ]
    },
    "game_warnings": [
@@ -92,12 +92,12 @@
     "code": "CHA"
    },
    "projection": {
-    "home_score": 110.3,
+    "home_score": 110.4,
     "away_score": 104.9
    },
    "win_probability": {
-    "home": 0.6506,
-    "away": 0.3494
+    "home": 0.6503,
+    "away": 0.3497
    },
    "pick": {
     "market": "moneyline",
@@ -166,11 +166,11 @@
    },
    "projection": {
     "home_score": 114.5,
-    "away_score": 120.4
+    "away_score": 120.5
    },
    "win_probability": {
-    "home": 0.3322,
-    "away": 0.6678
+    "home": 0.3328,
+    "away": 0.6672
    },
    "pick": {
     "market": "moneyline",
@@ -182,7 +182,7 @@
     "home": 6.0,
     "away": -6.0
    },
-   "total_points": 234.9,
+   "total_points": 235.0,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
@@ -203,7 +203,7 @@
     {
      "label": "Los 4 modelos",
      "favors": "away",
-     "detail": "4 de 4 modelos ven ganar a IND. Margen de IND: jugadores +5.8, Elo +3.0, equipo +2.9, cuatro factores +3.9.",
+     "detail": "4 de 4 modelos ven ganar a IND. Margen de IND: jugadores +5.8, Elo +3.0, equipo +3.0, cuatro factores +3.9.",
      "supports_pick": true
     },
     {
@@ -243,8 +243,8 @@
     "away_score": 109.9
    },
    "win_probability": {
-    "home": 0.6167,
-    "away": 0.3833
+    "home": 0.6179,
+    "away": 0.3821
    },
    "pick": {
     "market": "moneyline",
@@ -316,8 +316,8 @@
     "away_score": 106.4
    },
    "win_probability": {
-    "home": 0.5866,
-    "away": 0.4134
+    "home": 0.587,
+    "away": 0.413
    },
    "pick": {
     "market": "moneyline",
@@ -390,8 +390,8 @@
     "away_score": 113.8
    },
    "win_probability": {
-    "home": 0.3563,
-    "away": 0.6437
+    "home": 0.3565,
+    "away": 0.6435
    },
    "pick": {
     "market": "moneyline",
@@ -460,12 +460,12 @@
     "code": "PHX"
    },
    "projection": {
-    "home_score": 113.7,
-    "away_score": 112.6
+    "home_score": 113.8,
+    "away_score": 112.7
    },
    "win_probability": {
-    "home": 0.5318,
-    "away": 0.4682
+    "home": 0.5317,
+    "away": 0.4683
    },
    "pick": {
     "market": "moneyline",
@@ -535,11 +535,11 @@
    },
    "projection": {
     "home_score": 106.2,
-    "away_score": 113.1
+    "away_score": 113.2
    },
    "win_probability": {
-    "home": 0.3113,
-    "away": 0.6887
+    "home": 0.309,
+    "away": 0.691
    },
    "pick": {
     "market": "moneyline",
@@ -551,7 +551,7 @@
     "home": 7.0,
     "away": -7.0
    },
-   "total_points": 219.3,
+   "total_points": 219.5,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
@@ -569,13 +569,13 @@
     {
      "label": "Los 4 modelos",
      "favors": "away",
-     "detail": "4 de 4 modelos ven ganar a MEM. Margen de MEM: jugadores +8.0, Elo +4.5, equipo +4.9, cuatro factores +0.6.",
+     "detail": "4 de 4 modelos ven ganar a MEM. Margen de MEM: jugadores +8.1, Elo +4.5, equipo +4.9, cuatro factores +0.6.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "away",
-     "detail": "Con los minutos proyectados, la rotación de MEM vale 9.6 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de MEM vale 9.7 puntos más por partido.",
      "supports_pick": true
     },
     {

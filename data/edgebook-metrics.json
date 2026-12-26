@@ -1,7 +1,7 @@
 {
  "schema_version": "1.0",
  "sport": "NBA",
- "generated_at": "2026-12-26T05:00:00.000606Z",
+ "generated_at": "2026-12-26T06:10:00.000505Z",
  "minimum_meaningful": 100,
  "versions": [
   {
@@ -9,16 +9,16 @@
    "unlabeled": false,
    "from": "2026-10-22",
    "to": "2026-12-25",
-   "graded": 443,
-   "pending": 9,
+   "graded": 444,
+   "pending": 8,
    "significant": true,
    "markets": {
     "moneyline": {
-     "n": 443,
-     "base_rate": 0.4989,
+     "n": 444,
+     "base_rate": 0.4977,
      "brier": 0.2168,
-     "log_loss": 0.6216,
-     "hit_rate": 0.6569,
+     "log_loss": 0.6215,
+     "hit_rate": 0.6577,
      "baseline_brier": 0.25,
      "calibration": [
       {
@@ -38,9 +38,9 @@
       {
        "from": 0.45,
        "to": 0.5,
-       "n": 25,
-       "predicted": 0.4764,
-       "observed": 0.4
+       "n": 26,
+       "predicted": 0.4755,
+       "observed": 0.3846
       },
       {
        "from": 0.5,
@@ -67,10 +67,10 @@
     }
    },
    "projected_total": {
-    "n": 443,
-    "mae": 14.52,
-    "bias": 1.294,
-    "std_error": 0.8734,
+    "n": 444,
+    "mae": 14.511,
+    "bias": 1.315,
+    "std_error": 0.8717,
     "by_month": [
      {
       "month": "2026-10",
@@ -88,18 +88,18 @@
      },
      {
       "month": "2026-12",
-      "n": 154,
-      "mae": 14.305,
-      "bias": 0.217,
-      "std_error": 1.4115
+      "n": 155,
+      "mae": 14.28,
+      "bias": 0.283,
+      "std_error": 1.4039
      }
     ]
    },
    "projected_margin": {
-    "n": 443,
-    "mae": 11.038,
-    "bias": 0.853,
-    "std_error": 0.6766,
+    "n": 444,
+    "mae": 11.027,
+    "bias": 0.865,
+    "std_error": 0.6752,
     "by_month": [
      {
       "month": "2026-10",
@@ -117,10 +117,10 @@
      },
      {
       "month": "2026-12",
-      "n": 154,
-      "mae": 11.532,
-      "bias": 1.182,
-      "std_error": 1.2066
+      "n": 155,
+      "mae": 11.497,
+      "bias": 1.213,
+      "std_error": 1.1992
      }
     ]
    },
@@ -130,13 +130,13 @@
    },
    "interval_coverage": {
     "margin": {
-     "n": 443,
-     "covered": 0.7968,
+     "n": 444,
+     "covered": 0.7973,
      "nominal": 0.8
     },
     "total": {
-     "n": 443,
-     "covered": 0.851,
+     "n": 444,
+     "covered": 0.8514,
      "nominal": 0.8
     }
    }
