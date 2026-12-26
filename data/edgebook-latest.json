@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-26T06:10:00.000505Z",
+ "generated_at": "2026-12-26T15:00:00.665848Z",
  "date_local": "2026-12-26",
  "games": [
   {
@@ -22,8 +22,8 @@
     "away_score": 114.2
    },
    "win_probability": {
-    "home": 0.3582,
-    "away": 0.6418
+    "home": 0.3584,
+    "away": 0.6416
    },
    "pick": {
     "market": "moneyline",
@@ -243,8 +243,8 @@
     "away_score": 109.9
    },
    "win_probability": {
-    "home": 0.6179,
-    "away": 0.3821
+    "home": 0.6175,
+    "away": 0.3825
    },
    "pick": {
     "market": "moneyline",
@@ -316,8 +316,8 @@
     "away_score": 106.4
    },
    "win_probability": {
-    "home": 0.587,
-    "away": 0.413
+    "home": 0.5872,
+    "away": 0.4128
    },
    "pick": {
     "market": "moneyline",
@@ -390,8 +390,8 @@
     "away_score": 113.8
    },
    "win_probability": {
-    "home": 0.3565,
-    "away": 0.6435
+    "home": 0.3564,
+    "away": 0.6436
    },
    "pick": {
     "market": "moneyline",
@@ -411,7 +411,7 @@
      12.0
     ],
     "total": [
-     196.0,
+     197.0,
      248.0
     ]
    },
@@ -464,8 +464,8 @@
     "away_score": 112.7
    },
    "win_probability": {
-    "home": 0.5317,
-    "away": 0.4683
+    "home": 0.532,
+    "away": 0.468
    },
    "pick": {
     "market": "moneyline",
@@ -594,7 +594,5 @@
   }
  ],
  "skipped_without_id": 0,
- "warnings": [
-  "Sin alineaciones de la NBA (HTTPError); titular del partido anterior"
- ]
+ "warnings": []
 }
