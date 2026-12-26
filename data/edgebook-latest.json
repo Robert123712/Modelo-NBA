@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-26T18:35:00.000543Z",
+ "generated_at": "2026-12-26T19:05:00.000512Z",
  "date_local": "2026-12-26",
  "games": [
   {
@@ -19,23 +19,23 @@
    },
    "projection": {
     "home_score": 110.4,
-    "away_score": 104.9
+    "away_score": 104.7
    },
    "win_probability": {
-    "home": 0.6503,
-    "away": 0.3497
+    "home": 0.6559,
+    "away": 0.3441
    },
    "pick": {
     "market": "moneyline",
     "side": "home",
     "label": "Atlanta Hawks ML"
    },
-   "data_warning": "Grayson Allen está en duda (questionable)",
+   "data_warning": null,
    "spread": {
     "home": -6.0,
     "away": 6.0
    },
-   "total_points": 215.2,
+   "total_points": 215.1,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
@@ -47,21 +47,19 @@
      241.0
     ]
    },
-   "game_warnings": [
-    "Grayson Allen está en duda (questionable)"
-   ],
+   "game_warnings": [],
    "warnings": [],
    "key_factors": [
     {
      "label": "Los 4 modelos",
      "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a ATL. Margen de ATL: jugadores +5.8, Elo +5.6, equipo +4.8, cuatro factores +3.0.",
+     "detail": "4 de 4 modelos ven ganar a ATL. Margen de ATL: jugadores +6.1, Elo +5.6, equipo +4.8, cuatro factores +3.0.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "home",
-     "detail": "Con los minutos proyectados, la rotación de ATL vale 4.2 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de ATL vale 4.5 puntos más por partido.",
      "supports_pick": true
     },
     {
@@ -73,7 +71,7 @@
     {
      "label": "Bajas de CHA",
      "favors": "home",
-     "detail": "Sin Moussa Diabate, Kon Knueppel, Coby White: CHA pierde 3.6 puntos.",
+     "detail": "Sin Grayson Allen, Moussa Diabate, Kon Knueppel: CHA pierde 3.9 puntos.",
      "supports_pick": true
     }
    ]
