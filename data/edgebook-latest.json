@@ -2,145 +2,9 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-27T00:20:00.000525Z",
+ "generated_at": "2026-12-27T01:15:00.000541Z",
  "date_local": "2026-12-26",
  "games": [
-  {
-   "league_game_id": "401910192",
-   "espn_game_id": "401910192",
-   "starts_at": "2026-12-27T01:00Z",
-   "home": {
-    "name": "Chicago Bulls",
-    "code": "CHI"
-   },
-   "away": {
-    "name": "Detroit Pistons",
-    "code": "DET"
-   },
-   "projection": {
-    "home_score": 108.2,
-    "away_score": 114.5
-   },
-   "win_probability": {
-    "home": 0.3272,
-    "away": 0.6728
-   },
-   "pick": {
-    "market": "moneyline",
-    "side": "away",
-    "label": "Detroit Pistons ML"
-   },
-   "data_warning": null,
-   "spread": {
-    "home": 6.0,
-    "away": -6.0
-   },
-   "total_points": 222.7,
-   "season": 2027,
-   "intervals_80": {
-    "home_margin": [
-     -24.0,
-     12.0
-    ],
-    "total": [
-     197.0,
-     248.0
-    ]
-   },
-   "game_warnings": [],
-   "warnings": [],
-   "key_factors": [
-    {
-     "label": "Los 4 modelos",
-     "favors": "away",
-     "detail": "4 de 4 modelos ven ganar a DET. Margen de DET: jugadores +6.1, Elo +0.6, equipo +3.9, cuatro factores +2.2.",
-     "supports_pick": true
-    },
-    {
-     "label": "Rotación",
-     "favors": "away",
-     "detail": "Con los minutos proyectados, la rotación de DET vale 7.7 puntos más por partido.",
-     "supports_pick": true
-    },
-    {
-     "label": "Localía",
-     "favors": "home",
-     "detail": "Jugar en casa vale 1.6 puntos para CHI.",
-     "supports_pick": false
-    }
-   ]
-  },
-  {
-   "league_game_id": "401910193",
-   "espn_game_id": "401910193",
-   "starts_at": "2026-12-27T01:00Z",
-   "home": {
-    "name": "Dallas Mavericks",
-    "code": "DAL"
-   },
-   "away": {
-    "name": "Phoenix Suns",
-    "code": "PHX"
-   },
-   "projection": {
-    "home_score": 114.0,
-    "away_score": 112.9
-   },
-   "win_probability": {
-    "home": 0.53,
-    "away": 0.47
-   },
-   "pick": {
-    "market": "moneyline",
-    "side": "home",
-    "label": "Dallas Mavericks ML"
-   },
-   "data_warning": null,
-   "spread": {
-    "home": -2.0,
-    "away": 2.0
-   },
-   "total_points": 226.9,
-   "season": 2027,
-   "intervals_80": {
-    "home_margin": [
-     -17.0,
-     19.0
-    ],
-    "total": [
-     201.0,
-     253.0
-    ]
-   },
-   "game_warnings": [],
-   "warnings": [],
-   "key_factors": [
-    {
-     "label": "Los 4 modelos",
-     "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a DAL. Margen de DAL: jugadores +0.1, Elo +3.8, equipo +2.8, cuatro factores +4.1.",
-     "supports_pick": true
-    },
-    {
-     "label": "Localía",
-     "favors": "home",
-     "detail": "Jugar en casa vale 1.6 puntos para DAL.",
-     "supports_pick": true
-    },
-    {
-     "label": "Rotación",
-     "favors": "away",
-     "detail": "Con los minutos proyectados, la rotación de PHX vale 1.6 puntos más por partido.",
-     "supports_pick": false
-    },
-    {
-     "label": "Bajas de DAL",
-     "favors": "away",
-     "detail": "Sin Kyrie Irving, Dereck Lively II, P.J. Washington: DAL pierde 5.1 puntos.",
-     "supports_pick": false
-    }
-   ]
-  },
   {
    "league_game_id": "401910194",
    "espn_game_id": "401910194",
@@ -573,6 +437,145 @@
      "favors": "home",
      "detail": "Sin Scottie Barnes, Kawhi Leonard: TOR pierde 3.3 puntos.",
      "supports_pick": true
+    }
+   ]
+  },
+  {
+   "league_game_id": "401910192",
+   "espn_game_id": "401910192",
+   "starts_at": "2026-12-27T01:00Z",
+   "home": {
+    "name": "Chicago Bulls",
+    "code": "CHI"
+   },
+   "away": {
+    "name": "Detroit Pistons",
+    "code": "DET"
+   },
+   "projection": {
+    "home_score": 108.2,
+    "away_score": 114.5
+   },
+   "win_probability": {
+    "home": 0.3272,
+    "away": 0.6728
+   },
+   "pick": {
+    "market": "moneyline",
+    "side": "away",
+    "label": "Detroit Pistons ML"
+   },
+   "data_warning": null,
+   "spread": {
+    "home": 6.0,
+    "away": -6.0
+   },
+   "total_points": 222.7,
+   "season": 2027,
+   "intervals_80": {
+    "home_margin": [
+     -24.0,
+     12.0
+    ],
+    "total": [
+     197.0,
+     248.0
+    ]
+   },
+   "game_warnings": [],
+   "warnings": [],
+   "key_factors": [
+    {
+     "label": "Los 4 modelos",
+     "favors": "away",
+     "detail": "4 de 4 modelos ven ganar a DET. Margen de DET: jugadores +6.1, Elo +0.6, equipo +3.9, cuatro factores +2.2.",
+     "supports_pick": true
+    },
+    {
+     "label": "Rotación",
+     "favors": "away",
+     "detail": "Con los minutos proyectados, la rotación de DET vale 7.7 puntos más por partido.",
+     "supports_pick": true
+    },
+    {
+     "label": "Localía",
+     "favors": "home",
+     "detail": "Jugar en casa vale 1.6 puntos para CHI.",
+     "supports_pick": false
+    }
+   ]
+  },
+  {
+   "league_game_id": "401910193",
+   "espn_game_id": "401910193",
+   "starts_at": "2026-12-27T01:00Z",
+   "home": {
+    "name": "Dallas Mavericks",
+    "code": "DAL"
+   },
+   "away": {
+    "name": "Phoenix Suns",
+    "code": "PHX"
+   },
+   "projection": {
+    "home_score": 113.7,
+    "away_score": 112.7
+   },
+   "win_probability": {
+    "home": 0.5304,
+    "away": 0.4696
+   },
+   "pick": {
+    "market": "moneyline",
+    "side": "home",
+    "label": "Dallas Mavericks ML"
+   },
+   "data_warning": "Naji Marshall está en duda (probable)",
+   "spread": {
+    "home": -2.0,
+    "away": 2.0
+   },
+   "total_points": 226.4,
+   "season": 2027,
+   "intervals_80": {
+    "home_margin": [
+     -17.0,
+     19.0
+    ],
+    "total": [
+     201.0,
+     253.0
+    ]
+   },
+   "game_warnings": [
+    "Naji Marshall está en duda (probable)",
+    "Collin Gillespie está en duda (questionable)"
+   ],
+   "warnings": [],
+   "key_factors": [
+    {
+     "label": "Los 4 modelos",
+     "favors": "home",
+     "detail": "4 de 4 modelos ven ganar a DAL. Margen de DAL: jugadores +0.1, Elo +3.8, equipo +2.8, cuatro factores +4.1.",
+     "supports_pick": true
+    },
+    {
+     "label": "Localía",
+     "favors": "home",
+     "detail": "Jugar en casa vale 1.6 puntos para DAL.",
+     "supports_pick": true
+    },
+    {
+     "label": "Rotación",
+     "favors": "away",
+     "detail": "Con los minutos proyectados, la rotación de PHX vale 1.5 puntos más por partido.",
+     "supports_pick": false
+    },
+    {
+     "label": "Bajas de DAL",
+     "favors": "away",
+     "detail": "Sin Kyrie Irving, Dereck Lively II, P.J. Washington: DAL pierde 5.0 puntos.",
+     "supports_pick": false
     }
    ]
   }
