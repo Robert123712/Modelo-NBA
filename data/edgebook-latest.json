@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-27T05:55:00.000713Z",
+ "generated_at": "2026-12-27T06:10:00.000562Z",
  "date_local": "2026-12-27",
  "games": [
   {
@@ -785,24 +785,24 @@
     "code": "PHI"
    },
    "projection": {
-    "home_score": 106.5,
-    "away_score": 113.6
+    "home_score": 107.8,
+    "away_score": 114.4
    },
    "win_probability": {
-    "home": 0.3041,
-    "away": 0.6959
+    "home": 0.3146,
+    "away": 0.6854
    },
    "pick": {
     "market": "moneyline",
     "side": "away",
     "label": "Philadelphia 76ers ML"
    },
-   "data_warning": "Joel Embiid está en duda (doubtful)",
+   "data_warning": "Darius Garland está en duda (day-to-day)",
    "spread": {
     "home": 7.0,
     "away": -7.0
    },
-   "total_points": 220.1,
+   "total_points": 222.2,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
@@ -810,11 +810,12 @@
      11.0
     ],
     "total": [
-     194.0,
-     246.0
+     197.0,
+     248.0
     ]
    },
    "game_warnings": [
+    "Darius Garland está en duda (day-to-day)",
     "Joel Embiid está en duda (doubtful)"
    ],
    "warnings": [],
@@ -822,13 +823,13 @@
     {
      "label": "Los 4 modelos",
      "favors": "away",
-     "detail": "3 de 4 modelos ven ganar a PHI. Margen de PHI: jugadores +7.1, Elo +4.4, equipo +2.1, cuatro factores -0.2.",
+     "detail": "3 de 4 modelos ven ganar a PHI. Margen de PHI: jugadores +6.7, Elo +4.4, equipo +2.1, cuatro factores -0.2.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "away",
-     "detail": "Con los minutos proyectados, la rotación de PHI vale 6.8 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de PHI vale 6.4 puntos más por partido.",
      "supports_pick": true
     },
     {
