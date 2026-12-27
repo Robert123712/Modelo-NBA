@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-27T15:20:00.000581Z",
+ "generated_at": "2026-12-27T16:50:00.000560Z",
  "date_local": "2026-12-27",
  "games": [
   {
@@ -328,51 +328,48 @@
     "code": "MIL"
    },
    "projection": {
-    "home_score": 117.3,
-    "away_score": 107.8
+    "home_score": 116.5,
+    "away_score": 108.1
    },
    "win_probability": {
-    "home": 0.7518,
-    "away": 0.2482
+    "home": 0.728,
+    "away": 0.272
    },
    "pick": {
     "market": "moneyline",
     "side": "home",
     "label": "Orlando Magic ML"
    },
-   "data_warning": "Kevin Porter Jr. está en duda (day-to-day)",
+   "data_warning": null,
    "spread": {
-    "home": -9.0,
-    "away": 9.0
+    "home": -8.0,
+    "away": 8.0
    },
-   "total_points": 225.1,
+   "total_points": 224.7,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
-     -9.0,
-     27.0
+     -10.0,
+     26.0
     ],
     "total": [
      199.0,
      251.0
     ]
    },
-   "game_warnings": [
-    "Kevin Porter Jr. está en duda (day-to-day)",
-    "Kel'el Ware está en duda (questionable)"
-   ],
+   "game_warnings": [],
    "warnings": [],
    "key_factors": [
     {
      "label": "Los 4 modelos",
      "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a ORL. Margen de ORL: jugadores +9.4, Elo +10.4, equipo +9.0, cuatro factores +9.4.",
+     "detail": "4 de 4 modelos ven ganar a ORL. Margen de ORL: jugadores +8.3, Elo +10.4, equipo +9.0, cuatro factores +9.4.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "home",
-     "detail": "Con los minutos proyectados, la rotación de ORL vale 9.7 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de ORL vale 8.7 puntos más por partido.",
      "supports_pick": true
     },
     {
@@ -390,7 +387,7 @@
     {
      "label": "Bajas de ORL",
      "favors": "away",
-     "detail": "Sin Paolo Banchero, Goga Bitadze, Franz Wagner: ORL pierde 0.6 puntos.",
+     "detail": "Sin Paolo Banchero, Goga Bitadze, Franz Wagner: ORL pierde 1.7 puntos.",
      "supports_pick": false
     }
    ]
@@ -560,50 +557,48 @@
     "code": "ATL"
    },
    "projection": {
-    "home_score": 114.6,
-    "away_score": 104.7
+    "home_score": 114.0,
+    "away_score": 102.7
    },
    "win_probability": {
-    "home": 0.7667,
-    "away": 0.2333
+    "home": 0.7963,
+    "away": 0.2037
    },
    "pick": {
     "market": "moneyline",
     "side": "home",
     "label": "San Antonio Spurs ML"
    },
-   "data_warning": "Victor Wembanyama está en duda (doubtful)",
+   "data_warning": null,
    "spread": {
-    "home": -10.0,
-    "away": 10.0
+    "home": -11.0,
+    "away": 11.0
    },
-   "total_points": 219.2,
+   "total_points": 216.7,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
-     -8.0,
-     27.0
+     -7.0,
+     29.0
     ],
     "total": [
-     194.0,
-     245.0
+     191.0,
+     242.0
     ]
    },
-   "game_warnings": [
-    "Victor Wembanyama está en duda (doubtful)"
-   ],
+   "game_warnings": [],
    "warnings": [],
    "key_factors": [
     {
      "label": "Los 4 modelos",
      "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a SA. Margen de SA: jugadores +9.9, Elo +7.3, equipo +6.1, cuatro factores +6.3.",
+     "detail": "4 de 4 modelos ven ganar a SA. Margen de SA: jugadores +11.2, Elo +7.3, equipo +6.1, cuatro factores +6.3.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "home",
-     "detail": "Con los minutos proyectados, la rotación de SA vale 6.3 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de SA vale 7.6 puntos más por partido.",
      "supports_pick": true
     },
     {
@@ -617,12 +612,6 @@
      "favors": "home",
      "detail": "ATL juega su segundo partido en dos noches: 2.0 puntos.",
      "supports_pick": true
-    },
-    {
-     "label": "Bajas de SA",
-     "favors": "away",
-     "detail": "Sin De'Aaron Fox, Keldon Johnson: SA pierde 1.2 puntos.",
-     "supports_pick": false
     }
    ]
   },
@@ -712,37 +701,36 @@
     "code": "MIN"
    },
    "projection": {
-    "home_score": 110.3,
+    "home_score": 110.6,
     "away_score": 113.8
    },
    "win_probability": {
-    "home": 0.3993,
-    "away": 0.6007
+    "home": 0.4091,
+    "away": 0.5909
    },
    "pick": {
     "market": "moneyline",
     "side": "away",
     "label": "Minnesota Timberwolves ML"
    },
-   "data_warning": "Stephen Curry está en duda (probable)",
+   "data_warning": "Jonathan Kuminga está en duda (questionable)",
    "spread": {
     "home": 4.0,
     "away": -4.0
    },
-   "total_points": 224.1,
+   "total_points": 224.4,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
-     -22.0,
-     14.0
+     -21.0,
+     15.0
     ],
     "total": [
      198.0,
-     250.0
+     251.0
     ]
    },
    "game_warnings": [
-    "Stephen Curry está en duda (probable)",
     "Jonathan Kuminga está en duda (questionable)"
    ],
    "warnings": [],
@@ -750,19 +738,19 @@
     {
      "label": "Los 4 modelos",
      "favors": "away",
-     "detail": "4 de 4 modelos ven ganar a MIN. Margen de MIN: jugadores +3.6, Elo +3.0, equipo +3.2, cuatro factores +3.7.",
+     "detail": "4 de 4 modelos ven ganar a MIN. Margen de MIN: jugadores +3.3, Elo +3.0, equipo +3.2, cuatro factores +3.7.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "away",
-     "detail": "Con los minutos proyectados, la rotación de MIN vale 5.3 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de MIN vale 4.9 puntos más por partido.",
      "supports_pick": true
     },
     {
      "label": "Bajas de GS",
      "favors": "away",
-     "detail": "Sin Jimmy Butler III, De'Anthony Melton, Moses Moody: GS pierde 4.5 puntos.",
+     "detail": "Sin Jimmy Butler III, De'Anthony Melton, Moses Moody: GS pierde 4.2 puntos.",
      "supports_pick": true
     },
     {
