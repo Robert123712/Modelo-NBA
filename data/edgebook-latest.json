@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-27T05:45:00.000622Z",
+ "generated_at": "2026-12-27T05:55:00.000713Z",
  "date_local": "2026-12-27",
  "games": [
   {
@@ -19,11 +19,11 @@
    },
    "projection": {
     "home_score": 120.2,
-    "away_score": 103.0
+    "away_score": 102.9
    },
    "win_probability": {
-    "home": 0.8927,
-    "away": 0.1073
+    "home": 0.8925,
+    "away": 0.1075
    },
    "pick": {
     "market": "moneyline",
@@ -35,7 +35,7 @@
     "home": -17.0,
     "away": 17.0
    },
-   "total_points": 223.2,
+   "total_points": 223.1,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
@@ -44,7 +44,7 @@
     ],
     "total": [
      198.0,
-     249.0
+     248.0
     ]
    },
    "game_warnings": [
@@ -61,7 +61,7 @@
     {
      "label": "Rotación",
      "favors": "home",
-     "detail": "Con los minutos proyectados, la rotación de HOU vale 15.5 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de HOU vale 15.6 puntos más por partido.",
      "supports_pick": true
     },
     {
@@ -95,8 +95,8 @@
     "away_score": 109.9
    },
    "win_probability": {
-    "home": 0.8153,
-    "away": 0.1847
+    "home": 0.8155,
+    "away": 0.1845
    },
    "pick": {
     "market": "moneyline",
@@ -108,7 +108,7 @@
     "home": -12.0,
     "away": 12.0
    },
-   "total_points": 232.2,
+   "total_points": 232.3,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
@@ -135,13 +135,13 @@
     {
      "label": "Rotación",
      "favors": "home",
-     "detail": "Con los minutos proyectados, la rotación de CLE vale 8.6 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de CLE vale 8.7 puntos más por partido.",
      "supports_pick": true
     },
     {
      "label": "Localía",
      "favors": "home",
-     "detail": "Jugar en casa vale 1.7 puntos para CLE.",
+     "detail": "Jugar en casa vale 1.6 puntos para CLE.",
      "supports_pick": true
     },
     {
@@ -175,8 +175,8 @@
     "away_score": 107.8
    },
    "win_probability": {
-    "home": 0.6512,
-    "away": 0.3488
+    "home": 0.6518,
+    "away": 0.3482
    },
    "pick": {
     "market": "moneyline",
@@ -188,7 +188,7 @@
     "home": -6.0,
     "away": 6.0
    },
-   "total_points": 221.1,
+   "total_points": 221.0,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
@@ -196,7 +196,7 @@
      23.0
     ],
     "total": [
-     196.0,
+     195.0,
      247.0
     ]
    },
@@ -256,8 +256,8 @@
     "away_score": 102.9
    },
    "win_probability": {
-    "home": 0.7994,
-    "away": 0.2006
+    "home": 0.7993,
+    "away": 0.2007
    },
    "pick": {
     "market": "moneyline",
@@ -287,7 +287,7 @@
     {
      "label": "Los 4 modelos",
      "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a NY. Margen de NY: jugadores +11.5, Elo +7.2, equipo +8.3, cuatro factores +10.2.",
+     "detail": "4 de 4 modelos ven ganar a NY. Margen de NY: jugadores +11.5, Elo +7.2, equipo +8.2, cuatro factores +10.2.",
      "supports_pick": true
     },
     {
@@ -333,8 +333,8 @@
     "away_score": 107.8
    },
    "win_probability": {
-    "home": 0.7523,
-    "away": 0.2477
+    "home": 0.7519,
+    "away": 0.2481
    },
    "pick": {
     "market": "moneyline",
@@ -367,7 +367,7 @@
     {
      "label": "Los 4 modelos",
      "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a ORL. Margen de ORL: jugadores +9.4, Elo +10.4, equipo +9.1, cuatro factores +9.4.",
+     "detail": "4 de 4 modelos ven ganar a ORL. Margen de ORL: jugadores +9.4, Elo +10.4, equipo +9.0, cuatro factores +9.4.",
      "supports_pick": true
     },
     {
@@ -413,8 +413,8 @@
     "away_score": 118.8
    },
    "win_probability": {
-    "home": 0.4458,
-    "away": 0.5542
+    "home": 0.4464,
+    "away": 0.5536
    },
    "pick": {
     "market": "moneyline",
@@ -444,13 +444,13 @@
     {
      "label": "Los 4 modelos",
      "favors": "away",
-     "detail": "4 de 4 modelos ven ganar a UTAH. Margen de UTAH: jugadores +1.3, Elo +1.4, equipo +3.2, cuatro factores +0.1.",
+     "detail": "4 de 4 modelos ven ganar a UTAH. Margen de UTAH: jugadores +1.3, Elo +1.4, equipo +3.2, cuatro factores +0.2.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "away",
-     "detail": "Con los minutos proyectados, la rotación de UTAH vale 5.1 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de UTAH vale 5.0 puntos más por partido.",
      "supports_pick": true
     },
     {
@@ -490,8 +490,8 @@
     "away_score": 104.9
    },
    "win_probability": {
-    "home": 0.7177,
-    "away": 0.2823
+    "home": 0.7188,
+    "away": 0.2812
    },
    "pick": {
     "market": "moneyline",
@@ -523,13 +523,13 @@
     {
      "label": "Los 4 modelos",
      "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a DET. Margen de DET: jugadores +7.8, Elo +4.9, equipo +3.7, cuatro factores +3.9.",
+     "detail": "4 de 4 modelos ven ganar a DET. Margen de DET: jugadores +7.8, Elo +4.9, equipo +3.6, cuatro factores +3.9.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "home",
-     "detail": "Con los minutos proyectados, la rotación de DET vale 6.1 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de DET vale 6.2 puntos más por partido.",
      "supports_pick": true
     },
     {
@@ -560,11 +560,11 @@
    },
    "projection": {
     "home_score": 114.6,
-    "away_score": 104.7
+    "away_score": 104.6
    },
    "win_probability": {
-    "home": 0.7671,
-    "away": 0.2329
+    "home": 0.7669,
+    "away": 0.2331
    },
    "pick": {
     "market": "moneyline",
@@ -576,7 +576,7 @@
     "home": -10.0,
     "away": 10.0
    },
-   "total_points": 219.3,
+   "total_points": 219.2,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
@@ -639,11 +639,11 @@
    },
    "projection": {
     "home_score": 119.5,
-    "away_score": 114.6
+    "away_score": 114.5
    },
    "win_probability": {
-    "home": 0.638,
-    "away": 0.362
+    "home": 0.6401,
+    "away": 0.3599
    },
    "pick": {
     "market": "moneyline",
@@ -655,7 +655,7 @@
     "home": -5.0,
     "away": 5.0
    },
-   "total_points": 234.0,
+   "total_points": 234.1,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
@@ -663,7 +663,7 @@
      23.0
     ],
     "total": [
-     208.9,
+     209.0,
      260.0
     ]
    },
@@ -675,13 +675,13 @@
     {
      "label": "Los 4 modelos",
      "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a DEN. Margen de DEN: jugadores +5.4, Elo +4.0, equipo +3.7, cuatro factores +3.9.",
+     "detail": "4 de 4 modelos ven ganar a DEN. Margen de DEN: jugadores +5.6, Elo +4.0, equipo +3.7, cuatro factores +3.9.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "home",
-     "detail": "Con los minutos proyectados, la rotación de DEN vale 1.8 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de DEN vale 1.9 puntos más por partido.",
      "supports_pick": true
     },
     {
@@ -715,8 +715,8 @@
     "away_score": 113.8
    },
    "win_probability": {
-    "home": 0.3996,
-    "away": 0.6004
+    "home": 0.3995,
+    "away": 0.6005
    },
    "pick": {
     "market": "moneyline",
@@ -728,7 +728,7 @@
     "home": 4.0,
     "away": -4.0
    },
-   "total_points": 224.2,
+   "total_points": 224.1,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
@@ -785,12 +785,12 @@
     "code": "PHI"
    },
    "projection": {
-    "home_score": 107.8,
-    "away_score": 112.3
+    "home_score": 106.5,
+    "away_score": 113.6
    },
    "win_probability": {
-    "home": 0.3705,
-    "away": 0.6295
+    "home": 0.3041,
+    "away": 0.6959
    },
    "pick": {
     "market": "moneyline",
@@ -799,15 +799,15 @@
    },
    "data_warning": "Joel Embiid está en duda (doubtful)",
    "spread": {
-    "home": 5.0,
-    "away": -5.0
+    "home": 7.0,
+    "away": -7.0
    },
    "total_points": 220.1,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
-     -22.0,
-     13.0
+     -25.0,
+     11.0
     ],
     "total": [
      194.0,
@@ -822,13 +822,13 @@
     {
      "label": "Los 4 modelos",
      "favors": "away",
-     "detail": "3 de 4 modelos ven ganar a PHI. Margen de PHI: jugadores +6.1, Elo +3.9, equipo +1.5, cuatro factores -0.4.",
+     "detail": "3 de 4 modelos ven ganar a PHI. Margen de PHI: jugadores +7.1, Elo +4.4, equipo +2.1, cuatro factores -0.2.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "away",
-     "detail": "Con los minutos proyectados, la rotación de PHI vale 5.8 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de PHI vale 6.8 puntos más por partido.",
      "supports_pick": true
     },
     {
@@ -858,12 +858,12 @@
     "code": "MEM"
    },
    "projection": {
-    "home_score": 113.7,
-    "away_score": 111.2
+    "home_score": 113.6,
+    "away_score": 111.5
    },
    "win_probability": {
-    "home": 0.5682,
-    "away": 0.4318
+    "home": 0.5565,
+    "away": 0.4435
    },
    "pick": {
     "market": "moneyline",
@@ -875,11 +875,11 @@
     "home": -3.0,
     "away": 3.0
    },
-   "total_points": 224.9,
+   "total_points": 225.1,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
-     -15.0,
+     -16.0,
      20.0
     ],
     "total": [
@@ -895,7 +895,7 @@
     {
      "label": "Los 4 modelos",
      "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a LAL. Margen de LAL: jugadores +2.6, Elo +3.5, equipo +1.1, cuatro factores +5.2.",
+     "detail": "4 de 4 modelos ven ganar a LAL. Margen de LAL: jugadores +2.1, Elo +3.0, equipo +0.7, cuatro factores +4.9.",
      "supports_pick": true
     },
     {
@@ -913,7 +913,7 @@
     {
      "label": "Rotación",
      "favors": "away",
-     "detail": "Con los minutos proyectados, la rotación de MEM vale 1.0 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de MEM vale 1.5 puntos más por partido.",
      "supports_pick": false
     }
    ]
