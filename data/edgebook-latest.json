@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-27T19:40:47.719010Z",
+ "generated_at": "2026-12-27T20:05:00.000597Z",
  "date_local": "2026-12-27",
  "games": [
   {
@@ -620,12 +620,12 @@
     "code": "IND"
    },
    "projection": {
-    "home_score": 119.5,
-    "away_score": 114.6
+    "home_score": 119.9,
+    "away_score": 113.1
    },
    "win_probability": {
-    "home": 0.6401,
-    "away": 0.3599
+    "home": 0.6867,
+    "away": 0.3133
    },
    "pick": {
     "market": "moneyline",
@@ -634,36 +634,38 @@
    },
    "data_warning": "Rui Hachimura está en duda (doubtful)",
    "spread": {
-    "home": -5.0,
-    "away": 5.0
+    "home": -7.0,
+    "away": 7.0
    },
-   "total_points": 234.1,
+   "total_points": 233.0,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
-     -13.0,
-     23.0
+     -11.0,
+     25.0
     ],
     "total": [
-     209.0,
-     260.0
+     207.0,
+     259.0
     ]
    },
    "game_warnings": [
-    "Rui Hachimura está en duda (doubtful)"
+    "Rui Hachimura está en duda (doubtful)",
+    "Johnny Furphy está en duda (questionable)",
+    "T.J. McConnell está en duda (questionable)"
    ],
    "warnings": [],
    "key_factors": [
     {
      "label": "Los 4 modelos",
      "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a DEN. Margen de DEN: jugadores +5.6, Elo +4.0, equipo +3.7, cuatro factores +3.9.",
+     "detail": "4 de 4 modelos ven ganar a DEN. Margen de DEN: jugadores +8.2, Elo +4.0, equipo +3.7, cuatro factores +3.9.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "home",
-     "detail": "Con los minutos proyectados, la rotación de DEN vale 1.9 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de DEN vale 4.6 puntos más por partido.",
      "supports_pick": true
     },
     {
@@ -676,6 +678,12 @@
      "label": "Descanso",
      "favors": "home",
      "detail": "IND juega su segundo partido en dos noches: 2.0 puntos.",
+     "supports_pick": true
+    },
+    {
+     "label": "Bajas de IND",
+     "favors": "home",
+     "detail": "Sin Tyrese Haliburton, Quenton Jackson, Aaron Nesmith: IND pierde 3.0 puntos.",
      "supports_pick": true
     }
    ]
@@ -693,56 +701,56 @@
     "code": "MIN"
    },
    "projection": {
-    "home_score": 110.6,
-    "away_score": 113.8
+    "home_score": 109.7,
+    "away_score": 113.3
    },
    "win_probability": {
-    "home": 0.4076,
-    "away": 0.5924
+    "home": 0.3992,
+    "away": 0.6008
    },
    "pick": {
     "market": "moneyline",
     "side": "away",
     "label": "Minnesota Timberwolves ML"
    },
-   "data_warning": "Jonathan Kuminga está en duda (questionable)",
+   "data_warning": "Stephen Curry está en duda (probable)",
    "spread": {
     "home": 4.0,
     "away": -4.0
    },
-   "total_points": 224.4,
+   "total_points": 223.1,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
-     -21.0,
-     15.0
+     -22.0,
+     14.0
     ],
     "total": [
-     198.0,
-     251.0
+     197.0,
+     249.0
     ]
    },
    "game_warnings": [
-    "Jonathan Kuminga está en duda (questionable)"
+    "Stephen Curry está en duda (probable)"
    ],
    "warnings": [],
    "key_factors": [
     {
      "label": "Los 4 modelos",
      "favors": "away",
-     "detail": "4 de 4 modelos ven ganar a MIN. Margen de MIN: jugadores +3.3, Elo +3.0, equipo +3.2, cuatro factores +3.7.",
+     "detail": "4 de 4 modelos ven ganar a MIN. Margen de MIN: jugadores +3.7, Elo +3.0, equipo +3.2, cuatro factores +3.7.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "away",
-     "detail": "Con los minutos proyectados, la rotación de MIN vale 5.0 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de MIN vale 5.3 puntos más por partido.",
      "supports_pick": true
     },
     {
      "label": "Bajas de GS",
      "favors": "away",
-     "detail": "Sin Jimmy Butler III, De'Anthony Melton, Moses Moody: GS pierde 4.2 puntos.",
+     "detail": "Sin Jimmy Butler III, De'Anthony Melton, Moses Moody: GS pierde 4.6 puntos.",
      "supports_pick": true
     },
     {
