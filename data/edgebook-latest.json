@@ -2,80 +2,9 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-27T00:05:00.000538Z",
+ "generated_at": "2026-12-27T00:15:00.000522Z",
  "date_local": "2026-12-26",
  "games": [
-  {
-   "league_game_id": "401910191",
-   "espn_game_id": "401910191",
-   "starts_at": "2026-12-27T00:00Z",
-   "home": {
-    "name": "Orlando Magic",
-    "code": "ORL"
-   },
-   "away": {
-    "name": "Toronto Raptors",
-    "code": "TOR"
-   },
-   "projection": {
-    "home_score": 109.1,
-    "away_score": 106.2
-   },
-   "win_probability": {
-    "home": 0.5831,
-    "away": 0.4169
-   },
-   "pick": {
-    "market": "moneyline",
-    "side": "home",
-    "label": "Orlando Magic ML"
-   },
-   "data_warning": null,
-   "spread": {
-    "home": -3.0,
-    "away": 3.0
-   },
-   "total_points": 215.4,
-   "season": 2027,
-   "intervals_80": {
-    "home_margin": [
-     -15.0,
-     21.0
-    ],
-    "total": [
-     190.0,
-     241.0
-    ]
-   },
-   "game_warnings": [],
-   "warnings": [],
-   "key_factors": [
-    {
-     "label": "Los 4 modelos",
-     "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a ORL. Margen de ORL: jugadores +3.2, Elo +4.4, equipo +1.8, cuatro factores +1.9.",
-     "supports_pick": true
-    },
-    {
-     "label": "Rotación",
-     "favors": "home",
-     "detail": "Con los minutos proyectados, la rotación de ORL vale 1.7 puntos más por partido.",
-     "supports_pick": true
-    },
-    {
-     "label": "Localía",
-     "favors": "home",
-     "detail": "Jugar en casa vale 1.6 puntos para ORL.",
-     "supports_pick": true
-    },
-    {
-     "label": "Bajas de TOR",
-     "favors": "home",
-     "detail": "Sin Scottie Barnes, Jamison Battle, Kawhi Leonard: TOR pierde 2.8 puntos.",
-     "supports_pick": true
-    }
-   ]
-  },
   {
    "league_game_id": "401910192",
    "espn_game_id": "401910192",
@@ -571,6 +500,80 @@
      "label": "Bajas de NO",
      "favors": "home",
      "detail": "Sin Jaron Pierre Jr.: NO pierde 2.6 puntos.",
+     "supports_pick": true
+    }
+   ]
+  },
+  {
+   "league_game_id": "401910191",
+   "espn_game_id": "401910191",
+   "starts_at": "2026-12-27T00:00Z",
+   "home": {
+    "name": "Orlando Magic",
+    "code": "ORL"
+   },
+   "away": {
+    "name": "Toronto Raptors",
+    "code": "TOR"
+   },
+   "projection": {
+    "home_score": 109.5,
+    "away_score": 106.2
+   },
+   "win_probability": {
+    "home": 0.5923,
+    "away": 0.4077
+   },
+   "pick": {
+    "market": "moneyline",
+    "side": "home",
+    "label": "Orlando Magic ML"
+   },
+   "data_warning": "Jamison Battle está en duda (questionable)",
+   "spread": {
+    "home": -4.0,
+    "away": 4.0
+   },
+   "total_points": 215.7,
+   "season": 2027,
+   "intervals_80": {
+    "home_margin": [
+     -15.0,
+     21.0
+    ],
+    "total": [
+     190.0,
+     242.0
+    ]
+   },
+   "game_warnings": [
+    "Jamison Battle está en duda (questionable)",
+    "Jakob Poeltl está en duda (questionable)"
+   ],
+   "warnings": [],
+   "key_factors": [
+    {
+     "label": "Los 4 modelos",
+     "favors": "home",
+     "detail": "4 de 4 modelos ven ganar a ORL. Margen de ORL: jugadores +3.7, Elo +4.4, equipo +1.8, cuatro factores +1.9.",
+     "supports_pick": true
+    },
+    {
+     "label": "Rotación",
+     "favors": "home",
+     "detail": "Con los minutos proyectados, la rotación de ORL vale 2.1 puntos más por partido.",
+     "supports_pick": true
+    },
+    {
+     "label": "Localía",
+     "favors": "home",
+     "detail": "Jugar en casa vale 1.6 puntos para ORL.",
+     "supports_pick": true
+    },
+    {
+     "label": "Bajas de TOR",
+     "favors": "home",
+     "detail": "Sin Scottie Barnes, Kawhi Leonard: TOR pierde 3.3 puntos.",
      "supports_pick": true
     }
    ]
