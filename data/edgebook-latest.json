@@ -2,80 +2,9 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-27T20:05:00.000597Z",
+ "generated_at": "2026-12-27T20:45:00.000629Z",
  "date_local": "2026-12-27",
  "games": [
-  {
-   "league_game_id": "401910195",
-   "espn_game_id": "401910195",
-   "starts_at": "2026-12-27T20:30Z",
-   "home": {
-    "name": "Houston Rockets",
-    "code": "HOU"
-   },
-   "away": {
-    "name": "Oklahoma City Thunder",
-    "code": "OKC"
-   },
-   "projection": {
-    "home_score": 120.2,
-    "away_score": 102.9
-   },
-   "win_probability": {
-    "home": 0.8927,
-    "away": 0.1073
-   },
-   "pick": {
-    "market": "moneyline",
-    "side": "home",
-    "label": "Houston Rockets ML"
-   },
-   "data_warning": null,
-   "spread": {
-    "home": -17.0,
-    "away": 17.0
-   },
-   "total_points": 223.0,
-   "season": 2027,
-   "intervals_80": {
-    "home_margin": [
-     -1.0,
-     35.0
-    ],
-    "total": [
-     198.0,
-     248.0
-    ]
-   },
-   "game_warnings": [],
-   "warnings": [],
-   "key_factors": [
-    {
-     "label": "Los 4 modelos",
-     "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a HOU. Margen de HOU: jugadores +17.2, Elo +5.7, equipo +4.2, cuatro factores +3.5.",
-     "supports_pick": true
-    },
-    {
-     "label": "Rotación",
-     "favors": "home",
-     "detail": "Con los minutos proyectados, la rotación de HOU vale 15.6 puntos más por partido.",
-     "supports_pick": true
-    },
-    {
-     "label": "Localía",
-     "favors": "home",
-     "detail": "Jugar en casa vale 1.6 puntos para HOU.",
-     "supports_pick": true
-    },
-    {
-     "label": "Bajas de OKC",
-     "favors": "home",
-     "detail": "Sin Alex Caruso, Shai Gilgeous-Alexander, Isaiah Hartenstein: OKC pierde 15.6 puntos.",
-     "supports_pick": true
-    }
-   ]
-  },
   {
    "league_game_id": "401910196",
    "espn_game_id": "401910196",
@@ -905,6 +834,79 @@
      "favors": "away",
      "detail": "Con los minutos proyectados, la rotación de MEM vale 1.5 puntos más por partido.",
      "supports_pick": false
+    }
+   ]
+  },
+  {
+   "league_game_id": "401910195",
+   "espn_game_id": "401910195",
+   "starts_at": "2026-12-27T20:30Z",
+   "home": {
+    "name": "Houston Rockets",
+    "code": "HOU"
+   },
+   "away": {
+    "name": "Oklahoma City Thunder",
+    "code": "OKC"
+   },
+   "projection": {
+    "home_score": 120.2,
+    "away_score": 102.9
+   },
+   "win_probability": {
+    "home": 0.8927,
+    "away": 0.1073
+   },
+   "pick": {
+    "market": "moneyline",
+    "side": "home",
+    "label": "Houston Rockets ML"
+   },
+   "data_warning": "Jabari Smith Jr. está en duda (probable)",
+   "spread": {
+    "home": -17.0,
+    "away": 17.0
+   },
+   "total_points": 223.1,
+   "season": 2027,
+   "intervals_80": {
+    "home_margin": [
+     -1.0,
+     35.0
+    ],
+    "total": [
+     198.0,
+     248.0
+    ]
+   },
+   "game_warnings": [
+    "Jabari Smith Jr. está en duda (probable)"
+   ],
+   "warnings": [],
+   "key_factors": [
+    {
+     "label": "Los 4 modelos",
+     "favors": "home",
+     "detail": "4 de 4 modelos ven ganar a HOU. Margen de HOU: jugadores +17.2, Elo +5.7, equipo +4.2, cuatro factores +3.5.",
+     "supports_pick": true
+    },
+    {
+     "label": "Rotación",
+     "favors": "home",
+     "detail": "Con los minutos proyectados, la rotación de HOU vale 15.6 puntos más por partido.",
+     "supports_pick": true
+    },
+    {
+     "label": "Localía",
+     "favors": "home",
+     "detail": "Jugar en casa vale 1.6 puntos para HOU.",
+     "supports_pick": true
+    },
+    {
+     "label": "Bajas de OKC",
+     "favors": "home",
+     "detail": "Sin Alex Caruso, Shai Gilgeous-Alexander, Isaiah Hartenstein: OKC pierde 15.6 puntos.",
+     "supports_pick": true
     }
    ]
   }
