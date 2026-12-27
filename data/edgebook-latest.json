@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-27T18:20:00.000559Z",
+ "generated_at": "2026-12-27T19:05:00.000528Z",
  "date_local": "2026-12-27",
  "games": [
   {
@@ -30,12 +30,12 @@
     "side": "home",
     "label": "Houston Rockets ML"
    },
-   "data_warning": "Jabari Smith Jr. está en duda (probable)",
+   "data_warning": null,
    "spread": {
     "home": -17.0,
     "away": 17.0
    },
-   "total_points": 223.1,
+   "total_points": 223.0,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
@@ -47,9 +47,7 @@
      248.0
     ]
    },
-   "game_warnings": [
-    "Jabari Smith Jr. está en duda (probable)"
-   ],
+   "game_warnings": [],
    "warnings": [],
    "key_factors": [
     {
@@ -474,12 +472,12 @@
     "code": "POR"
    },
    "projection": {
-    "home_score": 113.4,
-    "away_score": 104.0
+    "home_score": 113.1,
+    "away_score": 104.1
    },
    "win_probability": {
-    "home": 0.7508,
-    "away": 0.2492
+    "home": 0.7415,
+    "away": 0.2585
    },
    "pick": {
     "market": "moneyline",
@@ -491,7 +489,7 @@
     "home": -9.0,
     "away": 9.0
    },
-   "total_points": 217.4,
+   "total_points": 217.2,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
@@ -509,13 +507,13 @@
     {
      "label": "Los 4 modelos",
      "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a DET. Margen de DET: jugadores +9.2, Elo +4.9, equipo +3.6, cuatro factores +3.9.",
+     "detail": "4 de 4 modelos ven ganar a DET. Margen de DET: jugadores +8.8, Elo +4.9, equipo +3.6, cuatro factores +3.9.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "home",
-     "detail": "Con los minutos proyectados, la rotación de DET vale 7.6 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de DET vale 7.2 puntos más por partido.",
      "supports_pick": true
     },
     {
@@ -527,7 +525,7 @@
     {
      "label": "Bajas de POR",
      "favors": "home",
-     "detail": "Sin Vit Krejci, Damian Lillard, Shaedon Sharpe: POR pierde 3.5 puntos.",
+     "detail": "Sin Vit Krejci, Damian Lillard, Shaedon Sharpe: POR pierde 3.0 puntos.",
      "supports_pick": true
     }
    ]
@@ -545,12 +543,12 @@
     "code": "ATL"
    },
    "projection": {
-    "home_score": 114.6,
-    "away_score": 105.6
+    "home_score": 113.9,
+    "away_score": 105.7
    },
    "win_probability": {
-    "home": 0.7458,
-    "away": 0.2542
+    "home": 0.7264,
+    "away": 0.2736
    },
    "pick": {
     "market": "moneyline",
@@ -559,19 +557,19 @@
    },
    "data_warning": null,
    "spread": {
-    "home": -9.0,
-    "away": 9.0
+    "home": -8.0,
+    "away": 8.0
    },
-   "total_points": 220.2,
+   "total_points": 219.7,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
-     -9.0,
-     27.0
+     -10.0,
+     26.0
     ],
     "total": [
-     195.0,
-     246.0
+     194.0,
+     245.0
     ]
    },
    "game_warnings": [],
@@ -580,13 +578,13 @@
     {
      "label": "Los 4 modelos",
      "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a SA. Margen de SA: jugadores +9.0, Elo +7.3, equipo +6.1, cuatro factores +6.3.",
+     "detail": "4 de 4 modelos ven ganar a SA. Margen de SA: jugadores +8.1, Elo +7.3, equipo +6.1, cuatro factores +6.3.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "home",
-     "detail": "Con los minutos proyectados, la rotación de SA vale 5.4 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de SA vale 4.5 puntos más por partido.",
      "supports_pick": true
     },
     {
@@ -604,7 +602,7 @@
     {
      "label": "Bajas de SA",
      "favors": "away",
-     "detail": "Sin De'Aaron Fox, Keldon Johnson, Victor Wembanyama: SA pierde 2.1 puntos.",
+     "detail": "Sin De'Aaron Fox, Keldon Johnson, Victor Wembanyama: SA pierde 2.9 puntos.",
      "supports_pick": false
     }
    ]
@@ -695,37 +693,36 @@
     "code": "MIN"
    },
    "projection": {
-    "home_score": 110.2,
+    "home_score": 110.6,
     "away_score": 113.8
    },
    "win_probability": {
-    "home": 0.3982,
-    "away": 0.6018
+    "home": 0.4076,
+    "away": 0.5924
    },
    "pick": {
     "market": "moneyline",
     "side": "away",
     "label": "Minnesota Timberwolves ML"
    },
-   "data_warning": "Stephen Curry está en duda (probable)",
+   "data_warning": "Jonathan Kuminga está en duda (questionable)",
    "spread": {
     "home": 4.0,
     "away": -4.0
    },
-   "total_points": 224.1,
+   "total_points": 224.4,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
-     -22.0,
-     14.0
+     -21.0,
+     15.0
     ],
     "total": [
      198.0,
-     250.0
+     251.0
     ]
    },
    "game_warnings": [
-    "Stephen Curry está en duda (probable)",
     "Jonathan Kuminga está en duda (questionable)"
    ],
    "warnings": [],
@@ -733,19 +730,19 @@
     {
      "label": "Los 4 modelos",
      "favors": "away",
-     "detail": "4 de 4 modelos ven ganar a MIN. Margen de MIN: jugadores +3.7, Elo +3.0, equipo +3.2, cuatro factores +3.7.",
+     "detail": "4 de 4 modelos ven ganar a MIN. Margen de MIN: jugadores +3.3, Elo +3.0, equipo +3.2, cuatro factores +3.7.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "away",
-     "detail": "Con los minutos proyectados, la rotación de MIN vale 5.3 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de MIN vale 5.0 puntos más por partido.",
      "supports_pick": true
     },
     {
      "label": "Bajas de GS",
      "favors": "away",
-     "detail": "Sin Jimmy Butler III, De'Anthony Melton, Moses Moody: GS pierde 4.6 puntos.",
+     "detail": "Sin Jimmy Butler III, De'Anthony Melton, Moses Moody: GS pierde 4.2 puntos.",
      "supports_pick": true
     },
     {
