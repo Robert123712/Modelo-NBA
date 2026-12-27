@@ -1531,11 +1531,11 @@
   "tardia": false
  },
  "401910196": {
-  "generated_at": "2026-12-27T20:05:00.000597Z",
+  "generated_at": "2026-12-27T20:10:00.000605Z",
   "model_version": "nba-0.7.0",
   "game_id": 401910196,
   "starts_at": "2026-12-27T23:00Z",
-  "minutos_antes": 175.0,
+  "minutos_antes": 170.0,
   "proyeccion": {
    "league_game_id": "401910196",
    "espn_game_id": "401910196",
@@ -3062,11 +3062,11 @@
   "tardia": false
  },
  "401910197": {
-  "generated_at": "2026-12-27T20:05:00.000597Z",
+  "generated_at": "2026-12-27T20:10:00.000605Z",
   "model_version": "nba-0.7.0",
   "game_id": 401910197,
   "starts_at": "2026-12-27T23:00Z",
-  "minutos_antes": 175.0,
+  "minutos_antes": 170.0,
   "proyeccion": {
    "league_game_id": "401910197",
    "espn_game_id": "401910197",
@@ -4597,11 +4597,11 @@
   "tardia": false
  },
  "401910198": {
-  "generated_at": "2026-12-27T20:05:00.000597Z",
+  "generated_at": "2026-12-27T20:10:00.000605Z",
   "model_version": "nba-0.7.0",
   "game_id": 401910198,
   "starts_at": "2026-12-27T23:00Z",
-  "minutos_antes": 175.0,
+  "minutos_antes": 170.0,
   "proyeccion": {
    "league_game_id": "401910198",
    "espn_game_id": "401910198",
@@ -6134,11 +6134,11 @@
   "tardia": false
  },
  "401910199": {
-  "generated_at": "2026-12-27T20:05:00.000597Z",
+  "generated_at": "2026-12-27T20:10:00.000605Z",
   "model_version": "nba-0.7.0",
   "game_id": 401910199,
   "starts_at": "2026-12-27T23:00Z",
-  "minutos_antes": 175.0,
+  "minutos_antes": 170.0,
   "proyeccion": {
    "league_game_id": "401910199",
    "espn_game_id": "401910199",
@@ -7669,11 +7669,11 @@
   "tardia": false
  },
  "401910200": {
-  "generated_at": "2026-12-27T20:05:00.000597Z",
+  "generated_at": "2026-12-27T20:10:00.000605Z",
   "model_version": "nba-0.7.0",
   "game_id": 401910200,
   "starts_at": "2026-12-27T23:00Z",
-  "minutos_antes": 175.0,
+  "minutos_antes": 170.0,
   "proyeccion": {
    "league_game_id": "401910200",
    "espn_game_id": "401910200",
@@ -9204,11 +9204,11 @@
   "tardia": false
  },
  "401910201": {
-  "generated_at": "2026-12-27T20:05:00.000597Z",
+  "generated_at": "2026-12-27T20:10:00.000605Z",
   "model_version": "nba-0.7.0",
   "game_id": 401910201,
   "starts_at": "2026-12-28T00:00Z",
-  "minutos_antes": 235.0,
+  "minutos_antes": 230.0,
   "proyeccion": {
    "league_game_id": "401910201",
    "espn_game_id": "401910201",
@@ -10733,11 +10733,11 @@
   "tardia": false
  },
  "401910202": {
-  "generated_at": "2026-12-27T20:05:00.000597Z",
+  "generated_at": "2026-12-27T20:10:00.000605Z",
   "model_version": "nba-0.7.0",
   "game_id": 401910202,
   "starts_at": "2026-12-28T00:00Z",
-  "minutos_antes": 235.0,
+  "minutos_antes": 230.0,
   "proyeccion": {
    "league_game_id": "401910202",
    "espn_game_id": "401910202",
@@ -12268,11 +12268,11 @@
   "tardia": false
  },
  "401910203": {
-  "generated_at": "2026-12-27T20:05:00.000597Z",
+  "generated_at": "2026-12-27T20:10:00.000605Z",
   "model_version": "nba-0.7.0",
   "game_id": 401910203,
   "starts_at": "2026-12-28T01:00Z",
-  "minutos_antes": 295.0,
+  "minutos_antes": 290.0,
   "proyeccion": {
    "league_game_id": "401910203",
    "espn_game_id": "401910203",
@@ -13319,35 +13319,35 @@
     "a": 4395712,
     "j": "Andrew Nembhard",
     "lado": "away",
-    "min": 35.6,
+    "min": 34.9,
     "s": {
      "puntos": [
-      16.69,
+      16.45,
       8.0,
       26.0
      ],
      "rebotes": [
-      3.6,
+      3.58,
       1.0,
       6.0
      ],
      "asistencias": [
-      8.93,
+      8.88,
       5.0,
       13.0
      ],
      "pra": [
-      29.22,
+      28.9,
       18.0,
       41.0
      ],
      "puntos_rebotes": [
-      20.29,
+      20.02,
       11.0,
-      31.0
+      30.0
      ],
      "puntos_asistencias": [
-      25.62,
+      25.33,
       15.0,
       37.0
      ]
@@ -13360,9 +13360,9 @@
       "assists": 1.04
      },
      "bajas": {
-      "points": 1.356,
+      "points": 1.322,
       "reb": 1.0,
-      "assists": 1.025
+      "assists": 1.028
      },
      "grupo": "G",
      "duda": false
@@ -13380,37 +13380,37 @@
     "a": 4017837,
     "j": "Ivica Zubac",
     "lado": "away",
-    "min": 33.5,
+    "min": 32.8,
     "s": {
      "puntos": [
-      18.03,
+      17.75,
       9.0,
       28.0
      ],
      "rebotes": [
-      12.18,
+      12.01,
       7.0,
       18.0
      ],
      "asistencias": [
-      2.94,
+      2.91,
       1.0,
       5.0
      ],
      "pra": [
-      33.16,
+      32.67,
       21.0,
       46.0
      ],
      "puntos_rebotes": [
-      30.21,
-      19.0,
-      43.0
+      29.76,
+      18.0,
+      42.0
      ],
      "puntos_asistencias": [
-      20.97,
+      20.66,
       11.0,
-      32.0
+      31.0
      ]
     },
     "ctx": {
@@ -13421,9 +13421,9 @@
       "assists": 1.075
      },
      "bajas": {
-      "points": 1.363,
+      "points": 1.329,
       "reb": 1.0,
-      "assists": 1.025
+      "assists": 1.028
      },
      "grupo": "C",
      "duda": false
@@ -13441,50 +13441,50 @@
     "a": 3133603,
     "j": "Kelly Oubre Jr.",
     "lado": "away",
-    "min": 28.8,
+    "min": 30.5,
     "s": {
      "puntos": [
-      16.0,
-      7.0,
+      16.56,
+      8.0,
       26.0
      ],
      "rebotes": [
-      4.89,
+      5.02,
       2.0,
       8.0
      ],
      "asistencias": [
-      1.76,
+      1.81,
       0.0,
       4.0
      ],
      "pra": [
-      22.65,
+      23.4,
       13.0,
       34.0
      ],
      "puntos_rebotes": [
-      20.89,
-      11.0,
+      21.58,
+      12.0,
       32.0
      ],
      "puntos_asistencias": [
-      17.76,
+      18.38,
       9.0,
-      28.0
+      29.0
      ]
     },
     "ctx": {
-     "min_sano": 24.3,
+     "min_sano": 26.4,
      "rival": {
       "points": 1.0,
       "reb": 1.003,
       "assists": 1.04
      },
      "bajas": {
-      "points": 1.383,
+      "points": 1.338,
       "reb": 1.0,
-      "assists": 1.025
+      "assists": 1.028
      },
      "grupo": "G",
      "duda": false
@@ -13502,50 +13502,50 @@
     "a": 4278355,
     "j": "Obi Toppin",
     "lado": "away",
-    "min": 23.4,
+    "min": 25.2,
     "s": {
      "puntos": [
-      15.11,
-      6.0,
+      15.8,
+      7.0,
       25.0
      ],
      "rebotes": [
-      5.04,
+      5.25,
       2.0,
       9.0
      ],
      "asistencias": [
-      2.62,
+      2.75,
       1.0,
       5.0
      ],
      "pra": [
-      22.77,
-      12.0,
-      34.0
+      23.8,
+      13.0,
+      35.0
      ],
      "puntos_rebotes": [
-      20.15,
-      10.0,
-      31.0
+      21.05,
+      11.0,
+      32.0
      ],
      "puntos_asistencias": [
-      17.73,
-      8.0,
-      28.0
+      18.56,
+      9.0,
+      29.0
      ]
     },
     "ctx": {
-     "min_sano": 19.3,
+     "min_sano": 21.4,
      "rival": {
       "points": 1.0,
       "reb": 1.003,
       "assists": 1.064
      },
      "bajas": {
-      "points": 1.417,
+      "points": 1.366,
       "reb": 1.0,
-      "assists": 1.025
+      "assists": 1.028
      },
      "grupo": "F",
      "duda": false
@@ -13563,35 +13563,35 @@
     "a": 4398207,
     "j": "Jalen Slawson",
     "lado": "away",
-    "min": 19.2,
+    "min": 18.8,
     "s": {
      "puntos": [
-      6.73,
+      6.66,
       2.0,
       13.0
      ],
      "rebotes": [
-      4.26,
+      4.23,
       1.0,
-      8.0
+      7.0
      ],
      "asistencias": [
-      2.47,
+      2.48,
       0.0,
       5.0
      ],
      "pra": [
-      13.47,
+      13.37,
       6.0,
       22.0
      ],
      "puntos_rebotes": [
-      11.0,
-      5.0,
+      10.89,
+      4.0,
       18.0
      ],
      "puntos_asistencias": [
-      9.2,
+      9.14,
       3.0,
       16.0
      ]
@@ -13604,9 +13604,9 @@
       "assists": 1.064
      },
      "bajas": {
-      "points": 1.456,
+      "points": 1.42,
       "reb": 1.0,
-      "assists": 1.025
+      "assists": 1.028
      },
      "grupo": "F",
      "duda": false
@@ -13624,35 +13624,35 @@
     "a": 4683935,
     "j": "Blake Wesley",
     "lado": "away",
-    "min": 19.3,
+    "min": 19.0,
     "s": {
      "puntos": [
-      6.51,
+      6.43,
       2.0,
       12.0
      ],
      "rebotes": [
-      2.56,
-      1.0,
+      2.54,
+      0.0,
       5.0
      ],
      "asistencias": [
-      3.46,
+      3.41,
       1.0,
       6.0
      ],
      "pra": [
-      12.53,
+      12.38,
       6.0,
       20.0
      ],
      "puntos_rebotes": [
-      9.07,
+      8.97,
       3.0,
       16.0
      ],
      "puntos_asistencias": [
-      9.97,
+      9.84,
       4.0,
       17.0
      ]
@@ -13665,9 +13665,9 @@
       "assists": 1.04
      },
      "bajas": {
-      "points": 1.465,
+      "points": 1.428,
       "reb": 1.0,
-      "assists": 1.025
+      "assists": 1.028
      },
      "grupo": "G",
      "duda": false
@@ -13685,37 +13685,37 @@
     "a": 2530530,
     "j": "T.J. McConnell",
     "lado": "away",
-    "min": 19.1,
+    "min": 18.7,
     "s": {
      "puntos": [
-      12.15,
+      12.0,
       5.0,
-      21.0
+      20.0
      ],
      "rebotes": [
-      3.07,
+      3.06,
       1.0,
       6.0
      ],
      "asistencias": [
-      6.03,
+      5.97,
       2.0,
       10.0
      ],
      "pra": [
-      21.25,
+      21.03,
       11.0,
       32.0
      ],
      "puntos_rebotes": [
-      15.22,
+      15.06,
       7.0,
-      25.0
+      24.0
      ],
      "puntos_asistencias": [
-      18.18,
+      17.97,
       9.0,
-      29.0
+      28.0
      ]
     },
     "ctx": {
@@ -13726,9 +13726,9 @@
       "assists": 1.04
      },
      "bajas": {
-      "points": 1.469,
+      "points": 1.432,
       "reb": 1.0,
-      "assists": 1.025
+      "assists": 1.028
      },
      "grupo": "G",
      "duda": true
@@ -13746,17 +13746,17 @@
     "a": 5157066,
     "j": "Johnny Furphy",
     "lado": "away",
-    "min": 16.7,
+    "min": 16.4,
     "s": {
      "puntos": [
-      6.91,
+      6.8,
       2.0,
       13.0
      ],
      "rebotes": [
-      4.21,
+      4.17,
       1.0,
-      8.0
+      7.0
      ],
      "asistencias": [
       1.69,
@@ -13764,17 +13764,17 @@
       4.0
      ],
      "pra": [
-      12.81,
+      12.66,
       6.0,
-      21.0
+      20.0
      ],
      "puntos_rebotes": [
-      11.12,
+      10.97,
       5.0,
       18.0
      ],
      "puntos_asistencias": [
-      8.6,
+      8.49,
       3.0,
       15.0
      ]
@@ -13787,9 +13787,9 @@
       "assists": 1.04
      },
      "bajas": {
-      "points": 1.505,
+      "points": 1.467,
       "reb": 1.0,
-      "assists": 1.025
+      "assists": 1.028
      },
      "grupo": "G",
      "duda": true
@@ -13807,11 +13807,11 @@
   "tardia": false
  },
  "401910204": {
-  "generated_at": "2026-12-27T20:05:00.000597Z",
+  "generated_at": "2026-12-27T20:10:00.000605Z",
   "model_version": "nba-0.7.0",
   "game_id": 401910204,
   "starts_at": "2026-12-28T01:30Z",
-  "minutos_antes": 325.0,
+  "minutos_antes": 320.0,
   "proyeccion": {
    "league_game_id": "401910204",
    "espn_game_id": "401910204",
@@ -15338,11 +15338,11 @@
   "tardia": false
  },
  "401910205": {
-  "generated_at": "2026-12-27T20:05:00.000597Z",
+  "generated_at": "2026-12-27T20:10:00.000605Z",
   "model_version": "nba-0.7.0",
   "game_id": 401910205,
   "starts_at": "2026-12-28T02:00Z",
-  "minutos_antes": 355.0,
+  "minutos_antes": 350.0,
   "proyeccion": {
    "league_game_id": "401910205",
    "espn_game_id": "401910205",
@@ -16870,11 +16870,11 @@
   "tardia": false
  },
  "401910206": {
-  "generated_at": "2026-12-27T20:05:00.000597Z",
+  "generated_at": "2026-12-27T20:10:00.000605Z",
   "model_version": "nba-0.7.0",
   "game_id": 401910206,
   "starts_at": "2026-12-28T02:00Z",
-  "minutos_antes": 355.0,
+  "minutos_antes": 350.0,
   "proyeccion": {
    "league_game_id": "401910206",
    "espn_game_id": "401910206",
