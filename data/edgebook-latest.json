@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-27T18:05:00.000550Z",
+ "generated_at": "2026-12-27T18:20:00.000559Z",
  "date_local": "2026-12-27",
  "games": [
   {
@@ -474,50 +474,48 @@
     "code": "POR"
    },
    "projection": {
-    "home_score": 112.9,
-    "away_score": 104.8
+    "home_score": 113.4,
+    "away_score": 104.0
    },
    "win_probability": {
-    "home": 0.718,
-    "away": 0.282
+    "home": 0.7508,
+    "away": 0.2492
    },
    "pick": {
     "market": "moneyline",
     "side": "home",
     "label": "Detroit Pistons ML"
    },
-   "data_warning": "John Collins está en duda (day-to-day)",
+   "data_warning": null,
    "spread": {
-    "home": -8.0,
-    "away": 8.0
+    "home": -9.0,
+    "away": 9.0
    },
-   "total_points": 217.8,
+   "total_points": 217.4,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
-     -10.0,
-     26.0
+     -9.0,
+     27.0
     ],
     "total": [
      192.0,
      243.0
     ]
    },
-   "game_warnings": [
-    "John Collins está en duda (day-to-day)"
-   ],
+   "game_warnings": [],
    "warnings": [],
    "key_factors": [
     {
      "label": "Los 4 modelos",
      "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a DET. Margen de DET: jugadores +7.8, Elo +4.9, equipo +3.6, cuatro factores +3.9.",
+     "detail": "4 de 4 modelos ven ganar a DET. Margen de DET: jugadores +9.2, Elo +4.9, equipo +3.6, cuatro factores +3.9.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "home",
-     "detail": "Con los minutos proyectados, la rotación de DET vale 6.2 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de DET vale 7.6 puntos más por partido.",
      "supports_pick": true
     },
     {
@@ -529,7 +527,7 @@
     {
      "label": "Bajas de POR",
      "favors": "home",
-     "detail": "Sin Vit Krejci, Damian Lillard, Shaedon Sharpe: POR pierde 2.1 puntos.",
+     "detail": "Sin Vit Krejci, Damian Lillard, Shaedon Sharpe: POR pierde 3.5 puntos.",
      "supports_pick": true
     }
    ]
@@ -548,49 +546,47 @@
    },
    "projection": {
     "home_score": 114.6,
-    "away_score": 104.7
+    "away_score": 105.6
    },
    "win_probability": {
-    "home": 0.7667,
-    "away": 0.2333
+    "home": 0.7458,
+    "away": 0.2542
    },
    "pick": {
     "market": "moneyline",
     "side": "home",
     "label": "San Antonio Spurs ML"
    },
-   "data_warning": "Victor Wembanyama está en duda (doubtful)",
+   "data_warning": null,
    "spread": {
-    "home": -10.0,
-    "away": 10.0
+    "home": -9.0,
+    "away": 9.0
    },
-   "total_points": 219.2,
+   "total_points": 220.2,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
-     -8.0,
+     -9.0,
      27.0
     ],
     "total": [
-     194.0,
-     245.0
+     195.0,
+     246.0
     ]
    },
-   "game_warnings": [
-    "Victor Wembanyama está en duda (doubtful)"
-   ],
+   "game_warnings": [],
    "warnings": [],
    "key_factors": [
     {
      "label": "Los 4 modelos",
      "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a SA. Margen de SA: jugadores +9.9, Elo +7.3, equipo +6.1, cuatro factores +6.3.",
+     "detail": "4 de 4 modelos ven ganar a SA. Margen de SA: jugadores +9.0, Elo +7.3, equipo +6.1, cuatro factores +6.3.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "home",
-     "detail": "Con los minutos proyectados, la rotación de SA vale 6.3 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de SA vale 5.4 puntos más por partido.",
      "supports_pick": true
     },
     {
@@ -608,7 +604,7 @@
     {
      "label": "Bajas de SA",
      "favors": "away",
-     "detail": "Sin De'Aaron Fox, Keldon Johnson: SA pierde 1.2 puntos.",
+     "detail": "Sin De'Aaron Fox, Keldon Johnson, Victor Wembanyama: SA pierde 2.1 puntos.",
      "supports_pick": false
     }
    ]
