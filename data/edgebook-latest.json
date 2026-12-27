@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-27T21:20:00.000618Z",
+ "generated_at": "2026-12-27T22:20:00.000619Z",
  "date_local": "2026-12-27",
  "games": [
   {
@@ -18,24 +18,24 @@
     "code": "WSH"
    },
    "projection": {
-    "home_score": 121.3,
+    "home_score": 121.8,
     "away_score": 110.6
    },
    "win_probability": {
-    "home": 0.7793,
-    "away": 0.2207
+    "home": 0.7899,
+    "away": 0.2101
    },
    "pick": {
     "market": "moneyline",
     "side": "home",
     "label": "Cleveland Cavaliers ML"
    },
-   "data_warning": "Will Riley está en duda (questionable)",
+   "data_warning": null,
    "spread": {
-    "home": -10.0,
-    "away": 10.0
+    "home": -11.0,
+    "away": 11.0
    },
-   "total_points": 232.0,
+   "total_points": 232.3,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
@@ -43,25 +43,23 @@
      29.0
     ],
     "total": [
-     206.0,
+     207.0,
      258.0
     ]
    },
-   "game_warnings": [
-    "Will Riley está en duda (questionable)"
-   ],
+   "game_warnings": [],
    "warnings": [],
    "key_factors": [
     {
      "label": "Los 4 modelos",
      "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a CLE. Margen de CLE: jugadores +10.5, Elo +7.2, equipo +6.1, cuatro factores +7.8.",
+     "detail": "4 de 4 modelos ven ganar a CLE. Margen de CLE: jugadores +11.1, Elo +7.2, equipo +6.1, cuatro factores +7.8.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "home",
-     "detail": "Con los minutos proyectados, la rotación de CLE vale 6.9 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de CLE vale 7.4 puntos más por partido.",
      "supports_pick": true
     },
     {
@@ -74,6 +72,12 @@
      "label": "Descanso",
      "favors": "home",
      "detail": "WSH juega su segundo partido en dos noches: 2.0 puntos.",
+     "supports_pick": true
+    },
+    {
+     "label": "Bajas de WSH",
+     "favors": "home",
+     "detail": "Sin Justin Champagnie, Kyshawn George, Tristan Vukcevic: WSH pierde 0.8 puntos.",
      "supports_pick": true
     }
    ]
@@ -399,12 +403,12 @@
     "code": "POR"
    },
    "projection": {
-    "home_score": 113.1,
-    "away_score": 104.1
+    "home_score": 113.3,
+    "away_score": 104.0
    },
    "win_probability": {
-    "home": 0.7415,
-    "away": 0.2585
+    "home": 0.7466,
+    "away": 0.2534
    },
    "pick": {
     "market": "moneyline",
@@ -416,7 +420,7 @@
     "home": -9.0,
     "away": 9.0
    },
-   "total_points": 217.2,
+   "total_points": 217.3,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
@@ -434,13 +438,13 @@
     {
      "label": "Los 4 modelos",
      "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a DET. Margen de DET: jugadores +8.8, Elo +4.9, equipo +3.6, cuatro factores +3.9.",
+     "detail": "4 de 4 modelos ven ganar a DET. Margen de DET: jugadores +9.0, Elo +4.9, equipo +3.6, cuatro factores +3.9.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "home",
-     "detail": "Con los minutos proyectados, la rotación de DET vale 7.2 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de DET vale 7.4 puntos más por partido.",
      "supports_pick": true
     },
     {
@@ -452,7 +456,7 @@
     {
      "label": "Bajas de POR",
      "favors": "home",
-     "detail": "Sin Vit Krejci, Damian Lillard, Shaedon Sharpe: POR pierde 3.0 puntos.",
+     "detail": "Sin Vit Krejci, Damian Lillard, Shaedon Sharpe: POR pierde 3.3 puntos.",
      "supports_pick": true
     }
    ]
