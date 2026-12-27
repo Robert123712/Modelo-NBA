@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-27T05:05:00.000558Z",
+ "generated_at": "2026-12-27T05:45:00.000622Z",
  "date_local": "2026-12-27",
  "games": [
   {
@@ -329,24 +329,24 @@
     "code": "MIL"
    },
    "projection": {
-    "home_score": 117.2,
+    "home_score": 117.3,
     "away_score": 107.8
    },
    "win_probability": {
-    "home": 0.7492,
-    "away": 0.2508
+    "home": 0.7523,
+    "away": 0.2477
    },
    "pick": {
     "market": "moneyline",
     "side": "home",
     "label": "Orlando Magic ML"
    },
-   "data_warning": "Kel'el Ware está en duda (questionable)",
+   "data_warning": "Kevin Porter Jr. está en duda (day-to-day)",
    "spread": {
     "home": -9.0,
     "away": 9.0
    },
-   "total_points": 225.0,
+   "total_points": 225.1,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
@@ -359,6 +359,7 @@
     ]
    },
    "game_warnings": [
+    "Kevin Porter Jr. está en duda (day-to-day)",
     "Kel'el Ware está en duda (questionable)"
    ],
    "warnings": [],
@@ -366,13 +367,13 @@
     {
      "label": "Los 4 modelos",
      "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a ORL. Margen de ORL: jugadores +9.3, Elo +10.4, equipo +9.1, cuatro factores +9.4.",
+     "detail": "4 de 4 modelos ven ganar a ORL. Margen de ORL: jugadores +9.4, Elo +10.4, equipo +9.1, cuatro factores +9.4.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "home",
-     "detail": "Con los minutos proyectados, la rotación de ORL vale 9.6 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de ORL vale 9.7 puntos más por partido.",
      "supports_pick": true
     },
     {
@@ -390,7 +391,7 @@
     {
      "label": "Bajas de ORL",
      "favors": "away",
-     "detail": "Sin Paolo Banchero, Goga Bitadze, Kevin Porter Jr.: ORL pierde 0.7 puntos.",
+     "detail": "Sin Paolo Banchero, Goga Bitadze, Franz Wagner: ORL pierde 0.6 puntos.",
      "supports_pick": false
     }
    ]
@@ -485,24 +486,24 @@
     "code": "POR"
    },
    "projection": {
-    "home_score": 112.8,
-    "away_score": 104.4
+    "home_score": 112.9,
+    "away_score": 104.9
    },
    "win_probability": {
-    "home": 0.7274,
-    "away": 0.2726
+    "home": 0.7177,
+    "away": 0.2823
    },
    "pick": {
     "market": "moneyline",
     "side": "home",
     "label": "Detroit Pistons ML"
    },
-   "data_warning": null,
+   "data_warning": "John Collins está en duda (day-to-day)",
    "spread": {
     "home": -8.0,
     "away": 8.0
    },
-   "total_points": 217.2,
+   "total_points": 217.8,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
@@ -514,19 +515,21 @@
      243.0
     ]
    },
-   "game_warnings": [],
+   "game_warnings": [
+    "John Collins está en duda (day-to-day)"
+   ],
    "warnings": [],
    "key_factors": [
     {
      "label": "Los 4 modelos",
      "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a DET. Margen de DET: jugadores +8.2, Elo +4.9, equipo +3.7, cuatro factores +3.9.",
+     "detail": "4 de 4 modelos ven ganar a DET. Margen de DET: jugadores +7.8, Elo +4.9, equipo +3.7, cuatro factores +3.9.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "home",
-     "detail": "Con los minutos proyectados, la rotación de DET vale 6.5 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de DET vale 6.1 puntos más por partido.",
      "supports_pick": true
     },
     {
@@ -538,7 +541,7 @@
     {
      "label": "Bajas de POR",
      "favors": "home",
-     "detail": "Sin Vit Krejci, Damian Lillard, Shaedon Sharpe: POR pierde 2.5 puntos.",
+     "detail": "Sin Vit Krejci, Damian Lillard, Shaedon Sharpe: POR pierde 2.1 puntos.",
      "supports_pick": true
     }
    ]
