@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-27T06:10:00.000562Z",
+ "generated_at": "2026-12-27T15:00:00.629398Z",
  "date_local": "2026-12-27",
  "games": [
   {
@@ -22,8 +22,8 @@
     "away_score": 102.9
    },
    "win_probability": {
-    "home": 0.8925,
-    "away": 0.1075
+    "home": 0.8927,
+    "away": 0.1073
    },
    "pick": {
     "market": "moneyline",
@@ -108,7 +108,7 @@
     "home": -12.0,
     "away": 12.0
    },
-   "total_points": 232.3,
+   "total_points": 232.2,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
@@ -175,8 +175,8 @@
     "away_score": 107.8
    },
    "win_probability": {
-    "home": 0.6518,
-    "away": 0.3482
+    "home": 0.6512,
+    "away": 0.3488
    },
    "pick": {
     "market": "moneyline",
@@ -333,8 +333,8 @@
     "away_score": 107.8
    },
    "win_probability": {
-    "home": 0.7519,
-    "away": 0.2481
+    "home": 0.7518,
+    "away": 0.2482
    },
    "pick": {
     "market": "moneyline",
@@ -413,8 +413,8 @@
     "away_score": 118.8
    },
    "win_probability": {
-    "home": 0.4464,
-    "away": 0.5536
+    "home": 0.4461,
+    "away": 0.5539
    },
    "pick": {
     "market": "moneyline",
@@ -487,11 +487,11 @@
    },
    "projection": {
     "home_score": 112.9,
-    "away_score": 104.9
+    "away_score": 104.8
    },
    "win_probability": {
-    "home": 0.7188,
-    "away": 0.2812
+    "home": 0.718,
+    "away": 0.282
    },
    "pick": {
     "market": "moneyline",
@@ -560,11 +560,11 @@
    },
    "projection": {
     "home_score": 114.6,
-    "away_score": 104.6
+    "away_score": 104.7
    },
    "win_probability": {
-    "home": 0.7669,
-    "away": 0.2331
+    "home": 0.7667,
+    "away": 0.2333
    },
    "pick": {
     "market": "moneyline",
@@ -639,7 +639,7 @@
    },
    "projection": {
     "home_score": 119.5,
-    "away_score": 114.5
+    "away_score": 114.6
    },
    "win_probability": {
     "home": 0.6401,
@@ -715,8 +715,8 @@
     "away_score": 113.8
    },
    "win_probability": {
-    "home": 0.3995,
-    "away": 0.6005
+    "home": 0.3993,
+    "away": 0.6007
    },
    "pick": {
     "market": "moneyline",
@@ -863,8 +863,8 @@
     "away_score": 111.5
    },
    "win_probability": {
-    "home": 0.5565,
-    "away": 0.4435
+    "home": 0.5563,
+    "away": 0.4437
    },
    "pick": {
     "market": "moneyline",
@@ -876,7 +876,7 @@
     "home": -3.0,
     "away": 3.0
    },
-   "total_points": 225.1,
+   "total_points": 225.0,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
@@ -896,7 +896,7 @@
     {
      "label": "Los 4 modelos",
      "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a LAL. Margen de LAL: jugadores +2.1, Elo +3.0, equipo +0.7, cuatro factores +4.9.",
+     "detail": "4 de 4 modelos ven ganar a LAL. Margen de LAL: jugadores +2.1, Elo +3.0, equipo +0.7, cuatro factores +4.8.",
      "supports_pick": true
     },
     {
@@ -921,7 +921,5 @@
   }
  ],
  "skipped_without_id": 0,
- "warnings": [
-  "Sin alineaciones de la NBA (HTTPError); titular del partido anterior"
- ]
+ "warnings": []
 }
