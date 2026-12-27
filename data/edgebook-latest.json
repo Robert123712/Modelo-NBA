@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-27T20:45:00.000629Z",
+ "generated_at": "2026-12-27T20:50:00.000653Z",
  "date_local": "2026-12-27",
  "games": [
   {
@@ -472,24 +472,24 @@
     "code": "ATL"
    },
    "projection": {
-    "home_score": 113.9,
-    "away_score": 105.7
+    "home_score": 114.0,
+    "away_score": 105.5
    },
    "win_probability": {
-    "home": 0.7264,
-    "away": 0.2736
+    "home": 0.7315,
+    "away": 0.2685
    },
    "pick": {
     "market": "moneyline",
     "side": "home",
     "label": "San Antonio Spurs ML"
    },
-   "data_warning": null,
+   "data_warning": "Stephon Castle está en duda (questionable)",
    "spread": {
-    "home": -8.0,
-    "away": 8.0
+    "home": -9.0,
+    "away": 9.0
    },
-   "total_points": 219.7,
+   "total_points": 219.5,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
@@ -501,19 +501,21 @@
      245.0
     ]
    },
-   "game_warnings": [],
+   "game_warnings": [
+    "Stephon Castle está en duda (questionable)"
+   ],
    "warnings": [],
    "key_factors": [
     {
      "label": "Los 4 modelos",
      "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a SA. Margen de SA: jugadores +8.1, Elo +7.3, equipo +6.1, cuatro factores +6.3.",
+     "detail": "4 de 4 modelos ven ganar a SA. Margen de SA: jugadores +8.4, Elo +7.3, equipo +6.1, cuatro factores +6.3.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "home",
-     "detail": "Con los minutos proyectados, la rotación de SA vale 4.5 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de SA vale 4.7 puntos más por partido.",
      "supports_pick": true
     },
     {
@@ -531,7 +533,7 @@
     {
      "label": "Bajas de SA",
      "favors": "away",
-     "detail": "Sin De'Aaron Fox, Keldon Johnson, Victor Wembanyama: SA pierde 2.9 puntos.",
+     "detail": "Sin De'Aaron Fox, Keldon Johnson, Victor Wembanyama: SA pierde 2.7 puntos.",
      "supports_pick": false
     }
    ]
