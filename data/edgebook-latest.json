@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-27T23:15:00.000640Z",
+ "generated_at": "2026-12-28T00:05:00.000605Z",
  "date_local": "2026-12-27",
  "games": [
   {
@@ -166,52 +166,48 @@
     "code": "IND"
    },
    "projection": {
-    "home_score": 119.9,
-    "away_score": 113.1
+    "home_score": 120.6,
+    "away_score": 114.8
    },
    "win_probability": {
-    "home": 0.6867,
-    "away": 0.3133
+    "home": 0.6634,
+    "away": 0.3366
    },
    "pick": {
     "market": "moneyline",
     "side": "home",
     "label": "Denver Nuggets ML"
    },
-   "data_warning": "Rui Hachimura está en duda (doubtful)",
+   "data_warning": null,
    "spread": {
-    "home": -7.0,
-    "away": 7.0
+    "home": -6.0,
+    "away": 6.0
    },
-   "total_points": 233.0,
+   "total_points": 235.4,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
-     -11.0,
-     25.0
+     -12.0,
+     24.0
     ],
     "total": [
-     207.0,
-     259.0
+     210.0,
+     261.0
     ]
    },
-   "game_warnings": [
-    "Rui Hachimura está en duda (doubtful)",
-    "Johnny Furphy está en duda (questionable)",
-    "T.J. McConnell está en duda (questionable)"
-   ],
+   "game_warnings": [],
    "warnings": [],
    "key_factors": [
     {
      "label": "Los 4 modelos",
      "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a DEN. Margen de DEN: jugadores +8.2, Elo +4.0, equipo +3.7, cuatro factores +3.9.",
+     "detail": "4 de 4 modelos ven ganar a DEN. Margen de DEN: jugadores +6.8, Elo +4.0, equipo +3.7, cuatro factores +3.9.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "home",
-     "detail": "Con los minutos proyectados, la rotación de DEN vale 4.6 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de DEN vale 3.2 puntos más por partido.",
      "supports_pick": true
     },
     {
@@ -229,7 +225,7 @@
     {
      "label": "Bajas de IND",
      "favors": "home",
-     "detail": "Sin Tyrese Haliburton, Quenton Jackson, Aaron Nesmith: IND pierde 3.0 puntos.",
+     "detail": "Sin Johnny Furphy, Tyrese Haliburton, Quenton Jackson: IND pierde 1.6 puntos.",
      "supports_pick": true
     }
    ]
@@ -394,12 +390,12 @@
     "code": "MEM"
    },
    "projection": {
-    "home_score": 114.8,
-    "away_score": 111.7
+    "home_score": 113.7,
+    "away_score": 111.1
    },
    "win_probability": {
-    "home": 0.5839,
-    "away": 0.4161
+    "home": 0.5676,
+    "away": 0.4324
    },
    "pick": {
     "market": "moneyline",
@@ -408,23 +404,24 @@
    },
    "data_warning": "Luka Doncic está en duda (doubtful)",
    "spread": {
-    "home": -4.0,
-    "away": 4.0
+    "home": -3.0,
+    "away": 3.0
    },
-   "total_points": 226.5,
+   "total_points": 224.8,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
      -15.0,
-     21.0
+     20.0
     ],
     "total": [
-     201.0,
-     253.0
+     199.0,
+     251.0
     ]
    },
    "game_warnings": [
     "Luka Doncic está en duda (doubtful)",
+    "Austin Reaves está en duda (questionable)",
     "Kris Murray está en duda (questionable)"
    ],
    "warnings": [],
@@ -432,7 +429,7 @@
     {
      "label": "Los 4 modelos",
      "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a LAL. Margen de LAL: jugadores +3.1, Elo +3.0, equipo +0.7, cuatro factores +4.8.",
+     "detail": "4 de 4 modelos ven ganar a LAL. Margen de LAL: jugadores +2.5, Elo +3.0, equipo +0.7, cuatro factores +4.8.",
      "supports_pick": true
     },
     {
@@ -448,10 +445,10 @@
      "supports_pick": true
     },
     {
-     "label": "Bajas de MEM",
-     "favors": "home",
-     "detail": "Sin GG Jackson, Ty Jerome: MEM pierde 0.7 puntos.",
-     "supports_pick": true
+     "label": "Rotación",
+     "favors": "away",
+     "detail": "Con los minutos proyectados, la rotación de MEM vale 1.0 puntos más por partido.",
+     "supports_pick": false
     }
    ]
   },
