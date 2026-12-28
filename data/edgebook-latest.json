@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-28T00:20:00.000633Z",
+ "generated_at": "2026-12-28T00:35:00.000636Z",
  "date_local": "2026-12-27",
  "games": [
   {
@@ -95,56 +95,54 @@
     "code": "MIN"
    },
    "projection": {
-    "home_score": 109.7,
+    "home_score": 110.1,
     "away_score": 113.3
    },
    "win_probability": {
-    "home": 0.3992,
-    "away": 0.6008
+    "home": 0.4087,
+    "away": 0.5913
    },
    "pick": {
     "market": "moneyline",
     "side": "away",
     "label": "Minnesota Timberwolves ML"
    },
-   "data_warning": "Stephen Curry está en duda (probable)",
+   "data_warning": null,
    "spread": {
     "home": 4.0,
     "away": -4.0
    },
-   "total_points": 223.1,
+   "total_points": 223.4,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
-     -22.0,
-     14.0
+     -21.0,
+     15.0
     ],
     "total": [
      197.0,
      249.0
     ]
    },
-   "game_warnings": [
-    "Stephen Curry está en duda (probable)"
-   ],
+   "game_warnings": [],
    "warnings": [],
    "key_factors": [
     {
      "label": "Los 4 modelos",
      "favors": "away",
-     "detail": "4 de 4 modelos ven ganar a MIN. Margen de MIN: jugadores +3.7, Elo +3.0, equipo +3.2, cuatro factores +3.7.",
+     "detail": "4 de 4 modelos ven ganar a MIN. Margen de MIN: jugadores +3.3, Elo +3.0, equipo +3.2, cuatro factores +3.7.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "away",
-     "detail": "Con los minutos proyectados, la rotación de MIN vale 5.3 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de MIN vale 4.9 puntos más por partido.",
      "supports_pick": true
     },
     {
      "label": "Bajas de GS",
      "favors": "away",
-     "detail": "Sin Jimmy Butler III, De'Anthony Melton, Moses Moody: GS pierde 4.6 puntos.",
+     "detail": "Sin Jimmy Butler III, De'Anthony Melton, Moses Moody: GS pierde 4.2 puntos.",
      "supports_pick": true
     },
     {
@@ -168,24 +166,24 @@
     "code": "PHI"
    },
    "projection": {
-    "home_score": 107.4,
+    "home_score": 107.6,
     "away_score": 113.7
    },
    "win_probability": {
-    "home": 0.322,
-    "away": 0.678
+    "home": 0.3281,
+    "away": 0.6719
    },
    "pick": {
     "market": "moneyline",
     "side": "away",
     "label": "Philadelphia 76ers ML"
    },
-   "data_warning": "Baba Miller está en duda (questionable)",
+   "data_warning": "Joel Embiid está en duda (questionable)",
    "spread": {
-    "home": 6.5,
-    "away": -6.5
+    "home": 6.0,
+    "away": -6.0
    },
-   "total_points": 221.1,
+   "total_points": 221.2,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
@@ -198,21 +196,20 @@
     ]
    },
    "game_warnings": [
-    "Baba Miller está en duda (questionable)",
-    "Joel Embiid está en duda (doubtful)"
+    "Joel Embiid está en duda (questionable)"
    ],
    "warnings": [],
    "key_factors": [
     {
      "label": "Los 4 modelos",
      "favors": "away",
-     "detail": "3 de 4 modelos ven ganar a PHI. Margen de PHI: jugadores +6.4, Elo +4.4, equipo +2.1, cuatro factores -0.2.",
+     "detail": "3 de 4 modelos ven ganar a PHI. Margen de PHI: jugadores +6.2, Elo +4.4, equipo +2.1, cuatro factores -0.2.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "away",
-     "detail": "Con los minutos proyectados, la rotación de PHI vale 6.1 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de PHI vale 5.8 puntos más por partido.",
      "supports_pick": true
     },
     {
@@ -225,6 +222,12 @@
      "label": "Localía",
      "favors": "home",
      "detail": "Jugar en casa vale 1.6 puntos para LAC.",
+     "supports_pick": false
+    },
+    {
+     "label": "Bajas de PHI",
+     "favors": "home",
+     "detail": "Sin LeBron James: PHI pierde 0.5 puntos.",
      "supports_pick": false
     }
    ]
