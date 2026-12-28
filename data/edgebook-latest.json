@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-28T15:30:00.000578Z",
+ "generated_at": "2026-12-28T17:05:00.000590Z",
  "date_local": "2026-12-28",
  "games": [
   {
@@ -19,11 +19,11 @@
    },
    "projection": {
     "home_score": 113.7,
-    "away_score": 108.2
+    "away_score": 108.1
    },
    "win_probability": {
-    "home": 0.6526,
-    "away": 0.3474
+    "home": 0.6531,
+    "away": 0.3469
    },
    "pick": {
     "market": "moneyline",
