@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-28T00:15:00.000602Z",
+ "generated_at": "2026-12-28T00:20:00.000633Z",
  "date_local": "2026-12-27",
  "games": [
   {
@@ -242,37 +242,36 @@
     "code": "MEM"
    },
    "projection": {
-    "home_score": 113.7,
+    "home_score": 112.7,
     "away_score": 111.1
    },
    "win_probability": {
-    "home": 0.5676,
-    "away": 0.4324
+    "home": 0.5423,
+    "away": 0.4577
    },
    "pick": {
     "market": "moneyline",
     "side": "home",
     "label": "Los Angeles Lakers ML"
    },
-   "data_warning": "Luka Doncic está en duda (doubtful)",
+   "data_warning": "Austin Reaves está en duda (questionable)",
    "spread": {
-    "home": -3.0,
-    "away": 3.0
+    "home": -2.0,
+    "away": 2.0
    },
-   "total_points": 224.8,
+   "total_points": 223.8,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
-     -15.0,
-     20.0
+     -16.0,
+     19.0
     ],
     "total": [
-     199.0,
-     251.0
+     198.0,
+     250.0
     ]
    },
    "game_warnings": [
-    "Luka Doncic está en duda (doubtful)",
     "Austin Reaves está en duda (questionable)",
     "Kris Murray está en duda (questionable)"
    ],
@@ -281,7 +280,7 @@
     {
      "label": "Los 4 modelos",
      "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a LAL. Margen de LAL: jugadores +2.5, Elo +3.0, equipo +0.7, cuatro factores +4.8.",
+     "detail": "4 de 4 modelos ven ganar a LAL. Margen de LAL: jugadores +1.6, Elo +3.0, equipo +0.7, cuatro factores +4.8.",
      "supports_pick": true
     },
     {
@@ -299,7 +298,13 @@
     {
      "label": "Rotación",
      "favors": "away",
-     "detail": "Con los minutos proyectados, la rotación de MEM vale 1.0 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de MEM vale 1.9 puntos más por partido.",
+     "supports_pick": false
+    },
+    {
+     "label": "Bajas de LAL",
+     "favors": "away",
+     "detail": "Sin Luka Doncic: LAL pierde 0.7 puntos.",
      "supports_pick": false
     }
    ]
