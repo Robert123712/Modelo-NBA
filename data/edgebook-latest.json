@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-28T20:10:00.000531Z",
+ "generated_at": "2026-12-28T23:05:00.000539Z",
  "date_local": "2026-12-28",
  "games": [
   {
@@ -18,24 +18,24 @@
     "code": "NO"
    },
    "projection": {
-    "home_score": 113.7,
-    "away_score": 108.1
+    "home_score": 113.8,
+    "away_score": 108.3
    },
    "win_probability": {
-    "home": 0.6531,
-    "away": 0.3469
+    "home": 0.6522,
+    "away": 0.3478
    },
    "pick": {
     "market": "moneyline",
     "side": "home",
     "label": "Toronto Raptors ML"
    },
-   "data_warning": "Jamison Battle está en duda (questionable)",
+   "data_warning": "Jamison Battle está en duda (probable)",
    "spread": {
     "home": -6.0,
     "away": 6.0
    },
-   "total_points": 221.9,
+   "total_points": 222.1,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
@@ -48,7 +48,7 @@
     ]
    },
    "game_warnings": [
-    "Jamison Battle está en duda (questionable)"
+    "Jamison Battle está en duda (probable)"
    ],
    "warnings": [],
    "key_factors": [
@@ -61,7 +61,7 @@
     {
      "label": "Rotación",
      "favors": "home",
-     "detail": "Con los minutos proyectados, la rotación de TOR vale 3.8 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de TOR vale 3.7 puntos más por partido.",
      "supports_pick": true
     },
     {
@@ -73,7 +73,7 @@
     {
      "label": "Bajas de TOR",
      "favors": "away",
-     "detail": "Sin Scottie Barnes, Kawhi Leonard: TOR pierde 4.8 puntos.",
+     "detail": "Sin Scottie Barnes, Kawhi Leonard: TOR pierde 4.9 puntos.",
      "supports_pick": false
     }
    ]
