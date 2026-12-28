@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-28T23:05:00.000539Z",
+ "generated_at": "2026-12-28T23:20:00.000540Z",
  "date_local": "2026-12-28",
  "games": [
   {
@@ -18,24 +18,24 @@
     "code": "NO"
    },
    "projection": {
-    "home_score": 113.8,
+    "home_score": 113.9,
     "away_score": 108.3
    },
    "win_probability": {
-    "home": 0.6522,
-    "away": 0.3478
+    "home": 0.6517,
+    "away": 0.3483
    },
    "pick": {
     "market": "moneyline",
     "side": "home",
     "label": "Toronto Raptors ML"
    },
-   "data_warning": "Jamison Battle está en duda (probable)",
+   "data_warning": null,
    "spread": {
     "home": -6.0,
     "away": 6.0
    },
-   "total_points": 222.1,
+   "total_points": 222.2,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
@@ -47,9 +47,7 @@
      248.0
     ]
    },
-   "game_warnings": [
-    "Jamison Battle está en duda (probable)"
-   ],
+   "game_warnings": [],
    "warnings": [],
    "key_factors": [
     {
