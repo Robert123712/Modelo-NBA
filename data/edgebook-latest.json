@@ -2,86 +2,9 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-28T00:35:00.000636Z",
+ "generated_at": "2026-12-28T01:15:00.000541Z",
  "date_local": "2026-12-27",
  "games": [
-  {
-   "league_game_id": "401910203",
-   "espn_game_id": "401910203",
-   "starts_at": "2026-12-28T01:00Z",
-   "home": {
-    "name": "Denver Nuggets",
-    "code": "DEN"
-   },
-   "away": {
-    "name": "Indiana Pacers",
-    "code": "IND"
-   },
-   "projection": {
-    "home_score": 120.6,
-    "away_score": 114.8
-   },
-   "win_probability": {
-    "home": 0.6634,
-    "away": 0.3366
-   },
-   "pick": {
-    "market": "moneyline",
-    "side": "home",
-    "label": "Denver Nuggets ML"
-   },
-   "data_warning": null,
-   "spread": {
-    "home": -6.0,
-    "away": 6.0
-   },
-   "total_points": 235.4,
-   "season": 2027,
-   "intervals_80": {
-    "home_margin": [
-     -12.0,
-     24.0
-    ],
-    "total": [
-     210.0,
-     261.0
-    ]
-   },
-   "game_warnings": [],
-   "warnings": [],
-   "key_factors": [
-    {
-     "label": "Los 4 modelos",
-     "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a DEN. Margen de DEN: jugadores +6.8, Elo +4.0, equipo +3.7, cuatro factores +3.9.",
-     "supports_pick": true
-    },
-    {
-     "label": "Rotación",
-     "favors": "home",
-     "detail": "Con los minutos proyectados, la rotación de DEN vale 3.2 puntos más por partido.",
-     "supports_pick": true
-    },
-    {
-     "label": "Localía",
-     "favors": "home",
-     "detail": "Jugar en casa vale 1.7 puntos para DEN.",
-     "supports_pick": true
-    },
-    {
-     "label": "Descanso",
-     "favors": "home",
-     "detail": "IND juega su segundo partido en dos noches: 2.0 puntos.",
-     "supports_pick": true
-    },
-    {
-     "label": "Bajas de IND",
-     "favors": "home",
-     "detail": "Sin Johnny Furphy, Tyrese Haliburton, Quenton Jackson: IND pierde 1.6 puntos.",
-     "supports_pick": true
-    }
-   ]
-  },
   {
    "league_game_id": "401910204",
    "espn_game_id": "401910204",
@@ -913,6 +836,87 @@
      "favors": "away",
      "detail": "Sin De'Aaron Fox, Keldon Johnson, Victor Wembanyama: SA pierde 2.7 puntos.",
      "supports_pick": false
+    }
+   ]
+  },
+  {
+   "league_game_id": "401910203",
+   "espn_game_id": "401910203",
+   "starts_at": "2026-12-28T01:00Z",
+   "home": {
+    "name": "Denver Nuggets",
+    "code": "DEN"
+   },
+   "away": {
+    "name": "Indiana Pacers",
+    "code": "IND"
+   },
+   "projection": {
+    "home_score": 119.9,
+    "away_score": 113.1
+   },
+   "win_probability": {
+    "home": 0.6867,
+    "away": 0.3133
+   },
+   "pick": {
+    "market": "moneyline",
+    "side": "home",
+    "label": "Denver Nuggets ML"
+   },
+   "data_warning": "Rui Hachimura está en duda (doubtful)",
+   "spread": {
+    "home": -7.0,
+    "away": 7.0
+   },
+   "total_points": 233.0,
+   "season": 2027,
+   "intervals_80": {
+    "home_margin": [
+     -11.0,
+     25.0
+    ],
+    "total": [
+     207.0,
+     259.0
+    ]
+   },
+   "game_warnings": [
+    "Rui Hachimura está en duda (doubtful)",
+    "Johnny Furphy está en duda (questionable)",
+    "T.J. McConnell está en duda (questionable)"
+   ],
+   "warnings": [],
+   "key_factors": [
+    {
+     "label": "Los 4 modelos",
+     "favors": "home",
+     "detail": "4 de 4 modelos ven ganar a DEN. Margen de DEN: jugadores +8.2, Elo +4.0, equipo +3.7, cuatro factores +3.9.",
+     "supports_pick": true
+    },
+    {
+     "label": "Rotación",
+     "favors": "home",
+     "detail": "Con los minutos proyectados, la rotación de DEN vale 4.6 puntos más por partido.",
+     "supports_pick": true
+    },
+    {
+     "label": "Localía",
+     "favors": "home",
+     "detail": "Jugar en casa vale 1.7 puntos para DEN.",
+     "supports_pick": true
+    },
+    {
+     "label": "Descanso",
+     "favors": "home",
+     "detail": "IND juega su segundo partido en dos noches: 2.0 puntos.",
+     "supports_pick": true
+    },
+    {
+     "label": "Bajas de IND",
+     "favors": "home",
+     "detail": "Sin Tyrese Haliburton, Quenton Jackson, Aaron Nesmith: IND pierde 3.0 puntos.",
+     "supports_pick": true
     }
    ]
   }
