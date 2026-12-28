@@ -1,39 +1,39 @@
 {
  "schema_version": "1.0",
  "sport": "NBA",
- "generated_at": "2026-12-27T05:55:00.000713Z",
+ "generated_at": "2026-12-28T05:00:00.000595Z",
  "minimum_meaningful": 100,
  "versions": [
   {
    "model_version": "nba-0.7.0",
    "unlabeled": false,
    "from": "2026-10-22",
-   "to": "2026-12-26",
-   "graded": 452,
-   "pending": 12,
+   "to": "2026-12-27",
+   "graded": 464,
+   "pending": 4,
    "significant": true,
    "markets": {
     "moneyline": {
-     "n": 452,
-     "base_rate": 0.4978,
-     "brier": 0.2167,
-     "log_loss": 0.6214,
-     "hit_rate": 0.6593,
+     "n": 464,
+     "base_rate": 0.5022,
+     "brier": 0.2165,
+     "log_loss": 0.6218,
+     "hit_rate": 0.6616,
      "baseline_brier": 0.25,
      "calibration": [
       {
        "from": 0.0,
        "to": 0.35,
-       "n": 88,
-       "predicted": 0.2644,
-       "observed": 0.2159
+       "n": 89,
+       "predicted": 0.2651,
+       "observed": 0.2135
       },
       {
        "from": 0.35,
        "to": 0.45,
-       "n": 71,
-       "predicted": 0.4021,
-       "observed": 0.3803
+       "n": 73,
+       "predicted": 0.4027,
+       "observed": 0.3836
       },
       {
        "from": 0.45,
@@ -45,9 +45,9 @@
       {
        "from": 0.5,
        "to": 0.55,
-       "n": 38,
-       "predicted": 0.5248,
-       "observed": 0.5
+       "n": 39,
+       "predicted": 0.5253,
+       "observed": 0.5128
       },
       {
        "from": 0.55,
@@ -59,18 +59,18 @@
       {
        "from": 0.65,
        "to": 1.01,
-       "n": 146,
+       "n": 154,
        "predicted": 0.7529,
-       "observed": 0.6712
+       "observed": 0.6753
       }
      ]
     }
    },
    "projected_total": {
-    "n": 452,
-    "mae": 14.39,
-    "bias": 1.348,
-    "std_error": 0.8607,
+    "n": 464,
+    "mae": 14.321,
+    "bias": 1.351,
+    "std_error": 0.8449,
     "by_month": [
      {
       "month": "2026-10",
@@ -88,18 +88,18 @@
      },
      {
       "month": "2026-12",
-      "n": 163,
-      "mae": 13.958,
-      "bias": 0.427,
-      "std_error": 1.3572
+      "n": 175,
+      "mae": 13.803,
+      "bias": 0.497,
+      "std_error": 1.2942
      }
     ]
    },
    "projected_margin": {
-    "n": 452,
-    "mae": 10.965,
-    "bias": 0.85,
-    "std_error": 0.6657,
+    "n": 464,
+    "mae": 10.97,
+    "bias": 0.759,
+    "std_error": 0.6582,
     "by_month": [
      {
       "month": "2026-10",
@@ -117,10 +117,10 @@
      },
      {
       "month": "2026-12",
-      "n": 163,
-      "mae": 11.301,
-      "bias": 1.153,
-      "std_error": 1.1515
+      "n": 175,
+      "mae": 11.291,
+      "bias": 0.891,
+      "std_error": 1.1134
      }
     ]
    },
@@ -130,13 +130,13 @@
    },
    "interval_coverage": {
     "margin": {
-     "n": 452,
-     "covered": 0.8009,
+     "n": 464,
+     "covered": 0.8017,
      "nominal": 0.8
     },
     "total": {
-     "n": 452,
-     "covered": 0.8518,
+     "n": 464,
+     "covered": 0.8534,
      "nominal": 0.8
     }
    }
