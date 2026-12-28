@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-28T01:20:00.000571Z",
+ "generated_at": "2026-12-28T01:35:00.000539Z",
  "date_local": "2026-12-27",
  "games": [
   {
@@ -89,50 +89,48 @@
     "code": "PHI"
    },
    "projection": {
-    "home_score": 107.6,
-    "away_score": 113.7
+    "home_score": 107.3,
+    "away_score": 114.2
    },
    "win_probability": {
-    "home": 0.3281,
-    "away": 0.6719
+    "home": 0.3091,
+    "away": 0.6909
    },
    "pick": {
     "market": "moneyline",
     "side": "away",
     "label": "Philadelphia 76ers ML"
    },
-   "data_warning": "Joel Embiid está en duda (questionable)",
+   "data_warning": null,
    "spread": {
-    "home": 6.0,
-    "away": -6.0
+    "home": 7.0,
+    "away": -7.0
    },
-   "total_points": 221.2,
+   "total_points": 221.5,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
-     -24.0,
-     12.0
+     -25.0,
+     11.0
     ],
     "total": [
      196.0,
      247.0
     ]
    },
-   "game_warnings": [
-    "Joel Embiid está en duda (questionable)"
-   ],
+   "game_warnings": [],
    "warnings": [],
    "key_factors": [
     {
      "label": "Los 4 modelos",
      "favors": "away",
-     "detail": "3 de 4 modelos ven ganar a PHI. Margen de PHI: jugadores +6.2, Elo +4.4, equipo +2.1, cuatro factores -0.2.",
+     "detail": "3 de 4 modelos ven ganar a PHI. Margen de PHI: jugadores +6.9, Elo +4.4, equipo +2.1, cuatro factores -0.2.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "away",
-     "detail": "Con los minutos proyectados, la rotación de PHI vale 5.8 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de PHI vale 6.6 puntos más por partido.",
      "supports_pick": true
     },
     {
@@ -145,12 +143,6 @@
      "label": "Localía",
      "favors": "home",
      "detail": "Jugar en casa vale 1.6 puntos para LAC.",
-     "supports_pick": false
-    },
-    {
-     "label": "Bajas de PHI",
-     "favors": "home",
-     "detail": "Sin LeBron James: PHI pierde 0.5 puntos.",
      "supports_pick": false
     }
    ]
