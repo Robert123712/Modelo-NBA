@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-28T05:00:00.000595Z",
+ "generated_at": "2026-12-28T05:05:00.000512Z",
  "date_local": "2026-12-28",
  "games": [
   {
@@ -162,12 +162,12 @@
     "code": "GS"
    },
    "projection": {
-    "home_score": 116.6,
-    "away_score": 107.7
+    "home_score": 117.1,
+    "away_score": 108.5
    },
    "win_probability": {
-    "home": 0.7409,
-    "away": 0.2591
+    "home": 0.7331,
+    "away": 0.2669
    },
    "pick": {
     "market": "moneyline",
@@ -179,7 +179,7 @@
     "home": -9.0,
     "away": 9.0
    },
-   "total_points": 224.3,
+   "total_points": 225.7,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
@@ -187,8 +187,8 @@
      26.0
     ],
     "total": [
-     199.0,
-     250.0
+     200.0,
+     251.0
     ]
    },
    "game_warnings": [],
@@ -197,13 +197,13 @@
     {
      "label": "Los 4 modelos",
      "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a PHX. Margen de PHX: jugadores +8.7, Elo +3.7, equipo +1.5, cuatro factores +2.7.",
+     "detail": "4 de 4 modelos ven ganar a PHX. Margen de PHX: jugadores +8.4, Elo +3.7, equipo +1.5, cuatro factores +2.7.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "home",
-     "detail": "Con los minutos proyectados, la rotación de PHX vale 5.1 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de PHX vale 4.8 puntos más por partido.",
      "supports_pick": true
     },
     {
@@ -221,7 +221,7 @@
     {
      "label": "Bajas de GS",
      "favors": "home",
-     "detail": "Sin Jimmy Butler III, Stephen Curry, Al Horford: GS pierde 9.0 puntos.",
+     "detail": "Sin Jimmy Butler III, Stephen Curry, Draymond Green: GS pierde 8.7 puntos.",
      "supports_pick": true
     }
    ]
