@@ -1,10 +1,10 @@
 {
  "401910207": {
-  "generated_at": "2026-12-28T18:05:00.000558Z",
+  "generated_at": "2026-12-28T19:50:00.000579Z",
   "model_version": "nba-0.7.0",
   "game_id": 401910207,
   "starts_at": "2026-12-29T00:30Z",
-  "minutos_antes": 385.0,
+  "minutos_antes": 280.0,
   "proyeccion": {
    "league_game_id": "401910207",
    "espn_game_id": "401910207",
@@ -1531,11 +1531,11 @@
   "tardia": false
  },
  "401910208": {
-  "generated_at": "2026-12-28T18:05:00.000558Z",
+  "generated_at": "2026-12-28T19:50:00.000579Z",
   "model_version": "nba-0.7.0",
   "game_id": 401910208,
   "starts_at": "2026-12-29T01:00Z",
-  "minutos_antes": 415.0,
+  "minutos_antes": 310.0,
   "proyeccion": {
    "league_game_id": "401910208",
    "espn_game_id": "401910208",
@@ -3060,11 +3060,11 @@
   "tardia": false
  },
  "401910209": {
-  "generated_at": "2026-12-28T18:05:00.000558Z",
+  "generated_at": "2026-12-28T19:50:00.000579Z",
   "model_version": "nba-0.7.0",
   "game_id": 401910209,
   "starts_at": "2026-12-29T02:00Z",
-  "minutos_antes": 475.0,
+  "minutos_antes": 370.0,
   "proyeccion": {
    "league_game_id": "401910209",
    "espn_game_id": "401910209",
@@ -4595,11 +4595,11 @@
   "tardia": false
  },
  "401910210": {
-  "generated_at": "2026-12-28T18:05:00.000558Z",
+  "generated_at": "2026-12-28T19:50:00.000579Z",
   "model_version": "nba-0.7.0",
   "game_id": 401910210,
   "starts_at": "2026-12-29T03:30Z",
-  "minutos_antes": 565.0,
+  "minutos_antes": 460.0,
   "proyeccion": {
    "league_game_id": "401910210",
    "espn_game_id": "401910210",
@@ -5141,50 +5141,50 @@
     "a": 3936299,
     "j": "Jamal Murray",
     "lado": "home",
-    "min": 32.6,
+    "min": 32.9,
     "s": {
      "puntos": [
-      25.4,
+      25.25,
       14.0,
       38.0
      ],
      "rebotes": [
-      4.3,
+      4.23,
       2.0,
       7.0
      ],
      "asistencias": [
-      5.58,
+      5.44,
       2.0,
       9.0
      ],
      "pra": [
-      35.29,
+      34.92,
       22.0,
       50.0
      ],
      "puntos_rebotes": [
-      29.71,
+      29.48,
       17.0,
       43.0
      ],
      "puntos_asistencias": [
-      30.99,
+      30.7,
       18.0,
-      45.0
+      44.0
      ]
     },
     "ctx": {
-     "min_sano": 32.2,
+     "min_sano": 32.6,
      "rival": {
       "points": 1.0,
       "reb": 0.977,
       "assists": 0.949
      },
      "bajas": {
-      "points": 1.053,
+      "points": 1.014,
       "reb": 1.0,
-      "assists": 0.973
+      "assists": 0.956
      },
      "grupo": "G",
      "duda": false
@@ -5202,50 +5202,50 @@
     "a": 3112335,
     "j": "Nikola Jokic",
     "lado": "home",
-    "min": 29.6,
+    "min": 29.9,
     "s": {
      "puntos": [
-      22.69,
+      22.54,
       12.0,
       35.0
      ],
      "rebotes": [
-      9.67,
+      9.6,
       5.0,
       15.0
      ],
      "asistencias": [
-      8.89,
-      5.0,
-      14.0
+      8.7,
+      4.0,
+      13.0
      ],
      "pra": [
-      41.25,
+      40.85,
       26.0,
       57.0
      ],
      "puntos_rebotes": [
-      32.36,
+      32.14,
       19.0,
       46.0
      ],
      "puntos_asistencias": [
-      31.58,
+      31.25,
       19.0,
       45.0
      ]
     },
     "ctx": {
-     "min_sano": 29.2,
+     "min_sano": 29.6,
      "rival": {
       "points": 1.0,
       "reb": 0.977,
       "assists": 1.001
      },
      "bajas": {
-      "points": 1.057,
+      "points": 1.018,
       "reb": 1.0,
-      "assists": 0.973
+      "assists": 0.956
      },
      "grupo": "C",
      "duda": false
@@ -5263,50 +5263,50 @@
     "a": 4066648,
     "j": "Rui Hachimura",
     "lado": "home",
-    "min": 27.5,
+    "min": 27.8,
     "s": {
      "puntos": [
-      13.66,
+      13.44,
       6.0,
-      23.0
+      22.0
      ],
      "rebotes": [
-      5.29,
+      5.21,
       2.0,
       9.0
      ],
      "asistencias": [
-      1.1,
+      1.03,
       0.0,
-      3.0
+      2.0
      ],
      "pra": [
-      20.05,
-      11.0,
+      19.68,
+      10.0,
       30.0
      ],
      "puntos_rebotes": [
-      18.94,
+      18.64,
       10.0,
-      29.0
+      28.0
      ],
      "puntos_asistencias": [
-      14.76,
+      14.47,
       7.0,
-      24.0
+      23.0
      ]
     },
     "ctx": {
-     "min_sano": 27.0,
+     "min_sano": 27.4,
      "rival": {
       "points": 1.0,
       "reb": 0.977,
       "assists": 0.874
      },
      "bajas": {
-      "points": 1.061,
+      "points": 1.021,
       "reb": 1.0,
-      "assists": 0.973
+      "assists": 0.956
      },
      "grupo": "F",
      "duda": true
@@ -5324,50 +5324,50 @@
     "a": 3138196,
     "j": "Cameron Johnson",
     "lado": "home",
-    "min": 26.6,
+    "min": 26.9,
     "s": {
      "puntos": [
-      12.56,
+      12.39,
       5.0,
       21.0
      ],
      "rebotes": [
-      3.8,
+      3.72,
       1.0,
       7.0
      ],
      "asistencias": [
-      2.18,
+      2.09,
       0.0,
       4.0
      ],
      "pra": [
-      18.54,
-      10.0,
+      18.2,
+      9.0,
       28.0
      ],
      "puntos_rebotes": [
-      16.36,
+      16.11,
       8.0,
-      26.0
+      25.0
      ],
      "puntos_asistencias": [
-      14.74,
-      7.0,
-      24.0
+      14.48,
+      6.0,
+      23.0
      ]
     },
     "ctx": {
-     "min_sano": 26.1,
+     "min_sano": 26.6,
      "rival": {
       "points": 1.0,
       "reb": 0.977,
       "assists": 0.874
      },
      "bajas": {
-      "points": 1.063,
+      "points": 1.023,
       "reb": 1.0,
-      "assists": 0.973
+      "assists": 0.956
      },
      "grupo": "F",
      "duda": false
@@ -5385,50 +5385,50 @@
     "a": 4431767,
     "j": "Christian Braun",
     "lado": "home",
-    "min": 25.1,
+    "min": 25.3,
     "s": {
      "puntos": [
-      10.73,
+      10.56,
       4.0,
-      19.0
+      18.0
      ],
      "rebotes": [
-      4.16,
+      4.08,
       1.0,
       7.0
      ],
      "asistencias": [
-      2.07,
+      1.99,
       0.0,
       4.0
      ],
      "pra": [
-      16.96,
+      16.62,
       8.0,
       26.0
      ],
      "puntos_rebotes": [
-      14.89,
+      14.63,
       7.0,
-      24.0
+      23.0
      ],
      "puntos_asistencias": [
-      12.8,
+      12.54,
       5.0,
       21.0
      ]
     },
     "ctx": {
-     "min_sano": 24.6,
+     "min_sano": 25.0,
      "rival": {
       "points": 1.0,
       "reb": 0.977,
       "assists": 0.949
      },
      "bajas": {
-      "points": 1.066,
+      "points": 1.025,
       "reb": 1.0,
-      "assists": 0.973
+      "assists": 0.956
      },
      "grupo": "G",
      "duda": false
@@ -5446,50 +5446,50 @@
     "a": 3936099,
     "j": "Derrick Jones Jr.",
     "lado": "home",
-    "min": 23.9,
+    "min": 23.7,
     "s": {
      "puntos": [
-      10.41,
-      4.0,
+      10.07,
+      3.0,
       18.0
      ],
      "rebotes": [
-      4.57,
+      4.45,
       2.0,
       8.0
      ],
      "asistencias": [
-      0.88,
+      0.79,
       0.0,
       2.0
      ],
      "pra": [
-      15.85,
-      8.0,
-      25.0
-     ],
-     "puntos_rebotes": [
-      14.98,
+      15.32,
       7.0,
       24.0
      ],
+     "puntos_rebotes": [
+      14.52,
+      7.0,
+      23.0
+     ],
      "puntos_asistencias": [
-      11.28,
+      10.87,
       4.0,
       19.0
      ]
     },
     "ctx": {
-     "min_sano": 22.7,
+     "min_sano": 22.6,
      "rival": {
       "points": 1.0,
       "reb": 0.977,
       "assists": 0.874
      },
      "bajas": {
-      "points": 1.071,
+      "points": 1.03,
       "reb": 1.0,
-      "assists": 0.973
+      "assists": 0.956
      },
      "grupo": "F",
      "duda": false
@@ -5507,50 +5507,50 @@
     "a": 2991139,
     "j": "Kris Dunn",
     "lado": "home",
-    "min": 18.9,
+    "min": 18.7,
     "s": {
      "puntos": [
-      5.38,
+      5.06,
       1.0,
-      11.0
+      10.0
      ],
      "rebotes": [
-      3.32,
+      3.21,
       1.0,
       6.0
      ],
      "asistencias": [
-      3.03,
+      2.89,
       1.0,
       6.0
      ],
      "pra": [
-      11.73,
+      11.17,
       5.0,
       19.0
      ],
      "puntos_rebotes": [
-      8.7,
+      8.28,
       3.0,
       15.0
      ],
      "puntos_asistencias": [
-      8.41,
+      7.96,
       3.0,
-      15.0
+      14.0
      ]
     },
     "ctx": {
-     "min_sano": 17.8,
+     "min_sano": 17.7,
      "rival": {
       "points": 1.0,
       "reb": 0.977,
       "assists": 0.949
      },
      "bajas": {
-      "points": 1.087,
+      "points": 1.045,
       "reb": 1.0,
-      "assists": 0.973
+      "assists": 0.956
      },
      "grupo": "G",
      "duda": false
@@ -5568,50 +5568,50 @@
     "a": 4432181,
     "j": "Julian Strawther",
     "lado": "home",
-    "min": 18.9,
+    "min": 18.7,
     "s": {
      "puntos": [
-      11.1,
+      10.7,
       4.0,
       19.0
      ],
      "rebotes": [
-      3.2,
+      3.1,
       1.0,
       6.0
      ],
      "asistencias": [
-      1.66,
+      1.56,
       0.0,
-      4.0
+      3.0
      ],
      "pra": [
-      15.96,
+      15.36,
       7.0,
-      26.0
+      25.0
      ],
      "puntos_rebotes": [
-      14.3,
+      13.8,
       6.0,
-      24.0
+      23.0
      ],
      "puntos_asistencias": [
-      12.75,
+      12.26,
       5.0,
-      22.0
+      21.0
      ]
     },
     "ctx": {
-     "min_sano": 17.8,
+     "min_sano": 17.7,
      "rival": {
       "points": 1.0,
       "reb": 0.977,
       "assists": 0.949
      },
      "bajas": {
-      "points": 1.087,
+      "points": 1.045,
       "reb": 1.0,
-      "assists": 0.973
+      "assists": 0.956
      },
      "grupo": "G",
      "duda": false
@@ -5629,35 +5629,35 @@
     "a": 4431671,
     "j": "Jaden McDaniels",
     "lado": "away",
-    "min": 30.3,
+    "min": 30.2,
     "s": {
      "puntos": [
-      15.89,
+      15.95,
       7.0,
       25.0
      ],
      "rebotes": [
-      5.99,
+      5.97,
       3.0,
       10.0
      ],
      "asistencias": [
-      3.53,
+      3.52,
       1.0,
       6.0
      ],
      "pra": [
-      25.41,
+      25.44,
       15.0,
       37.0
      ],
      "puntos_rebotes": [
-      21.88,
+      21.93,
       12.0,
       33.0
      ],
      "puntos_asistencias": [
-      19.42,
+      19.47,
       10.0,
       30.0
      ]
@@ -5693,7 +5693,7 @@
     "min": 29.9,
     "s": {
      "puntos": [
-      16.62,
+      16.63,
       8.0,
       27.0
      ],
@@ -5708,17 +5708,17 @@
       7.0
      ],
      "pra": [
-      25.01,
+      25.03,
       14.0,
       37.0
      ],
      "puntos_rebotes": [
-      20.8,
+      20.82,
       11.0,
       32.0
      ],
      "puntos_asistencias": [
-      20.83,
+      20.84,
       11.0,
       32.0
      ]
@@ -5754,12 +5754,12 @@
     "min": 29.3,
     "s": {
      "puntos": [
-      11.24,
+      11.22,
       4.0,
       19.0
      ],
      "rebotes": [
-      11.04,
+      11.06,
       6.0,
       16.0
      ],
@@ -5771,15 +5771,15 @@
      "pra": [
       24.73,
       15.0,
-      35.0
+      36.0
      ],
      "puntos_rebotes": [
       22.28,
       13.0,
-      32.0
+      33.0
      ],
      "puntos_asistencias": [
-      13.69,
+      13.67,
       6.0,
       22.0
      ]
@@ -5815,27 +5815,27 @@
     "min": 28.3,
     "s": {
      "puntos": [
-      21.0,
-      10.0,
+      21.01,
+      11.0,
       33.0
      ],
      "rebotes": [
-      4.92,
+      4.94,
       2.0,
       8.0
      ],
      "asistencias": [
-      7.28,
+      7.27,
       3.0,
       11.0
      ],
      "pra": [
-      33.2,
+      33.22,
       20.0,
       48.0
      ],
      "puntos_rebotes": [
-      25.92,
+      25.95,
       14.0,
       39.0
      ],
@@ -5876,33 +5876,33 @@
     "min": 22.8,
     "s": {
      "puntos": [
-      14.09,
+      14.03,
       6.0,
       23.0
      ],
      "rebotes": [
-      5.29,
+      5.3,
       2.0,
       9.0
      ],
      "asistencias": [
-      2.51,
+      2.52,
       0.0,
       5.0
      ],
      "pra": [
-      21.89,
+      21.85,
       11.0,
       33.0
      ],
      "puntos_rebotes": [
-      19.38,
-      10.0,
+      19.33,
+      9.0,
       30.0
      ],
      "puntos_asistencias": [
-      16.6,
-      8.0,
+      16.55,
+      7.0,
       27.0
      ]
     },
@@ -5934,15 +5934,15 @@
     "a": 4592492,
     "j": "Bones Hyland",
     "lado": "away",
-    "min": 19.3,
+    "min": 19.2,
     "s": {
      "puntos": [
-      13.62,
+      13.64,
       5.0,
       23.0
      ],
      "rebotes": [
-      3.02,
+      3.03,
       1.0,
       6.0
      ],
@@ -5952,17 +5952,17 @@
       7.0
      ],
      "pra": [
-      20.45,
+      20.48,
       10.0,
       32.0
      ],
      "puntos_rebotes": [
-      16.64,
+      16.67,
       7.0,
       27.0
      ],
      "puntos_asistencias": [
-      17.43,
+      17.45,
       8.0,
       28.0
      ]
@@ -5998,12 +5998,12 @@
     "min": 19.1,
     "s": {
      "puntos": [
-      9.98,
+      10.01,
       3.0,
       18.0
      ],
      "rebotes": [
-      3.01,
+      3.02,
       1.0,
       6.0
      ],
@@ -6013,19 +6013,19 @@
       5.0
      ],
      "pra": [
-      15.83,
+      15.88,
       7.0,
-      26.0
+      25.0
      ],
      "puntos_rebotes": [
-      12.99,
+      13.03,
       5.0,
       22.0
      ],
      "puntos_asistencias": [
-      12.82,
+      12.86,
       5.0,
-      22.0
+      21.0
      ]
     },
     "ctx": {
@@ -6059,32 +6059,32 @@
     "min": 18.3,
     "s": {
      "puntos": [
-      7.84,
+      7.86,
       2.0,
       15.0
      ],
      "rebotes": [
-      5.37,
+      5.38,
       2.0,
       9.0
      ],
      "asistencias": [
-      1.49,
+      1.5,
       0.0,
       3.0
      ],
      "pra": [
-      14.7,
-      6.0,
+      14.74,
+      7.0,
       24.0
      ],
      "puntos_rebotes": [
-      13.21,
+      13.24,
       6.0,
       22.0
      ],
      "puntos_asistencias": [
-      9.33,
+      9.37,
       3.0,
       17.0
      ]
