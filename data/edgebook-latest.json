@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-29T17:50:00.000745Z",
+ "generated_at": "2026-12-29T18:05:00.000626Z",
  "date_local": "2026-12-29",
  "games": [
   {
@@ -519,36 +519,37 @@
     "code": "PHI"
    },
    "projection": {
-    "home_score": 109.2,
-    "away_score": 116.5
+    "home_score": 108.7,
+    "away_score": 116.4
    },
    "win_probability": {
-    "home": 0.2975,
-    "away": 0.7025
+    "home": 0.2883,
+    "away": 0.7117
    },
    "pick": {
     "market": "moneyline",
     "side": "away",
     "label": "Philadelphia 76ers ML"
    },
-   "data_warning": "Joel Embiid está en duda (questionable)",
+   "data_warning": "Jaylen Brown está en duda (questionable)",
    "spread": {
-    "home": 7.0,
-    "away": -7.0
+    "home": 8.0,
+    "away": -8.0
    },
-   "total_points": 225.7,
+   "total_points": 225.1,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
      -25.0,
-     11.0
+     10.0
     ],
     "total": [
-     200.0,
-     252.0
+     199.0,
+     251.0
     ]
    },
    "game_warnings": [
+    "Jaylen Brown está en duda (questionable)",
     "Joel Embiid está en duda (questionable)",
     "LeBron James está en duda (questionable)"
    ],
@@ -557,13 +558,19 @@
     {
      "label": "Los 4 modelos",
      "favors": "away",
-     "detail": "4 de 4 modelos ven ganar a PHI. Margen de PHI: jugadores +7.4, Elo +7.1, equipo +6.1, cuatro factores +3.5.",
+     "detail": "4 de 4 modelos ven ganar a PHI. Margen de PHI: jugadores +7.7, Elo +7.1, equipo +6.1, cuatro factores +3.5.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "away",
-     "detail": "Con los minutos proyectados, la rotación de PHI vale 9.0 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de PHI vale 9.4 puntos más por partido.",
+     "supports_pick": true
+    },
+    {
+     "label": "Bajas de SAC",
+     "favors": "away",
+     "detail": "Sin Leaky Black, Keegan Murray, Ben Simmons: SAC pierde 0.6 puntos.",
      "supports_pick": true
     },
     {
