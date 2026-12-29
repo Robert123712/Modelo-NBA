@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-29T16:20:00.000620Z",
+ "generated_at": "2026-12-29T17:05:00.000663Z",
  "date_local": "2026-12-29",
  "games": [
   {
@@ -18,12 +18,12 @@
     "code": "CHI"
    },
    "projection": {
-    "home_score": 118.0,
-    "away_score": 112.6
+    "home_score": 118.2,
+    "away_score": 112.8
    },
    "win_probability": {
-    "home": 0.6535,
-    "away": 0.3465
+    "home": 0.6524,
+    "away": 0.3476
    },
    "pick": {
     "market": "moneyline",
@@ -35,7 +35,7 @@
     "home": -6.0,
     "away": 6.0
    },
-   "total_points": 230.6,
+   "total_points": 231.0,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
@@ -44,12 +44,12 @@
     ],
     "total": [
      205.0,
-     256.0
+     257.0
     ]
    },
    "game_warnings": [
     "Corey Kispert está en duda (questionable)",
-    "CJ McCollum está en duda (questionable)",
+    "CJ McCollum está en duda (probable)",
     "Nic Claxton está en duda (probable)"
    ],
    "warnings": [],
@@ -57,13 +57,13 @@
     {
      "label": "Los 4 modelos",
      "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a ATL. Margen de ATL: jugadores +5.3, Elo +4.9, equipo +5.1, cuatro factores +4.8.",
+     "detail": "4 de 4 modelos ven ganar a ATL. Margen de ATL: jugadores +5.2, Elo +4.9, equipo +5.1, cuatro factores +4.8.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "home",
-     "detail": "Con los minutos proyectados, la rotación de ATL vale 3.6 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de ATL vale 3.5 puntos más por partido.",
      "supports_pick": true
     },
     {
