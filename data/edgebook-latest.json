@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-29T01:15:00.000564Z",
+ "generated_at": "2026-12-29T01:50:00.000644Z",
  "date_local": "2026-12-28",
  "games": [
   {
@@ -107,7 +107,7 @@
     "side": "home",
     "label": "Denver Nuggets ML"
    },
-   "data_warning": "Rui Hachimura está en duda (doubtful)",
+   "data_warning": null,
    "spread": {
     "home": -2.0,
     "away": 2.0
@@ -124,9 +124,7 @@
      258.0
     ]
    },
-   "game_warnings": [
-    "Rui Hachimura está en duda (doubtful)"
-   ],
+   "game_warnings": [],
    "warnings": [],
    "key_factors": [
     {
