@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-29T05:05:00.000524Z",
+ "generated_at": "2026-12-29T06:10:00.000587Z",
  "date_local": "2026-12-29",
  "games": [
   {
@@ -19,11 +19,11 @@
    },
    "projection": {
     "home_score": 118.4,
-    "away_score": 112.6
+    "away_score": 112.7
    },
    "win_probability": {
-    "home": 0.664,
-    "away": 0.336
+    "home": 0.6633,
+    "away": 0.3367
    },
    "pick": {
     "market": "moneyline",
@@ -97,8 +97,8 @@
     "away_score": 102.7
    },
    "win_probability": {
-    "home": 0.4637,
-    "away": 0.5363
+    "home": 0.4635,
+    "away": 0.5365
    },
    "pick": {
     "market": "moneyline",
@@ -137,13 +137,13 @@
     {
      "label": "Rotación",
      "favors": "away",
-     "detail": "Con los minutos proyectados, la rotación de ORL vale 2.8 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de ORL vale 2.9 puntos más por partido.",
      "supports_pick": true
     },
     {
      "label": "Bajas de CHA",
      "favors": "away",
-     "detail": "Sin Kon Knueppel, Coby White: CHA pierde 1.3 puntos.",
+     "detail": "Sin Kon Knueppel, Coby White: CHA pierde 1.2 puntos.",
      "supports_pick": true
     },
     {
@@ -168,11 +168,11 @@
    },
    "projection": {
     "home_score": 117.9,
-    "away_score": 108.2
+    "away_score": 108.5
    },
    "win_probability": {
-    "home": 0.7587,
-    "away": 0.2413
+    "home": 0.7558,
+    "away": 0.2442
    },
    "pick": {
     "market": "moneyline",
@@ -181,19 +181,19 @@
    },
    "data_warning": "Pascal Siakam está en duda (questionable)",
    "spread": {
-    "home": -10.0,
-    "away": 10.0
+    "home": -9.0,
+    "away": 9.0
    },
-   "total_points": 226.1,
+   "total_points": 226.4,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
-     -8.0,
+     -9.0,
      27.0
     ],
     "total": [
      200.0,
-     252.0
+     253.0
     ]
    },
    "game_warnings": [
@@ -205,13 +205,13 @@
     {
      "label": "Los 4 modelos",
      "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a IND. Margen de IND: jugadores +9.5, Elo +8.4, equipo +5.3, cuatro factores +4.5.",
+     "detail": "4 de 4 modelos ven ganar a IND. Margen de IND: jugadores +9.3, Elo +8.4, equipo +5.2, cuatro factores +4.5.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "home",
-     "detail": "Con los minutos proyectados, la rotación de IND vale 7.8 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de IND vale 7.6 puntos más por partido.",
      "supports_pick": true
     },
     {
@@ -245,8 +245,8 @@
     "away_score": 116.2
    },
    "win_probability": {
-    "home": 0.5215,
-    "away": 0.4785
+    "home": 0.5214,
+    "away": 0.4786
    },
    "pick": {
     "market": "moneyline",
@@ -276,7 +276,7 @@
     {
      "label": "Los 4 modelos",
      "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a DAL. Margen de DAL: jugadores +0.9, Elo +3.7, equipo +2.8, cuatro factores +3.6.",
+     "detail": "4 de 4 modelos ven ganar a DAL. Margen de DAL: jugadores +0.9, Elo +3.7, equipo +2.7, cuatro factores +3.5.",
      "supports_pick": true
     },
     {
@@ -316,8 +316,8 @@
     "away_score": 108.9
    },
    "win_probability": {
-    "home": 0.4174,
-    "away": 0.5826
+    "home": 0.4168,
+    "away": 0.5832
    },
    "pick": {
     "market": "moneyline",
@@ -329,7 +329,7 @@
     "home": 3.0,
     "away": -3.0
    },
-   "total_points": 215.0,
+   "total_points": 214.9,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
@@ -350,7 +350,7 @@
     {
      "label": "Los 4 modelos",
      "favors": "away",
-     "detail": "4 de 4 modelos ven ganar a SA. Margen de SA: jugadores +3.0, Elo +4.5, equipo +3.9, cuatro factores +5.2.",
+     "detail": "4 de 4 modelos ven ganar a SA. Margen de SA: jugadores +3.0, Elo +4.5, equipo +4.0, cuatro factores +5.2.",
      "supports_pick": true
     },
     {
@@ -381,11 +381,11 @@
    },
    "projection": {
     "home_score": 121.4,
-    "away_score": 109.6
+    "away_score": 109.7
    },
    "win_probability": {
-    "home": 0.8004,
-    "away": 0.1996
+    "home": 0.8003,
+    "away": 0.1997
    },
    "pick": {
     "market": "moneyline",
@@ -397,7 +397,7 @@
     "home": -12.0,
     "away": 12.0
    },
-   "total_points": 231.0,
+   "total_points": 231.1,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
@@ -415,7 +415,7 @@
     {
      "label": "Los 4 modelos",
      "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a OKC. Margen de OKC: jugadores +11.9, Elo +13.3, equipo +13.4, cuatro factores +13.4.",
+     "detail": "4 de 4 modelos ven ganar a OKC. Margen de OKC: jugadores +11.9, Elo +13.3, equipo +13.3, cuatro factores +13.4.",
      "supports_pick": true
     },
     {
@@ -427,13 +427,13 @@
     {
      "label": "Localía",
      "favors": "home",
-     "detail": "Jugar en casa vale 1.7 puntos para OKC.",
+     "detail": "Jugar en casa vale 1.6 puntos para OKC.",
      "supports_pick": true
     },
     {
      "label": "Bajas de OKC",
      "favors": "away",
-     "detail": "Sin Chet Holmgren, Ajay Mitchell, Cason Wallace: OKC pierde 5.1 puntos.",
+     "detail": "Sin Chet Holmgren, Ajay Mitchell, Cason Wallace: OKC pierde 5.0 puntos.",
      "supports_pick": false
     }
    ]
@@ -455,8 +455,8 @@
     "away_score": 108.6
    },
    "win_probability": {
-    "home": 0.6576,
-    "away": 0.3424
+    "home": 0.658,
+    "away": 0.342
    },
    "pick": {
     "market": "moneyline",
@@ -489,7 +489,7 @@
     {
      "label": "Los 4 modelos",
      "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a POR. Margen de POR: jugadores +5.5, Elo +5.6, equipo +6.8, cuatro factores +7.2.",
+     "detail": "4 de 4 modelos ven ganar a POR. Margen de POR: jugadores +5.5, Elo +5.6, equipo +6.7, cuatro factores +7.2.",
      "supports_pick": true
     },
     {
@@ -525,12 +525,12 @@
     "code": "PHI"
    },
    "projection": {
-    "home_score": 109.3,
-    "away_score": 116.6
+    "home_score": 109.2,
+    "away_score": 116.5
    },
    "win_probability": {
-    "home": 0.2976,
-    "away": 0.7024
+    "home": 0.2975,
+    "away": 0.7025
    },
    "pick": {
     "market": "moneyline",
@@ -542,7 +542,7 @@
     "home": 7.0,
     "away": -7.0
    },
-   "total_points": 225.8,
+   "total_points": 225.7,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
@@ -575,7 +575,7 @@
     {
      "label": "Localía",
      "favors": "home",
-     "detail": "Jugar en casa vale 1.7 puntos para SAC.",
+     "detail": "Jugar en casa vale 1.6 puntos para SAC.",
      "supports_pick": false
     }
    ]
@@ -597,8 +597,8 @@
     "away_score": 113.4
    },
    "win_probability": {
-    "home": 0.4531,
-    "away": 0.5469
+    "home": 0.4522,
+    "away": 0.5478
    },
    "pick": {
     "market": "moneyline",
@@ -630,7 +630,7 @@
     {
      "label": "Los 4 modelos",
      "favors": "away",
-     "detail": "3 de 4 modelos ven ganar a HOU. Margen de HOU: jugadores +1.7, Elo -0.3, equipo +2.3, cuatro factores +1.1.",
+     "detail": "3 de 4 modelos ven ganar a HOU. Margen de HOU: jugadores +1.7, Elo -0.3, equipo +2.4, cuatro factores +1.1.",
      "supports_pick": true
     },
     {
