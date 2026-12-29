@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-29T22:35:00.000577Z",
+ "generated_at": "2026-12-29T22:50:00.000612Z",
  "date_local": "2026-12-29",
  "games": [
   {
@@ -83,24 +83,24 @@
     "code": "ORL"
    },
    "projection": {
-    "home_score": 101.8,
-    "away_score": 102.7
+    "home_score": 101.6,
+    "away_score": 102.5
    },
    "win_probability": {
-    "home": 0.4726,
-    "away": 0.5274
+    "home": 0.4728,
+    "away": 0.5272
    },
    "pick": {
     "market": "moneyline",
     "side": "away",
     "label": "Orlando Magic ML"
    },
-   "data_warning": "Moussa Diabate está en duda (probable)",
+   "data_warning": null,
    "spread": {
     "home": 2.0,
     "away": -2.0
    },
-   "total_points": 204.4,
+   "total_points": 204.1,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
@@ -112,10 +112,7 @@
      230.0
     ]
    },
-   "game_warnings": [
-    "Moussa Diabate está en duda (probable)",
-    "Naz Reid está en duda (probable)"
-   ],
+   "game_warnings": [],
    "warnings": [],
    "key_factors": [
     {
@@ -169,7 +166,7 @@
     "side": "home",
     "label": "Indiana Pacers ML"
    },
-   "data_warning": "Darius Garland está en duda (doubtful)",
+   "data_warning": null,
    "spread": {
     "home": -10.0,
     "away": 10.0
@@ -186,9 +183,7 @@
      251.0
     ]
    },
-   "game_warnings": [
-    "Darius Garland está en duda (doubtful)"
-   ],
+   "game_warnings": [],
    "warnings": [],
    "key_factors": [
     {
