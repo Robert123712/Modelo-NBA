@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-29T06:10:00.000587Z",
+ "generated_at": "2026-12-29T15:00:00.492813Z",
  "date_local": "2026-12-29",
  "games": [
   {
@@ -22,8 +22,8 @@
     "away_score": 112.7
    },
    "win_probability": {
-    "home": 0.6633,
-    "away": 0.3367
+    "home": 0.6636,
+    "away": 0.3364
    },
    "pick": {
     "market": "moneyline",
@@ -316,8 +316,8 @@
     "away_score": 108.9
    },
    "win_probability": {
-    "home": 0.4168,
-    "away": 0.5832
+    "home": 0.417,
+    "away": 0.583
    },
    "pick": {
     "market": "moneyline",
@@ -455,8 +455,8 @@
     "away_score": 108.6
    },
    "win_probability": {
-    "home": 0.658,
-    "away": 0.342
+    "home": 0.6577,
+    "away": 0.3423
    },
    "pick": {
     "market": "moneyline",
@@ -649,7 +649,5 @@
   }
  ],
  "skipped_without_id": 0,
- "warnings": [
-  "Sin alineaciones de la NBA (HTTPError); titular del partido anterior"
- ]
+ "warnings": []
 }
