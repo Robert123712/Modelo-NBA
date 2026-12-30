@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-30T21:25:00.000613Z",
+ "generated_at": "2026-12-30T22:10:00.000516Z",
  "date_local": "2026-12-30",
  "games": [
   {
@@ -18,50 +18,48 @@
     "code": "NO"
    },
    "projection": {
-    "home_score": 114.5,
-    "away_score": 99.9
+    "home_score": 115.2,
+    "away_score": 98.9
    },
    "win_probability": {
-    "home": 0.857,
-    "away": 0.143
+    "home": 0.8831,
+    "away": 0.1169
    },
    "pick": {
     "market": "moneyline",
     "side": "home",
     "label": "Detroit Pistons ML"
    },
-   "data_warning": "Michael Porter Jr. está en duda (day-to-day)",
+   "data_warning": null,
    "spread": {
-    "home": -15.0,
-    "away": 15.0
+    "home": -16.0,
+    "away": 16.0
    },
-   "total_points": 214.4,
+   "total_points": 214.1,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
-     -4.0,
-     32.0
+     -2.0,
+     34.0
     ],
     "total": [
      189.0,
      240.0
     ]
    },
-   "game_warnings": [
-    "Michael Porter Jr. está en duda (day-to-day)"
-   ],
+   "game_warnings": [],
    "warnings": [],
    "key_factors": [
     {
      "label": "Los 4 modelos",
      "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a DET. Margen de DET: jugadores +14.4, Elo +12.2, equipo +10.4, cuatro factores +8.2.",
+     "detail": "4 de 4 modelos ven ganar a DET. Margen de DET: jugadores +16.1, Elo +12.2, equipo +10.4, cuatro factores +8.2.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "home",
-     "detail": "Con los minutos proyectados, la rotación de DET vale 12.8 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de DET vale 14.5 puntos más por partido.",
      "supports_pick": true
     },
     {
@@ -73,7 +71,7 @@
     {
      "label": "Bajas de NO",
      "favors": "home",
-     "detail": "Sin Saddiq Bey: NO pierde 2.6 puntos.",
+     "detail": "Sin Saddiq Bey, Michael Porter Jr.: NO pierde 4.3 puntos.",
      "supports_pick": true
     }
    ]
