@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-30T18:35:00.000604Z",
+ "generated_at": "2026-12-30T18:40:00.000647Z",
  "date_local": "2026-12-30",
  "games": [
   {
@@ -166,47 +166,49 @@
    },
    "projection": {
     "home_score": 104.8,
-    "away_score": 118.4
+    "away_score": 118.8
    },
    "win_probability": {
-    "home": 0.1628,
-    "away": 0.8372
+    "home": 0.1571,
+    "away": 0.8429
    },
    "pick": {
     "market": "moneyline",
     "side": "away",
     "label": "Boston Celtics ML"
    },
-   "data_warning": null,
+   "data_warning": "Nic Claxton está en duda (day-to-day)",
    "spread": {
     "home": 14.0,
     "away": -14.0
    },
-   "total_points": 223.2,
+   "total_points": 223.6,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
      -32.0,
-     5.0
+     4.0
     ],
     "total": [
-     197.0,
+     198.0,
      249.0
     ]
    },
-   "game_warnings": [],
+   "game_warnings": [
+    "Nic Claxton está en duda (day-to-day)"
+   ],
    "warnings": [],
    "key_factors": [
     {
      "label": "Los 4 modelos",
      "favors": "away",
-     "detail": "4 de 4 modelos ven ganar a BOS. Margen de BOS: jugadores +13.7, Elo +6.7, equipo +8.9, cuatro factores +8.2.",
+     "detail": "4 de 4 modelos ven ganar a BOS. Margen de BOS: jugadores +14.0, Elo +6.7, equipo +8.9, cuatro factores +8.2.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "away",
-     "detail": "Con los minutos proyectados, la rotación de BOS vale 13.4 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de BOS vale 13.7 puntos más por partido.",
      "supports_pick": true
     },
     {
@@ -218,7 +220,7 @@
     {
      "label": "Bajas de CHI",
      "favors": "away",
-     "detail": "Sin Jalen Smith: CHI pierde 2.0 puntos.",
+     "detail": "Sin Jalen Smith: CHI pierde 2.3 puntos.",
      "supports_pick": true
     },
     {
