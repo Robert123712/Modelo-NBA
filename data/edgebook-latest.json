@@ -2,80 +2,9 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-30T00:10:54.847651Z",
+ "generated_at": "2026-12-30T00:15:00.000579Z",
  "date_local": "2026-12-29",
  "games": [
-  {
-   "league_game_id": "401910213",
-   "espn_game_id": "401910213",
-   "starts_at": "2026-12-30T00:00Z",
-   "home": {
-    "name": "Indiana Pacers",
-    "code": "IND"
-   },
-   "away": {
-    "name": "LA Clippers",
-    "code": "LAC"
-   },
-   "projection": {
-    "home_score": 117.4,
-    "away_score": 107.4
-   },
-   "win_probability": {
-    "home": 0.766,
-    "away": 0.234
-   },
-   "pick": {
-    "market": "moneyline",
-    "side": "home",
-    "label": "Indiana Pacers ML"
-   },
-   "data_warning": null,
-   "spread": {
-    "home": -10.0,
-    "away": 10.0
-   },
-   "total_points": 224.8,
-   "season": 2027,
-   "intervals_80": {
-    "home_margin": [
-     -8.0,
-     28.0
-    ],
-    "total": [
-     199.0,
-     251.0
-    ]
-   },
-   "game_warnings": [],
-   "warnings": [],
-   "key_factors": [
-    {
-     "label": "Los 4 modelos",
-     "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a IND. Margen de IND: jugadores +9.9, Elo +8.4, equipo +5.2, cuatro factores +4.5.",
-     "supports_pick": true
-    },
-    {
-     "label": "Rotación",
-     "favors": "home",
-     "detail": "Con los minutos proyectados, la rotación de IND vale 8.2 puntos más por partido.",
-     "supports_pick": true
-    },
-    {
-     "label": "Localía",
-     "favors": "home",
-     "detail": "Jugar en casa vale 1.7 puntos para IND.",
-     "supports_pick": true
-    },
-    {
-     "label": "Bajas de IND",
-     "favors": "away",
-     "detail": "Sin Tyrese Haliburton, Quenton Jackson, Ben Sheppard: IND pierde 0.8 puntos.",
-     "supports_pick": false
-    }
-   ]
-  },
   {
    "league_game_id": "401910214",
    "espn_game_id": "401910214",
@@ -632,6 +561,77 @@
      "label": "Localía",
      "favors": "home",
      "detail": "Jugar en casa vale 1.5 puntos para CHA.",
+     "supports_pick": false
+    }
+   ]
+  },
+  {
+   "league_game_id": "401910213",
+   "espn_game_id": "401910213",
+   "starts_at": "2026-12-30T00:00Z",
+   "home": {
+    "name": "Indiana Pacers",
+    "code": "IND"
+   },
+   "away": {
+    "name": "LA Clippers",
+    "code": "LAC"
+   },
+   "projection": {
+    "home_score": 117.4,
+    "away_score": 107.4
+   },
+   "win_probability": {
+    "home": 0.766,
+    "away": 0.234
+   },
+   "pick": {
+    "market": "moneyline",
+    "side": "home",
+    "label": "Indiana Pacers ML"
+   },
+   "data_warning": null,
+   "spread": {
+    "home": -10.0,
+    "away": 10.0
+   },
+   "total_points": 224.8,
+   "season": 2027,
+   "intervals_80": {
+    "home_margin": [
+     -8.0,
+     28.0
+    ],
+    "total": [
+     199.0,
+     251.0
+    ]
+   },
+   "game_warnings": [],
+   "warnings": [],
+   "key_factors": [
+    {
+     "label": "Los 4 modelos",
+     "favors": "home",
+     "detail": "4 de 4 modelos ven ganar a IND. Margen de IND: jugadores +9.9, Elo +8.4, equipo +5.2, cuatro factores +4.5.",
+     "supports_pick": true
+    },
+    {
+     "label": "Rotación",
+     "favors": "home",
+     "detail": "Con los minutos proyectados, la rotación de IND vale 8.2 puntos más por partido.",
+     "supports_pick": true
+    },
+    {
+     "label": "Localía",
+     "favors": "home",
+     "detail": "Jugar en casa vale 1.7 puntos para IND.",
+     "supports_pick": true
+    },
+    {
+     "label": "Bajas de IND",
+     "favors": "away",
+     "detail": "Sin Tyrese Haliburton, Quenton Jackson, Ben Sheppard: IND pierde 0.8 puntos.",
      "supports_pick": false
     }
    ]
