@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-30T17:10:00.000554Z",
+ "generated_at": "2026-12-30T17:20:00.000615Z",
  "date_local": "2026-12-30",
  "games": [
   {
@@ -317,24 +317,24 @@
     "code": "NY"
    },
    "projection": {
-    "home_score": 109.6,
-    "away_score": 117.0
+    "home_score": 109.1,
+    "away_score": 116.7
    },
    "win_probability": {
-    "home": 0.2953,
-    "away": 0.7047
+    "home": 0.2909,
+    "away": 0.7091
    },
    "pick": {
     "market": "moneyline",
     "side": "away",
     "label": "New York Knicks ML"
    },
-   "data_warning": "Landry Shamet está en duda (day-to-day)",
+   "data_warning": null,
    "spread": {
-    "home": 7.0,
-    "away": -7.0
+    "home": 8.0,
+    "away": -8.0
    },
-   "total_points": 226.6,
+   "total_points": 225.8,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
@@ -342,31 +342,29 @@
      10.0
     ],
     "total": [
-     201.0,
-     253.0
+     200.0,
+     252.0
     ]
    },
-   "game_warnings": [
-    "Landry Shamet está en duda (day-to-day)"
-   ],
+   "game_warnings": [],
    "warnings": [],
    "key_factors": [
     {
      "label": "Los 4 modelos",
      "favors": "away",
-     "detail": "4 de 4 modelos ven ganar a NY. Margen de NY: jugadores +7.5, Elo +4.0, equipo +5.9, cuatro factores +6.7.",
+     "detail": "4 de 4 modelos ven ganar a NY. Margen de NY: jugadores +7.7, Elo +4.0, equipo +5.9, cuatro factores +6.7.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "away",
-     "detail": "Con los minutos proyectados, la rotación de NY vale 9.1 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de NY vale 9.3 puntos más por partido.",
      "supports_pick": true
     },
     {
      "label": "Bajas de UTAH",
      "favors": "away",
-     "detail": "Sin Josh Green, Jusuf Nurkic, Darryn Peterson: UTAH pierde 1.7 puntos.",
+     "detail": "Sin Josh Green, Jusuf Nurkic, Darryn Peterson: UTAH pierde 1.9 puntos.",
      "supports_pick": true
     },
     {
