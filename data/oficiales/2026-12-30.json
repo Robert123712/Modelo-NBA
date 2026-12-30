@@ -1,10 +1,10 @@
 {
  "401910220": {
-  "generated_at": "2026-12-30T17:55:00.000567Z",
+  "generated_at": "2026-12-30T18:00:00.000650Z",
   "model_version": "nba-0.7.0",
   "game_id": 401910220,
   "starts_at": "2026-12-31T00:00Z",
-  "minutos_antes": 365.0,
+  "minutos_antes": 360.0,
   "proyeccion": {
    "league_game_id": "401910220",
    "espn_game_id": "401910220",
@@ -1531,11 +1531,11 @@
   "tardia": false
  },
  "401910221": {
-  "generated_at": "2026-12-30T17:55:00.000567Z",
+  "generated_at": "2026-12-30T18:00:00.000650Z",
   "model_version": "nba-0.7.0",
   "game_id": 401910221,
   "starts_at": "2026-12-31T00:30Z",
-  "minutos_antes": 395.0,
+  "minutos_antes": 390.0,
   "proyeccion": {
    "league_game_id": "401910221",
    "espn_game_id": "401910221",
@@ -2575,37 +2575,37 @@
     "a": 4277905,
     "j": "Trae Young",
     "lado": "away",
-    "min": 35.5,
+    "min": 34.6,
     "s": {
      "puntos": [
-      21.18,
+      20.82,
       11.0,
-      33.0
+      32.0
      ],
      "rebotes": [
-      3.12,
+      3.08,
       1.0,
       6.0
      ],
      "asistencias": [
-      9.42,
+      9.28,
       5.0,
       14.0
      ],
      "pra": [
-      33.72,
+      33.18,
       21.0,
       47.0
      ],
      "puntos_rebotes": [
-      24.3,
+      23.9,
       13.0,
       36.0
      ],
      "puntos_asistencias": [
-      30.61,
-      19.0,
-      44.0
+      30.1,
+      18.0,
+      43.0
      ]
     },
     "ctx": {
@@ -2616,9 +2616,9 @@
       "assists": 0.938
      },
      "bajas": {
-      "points": 1.155,
+      "points": 1.124,
       "reb": 1.0,
-      "assists": 0.979
+      "assists": 0.982
      },
      "grupo": "G",
      "duda": false
@@ -2636,35 +2636,35 @@
     "a": 5142718,
     "j": "AJ Dybantsa",
     "lado": "away",
-    "min": 35.2,
+    "min": 34.3,
     "s": {
      "puntos": [
-      18.74,
+      18.49,
       9.0,
       29.0
      ],
      "rebotes": [
-      7.15,
+      7.05,
       3.0,
       11.0
      ],
      "asistencias": [
-      3.43,
+      3.39,
       1.0,
       6.0
      ],
      "pra": [
-      29.33,
+      28.94,
       18.0,
-      42.0
+      41.0
      ],
      "puntos_rebotes": [
-      25.9,
+      25.55,
       15.0,
-      38.0
+      37.0
      ],
      "puntos_asistencias": [
-      22.18,
+      21.88,
       12.0,
       33.0
      ]
@@ -2677,9 +2677,9 @@
       "assists": 0.923
      },
      "bajas": {
-      "points": 1.156,
+      "points": 1.125,
       "reb": 1.0,
-      "assists": 0.979
+      "assists": 0.982
      },
      "grupo": "F",
      "duda": false
@@ -2697,35 +2697,35 @@
     "a": 5160992,
     "j": "Alex Sarr",
     "lado": "away",
-    "min": 32.1,
+    "min": 31.2,
     "s": {
      "puntos": [
-      14.5,
+      14.3,
       6.0,
       23.0
      ],
      "rebotes": [
-      7.17,
+      7.07,
       3.0,
       11.0
      ],
      "asistencias": [
-      2.28,
+      2.25,
       0.0,
       4.0
      ],
      "pra": [
-      23.95,
-      14.0,
+      23.62,
+      13.0,
       35.0
      ],
      "puntos_rebotes": [
-      21.67,
+      21.37,
       12.0,
       32.0
      ],
      "puntos_asistencias": [
-      16.78,
+      16.55,
       8.0,
       26.0
      ]
@@ -2738,9 +2738,9 @@
       "assists": 0.954
      },
      "bajas": {
-      "points": 1.169,
+      "points": 1.138,
       "reb": 1.0,
-      "assists": 0.979
+      "assists": 0.982
      },
      "grupo": "C",
      "duda": false
@@ -2755,114 +2755,53 @@
     }
    },
    {
-    "a": 6589,
-    "j": "Draymond Green",
-    "lado": "away",
-    "min": 22.5,
-    "s": {
-     "puntos": [
-      6.45,
-      2.0,
-      12.0
-     ],
-     "rebotes": [
-      4.63,
-      2.0,
-      8.0
-     ],
-     "asistencias": [
-      4.47,
-      2.0,
-      8.0
-     ],
-     "pra": [
-      15.55,
-      8.0,
-      24.0
-     ],
-     "puntos_rebotes": [
-      11.08,
-      5.0,
-      18.0
-     ],
-     "puntos_asistencias": [
-      10.92,
-      5.0,
-      18.0
-     ]
-    },
-    "ctx": {
-     "min_sano": 19.3,
-     "rival": {
-      "points": 1.0,
-      "reb": 0.997,
-      "assists": 0.923
-     },
-     "bajas": {
-      "points": 1.229,
-      "reb": 1.0,
-      "assists": 0.979
-     },
-     "grupo": "F",
-     "duda": true
-    },
-    "prom": {
-     "puntos": 4.25,
-     "rebotes": 4.46,
-     "asistencias": 5.71,
-     "pra": 14.42,
-     "puntos_rebotes": 8.71,
-     "puntos_asistencias": 9.96
-    }
-   },
-   {
     "a": 5104155,
     "j": "Bilal Coulibaly",
     "lado": "away",
-    "min": 22.1,
+    "min": 24.6,
     "s": {
      "puntos": [
-      7.65,
-      2.0,
-      14.0
+      8.29,
+      3.0,
+      15.0
      ],
      "rebotes": [
-      3.51,
+      3.67,
       1.0,
-      6.0
+      7.0
      ],
      "asistencias": [
-      1.69,
+      1.84,
       0.0,
       4.0
      ],
      "pra": [
-      12.84,
+      13.81,
       6.0,
-      21.0
+      22.0
      ],
      "puntos_rebotes": [
-      11.16,
+      11.97,
       5.0,
-      19.0
+      20.0
      ],
      "puntos_asistencias": [
-      9.34,
-      3.0,
-      16.0
+      10.13,
+      4.0,
+      17.0
      ]
     },
     "ctx": {
-     "min_sano": 18.9,
+     "min_sano": 22.1,
      "rival": {
       "points": 1.0,
       "reb": 0.997,
       "assists": 0.938
      },
      "bajas": {
-      "points": 1.233,
+      "points": 1.174,
       "reb": 1.0,
-      "assists": 0.979
+      "assists": 0.982
      },
      "grupo": "G",
      "duda": false
@@ -2877,114 +2816,114 @@
     }
    },
    {
-    "a": 5238230,
-    "j": "Tre Johnson",
+    "a": 6589,
+    "j": "Draymond Green",
     "lado": "away",
-    "min": 21.2,
+    "min": 21.9,
     "s": {
      "puntos": [
-      9.82,
-      3.0,
-      17.0
+      6.3,
+      2.0,
+      12.0
      ],
      "rebotes": [
-      2.41,
-      0.0,
-      5.0
+      4.59,
+      2.0,
+      8.0
      ],
      "asistencias": [
-      1.5,
-      0.0,
-      3.0
+      4.39,
+      1.0,
+      8.0
      ],
      "pra": [
-      13.73,
-      6.0,
-      22.0
+      15.28,
+      8.0,
+      24.0
      ],
      "puntos_rebotes": [
-      12.23,
+      10.89,
       5.0,
-      20.0
+      18.0
      ],
      "puntos_asistencias": [
-      11.31,
+      10.69,
       4.0,
-      19.0
+      18.0
      ]
     },
     "ctx": {
-     "min_sano": 17.3,
+     "min_sano": 19.3,
      "rival": {
       "points": 1.0,
       "reb": 0.997,
-      "assists": 0.938
+      "assists": 0.923
      },
      "bajas": {
-      "points": 1.251,
+      "points": 1.197,
       "reb": 1.0,
-      "assists": 0.979
+      "assists": 0.982
      },
-     "grupo": "G",
-     "duda": false
+     "grupo": "F",
+     "duda": true
     },
     "prom": {
-     "puntos": 8.3,
-     "rebotes": 1.77,
-     "asistencias": 0.93,
-     "pra": 11.0,
-     "puntos_rebotes": 10.07,
-     "puntos_asistencias": 9.23
+     "puntos": 4.25,
+     "rebotes": 4.46,
+     "asistencias": 5.71,
+     "pra": 14.42,
+     "puntos_rebotes": 8.71,
+     "puntos_asistencias": 9.96
     }
    },
    {
     "a": 4845374,
     "j": "Bub Carrington",
     "lado": "away",
-    "min": 19.2,
+    "min": 21.8,
     "s": {
      "puntos": [
-      6.66,
-      1.0,
-      13.0
+      7.28,
+      2.0,
+      14.0
      ],
      "rebotes": [
-      2.36,
+      2.52,
       0.0,
       5.0
      ],
      "asistencias": [
-      2.29,
+      2.51,
       0.0,
       5.0
      ],
      "pra": [
-      11.3,
+      12.31,
       5.0,
-      19.0
+      20.0
      ],
      "puntos_rebotes": [
-      9.01,
-      3.0,
-      16.0
+      9.8,
+      4.0,
+      17.0
      ],
      "puntos_asistencias": [
-      8.95,
-      3.0,
-      16.0
+      9.79,
+      4.0,
+      17.0
      ]
     },
     "ctx": {
-     "min_sano": 15.3,
+     "min_sano": 18.4,
      "rival": {
       "points": 1.0,
       "reb": 0.997,
       "assists": 0.938
      },
      "bajas": {
-      "points": 1.279,
+      "points": 1.205,
       "reb": 1.0,
-      "assists": 0.979
+      "assists": 0.982
      },
      "grupo": "G",
      "duda": false
@@ -2999,38 +2938,99 @@
     }
    },
    {
-    "a": 5106708,
-    "j": "John Ukomadu",
+    "a": 5238230,
+    "j": "Tre Johnson",
     "lado": "away",
-    "min": 13.3,
+    "min": 20.6,
     "s": {
      "puntos": [
-      6.38,
-      1.0,
-      13.0
+      9.74,
+      3.0,
+      17.0
      ],
      "rebotes": [
-      4.84,
-      1.0,
-      9.0
+      2.35,
+      0.0,
+      5.0
      ],
      "asistencias": [
-      1.13,
+      1.48,
       0.0,
       3.0
      ],
      "pra": [
-      12.35,
+      13.57,
+      6.0,
+      22.0
+     ],
+     "puntos_rebotes": [
+      12.09,
+      5.0,
+      20.0
+     ],
+     "puntos_asistencias": [
+      11.21,
+      4.0,
+      19.0
+     ]
+    },
+    "ctx": {
+     "min_sano": 17.3,
+     "rival": {
+      "points": 1.0,
+      "reb": 0.997,
+      "assists": 0.938
+     },
+     "bajas": {
+      "points": 1.218,
+      "reb": 1.0,
+      "assists": 0.982
+     },
+     "grupo": "G",
+     "duda": false
+    },
+    "prom": {
+     "puntos": 8.3,
+     "rebotes": 1.77,
+     "asistencias": 0.93,
+     "pra": 11.0,
+     "puntos_rebotes": 10.07,
+     "puntos_asistencias": 9.23
+    }
+   },
+   {
+    "a": 5106708,
+    "j": "John Ukomadu",
+    "lado": "away",
+    "min": 12.9,
+    "s": {
+     "puntos": [
+      6.25,
+      1.0,
+      13.0
+     ],
+     "rebotes": [
+      4.79,
+      1.0,
+      9.0
+     ],
+     "asistencias": [
+      1.11,
+      0.0,
+      3.0
+     ],
+     "pra": [
+      12.15,
       4.0,
       21.0
      ],
      "puntos_rebotes": [
-      11.22,
-      4.0,
+      11.04,
+      3.0,
       20.0
      ],
      "puntos_asistencias": [
-      7.51,
+      7.36,
       2.0,
       14.0
      ]
@@ -3043,9 +3043,9 @@
       "assists": 0.923
      },
      "bajas": {
-      "points": 1.422,
+      "points": 1.384,
       "reb": 1.0,
-      "assists": 0.979
+      "assists": 0.982
      },
      "grupo": "F",
      "duda": false
@@ -3063,11 +3063,11 @@
   "tardia": false
  },
  "401910222": {
-  "generated_at": "2026-12-30T17:55:00.000567Z",
+  "generated_at": "2026-12-30T18:00:00.000650Z",
   "model_version": "nba-0.7.0",
   "game_id": 401910222,
   "starts_at": "2026-12-31T01:00Z",
-  "minutos_antes": 425.0,
+  "minutos_antes": 420.0,
   "proyeccion": {
    "league_game_id": "401910222",
    "espn_game_id": "401910222",
@@ -4598,11 +4598,11 @@
   "tardia": false
  },
  "401910223": {
-  "generated_at": "2026-12-30T17:55:00.000567Z",
+  "generated_at": "2026-12-30T18:00:00.000650Z",
   "model_version": "nba-0.7.0",
   "game_id": 401910223,
   "starts_at": "2026-12-31T02:00Z",
-  "minutos_antes": 485.0,
+  "minutos_antes": 480.0,
   "proyeccion": {
    "league_game_id": "401910223",
    "espn_game_id": "401910223",
@@ -6129,11 +6129,11 @@
   "tardia": false
  },
  "401910224": {
-  "generated_at": "2026-12-30T17:55:00.000567Z",
+  "generated_at": "2026-12-30T18:00:00.000650Z",
   "model_version": "nba-0.7.0",
   "game_id": 401910224,
   "starts_at": "2026-12-31T02:00Z",
-  "minutos_antes": 485.0,
+  "minutos_antes": 480.0,
   "proyeccion": {
    "league_game_id": "401910224",
    "espn_game_id": "401910224",
@@ -7658,11 +7658,11 @@
   "tardia": false
  },
  "401910225": {
-  "generated_at": "2026-12-30T17:55:00.000567Z",
+  "generated_at": "2026-12-30T18:00:00.000650Z",
   "model_version": "nba-0.7.0",
   "game_id": 401910225,
   "starts_at": "2026-12-31T03:00Z",
-  "minutos_antes": 545.0,
+  "minutos_antes": 540.0,
   "proyeccion": {
    "league_game_id": "401910225",
    "espn_game_id": "401910225",
