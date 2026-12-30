@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-30T20:35:00.000612Z",
+ "generated_at": "2026-12-30T21:25:00.000613Z",
  "date_local": "2026-12-30",
  "games": [
   {
@@ -393,12 +393,12 @@
     "code": "HOU"
    },
    "projection": {
-    "home_score": 109.6,
-    "away_score": 115.0
+    "home_score": 108.6,
+    "away_score": 112.6
    },
    "win_probability": {
-    "home": 0.3508,
-    "away": 0.6492
+    "home": 0.3868,
+    "away": 0.6132
    },
    "pick": {
     "market": "moneyline",
@@ -407,43 +407,44 @@
    },
    "data_warning": "Gary Payton II está en duda (day-to-day)",
    "spread": {
-    "home": 6.0,
-    "away": -6.0
+    "home": 5.0,
+    "away": -5.0
    },
-   "total_points": 224.6,
+   "total_points": 221.2,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
-     -23.0,
-     13.0
+     -22.0,
+     14.0
     ],
     "total": [
-     199.0,
-     250.0
+     195.0,
+     247.0
     ]
    },
    "game_warnings": [
     "Gary Payton II está en duda (day-to-day)",
-    "Tari Eason está en duda (day-to-day)"
+    "Tari Eason está en duda (day-to-day)",
+    "Alperen Sengun está en duda (day-to-day)"
    ],
    "warnings": [],
    "key_factors": [
     {
      "label": "Los 4 modelos",
      "favors": "away",
-     "detail": "4 de 4 modelos ven ganar a HOU. Margen de HOU: jugadores +5.5, Elo +4.1, equipo +5.2, cuatro factores +5.1.",
+     "detail": "4 de 4 modelos ven ganar a HOU. Margen de HOU: jugadores +4.2, Elo +4.1, equipo +5.2, cuatro factores +5.1.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "away",
-     "detail": "Con los minutos proyectados, la rotación de HOU vale 9.1 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de HOU vale 7.8 puntos más por partido.",
      "supports_pick": true
     },
     {
      "label": "Bajas de GS",
      "favors": "away",
-     "detail": "Sin Jimmy Butler III, Stephen Curry, Anthony Davis: GS pierde 8.4 puntos.",
+     "detail": "Sin Jimmy Butler III, Stephen Curry, Anthony Davis: GS pierde 7.1 puntos.",
      "supports_pick": true
     },
     {
