@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-30T17:20:00.000615Z",
+ "generated_at": "2026-12-30T17:55:00.000567Z",
  "date_local": "2026-12-30",
  "games": [
   {
@@ -91,12 +91,12 @@
     "code": "WSH"
    },
    "projection": {
-    "home_score": 115.3,
-    "away_score": 106.5
+    "home_score": 115.0,
+    "away_score": 106.3
    },
    "win_probability": {
-    "home": 0.7411,
-    "away": 0.2589
+    "home": 0.7409,
+    "away": 0.2591
    },
    "pick": {
     "market": "moneyline",
@@ -108,7 +108,7 @@
     "home": -9.0,
     "away": 9.0
    },
-   "total_points": 221.8,
+   "total_points": 221.2,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
@@ -117,14 +117,12 @@
     ],
     "total": [
      196.0,
-     248.0
+     247.0
     ]
    },
    "game_warnings": [
     "Immanuel Quickley está en duda (day-to-day)",
-    "Kyshawn George está en duda (day-to-day)",
-    "Draymond Green está en duda (day-to-day)",
-    "Will Riley está en duda (day-to-day)"
+    "Draymond Green está en duda (day-to-day)"
    ],
    "warnings": [],
    "key_factors": [
