@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-30T06:05:00.000574Z",
+ "generated_at": "2026-12-30T06:15:00.000579Z",
  "date_local": "2026-12-30",
  "games": [
   {
@@ -22,8 +22,8 @@
     "away_score": 101.3
    },
    "win_probability": {
-    "home": 0.835,
-    "away": 0.165
+    "home": 0.8343,
+    "away": 0.1657
    },
    "pick": {
     "market": "moneyline",
@@ -43,7 +43,7 @@
      31.0
     ],
     "total": [
-     191.0,
+     190.0,
      242.0
     ]
    },
@@ -55,13 +55,13 @@
     {
      "label": "Los 4 modelos",
      "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a DET. Margen de DET: jugadores +13.1, Elo +12.2, equipo +10.4, cuatro factores +8.2.",
+     "detail": "4 de 4 modelos ven ganar a DET. Margen de DET: jugadores +13.0, Elo +12.2, equipo +10.4, cuatro factores +8.2.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "home",
-     "detail": "Con los minutos proyectados, la rotación de DET vale 11.5 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de DET vale 11.4 puntos más por partido.",
      "supports_pick": true
     },
     {
@@ -89,8 +89,8 @@
     "away_score": 106.5
    },
    "win_probability": {
-    "home": 0.7409,
-    "away": 0.2591
+    "home": 0.7411,
+    "away": 0.2589
    },
    "pick": {
     "market": "moneyline",
@@ -165,8 +165,8 @@
     "away_score": 118.4
    },
    "win_probability": {
-    "home": 0.1623,
-    "away": 0.8377
+    "home": 0.1628,
+    "away": 0.8372
    },
    "pick": {
     "market": "moneyline",
@@ -196,7 +196,7 @@
     {
      "label": "Los 4 modelos",
      "favors": "away",
-     "detail": "4 de 4 modelos ven ganar a BOS. Margen de BOS: jugadores +13.8, Elo +6.7, equipo +8.9, cuatro factores +8.2.",
+     "detail": "4 de 4 modelos ven ganar a BOS. Margen de BOS: jugadores +13.7, Elo +6.7, equipo +8.9, cuatro factores +8.2.",
      "supports_pick": true
     },
     {
@@ -242,8 +242,8 @@
     "away_score": 111.0
    },
    "win_probability": {
-    "home": 0.5736,
-    "away": 0.4264
+    "home": 0.5725,
+    "away": 0.4275
    },
    "pick": {
     "market": "moneyline",
@@ -255,7 +255,7 @@
     "home": -3.0,
     "away": 3.0
    },
-   "total_points": 224.5,
+   "total_points": 224.6,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
@@ -275,7 +275,7 @@
     {
      "label": "Los 4 modelos",
      "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a PHX. Margen de PHX: jugadores +2.4, Elo +0.6, equipo +0.8, cuatro factores +2.3.",
+     "detail": "4 de 4 modelos ven ganar a PHX. Margen de PHX: jugadores +2.3, Elo +0.6, equipo +0.8, cuatro factores +2.3.",
      "supports_pick": true
     },
     {
@@ -315,8 +315,8 @@
     "away_score": 117.0
    },
    "win_probability": {
-    "home": 0.2945,
-    "away": 0.7055
+    "home": 0.2953,
+    "away": 0.7047
    },
    "pick": {
     "market": "moneyline",
@@ -325,8 +325,8 @@
    },
    "data_warning": "Landry Shamet está en duda (day-to-day)",
    "spread": {
-    "home": 8.0,
-    "away": -8.0
+    "home": 7.0,
+    "away": -7.0
    },
    "total_points": 226.6,
    "season": 2027,
@@ -384,12 +384,12 @@
     "code": "HOU"
    },
    "projection": {
-    "home_score": 109.5,
-    "away_score": 114.9
+    "home_score": 110.0,
+    "away_score": 114.8
    },
    "win_probability": {
-    "home": 0.3515,
-    "away": 0.6485
+    "home": 0.3658,
+    "away": 0.6342
    },
    "pick": {
     "market": "moneyline",
@@ -398,10 +398,10 @@
    },
    "data_warning": null,
    "spread": {
-    "home": 6.0,
-    "away": -6.0
+    "home": 5.0,
+    "away": -5.0
    },
-   "total_points": 224.4,
+   "total_points": 224.9,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
@@ -410,7 +410,7 @@
     ],
     "total": [
      199.0,
-     250.0
+     251.0
     ]
    },
    "game_warnings": [],
@@ -419,19 +419,19 @@
     {
      "label": "Los 4 modelos",
      "favors": "away",
-     "detail": "4 de 4 modelos ven ganar a HOU. Margen de HOU: jugadores +5.5, Elo +4.8, equipo +5.8, cuatro factores +5.7.",
+     "detail": "4 de 4 modelos ven ganar a HOU. Margen de HOU: jugadores +4.9, Elo +4.1, equipo +5.2, cuatro factores +5.1.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "away",
-     "detail": "Con los minutos proyectados, la rotación de HOU vale 9.1 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de HOU vale 8.6 puntos más por partido.",
      "supports_pick": true
     },
     {
      "label": "Bajas de GS",
      "favors": "away",
-     "detail": "Sin Jimmy Butler III, Stephen Curry, Anthony Davis: GS pierde 8.1 puntos.",
+     "detail": "Sin Jimmy Butler III, Stephen Curry, Anthony Davis: GS pierde 7.9 puntos.",
      "supports_pick": true
     },
     {
