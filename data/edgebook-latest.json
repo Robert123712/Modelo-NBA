@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-30T06:15:00.000579Z",
+ "generated_at": "2026-12-30T06:30:00.000621Z",
  "date_local": "2026-12-30",
  "games": [
   {
@@ -384,24 +384,24 @@
     "code": "HOU"
    },
    "projection": {
-    "home_score": 110.0,
-    "away_score": 114.8
+    "home_score": 109.6,
+    "away_score": 115.0
    },
    "win_probability": {
-    "home": 0.3658,
-    "away": 0.6342
+    "home": 0.3505,
+    "away": 0.6495
    },
    "pick": {
     "market": "moneyline",
     "side": "away",
     "label": "Houston Rockets ML"
    },
-   "data_warning": null,
+   "data_warning": "Tari Eason está en duda (day-to-day)",
    "spread": {
-    "home": 5.0,
-    "away": -5.0
+    "home": 6.0,
+    "away": -6.0
    },
-   "total_points": 224.9,
+   "total_points": 224.6,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
@@ -410,28 +410,30 @@
     ],
     "total": [
      199.0,
-     251.0
+     250.0
     ]
    },
-   "game_warnings": [],
+   "game_warnings": [
+    "Tari Eason está en duda (day-to-day)"
+   ],
    "warnings": [],
    "key_factors": [
     {
      "label": "Los 4 modelos",
      "favors": "away",
-     "detail": "4 de 4 modelos ven ganar a HOU. Margen de HOU: jugadores +4.9, Elo +4.1, equipo +5.2, cuatro factores +5.1.",
+     "detail": "4 de 4 modelos ven ganar a HOU. Margen de HOU: jugadores +5.5, Elo +4.1, equipo +5.2, cuatro factores +5.1.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "away",
-     "detail": "Con los minutos proyectados, la rotación de HOU vale 8.6 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de HOU vale 9.2 puntos más por partido.",
      "supports_pick": true
     },
     {
      "label": "Bajas de GS",
      "favors": "away",
-     "detail": "Sin Jimmy Butler III, Stephen Curry, Anthony Davis: GS pierde 7.9 puntos.",
+     "detail": "Sin Jimmy Butler III, Stephen Curry, Anthony Davis: GS pierde 8.5 puntos.",
      "supports_pick": true
     },
     {
