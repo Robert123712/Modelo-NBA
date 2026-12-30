@@ -2,151 +2,9 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-30T02:50:00.000532Z",
+ "generated_at": "2026-12-30T03:15:00.000481Z",
  "date_local": "2026-12-29",
  "games": [
-  {
-   "league_game_id": "401910217",
-   "espn_game_id": "401910217",
-   "starts_at": "2026-12-30T03:00Z",
-   "home": {
-    "name": "Portland Trail Blazers",
-    "code": "POR"
-   },
-   "away": {
-    "name": "Brooklyn Nets",
-    "code": "BKN"
-   },
-   "projection": {
-    "home_score": 115.1,
-    "away_score": 108.7
-   },
-   "win_probability": {
-    "home": 0.6774,
-    "away": 0.3226
-   },
-   "pick": {
-    "market": "moneyline",
-    "side": "home",
-    "label": "Portland Trail Blazers ML"
-   },
-   "data_warning": null,
-   "spread": {
-    "home": -7.0,
-    "away": 7.0
-   },
-   "total_points": 223.8,
-   "season": 2027,
-   "intervals_80": {
-    "home_margin": [
-     -12.0,
-     24.0
-    ],
-    "total": [
-     198.0,
-     250.0
-    ]
-   },
-   "game_warnings": [],
-   "warnings": [],
-   "key_factors": [
-    {
-     "label": "Los 4 modelos",
-     "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a POR. Margen de POR: jugadores +6.2, Elo +5.6, equipo +6.7, cuatro factores +7.2.",
-     "supports_pick": true
-    },
-    {
-     "label": "Rotación",
-     "favors": "home",
-     "detail": "Con los minutos proyectados, la rotación de POR vale 4.6 puntos más por partido.",
-     "supports_pick": true
-    },
-    {
-     "label": "Localía",
-     "favors": "home",
-     "detail": "Jugar en casa vale 1.7 puntos para POR.",
-     "supports_pick": true
-    },
-    {
-     "label": "Bajas de POR",
-     "favors": "away",
-     "detail": "Sin Jayson Kent, Vit Krejci, Shaedon Sharpe: POR pierde 1.8 puntos.",
-     "supports_pick": false
-    }
-   ]
-  },
-  {
-   "league_game_id": "401910218",
-   "espn_game_id": "401910218",
-   "starts_at": "2026-12-30T03:00Z",
-   "home": {
-    "name": "Sacramento Kings",
-    "code": "SAC"
-   },
-   "away": {
-    "name": "Philadelphia 76ers",
-    "code": "PHI"
-   },
-   "projection": {
-    "home_score": 108.5,
-    "away_score": 116.1
-   },
-   "win_probability": {
-    "home": 0.2898,
-    "away": 0.7102
-   },
-   "pick": {
-    "market": "moneyline",
-    "side": "away",
-    "label": "Philadelphia 76ers ML"
-   },
-   "data_warning": null,
-   "spread": {
-    "home": 8.0,
-    "away": -8.0
-   },
-   "total_points": 224.7,
-   "season": 2027,
-   "intervals_80": {
-    "home_margin": [
-     -25.0,
-     10.0
-    ],
-    "total": [
-     199.0,
-     251.0
-    ]
-   },
-   "game_warnings": [],
-   "warnings": [],
-   "key_factors": [
-    {
-     "label": "Los 4 modelos",
-     "favors": "away",
-     "detail": "4 de 4 modelos ven ganar a PHI. Margen de PHI: jugadores +7.7, Elo +7.1, equipo +6.1, cuatro factores +3.5.",
-     "supports_pick": true
-    },
-    {
-     "label": "Rotación",
-     "favors": "away",
-     "detail": "Con los minutos proyectados, la rotación de PHI vale 9.3 puntos más por partido.",
-     "supports_pick": true
-    },
-    {
-     "label": "Bajas de SAC",
-     "favors": "away",
-     "detail": "Sin Leaky Black, Keegan Murray, Ben Simmons: SAC pierde 0.5 puntos.",
-     "supports_pick": true
-    },
-    {
-     "label": "Localía",
-     "favors": "home",
-     "detail": "Jugar en casa vale 1.6 puntos para SAC.",
-     "supports_pick": false
-    }
-   ]
-  },
   {
    "league_game_id": "401910219",
    "espn_game_id": "401910219",
@@ -631,6 +489,148 @@
      "label": "Bajas de OKC",
      "favors": "away",
      "detail": "Sin Chet Holmgren, Ajay Mitchell, Cason Wallace: OKC pierde 5.7 puntos.",
+     "supports_pick": false
+    }
+   ]
+  },
+  {
+   "league_game_id": "401910217",
+   "espn_game_id": "401910217",
+   "starts_at": "2026-12-30T03:00Z",
+   "home": {
+    "name": "Portland Trail Blazers",
+    "code": "POR"
+   },
+   "away": {
+    "name": "Brooklyn Nets",
+    "code": "BKN"
+   },
+   "projection": {
+    "home_score": 115.1,
+    "away_score": 108.7
+   },
+   "win_probability": {
+    "home": 0.6774,
+    "away": 0.3226
+   },
+   "pick": {
+    "market": "moneyline",
+    "side": "home",
+    "label": "Portland Trail Blazers ML"
+   },
+   "data_warning": null,
+   "spread": {
+    "home": -7.0,
+    "away": 7.0
+   },
+   "total_points": 223.8,
+   "season": 2027,
+   "intervals_80": {
+    "home_margin": [
+     -12.0,
+     24.0
+    ],
+    "total": [
+     198.0,
+     250.0
+    ]
+   },
+   "game_warnings": [],
+   "warnings": [],
+   "key_factors": [
+    {
+     "label": "Los 4 modelos",
+     "favors": "home",
+     "detail": "4 de 4 modelos ven ganar a POR. Margen de POR: jugadores +6.2, Elo +5.6, equipo +6.7, cuatro factores +7.2.",
+     "supports_pick": true
+    },
+    {
+     "label": "Rotación",
+     "favors": "home",
+     "detail": "Con los minutos proyectados, la rotación de POR vale 4.6 puntos más por partido.",
+     "supports_pick": true
+    },
+    {
+     "label": "Localía",
+     "favors": "home",
+     "detail": "Jugar en casa vale 1.7 puntos para POR.",
+     "supports_pick": true
+    },
+    {
+     "label": "Bajas de POR",
+     "favors": "away",
+     "detail": "Sin Vit Krejci, Shaedon Sharpe: POR pierde 1.8 puntos.",
+     "supports_pick": false
+    }
+   ]
+  },
+  {
+   "league_game_id": "401910218",
+   "espn_game_id": "401910218",
+   "starts_at": "2026-12-30T03:00Z",
+   "home": {
+    "name": "Sacramento Kings",
+    "code": "SAC"
+   },
+   "away": {
+    "name": "Philadelphia 76ers",
+    "code": "PHI"
+   },
+   "projection": {
+    "home_score": 108.5,
+    "away_score": 116.1
+   },
+   "win_probability": {
+    "home": 0.2898,
+    "away": 0.7102
+   },
+   "pick": {
+    "market": "moneyline",
+    "side": "away",
+    "label": "Philadelphia 76ers ML"
+   },
+   "data_warning": null,
+   "spread": {
+    "home": 8.0,
+    "away": -8.0
+   },
+   "total_points": 224.7,
+   "season": 2027,
+   "intervals_80": {
+    "home_margin": [
+     -25.0,
+     10.0
+    ],
+    "total": [
+     199.0,
+     251.0
+    ]
+   },
+   "game_warnings": [],
+   "warnings": [],
+   "key_factors": [
+    {
+     "label": "Los 4 modelos",
+     "favors": "away",
+     "detail": "4 de 4 modelos ven ganar a PHI. Margen de PHI: jugadores +7.7, Elo +7.1, equipo +6.1, cuatro factores +3.5.",
+     "supports_pick": true
+    },
+    {
+     "label": "Rotación",
+     "favors": "away",
+     "detail": "Con los minutos proyectados, la rotación de PHI vale 9.3 puntos más por partido.",
+     "supports_pick": true
+    },
+    {
+     "label": "Bajas de SAC",
+     "favors": "away",
+     "detail": "Sin Leaky Black, Keegan Murray, Ben Simmons: SAC pierde 0.5 puntos.",
+     "supports_pick": true
+    },
+    {
+     "label": "Localía",
+     "favors": "home",
+     "detail": "Jugar en casa vale 1.6 puntos para SAC.",
      "supports_pick": false
     }
    ]
