@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-30T22:10:00.000516Z",
+ "generated_at": "2026-12-30T22:30:00.000618Z",
  "date_local": "2026-12-30",
  "games": [
   {
@@ -18,12 +18,12 @@
     "code": "NO"
    },
    "projection": {
-    "home_score": 115.2,
-    "away_score": 98.9
+    "home_score": 115.5,
+    "away_score": 98.8
    },
    "win_probability": {
-    "home": 0.8831,
-    "away": 0.1169
+    "home": 0.8881,
+    "away": 0.1119
    },
    "pick": {
     "market": "moneyline",
@@ -32,10 +32,10 @@
    },
    "data_warning": null,
    "spread": {
-    "home": -16.0,
-    "away": 16.0
+    "home": -17.0,
+    "away": 17.0
    },
-   "total_points": 214.1,
+   "total_points": 214.3,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
@@ -53,13 +53,13 @@
     {
      "label": "Los 4 modelos",
      "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a DET. Margen de DET: jugadores +16.1, Elo +12.2, equipo +10.4, cuatro factores +8.2.",
+     "detail": "4 de 4 modelos ven ganar a DET. Margen de DET: jugadores +16.5, Elo +12.2, equipo +10.4, cuatro factores +8.2.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "home",
-     "detail": "Con los minutos proyectados, la rotación de DET vale 14.5 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de DET vale 14.8 puntos más por partido.",
      "supports_pick": true
     },
     {
@@ -71,7 +71,7 @@
     {
      "label": "Bajas de NO",
      "favors": "home",
-     "detail": "Sin Saddiq Bey, Michael Porter Jr.: NO pierde 4.3 puntos.",
+     "detail": "Sin Saddiq Bey, Michael Porter Jr.: NO pierde 4.6 puntos.",
      "supports_pick": true
     }
    ]
