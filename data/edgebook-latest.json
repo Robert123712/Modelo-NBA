@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-30T15:45:00.000581Z",
+ "generated_at": "2026-12-30T17:10:00.000554Z",
  "date_local": "2026-12-30",
  "games": [
   {
@@ -18,56 +18,62 @@
     "code": "NO"
    },
    "projection": {
-    "home_score": 114.4,
-    "away_score": 101.3
+    "home_score": 114.5,
+    "away_score": 99.9
    },
    "win_probability": {
-    "home": 0.8321,
-    "away": 0.1679
+    "home": 0.857,
+    "away": 0.143
    },
    "pick": {
     "market": "moneyline",
     "side": "home",
     "label": "Detroit Pistons ML"
    },
-   "data_warning": "Saddiq Bey está en duda (day-to-day)",
+   "data_warning": "Michael Porter Jr. está en duda (day-to-day)",
    "spread": {
-    "home": -13.0,
-    "away": 13.0
+    "home": -15.0,
+    "away": 15.0
    },
-   "total_points": 215.8,
+   "total_points": 214.4,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
-     -5.0,
-     31.0
+     -4.0,
+     32.0
     ],
     "total": [
-     190.0,
-     242.0
+     189.0,
+     240.0
     ]
    },
    "game_warnings": [
-    "Saddiq Bey está en duda (day-to-day)"
+    "Michael Porter Jr. está en duda (day-to-day)"
    ],
    "warnings": [],
    "key_factors": [
     {
      "label": "Los 4 modelos",
      "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a DET. Margen de DET: jugadores +12.9, Elo +12.2, equipo +10.4, cuatro factores +8.2.",
+     "detail": "4 de 4 modelos ven ganar a DET. Margen de DET: jugadores +14.4, Elo +12.2, equipo +10.4, cuatro factores +8.2.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "home",
-     "detail": "Con los minutos proyectados, la rotación de DET vale 11.3 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de DET vale 12.8 puntos más por partido.",
      "supports_pick": true
     },
     {
      "label": "Localía",
      "favors": "home",
      "detail": "Jugar en casa vale 1.6 puntos para DET.",
+     "supports_pick": true
+    },
+    {
+     "label": "Bajas de NO",
+     "favors": "home",
+     "detail": "Sin Saddiq Bey: NO pierde 2.6 puntos.",
      "supports_pick": true
     }
    ]
