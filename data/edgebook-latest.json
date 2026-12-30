@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-30T01:20:00.000590Z",
+ "generated_at": "2026-12-30T02:35:00.000638Z",
  "date_local": "2026-12-29",
  "games": [
   {
@@ -71,7 +71,7 @@
     {
      "label": "Bajas de POR",
      "favors": "away",
-     "detail": "Sin Vit Krejci, Shaedon Sharpe: POR pierde 1.8 puntos.",
+     "detail": "Sin Jayson Kent, Vit Krejci, Shaedon Sharpe: POR pierde 1.8 puntos.",
      "supports_pick": false
     }
    ]
