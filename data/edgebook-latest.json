@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-30T19:15:00.000572Z",
+ "generated_at": "2026-12-30T20:05:00.000532Z",
  "date_local": "2026-12-30",
  "games": [
   {
@@ -243,12 +243,12 @@
     "code": "PHI"
    },
    "projection": {
-    "home_score": 113.5,
-    "away_score": 111.0
+    "home_score": 113.9,
+    "away_score": 110.2
    },
    "win_probability": {
-    "home": 0.5725,
-    "away": 0.4275
+    "home": 0.6068,
+    "away": 0.3932
    },
    "pick": {
     "market": "moneyline",
@@ -257,19 +257,19 @@
    },
    "data_warning": "Jaylen Brown está en duda (day-to-day)",
    "spread": {
-    "home": -3.0,
-    "away": 3.0
+    "home": -4.0,
+    "away": 4.0
    },
-   "total_points": 224.6,
+   "total_points": 224.2,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
-     -15.0,
-     20.0
+     -14.0,
+     21.0
     ],
     "total": [
-     199.0,
-     251.0
+     198.0,
+     250.0
     ]
    },
    "game_warnings": [
@@ -280,7 +280,7 @@
     {
      "label": "Los 4 modelos",
      "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a PHX. Margen de PHX: jugadores +2.3, Elo +0.6, equipo +0.8, cuatro factores +2.3.",
+     "detail": "4 de 4 modelos ven ganar a PHX. Margen de PHX: jugadores +3.6, Elo +0.6, equipo +0.8, cuatro factores +2.3.",
      "supports_pick": true
     },
     {
@@ -296,10 +296,10 @@
      "supports_pick": true
     },
     {
-     "label": "Rotación",
-     "favors": "away",
-     "detail": "Con los minutos proyectados, la rotación de PHI vale 1.2 puntos más por partido.",
-     "supports_pick": false
+     "label": "Bajas de PHI",
+     "favors": "home",
+     "detail": "Sin LeBron James: PHI pierde 0.8 puntos.",
+     "supports_pick": true
     }
    ]
   },
