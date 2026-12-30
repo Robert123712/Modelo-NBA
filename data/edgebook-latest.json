@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-29T23:50:00.000648Z",
+ "generated_at": "2026-12-30T00:05:00.000799Z",
  "date_local": "2026-12-29",
  "games": [
   {
@@ -346,7 +346,7 @@
     {
      "label": "Bajas de MEM",
      "favors": "away",
-     "detail": "Sin GG Jackson, Ty Jerome: MEM pierde 0.6 puntos.",
+     "detail": "Sin GG Jackson, Ty Jerome, Jahmai Mashack: MEM pierde 0.6 puntos.",
      "supports_pick": true
     },
     {
