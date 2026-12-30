@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-30T22:30:00.000618Z",
+ "generated_at": "2026-12-30T23:00:00.000618Z",
  "date_local": "2026-12-30",
  "games": [
   {
@@ -89,50 +89,48 @@
     "code": "WSH"
    },
    "projection": {
-    "home_score": 115.4,
-    "away_score": 106.5
+    "home_score": 114.8,
+    "away_score": 106.6
    },
    "win_probability": {
-    "home": 0.744,
-    "away": 0.256
+    "home": 0.73,
+    "away": 0.27
    },
    "pick": {
     "market": "moneyline",
     "side": "home",
     "label": "Toronto Raptors ML"
    },
-   "data_warning": "Immanuel Quickley está en duda (day-to-day)",
+   "data_warning": null,
    "spread": {
-    "home": -9.0,
-    "away": 9.0
+    "home": -8.0,
+    "away": 8.0
    },
-   "total_points": 221.9,
+   "total_points": 221.4,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
-     -9.0,
+     -10.0,
      26.0
     ],
     "total": [
      196.0,
-     248.0
+     247.0
     ]
    },
-   "game_warnings": [
-    "Immanuel Quickley está en duda (day-to-day)"
-   ],
+   "game_warnings": [],
    "warnings": [],
    "key_factors": [
     {
      "label": "Los 4 modelos",
      "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a TOR. Margen de TOR: jugadores +8.9, Elo +5.8, equipo +6.6, cuatro factores +9.4.",
+     "detail": "4 de 4 modelos ven ganar a TOR. Margen de TOR: jugadores +8.3, Elo +5.8, equipo +6.6, cuatro factores +9.4.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "home",
-     "detail": "Con los minutos proyectados, la rotación de TOR vale 7.2 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de TOR vale 6.6 puntos más por partido.",
      "supports_pick": true
     },
     {
@@ -144,7 +142,7 @@
     {
      "label": "Bajas de TOR",
      "favors": "away",
-     "detail": "Sin Scottie Barnes, Kawhi Leonard: TOR pierde 1.7 puntos.",
+     "detail": "Sin Scottie Barnes, Kawhi Leonard, Immanuel Quickley: TOR pierde 2.4 puntos.",
      "supports_pick": false
     }
    ]
