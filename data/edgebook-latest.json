@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-30T23:40:00.000634Z",
+ "generated_at": "2026-12-30T23:50:00.000571Z",
  "date_local": "2026-12-30",
  "games": [
   {
@@ -388,18 +388,18 @@
    },
    "projection": {
     "home_score": 108.6,
-    "away_score": 112.6
+    "away_score": 112.7
    },
    "win_probability": {
-    "home": 0.3868,
-    "away": 0.6132
+    "home": 0.3861,
+    "away": 0.6139
    },
    "pick": {
     "market": "moneyline",
     "side": "away",
     "label": "Houston Rockets ML"
    },
-   "data_warning": "Gary Payton II está en duda (day-to-day)",
+   "data_warning": "Tari Eason está en duda (day-to-day)",
    "spread": {
     "home": 5.0,
     "away": -5.0
@@ -417,7 +417,6 @@
     ]
    },
    "game_warnings": [
-    "Gary Payton II está en duda (day-to-day)",
     "Tari Eason está en duda (day-to-day)",
     "Alperen Sengun está en duda (day-to-day)"
    ],
@@ -432,7 +431,7 @@
     {
      "label": "Rotación",
      "favors": "away",
-     "detail": "Con los minutos proyectados, la rotación de HOU vale 7.8 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de HOU vale 7.9 puntos más por partido.",
      "supports_pick": true
     },
     {
