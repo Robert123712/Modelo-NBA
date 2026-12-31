@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-31T00:45:00.000587Z",
+ "generated_at": "2026-12-31T01:10:00.000544Z",
  "date_local": "2026-12-30",
  "games": [
   {
@@ -173,27 +173,27 @@
    },
    "projection": {
     "home_score": 109.2,
-    "away_score": 117.0
+    "away_score": 117.2
    },
    "win_probability": {
-    "home": 0.2854,
-    "away": 0.7146
+    "home": 0.2797,
+    "away": 0.7203
    },
    "pick": {
     "market": "moneyline",
     "side": "away",
     "label": "New York Knicks ML"
    },
-   "data_warning": "Jaxson Hayes está en duda (day-to-day)",
+   "data_warning": null,
    "spread": {
     "home": 8.0,
     "away": -8.0
    },
-   "total_points": 226.2,
+   "total_points": 226.3,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
-     -25.1,
+     -26.0,
      10.0
     ],
     "total": [
@@ -201,27 +201,25 @@
      252.0
     ]
    },
-   "game_warnings": [
-    "Jaxson Hayes está en duda (day-to-day)"
-   ],
+   "game_warnings": [],
    "warnings": [],
    "key_factors": [
     {
      "label": "Los 4 modelos",
      "favors": "away",
-     "detail": "4 de 4 modelos ven ganar a NY. Margen de NY: jugadores +7.9, Elo +4.0, equipo +5.9, cuatro factores +6.7.",
+     "detail": "4 de 4 modelos ven ganar a NY. Margen de NY: jugadores +8.1, Elo +4.0, equipo +5.9, cuatro factores +6.7.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "away",
-     "detail": "Con los minutos proyectados, la rotación de NY vale 9.5 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de NY vale 9.8 puntos más por partido.",
      "supports_pick": true
     },
     {
      "label": "Bajas de UTAH",
      "favors": "away",
-     "detail": "Sin Josh Green, Jusuf Nurkic, Darryn Peterson: UTAH pierde 2.1 puntos.",
+     "detail": "Sin Josh Green, Jaxson Hayes, Jusuf Nurkic: UTAH pierde 2.3 puntos.",
      "supports_pick": true
     },
     {
