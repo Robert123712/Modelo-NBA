@@ -2,80 +2,9 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-31T21:10:00.000558Z",
+ "generated_at": "2026-12-31T23:15:00.000558Z",
  "date_local": "2026-12-31",
  "games": [
-  {
-   "league_game_id": "401910231",
-   "espn_game_id": "401910231",
-   "starts_at": "2026-12-31T23:00Z",
-   "home": {
-    "name": "Sacramento Kings",
-    "code": "SAC"
-   },
-   "away": {
-    "name": "Brooklyn Nets",
-    "code": "BKN"
-   },
-   "projection": {
-    "home_score": 109.6,
-    "away_score": 116.3
-   },
-   "win_probability": {
-    "home": 0.3149,
-    "away": 0.6851
-   },
-   "pick": {
-    "market": "moneyline",
-    "side": "away",
-    "label": "Brooklyn Nets ML"
-   },
-   "data_warning": null,
-   "spread": {
-    "home": 7.0,
-    "away": -7.0
-   },
-   "total_points": 225.9,
-   "season": 2027,
-   "intervals_80": {
-    "home_margin": [
-     -25.0,
-     11.0
-    ],
-    "total": [
-     200.0,
-     252.0
-    ]
-   },
-   "game_warnings": [],
-   "warnings": [],
-   "key_factors": [
-    {
-     "label": "Los 4 modelos",
-     "favors": "away",
-     "detail": "4 de 4 modelos ven ganar a BKN. Margen de BKN: jugadores +6.7, Elo +2.9, equipo +3.9, cuatro factores +0.1.",
-     "supports_pick": true
-    },
-    {
-     "label": "Rotación",
-     "favors": "away",
-     "detail": "Con los minutos proyectados, la rotación de BKN vale 8.4 puntos más por partido.",
-     "supports_pick": true
-    },
-    {
-     "label": "Bajas de SAC",
-     "favors": "away",
-     "detail": "Sin Leaky Black, De'Andre Hunter, Ben Simmons: SAC pierde 5.6 puntos.",
-     "supports_pick": true
-    },
-    {
-     "label": "Localía",
-     "favors": "home",
-     "detail": "Jugar en casa vale 1.7 puntos para SAC.",
-     "supports_pick": false
-    }
-   ]
-  },
   {
    "league_game_id": "401910232",
    "espn_game_id": "401910232",
@@ -640,6 +569,77 @@
      "favors": "home",
      "detail": "Sin Trevon Brazile, Rui Hachimura, Spencer Jones: DEN pierde 0.8 puntos.",
      "supports_pick": true
+    }
+   ]
+  },
+  {
+   "league_game_id": "401910231",
+   "espn_game_id": "401910231",
+   "starts_at": "2026-12-31T23:00Z",
+   "home": {
+    "name": "Sacramento Kings",
+    "code": "SAC"
+   },
+   "away": {
+    "name": "Brooklyn Nets",
+    "code": "BKN"
+   },
+   "projection": {
+    "home_score": 109.6,
+    "away_score": 116.3
+   },
+   "win_probability": {
+    "home": 0.3149,
+    "away": 0.6851
+   },
+   "pick": {
+    "market": "moneyline",
+    "side": "away",
+    "label": "Brooklyn Nets ML"
+   },
+   "data_warning": null,
+   "spread": {
+    "home": 7.0,
+    "away": -7.0
+   },
+   "total_points": 225.9,
+   "season": 2027,
+   "intervals_80": {
+    "home_margin": [
+     -25.0,
+     11.0
+    ],
+    "total": [
+     200.0,
+     252.0
+    ]
+   },
+   "game_warnings": [],
+   "warnings": [],
+   "key_factors": [
+    {
+     "label": "Los 4 modelos",
+     "favors": "away",
+     "detail": "4 de 4 modelos ven ganar a BKN. Margen de BKN: jugadores +6.7, Elo +2.9, equipo +3.9, cuatro factores +0.1.",
+     "supports_pick": true
+    },
+    {
+     "label": "Rotación",
+     "favors": "away",
+     "detail": "Con los minutos proyectados, la rotación de BKN vale 8.4 puntos más por partido.",
+     "supports_pick": true
+    },
+    {
+     "label": "Bajas de SAC",
+     "favors": "away",
+     "detail": "Sin Leaky Black, De'Andre Hunter, Ben Simmons: SAC pierde 5.6 puntos.",
+     "supports_pick": true
+    },
+    {
+     "label": "Localía",
+     "favors": "home",
+     "detail": "Jugar en casa vale 1.7 puntos para SAC.",
+     "supports_pick": false
     }
    ]
   }
