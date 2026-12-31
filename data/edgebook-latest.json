@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-31T19:05:00.000533Z",
+ "generated_at": "2026-12-31T19:20:00.000506Z",
  "date_local": "2026-12-31",
  "games": [
   {
@@ -363,12 +363,12 @@
     "code": "LAL"
    },
    "projection": {
-    "home_score": 105.8,
-    "away_score": 119.9
+    "home_score": 106.4,
+    "away_score": 120.1
    },
    "win_probability": {
-    "home": 0.1547,
-    "away": 0.8453
+    "home": 0.1595,
+    "away": 0.8405
    },
    "pick": {
     "market": "moneyline",
@@ -380,35 +380,36 @@
     "home": 14.0,
     "away": -14.0
    },
-   "total_points": 225.7,
+   "total_points": 226.5,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
      -32.0,
-     4.0
+     5.0
     ],
     "total": [
-     200.0,
-     251.0
+     201.0,
+     252.0
     ]
    },
    "game_warnings": [
     "Saddiq Bey está en duda (questionable)",
     "Herbert Jones está en duda (questionable)",
-    "Michael Porter Jr. está en duda (questionable)"
+    "Michael Porter Jr. está en duda (questionable)",
+    "Walker Kessler está en duda (questionable)"
    ],
    "warnings": [],
    "key_factors": [
     {
      "label": "Los 4 modelos",
      "favors": "away",
-     "detail": "4 de 4 modelos ven ganar a LAL. Margen de LAL: jugadores +14.2, Elo +8.8, equipo +7.0, cuatro factores +5.5.",
+     "detail": "4 de 4 modelos ven ganar a LAL. Margen de LAL: jugadores +14.0, Elo +8.8, equipo +7.0, cuatro factores +5.5.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "away",
-     "detail": "Con los minutos proyectados, la rotación de LAL vale 13.9 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de LAL vale 13.6 puntos más por partido.",
      "supports_pick": true
     },
     {
@@ -420,7 +421,7 @@
     {
      "label": "Bajas de NO",
      "favors": "away",
-     "detail": "Sin Zion Williamson: NO pierde 4.1 puntos.",
+     "detail": "Sin Zion Williamson: NO pierde 3.9 puntos.",
      "supports_pick": true
     },
     {
