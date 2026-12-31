@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-31T19:20:00.000506Z",
+ "generated_at": "2026-12-31T19:50:00.000567Z",
  "date_local": "2026-12-31",
  "games": [
   {
@@ -89,38 +89,36 @@
     "code": "LAC"
    },
    "projection": {
-    "home_score": 121.2,
-    "away_score": 110.6
+    "home_score": 121.8,
+    "away_score": 111.3
    },
    "win_probability": {
-    "home": 0.7738,
-    "away": 0.2262
+    "home": 0.7724,
+    "away": 0.2276
    },
    "pick": {
     "market": "moneyline",
     "side": "home",
     "label": "Cleveland Cavaliers ML"
    },
-   "data_warning": "Darius Garland está en duda (questionable)",
+   "data_warning": null,
    "spread": {
     "home": -10.0,
     "away": 10.0
    },
-   "total_points": 231.8,
+   "total_points": 233.2,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
-     -7.0,
+     -8.0,
      28.0
     ],
     "total": [
-     206.0,
-     258.0
+     207.0,
+     259.0
     ]
    },
-   "game_warnings": [
-    "Darius Garland está en duda (questionable)"
-   ],
+   "game_warnings": [],
    "warnings": [],
    "key_factors": [
     {
