@@ -2,80 +2,9 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-30T23:50:00.000571Z",
+ "generated_at": "2026-12-31T00:15:00.000590Z",
  "date_local": "2026-12-30",
  "games": [
-  {
-   "league_game_id": "401910220",
-   "espn_game_id": "401910220",
-   "starts_at": "2026-12-31T00:00Z",
-   "home": {
-    "name": "Detroit Pistons",
-    "code": "DET"
-   },
-   "away": {
-    "name": "New Orleans Pelicans",
-    "code": "NO"
-   },
-   "projection": {
-    "home_score": 115.4,
-    "away_score": 99.0
-   },
-   "win_probability": {
-    "home": 0.8851,
-    "away": 0.1149
-   },
-   "pick": {
-    "market": "moneyline",
-    "side": "home",
-    "label": "Detroit Pistons ML"
-   },
-   "data_warning": null,
-   "spread": {
-    "home": -16.0,
-    "away": 16.0
-   },
-   "total_points": 214.4,
-   "season": 2027,
-   "intervals_80": {
-    "home_margin": [
-     -2.0,
-     34.0
-    ],
-    "total": [
-     189.0,
-     240.0
-    ]
-   },
-   "game_warnings": [],
-   "warnings": [],
-   "key_factors": [
-    {
-     "label": "Los 4 modelos",
-     "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a DET. Margen de DET: jugadores +16.2, Elo +12.2, equipo +10.4, cuatro factores +8.2.",
-     "supports_pick": true
-    },
-    {
-     "label": "Rotación",
-     "favors": "home",
-     "detail": "Con los minutos proyectados, la rotación de DET vale 14.6 puntos más por partido.",
-     "supports_pick": true
-    },
-    {
-     "label": "Localía",
-     "favors": "home",
-     "detail": "Jugar en casa vale 1.6 puntos para DET.",
-     "supports_pick": true
-    },
-    {
-     "label": "Bajas de NO",
-     "favors": "home",
-     "detail": "Sin Saddiq Bey, Michael Porter Jr.: NO pierde 4.4 puntos.",
-     "supports_pick": true
-    }
-   ]
-  },
   {
    "league_game_id": "401910221",
    "espn_game_id": "401910221",
@@ -451,6 +380,77 @@
      "favors": "home",
      "detail": "HOU juega su segundo partido en dos noches: 2.0 puntos.",
      "supports_pick": false
+    }
+   ]
+  },
+  {
+   "league_game_id": "401910220",
+   "espn_game_id": "401910220",
+   "starts_at": "2026-12-31T00:00Z",
+   "home": {
+    "name": "Detroit Pistons",
+    "code": "DET"
+   },
+   "away": {
+    "name": "New Orleans Pelicans",
+    "code": "NO"
+   },
+   "projection": {
+    "home_score": 115.5,
+    "away_score": 98.8
+   },
+   "win_probability": {
+    "home": 0.8881,
+    "away": 0.1119
+   },
+   "pick": {
+    "market": "moneyline",
+    "side": "home",
+    "label": "Detroit Pistons ML"
+   },
+   "data_warning": null,
+   "spread": {
+    "home": -17.0,
+    "away": 17.0
+   },
+   "total_points": 214.3,
+   "season": 2027,
+   "intervals_80": {
+    "home_margin": [
+     -2.0,
+     34.0
+    ],
+    "total": [
+     189.0,
+     240.0
+    ]
+   },
+   "game_warnings": [],
+   "warnings": [],
+   "key_factors": [
+    {
+     "label": "Los 4 modelos",
+     "favors": "home",
+     "detail": "4 de 4 modelos ven ganar a DET. Margen de DET: jugadores +16.5, Elo +12.2, equipo +10.4, cuatro factores +8.2.",
+     "supports_pick": true
+    },
+    {
+     "label": "Rotación",
+     "favors": "home",
+     "detail": "Con los minutos proyectados, la rotación de DET vale 14.8 puntos más por partido.",
+     "supports_pick": true
+    },
+    {
+     "label": "Localía",
+     "favors": "home",
+     "detail": "Jugar en casa vale 1.6 puntos para DET.",
+     "supports_pick": true
+    },
+    {
+     "label": "Bajas de NO",
+     "favors": "home",
+     "detail": "Sin Saddiq Bey, Michael Porter Jr.: NO pierde 4.6 puntos.",
+     "supports_pick": true
     }
    ]
   }
