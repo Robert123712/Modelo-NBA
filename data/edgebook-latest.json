@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-31T18:10:41.289747Z",
+ "generated_at": "2026-12-31T18:20:00.000514Z",
  "date_local": "2026-12-31",
  "games": [
   {
@@ -288,57 +288,54 @@
     "code": "BKN"
    },
    "projection": {
-    "home_score": 110.0,
-    "away_score": 116.6
+    "home_score": 109.6,
+    "away_score": 116.3
    },
    "win_probability": {
-    "home": 0.3184,
-    "away": 0.6816
+    "home": 0.3149,
+    "away": 0.6851
    },
    "pick": {
     "market": "moneyline",
     "side": "away",
     "label": "Brooklyn Nets ML"
    },
-   "data_warning": "De'Andre Hunter está en duda (questionable)",
+   "data_warning": null,
    "spread": {
     "home": 7.0,
     "away": -7.0
    },
-   "total_points": 226.6,
+   "total_points": 225.9,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
-     -24.0,
+     -25.0,
      11.0
     ],
     "total": [
-     201.0,
-     253.0
+     200.0,
+     252.0
     ]
    },
-   "game_warnings": [
-    "De'Andre Hunter está en duda (questionable)",
-    "Keegan Murray está en duda (questionable)"
-   ],
+   "game_warnings": [],
    "warnings": [],
    "key_factors": [
     {
      "label": "Los 4 modelos",
      "favors": "away",
-     "detail": "4 de 4 modelos ven ganar a BKN. Margen de BKN: jugadores +6.6, Elo +2.9, equipo +3.9, cuatro factores +0.1.",
+     "detail": "4 de 4 modelos ven ganar a BKN. Margen de BKN: jugadores +6.7, Elo +2.9, equipo +3.9, cuatro factores +0.1.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "away",
-     "detail": "Con los minutos proyectados, la rotación de BKN vale 8.3 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de BKN vale 8.4 puntos más por partido.",
      "supports_pick": true
     },
     {
      "label": "Bajas de SAC",
      "favors": "away",
-     "detail": "Sin Leaky Black, Ben Simmons, Gabe Vincent: SAC pierde 5.5 puntos.",
+     "detail": "Sin Leaky Black, De'Andre Hunter, Ben Simmons: SAC pierde 5.6 puntos.",
      "supports_pick": true
     },
     {
