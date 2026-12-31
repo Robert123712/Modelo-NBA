@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-31T05:35:00.000627Z",
+ "generated_at": "2026-12-31T15:00:00.581884Z",
  "date_local": "2026-12-31",
  "games": [
   {
@@ -18,12 +18,12 @@
     "code": "SA"
    },
    "projection": {
-    "home_score": 97.4,
+    "home_score": 96.2,
     "away_score": 105.6
    },
    "win_probability": {
-    "home": 0.2775,
-    "away": 0.7225
+    "home": 0.2484,
+    "away": 0.7516
    },
    "pick": {
     "market": "moneyline",
@@ -32,19 +32,19 @@
    },
    "data_warning": null,
    "spread": {
-    "home": 8.0,
-    "away": -8.0
+    "home": 9.0,
+    "away": -9.0
    },
-   "total_points": 203.1,
+   "total_points": 201.8,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
-     -26.0,
-     10.0
+     -27.0,
+     8.0
     ],
     "total": [
-     178.0,
-     229.0
+     176.0,
+     228.0
     ]
    },
    "game_warnings": [],
@@ -53,19 +53,19 @@
     {
      "label": "Los 4 modelos",
      "favors": "away",
-     "detail": "4 de 4 modelos ven ganar a SA. Margen de SA: jugadores +8.2, Elo +5.3, equipo +6.2, cuatro factores +3.8.",
+     "detail": "4 de 4 modelos ven ganar a SA. Margen de SA: jugadores +9.4, Elo +5.3, equipo +6.2, cuatro factores +3.8.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "away",
-     "detail": "Con los minutos proyectados, la rotación de SA vale 9.7 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de SA vale 10.9 puntos más por partido.",
      "supports_pick": true
     },
     {
      "label": "Bajas de CHA",
      "favors": "away",
-     "detail": "Sin Kon Knueppel, Coby White: CHA pierde 2.5 puntos.",
+     "detail": "Sin Kon Knueppel, Coby White, Grant Williams: CHA pierde 3.7 puntos.",
      "supports_pick": true
     },
     {
@@ -89,12 +89,12 @@
     "code": "MIL"
    },
    "projection": {
-    "home_score": 122.3,
-    "away_score": 111.9
+    "home_score": 122.0,
+    "away_score": 112.1
    },
    "win_probability": {
-    "home": 0.7753,
-    "away": 0.2247
+    "home": 0.7661,
+    "away": 0.2339
    },
    "pick": {
     "market": "moneyline",
@@ -110,7 +110,7 @@
    "season": 2027,
    "intervals_80": {
     "home_margin": [
-     -7.0,
+     -8.0,
      28.0
     ],
     "total": [
@@ -124,13 +124,13 @@
     {
      "label": "Los 4 modelos",
      "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a ATL. Margen de ATL: jugadores +10.4, Elo +12.0, equipo +10.8, cuatro factores +10.5.",
+     "detail": "4 de 4 modelos ven ganar a ATL. Margen de ATL: jugadores +9.9, Elo +12.0, equipo +10.8, cuatro factores +10.5.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "home",
-     "detail": "Con los minutos proyectados, la rotación de ATL vale 8.7 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de ATL vale 8.2 puntos más por partido.",
      "supports_pick": true
     },
     {
@@ -154,12 +154,12 @@
     "code": "LAC"
    },
    "projection": {
-    "home_score": 120.9,
+    "home_score": 121.0,
     "away_score": 111.1
    },
    "win_probability": {
-    "home": 0.7565,
-    "away": 0.2435
+    "home": 0.7572,
+    "away": 0.2428
    },
    "pick": {
     "market": "moneyline",
@@ -171,7 +171,7 @@
     "home": -10.0,
     "away": 10.0
    },
-   "total_points": 231.9,
+   "total_points": 232.0,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
@@ -193,7 +193,7 @@
     {
      "label": "Los 4 modelos",
      "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a CLE. Margen de CLE: jugadores +9.5, Elo +8.2, equipo +5.6, cuatro factores +5.1.",
+     "detail": "4 de 4 modelos ven ganar a CLE. Margen de CLE: jugadores +9.6, Elo +8.2, equipo +5.6, cuatro factores +5.1.",
      "supports_pick": true
     },
     {
@@ -292,8 +292,8 @@
     "away_score": 113.9
    },
    "win_probability": {
-    "home": 0.5923,
-    "away": 0.4077
+    "home": 0.5924,
+    "away": 0.4076
    },
    "pick": {
     "market": "moneyline",
@@ -511,8 +511,8 @@
     "away_score": 113.2
    },
    "win_probability": {
-    "home": 0.606,
-    "away": 0.394
+    "home": 0.6061,
+    "away": 0.3939
    },
    "pick": {
     "market": "moneyline",
@@ -582,8 +582,8 @@
     "away_score": 111.9
    },
    "win_probability": {
-    "home": 0.4009,
-    "away": 0.5991
+    "home": 0.4008,
+    "away": 0.5992
    },
    "pick": {
     "market": "moneyline",
@@ -595,7 +595,7 @@
     "home": 4.0,
     "away": -4.0
    },
-   "total_points": 220.4,
+   "total_points": 220.3,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
@@ -632,7 +632,5 @@
   }
  ],
  "skipped_without_id": 0,
- "warnings": [
-  "Sin alineaciones de la NBA (HTTPError); titular del partido anterior"
- ]
+ "warnings": []
 }
