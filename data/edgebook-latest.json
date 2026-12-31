@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-31T15:00:00.581884Z",
+ "generated_at": "2026-12-31T17:05:00.000610Z",
  "date_local": "2026-12-31",
  "games": [
   {
@@ -154,12 +154,12 @@
     "code": "LAC"
    },
    "projection": {
-    "home_score": 121.0,
+    "home_score": 120.9,
     "away_score": 111.1
    },
    "win_probability": {
-    "home": 0.7572,
-    "away": 0.2428
+    "home": 0.7565,
+    "away": 0.2435
    },
    "pick": {
     "market": "moneyline",
@@ -171,7 +171,7 @@
     "home": -10.0,
     "away": 10.0
    },
-   "total_points": 232.0,
+   "total_points": 231.9,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
@@ -193,7 +193,7 @@
     {
      "label": "Los 4 modelos",
      "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a CLE. Margen de CLE: jugadores +9.6, Elo +8.2, equipo +5.6, cuatro factores +5.1.",
+     "detail": "4 de 4 modelos ven ganar a CLE. Margen de CLE: jugadores +9.5, Elo +8.2, equipo +5.6, cuatro factores +5.1.",
      "supports_pick": true
     },
     {
