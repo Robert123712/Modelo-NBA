@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-31T05:00:00.000647Z",
+ "generated_at": "2026-12-31T05:05:00.000591Z",
  "date_local": "2026-12-31",
  "games": [
   {
@@ -89,12 +89,12 @@
     "code": "MIL"
    },
    "projection": {
-    "home_score": 122.5,
-    "away_score": 112.0
+    "home_score": 122.3,
+    "away_score": 111.9
    },
    "win_probability": {
-    "home": 0.7791,
-    "away": 0.2209
+    "home": 0.7755,
+    "away": 0.2245
    },
    "pick": {
     "market": "moneyline",
@@ -103,10 +103,10 @@
    },
    "data_warning": null,
    "spread": {
-    "home": -11.0,
-    "away": 11.0
+    "home": -10.0,
+    "away": 10.0
    },
-   "total_points": 234.5,
+   "total_points": 234.1,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
@@ -114,7 +114,7 @@
      28.0
     ],
     "total": [
-     209.0,
+     208.0,
      260.0
     ]
    },
@@ -124,13 +124,13 @@
     {
      "label": "Los 4 modelos",
      "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a ATL. Margen de ATL: jugadores +10.5, Elo +12.0, equipo +10.8, cuatro factores +10.5.",
+     "detail": "4 de 4 modelos ven ganar a ATL. Margen de ATL: jugadores +10.4, Elo +12.0, equipo +10.8, cuatro factores +10.5.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "home",
-     "detail": "Con los minutos proyectados, la rotación de ATL vale 8.9 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de ATL vale 8.7 puntos más por partido.",
      "supports_pick": true
     },
     {
@@ -154,51 +154,52 @@
     "code": "LAC"
    },
    "projection": {
-    "home_score": 120.5,
-    "away_score": 109.9
+    "home_score": 120.9,
+    "away_score": 111.1
    },
    "win_probability": {
-    "home": 0.7729,
-    "away": 0.2271
+    "home": 0.7566,
+    "away": 0.2434
    },
    "pick": {
     "market": "moneyline",
     "side": "home",
     "label": "Cleveland Cavaliers ML"
    },
-   "data_warning": "Baba Miller está en duda (day-to-day)",
+   "data_warning": "Darius Garland está en duda (questionable)",
    "spread": {
     "home": -10.0,
     "away": 10.0
    },
-   "total_points": 230.4,
+   "total_points": 231.9,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
-     -7.0,
+     -8.0,
      28.0
     ],
     "total": [
-     204.0,
-     257.0
+     206.0,
+     258.0
     ]
    },
    "game_warnings": [
-    "Baba Miller está en duda (day-to-day)",
-    "Keaton Wagler está en duda (day-to-day)"
+    "Darius Garland está en duda (questionable)",
+    "Baba Miller está en duda (questionable)",
+    "Keaton Wagler está en duda (questionable)"
    ],
    "warnings": [],
    "key_factors": [
     {
      "label": "Los 4 modelos",
      "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a CLE. Margen de CLE: jugadores +10.3, Elo +8.2, equipo +5.6, cuatro factores +5.1.",
+     "detail": "4 de 4 modelos ven ganar a CLE. Margen de CLE: jugadores +9.5, Elo +8.2, equipo +5.6, cuatro factores +5.1.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "home",
-     "detail": "Con los minutos proyectados, la rotación de CLE vale 8.6 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de CLE vale 7.9 puntos más por partido.",
      "supports_pick": true
     },
     {
@@ -222,12 +223,12 @@
     "code": "ORL"
    },
    "projection": {
-    "home_score": 109.5,
-    "away_score": 107.3
+    "home_score": 108.7,
+    "away_score": 107.4
    },
    "win_probability": {
-    "home": 0.5614,
-    "away": 0.4386
+    "home": 0.5344,
+    "away": 0.4656
    },
    "pick": {
     "market": "moneyline",
@@ -236,19 +237,19 @@
    },
    "data_warning": null,
    "spread": {
-    "home": -3.0,
-    "away": 3.0
+    "home": -2.0,
+    "away": 2.0
    },
-   "total_points": 216.8,
+   "total_points": 216.1,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
-     -16.0,
-     20.0
+     -17.0,
+     19.0
     ],
     "total": [
-     191.0,
-     243.0
+     190.0,
+     242.0
     ]
    },
    "game_warnings": [],
@@ -257,13 +258,7 @@
     {
      "label": "Los 4 modelos",
      "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a IND. Margen de IND: jugadores +2.3, Elo +2.3, equipo +0.5, cuatro factores +0.7.",
-     "supports_pick": true
-    },
-    {
-     "label": "Rotación",
-     "favors": "home",
-     "detail": "Con los minutos proyectados, la rotación de IND vale 0.7 puntos más por partido.",
+     "detail": "4 de 4 modelos ven ganar a IND. Margen de IND: jugadores +1.3, Elo +2.3, equipo +0.5, cuatro factores +0.7.",
      "supports_pick": true
     },
     {
@@ -271,6 +266,12 @@
      "favors": "home",
      "detail": "Jugar en casa vale 1.6 puntos para IND.",
      "supports_pick": true
+    },
+    {
+     "label": "Bajas de IND",
+     "favors": "away",
+     "detail": "Sin Tyrese Haliburton, Quenton Jackson, Ben Sheppard: IND pierde 0.7 puntos.",
+     "supports_pick": false
     }
    ]
   },
@@ -358,29 +359,29 @@
     "code": "BKN"
    },
    "projection": {
-    "home_score": 110.8,
-    "away_score": 116.3
+    "home_score": 110.0,
+    "away_score": 116.6
    },
    "win_probability": {
-    "home": 0.3439,
-    "away": 0.6561
+    "home": 0.3183,
+    "away": 0.6817
    },
    "pick": {
     "market": "moneyline",
     "side": "away",
     "label": "Brooklyn Nets ML"
    },
-   "data_warning": "De'Andre Hunter está en duda (day-to-day)",
+   "data_warning": "De'Andre Hunter está en duda (questionable)",
    "spread": {
-    "home": 6.0,
-    "away": -6.0
+    "home": 7.0,
+    "away": -7.0
    },
-   "total_points": 227.1,
+   "total_points": 226.6,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
-     -23.0,
-     13.0
+     -24.0,
+     11.0
     ],
     "total": [
      201.0,
@@ -388,26 +389,27 @@
     ]
    },
    "game_warnings": [
-    "De'Andre Hunter está en duda (day-to-day)"
+    "De'Andre Hunter está en duda (questionable)",
+    "Keegan Murray está en duda (questionable)"
    ],
    "warnings": [],
    "key_factors": [
     {
      "label": "Los 4 modelos",
      "favors": "away",
-     "detail": "4 de 4 modelos ven ganar a BKN. Margen de BKN: jugadores +5.6, Elo +2.9, equipo +3.9, cuatro factores +0.1.",
+     "detail": "4 de 4 modelos ven ganar a BKN. Margen de BKN: jugadores +6.6, Elo +2.9, equipo +3.9, cuatro factores +0.1.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "away",
-     "detail": "Con los minutos proyectados, la rotación de BKN vale 7.3 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de BKN vale 8.3 puntos más por partido.",
      "supports_pick": true
     },
     {
      "label": "Bajas de SAC",
      "favors": "away",
-     "detail": "Sin Leaky Black, Keegan Murray, Ben Simmons: SAC pierde 4.4 puntos.",
+     "detail": "Sin Leaky Black, Ben Simmons, Gabe Vincent: SAC pierde 5.5 puntos.",
      "supports_pick": true
     },
     {
