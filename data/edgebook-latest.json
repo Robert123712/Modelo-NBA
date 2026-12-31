@@ -2,157 +2,9 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-31T01:45:00.000632Z",
+ "generated_at": "2026-12-31T02:15:00.000573Z",
  "date_local": "2026-12-30",
  "games": [
-  {
-   "league_game_id": "401910223",
-   "espn_game_id": "401910223",
-   "starts_at": "2026-12-31T02:00Z",
-   "home": {
-    "name": "Phoenix Suns",
-    "code": "PHX"
-   },
-   "away": {
-    "name": "Philadelphia 76ers",
-    "code": "PHI"
-   },
-   "projection": {
-    "home_score": 115.0,
-    "away_score": 109.5
-   },
-   "win_probability": {
-    "home": 0.6578,
-    "away": 0.3422
-   },
-   "pick": {
-    "market": "moneyline",
-    "side": "home",
-    "label": "Phoenix Suns ML"
-   },
-   "data_warning": null,
-   "spread": {
-    "home": -6.0,
-    "away": 6.0
-   },
-   "total_points": 224.6,
-   "season": 2027,
-   "intervals_80": {
-    "home_margin": [
-     -12.0,
-     23.0
-    ],
-    "total": [
-     199.0,
-     251.0
-    ]
-   },
-   "game_warnings": [],
-   "warnings": [],
-   "key_factors": [
-    {
-     "label": "Los 4 modelos",
-     "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a PHX. Margen de PHX: jugadores +5.4, Elo +0.6, equipo +0.8, cuatro factores +2.3.",
-     "supports_pick": true
-    },
-    {
-     "label": "Rotación",
-     "favors": "home",
-     "detail": "Con los minutos proyectados, la rotación de PHX vale 1.8 puntos más por partido.",
-     "supports_pick": true
-    },
-    {
-     "label": "Localía",
-     "favors": "home",
-     "detail": "Jugar en casa vale 1.6 puntos para PHX.",
-     "supports_pick": true
-    },
-    {
-     "label": "Descanso",
-     "favors": "home",
-     "detail": "PHI juega su segundo partido en dos noches: 2.0 puntos.",
-     "supports_pick": true
-    },
-    {
-     "label": "Bajas de PHI",
-     "favors": "home",
-     "detail": "Sin Joel Embiid, LeBron James: PHI pierde 2.7 puntos.",
-     "supports_pick": true
-    }
-   ]
-  },
-  {
-   "league_game_id": "401910224",
-   "espn_game_id": "401910224",
-   "starts_at": "2026-12-31T02:00Z",
-   "home": {
-    "name": "Utah Jazz",
-    "code": "UTAH"
-   },
-   "away": {
-    "name": "New York Knicks",
-    "code": "NY"
-   },
-   "projection": {
-    "home_score": 109.2,
-    "away_score": 117.2
-   },
-   "win_probability": {
-    "home": 0.2797,
-    "away": 0.7203
-   },
-   "pick": {
-    "market": "moneyline",
-    "side": "away",
-    "label": "New York Knicks ML"
-   },
-   "data_warning": null,
-   "spread": {
-    "home": 8.0,
-    "away": -8.0
-   },
-   "total_points": 226.3,
-   "season": 2027,
-   "intervals_80": {
-    "home_margin": [
-     -26.0,
-     10.0
-    ],
-    "total": [
-     201.0,
-     252.0
-    ]
-   },
-   "game_warnings": [],
-   "warnings": [],
-   "key_factors": [
-    {
-     "label": "Los 4 modelos",
-     "favors": "away",
-     "detail": "4 de 4 modelos ven ganar a NY. Margen de NY: jugadores +8.1, Elo +4.0, equipo +5.9, cuatro factores +6.7.",
-     "supports_pick": true
-    },
-    {
-     "label": "Rotación",
-     "favors": "away",
-     "detail": "Con los minutos proyectados, la rotación de NY vale 9.8 puntos más por partido.",
-     "supports_pick": true
-    },
-    {
-     "label": "Bajas de UTAH",
-     "favors": "away",
-     "detail": "Sin Josh Green, Jaxson Hayes, Jusuf Nurkic: UTAH pierde 2.3 puntos.",
-     "supports_pick": true
-    },
-    {
-     "label": "Localía",
-     "favors": "home",
-     "detail": "Jugar en casa vale 1.6 puntos para UTAH.",
-     "supports_pick": false
-    }
-   ]
-  },
   {
    "league_game_id": "401910225",
    "espn_game_id": "401910225",
@@ -447,6 +299,156 @@
      "label": "Localía",
      "favors": "home",
      "detail": "Jugar en casa vale 1.7 puntos para CHI.",
+     "supports_pick": false
+    }
+   ]
+  },
+  {
+   "league_game_id": "401910223",
+   "espn_game_id": "401910223",
+   "starts_at": "2026-12-31T02:00Z",
+   "home": {
+    "name": "Phoenix Suns",
+    "code": "PHX"
+   },
+   "away": {
+    "name": "Philadelphia 76ers",
+    "code": "PHI"
+   },
+   "projection": {
+    "home_score": 115.0,
+    "away_score": 109.5
+   },
+   "win_probability": {
+    "home": 0.6578,
+    "away": 0.3422
+   },
+   "pick": {
+    "market": "moneyline",
+    "side": "home",
+    "label": "Phoenix Suns ML"
+   },
+   "data_warning": null,
+   "spread": {
+    "home": -6.0,
+    "away": 6.0
+   },
+   "total_points": 224.6,
+   "season": 2027,
+   "intervals_80": {
+    "home_margin": [
+     -12.0,
+     23.0
+    ],
+    "total": [
+     199.0,
+     251.0
+    ]
+   },
+   "game_warnings": [],
+   "warnings": [],
+   "key_factors": [
+    {
+     "label": "Los 4 modelos",
+     "favors": "home",
+     "detail": "4 de 4 modelos ven ganar a PHX. Margen de PHX: jugadores +5.4, Elo +0.6, equipo +0.8, cuatro factores +2.3.",
+     "supports_pick": true
+    },
+    {
+     "label": "Rotación",
+     "favors": "home",
+     "detail": "Con los minutos proyectados, la rotación de PHX vale 1.8 puntos más por partido.",
+     "supports_pick": true
+    },
+    {
+     "label": "Localía",
+     "favors": "home",
+     "detail": "Jugar en casa vale 1.6 puntos para PHX.",
+     "supports_pick": true
+    },
+    {
+     "label": "Descanso",
+     "favors": "home",
+     "detail": "PHI juega su segundo partido en dos noches: 2.0 puntos.",
+     "supports_pick": true
+    },
+    {
+     "label": "Bajas de PHI",
+     "favors": "home",
+     "detail": "Sin Joel Embiid, LeBron James: PHI pierde 2.7 puntos.",
+     "supports_pick": true
+    }
+   ]
+  },
+  {
+   "league_game_id": "401910224",
+   "espn_game_id": "401910224",
+   "starts_at": "2026-12-31T02:00Z",
+   "home": {
+    "name": "Utah Jazz",
+    "code": "UTAH"
+   },
+   "away": {
+    "name": "New York Knicks",
+    "code": "NY"
+   },
+   "projection": {
+    "home_score": 109.2,
+    "away_score": 117.0
+   },
+   "win_probability": {
+    "home": 0.2854,
+    "away": 0.7146
+   },
+   "pick": {
+    "market": "moneyline",
+    "side": "away",
+    "label": "New York Knicks ML"
+   },
+   "data_warning": "Jaxson Hayes está en duda (day-to-day)",
+   "spread": {
+    "home": 8.0,
+    "away": -8.0
+   },
+   "total_points": 226.2,
+   "season": 2027,
+   "intervals_80": {
+    "home_margin": [
+     -25.1,
+     10.0
+    ],
+    "total": [
+     201.0,
+     252.0
+    ]
+   },
+   "game_warnings": [
+    "Jaxson Hayes está en duda (day-to-day)"
+   ],
+   "warnings": [],
+   "key_factors": [
+    {
+     "label": "Los 4 modelos",
+     "favors": "away",
+     "detail": "4 de 4 modelos ven ganar a NY. Margen de NY: jugadores +7.9, Elo +4.0, equipo +5.9, cuatro factores +6.7.",
+     "supports_pick": true
+    },
+    {
+     "label": "Rotación",
+     "favors": "away",
+     "detail": "Con los minutos proyectados, la rotación de NY vale 9.5 puntos más por partido.",
+     "supports_pick": true
+    },
+    {
+     "label": "Bajas de UTAH",
+     "favors": "away",
+     "detail": "Sin Josh Green, Jusuf Nurkic, Darryn Peterson: UTAH pierde 2.1 puntos.",
+     "supports_pick": true
+    },
+    {
+     "label": "Localía",
+     "favors": "home",
+     "detail": "Jugar en casa vale 1.6 puntos para UTAH.",
      "supports_pick": false
     }
    ]
