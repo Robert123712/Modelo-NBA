@@ -2,86 +2,9 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-31T01:10:00.000544Z",
+ "generated_at": "2026-12-31T01:15:00.000593Z",
  "date_local": "2026-12-30",
  "games": [
-  {
-   "league_game_id": "401910222",
-   "espn_game_id": "401910222",
-   "starts_at": "2026-12-31T01:00Z",
-   "home": {
-    "name": "Chicago Bulls",
-    "code": "CHI"
-   },
-   "away": {
-    "name": "Boston Celtics",
-    "code": "BOS"
-   },
-   "projection": {
-    "home_score": 104.8,
-    "away_score": 118.4
-   },
-   "win_probability": {
-    "home": 0.1628,
-    "away": 0.8372
-   },
-   "pick": {
-    "market": "moneyline",
-    "side": "away",
-    "label": "Boston Celtics ML"
-   },
-   "data_warning": null,
-   "spread": {
-    "home": 14.0,
-    "away": -14.0
-   },
-   "total_points": 223.2,
-   "season": 2027,
-   "intervals_80": {
-    "home_margin": [
-     -32.0,
-     5.0
-    ],
-    "total": [
-     197.0,
-     249.0
-    ]
-   },
-   "game_warnings": [],
-   "warnings": [],
-   "key_factors": [
-    {
-     "label": "Los 4 modelos",
-     "favors": "away",
-     "detail": "4 de 4 modelos ven ganar a BOS. Margen de BOS: jugadores +13.7, Elo +6.7, equipo +8.9, cuatro factores +8.2.",
-     "supports_pick": true
-    },
-    {
-     "label": "Rotación",
-     "favors": "away",
-     "detail": "Con los minutos proyectados, la rotación de BOS vale 13.4 puntos más por partido.",
-     "supports_pick": true
-    },
-    {
-     "label": "Descanso",
-     "favors": "away",
-     "detail": "CHI juega su segundo partido en dos noches: 2.0 puntos.",
-     "supports_pick": true
-    },
-    {
-     "label": "Bajas de CHI",
-     "favors": "away",
-     "detail": "Sin Jalen Smith: CHI pierde 2.0 puntos.",
-     "supports_pick": true
-    },
-    {
-     "label": "Localía",
-     "favors": "home",
-     "detail": "Jugar en casa vale 1.7 puntos para CHI.",
-     "supports_pick": false
-    }
-   ]
-  },
   {
    "league_game_id": "401910223",
    "espn_game_id": "401910223",
@@ -448,6 +371,83 @@
      "label": "Bajas de TOR",
      "favors": "away",
      "detail": "Sin Scottie Barnes, Kawhi Leonard, Immanuel Quickley: TOR pierde 2.4 puntos.",
+     "supports_pick": false
+    }
+   ]
+  },
+  {
+   "league_game_id": "401910222",
+   "espn_game_id": "401910222",
+   "starts_at": "2026-12-31T01:00Z",
+   "home": {
+    "name": "Chicago Bulls",
+    "code": "CHI"
+   },
+   "away": {
+    "name": "Boston Celtics",
+    "code": "BOS"
+   },
+   "projection": {
+    "home_score": 104.8,
+    "away_score": 118.4
+   },
+   "win_probability": {
+    "home": 0.1628,
+    "away": 0.8372
+   },
+   "pick": {
+    "market": "moneyline",
+    "side": "away",
+    "label": "Boston Celtics ML"
+   },
+   "data_warning": null,
+   "spread": {
+    "home": 14.0,
+    "away": -14.0
+   },
+   "total_points": 223.2,
+   "season": 2027,
+   "intervals_80": {
+    "home_margin": [
+     -32.0,
+     5.0
+    ],
+    "total": [
+     197.0,
+     249.0
+    ]
+   },
+   "game_warnings": [],
+   "warnings": [],
+   "key_factors": [
+    {
+     "label": "Los 4 modelos",
+     "favors": "away",
+     "detail": "4 de 4 modelos ven ganar a BOS. Margen de BOS: jugadores +13.7, Elo +6.7, equipo +8.9, cuatro factores +8.2.",
+     "supports_pick": true
+    },
+    {
+     "label": "Rotación",
+     "favors": "away",
+     "detail": "Con los minutos proyectados, la rotación de BOS vale 13.4 puntos más por partido.",
+     "supports_pick": true
+    },
+    {
+     "label": "Descanso",
+     "favors": "away",
+     "detail": "CHI juega su segundo partido en dos noches: 2.0 puntos.",
+     "supports_pick": true
+    },
+    {
+     "label": "Bajas de CHI",
+     "favors": "away",
+     "detail": "Sin Jalen Smith: CHI pierde 2.0 puntos.",
+     "supports_pick": true
+    },
+    {
+     "label": "Localía",
+     "favors": "home",
+     "detail": "Jugar en casa vale 1.7 puntos para CHI.",
      "supports_pick": false
     }
    ]
