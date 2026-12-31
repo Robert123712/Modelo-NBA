@@ -2,210 +2,9 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-31T20:05:00.000500Z",
+ "generated_at": "2026-12-31T20:15:00.000553Z",
  "date_local": "2026-12-31",
  "games": [
-  {
-   "league_game_id": "401910227",
-   "espn_game_id": "401910227",
-   "starts_at": "2026-12-31T20:00Z",
-   "home": {
-    "name": "Atlanta Hawks",
-    "code": "ATL"
-   },
-   "away": {
-    "name": "Milwaukee Bucks",
-    "code": "MIL"
-   },
-   "projection": {
-    "home_score": 121.6,
-    "away_score": 112.2
-   },
-   "win_probability": {
-    "home": 0.7539,
-    "away": 0.2461
-   },
-   "pick": {
-    "market": "moneyline",
-    "side": "home",
-    "label": "Atlanta Hawks ML"
-   },
-   "data_warning": null,
-   "spread": {
-    "home": -9.0,
-    "away": 9.0
-   },
-   "total_points": 233.7,
-   "season": 2027,
-   "intervals_80": {
-    "home_margin": [
-     -8.0,
-     27.0
-    ],
-    "total": [
-     208.0,
-     260.0
-    ]
-   },
-   "game_warnings": [],
-   "warnings": [],
-   "key_factors": [
-    {
-     "label": "Los 4 modelos",
-     "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a ATL. Margen de ATL: jugadores +9.4, Elo +12.0, equipo +10.8, cuatro factores +10.5.",
-     "supports_pick": true
-    },
-    {
-     "label": "Rotación",
-     "favors": "home",
-     "detail": "Con los minutos proyectados, la rotación de ATL vale 7.7 puntos más por partido.",
-     "supports_pick": true
-    },
-    {
-     "label": "Localía",
-     "favors": "home",
-     "detail": "Jugar en casa vale 1.7 puntos para ATL.",
-     "supports_pick": true
-    },
-    {
-     "label": "Bajas de ATL",
-     "favors": "away",
-     "detail": "Sin Mouhamed Gueye, Jalen Johnson, Jock Landale: ATL pierde 1.0 puntos.",
-     "supports_pick": false
-    }
-   ]
-  },
-  {
-   "league_game_id": "401910228",
-   "espn_game_id": "401910228",
-   "starts_at": "2026-12-31T20:00Z",
-   "home": {
-    "name": "Cleveland Cavaliers",
-    "code": "CLE"
-   },
-   "away": {
-    "name": "LA Clippers",
-    "code": "LAC"
-   },
-   "projection": {
-    "home_score": 121.8,
-    "away_score": 111.3
-   },
-   "win_probability": {
-    "home": 0.7724,
-    "away": 0.2276
-   },
-   "pick": {
-    "market": "moneyline",
-    "side": "home",
-    "label": "Cleveland Cavaliers ML"
-   },
-   "data_warning": null,
-   "spread": {
-    "home": -10.0,
-    "away": 10.0
-   },
-   "total_points": 233.2,
-   "season": 2027,
-   "intervals_80": {
-    "home_margin": [
-     -8.0,
-     28.0
-    ],
-    "total": [
-     207.0,
-     259.0
-    ]
-   },
-   "game_warnings": [],
-   "warnings": [],
-   "key_factors": [
-    {
-     "label": "Los 4 modelos",
-     "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a CLE. Margen de CLE: jugadores +10.3, Elo +8.2, equipo +5.6, cuatro factores +5.1.",
-     "supports_pick": true
-    },
-    {
-     "label": "Rotación",
-     "favors": "home",
-     "detail": "Con los minutos proyectados, la rotación de CLE vale 8.6 puntos más por partido.",
-     "supports_pick": true
-    },
-    {
-     "label": "Localía",
-     "favors": "home",
-     "detail": "Jugar en casa vale 1.7 puntos para CLE.",
-     "supports_pick": true
-    }
-   ]
-  },
-  {
-   "league_game_id": "401910229",
-   "espn_game_id": "401910229",
-   "starts_at": "2026-12-31T20:00Z",
-   "home": {
-    "name": "Indiana Pacers",
-    "code": "IND"
-   },
-   "away": {
-    "name": "Orlando Magic",
-    "code": "ORL"
-   },
-   "projection": {
-    "home_score": 109.5,
-    "away_score": 107.3
-   },
-   "win_probability": {
-    "home": 0.5624,
-    "away": 0.4376
-   },
-   "pick": {
-    "market": "moneyline",
-    "side": "home",
-    "label": "Indiana Pacers ML"
-   },
-   "data_warning": null,
-   "spread": {
-    "home": -3.0,
-    "away": 3.0
-   },
-   "total_points": 216.8,
-   "season": 2027,
-   "intervals_80": {
-    "home_margin": [
-     -16.0,
-     20.0
-    ],
-    "total": [
-     191.0,
-     243.0
-    ]
-   },
-   "game_warnings": [],
-   "warnings": [],
-   "key_factors": [
-    {
-     "label": "Los 4 modelos",
-     "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a IND. Margen de IND: jugadores +2.3, Elo +2.3, equipo +0.6, cuatro factores +0.7.",
-     "supports_pick": true
-    },
-    {
-     "label": "Rotación",
-     "favors": "home",
-     "detail": "Con los minutos proyectados, la rotación de IND vale 0.7 puntos más por partido.",
-     "supports_pick": true
-    },
-    {
-     "label": "Localía",
-     "favors": "home",
-     "detail": "Jugar en casa vale 1.6 puntos para IND.",
-     "supports_pick": true
-    }
-   ]
-  },
   {
    "league_game_id": "401910230",
    "espn_game_id": "401910230",
@@ -641,6 +440,205 @@
      "label": "Localía",
      "favors": "home",
      "detail": "Jugar en casa vale 1.6 puntos para CHA.",
+     "supports_pick": false
+    }
+   ]
+  },
+  {
+   "league_game_id": "401910227",
+   "espn_game_id": "401910227",
+   "starts_at": "2026-12-31T20:00Z",
+   "home": {
+    "name": "Atlanta Hawks",
+    "code": "ATL"
+   },
+   "away": {
+    "name": "Milwaukee Bucks",
+    "code": "MIL"
+   },
+   "projection": {
+    "home_score": 122.0,
+    "away_score": 112.1
+   },
+   "win_probability": {
+    "home": 0.7661,
+    "away": 0.2339
+   },
+   "pick": {
+    "market": "moneyline",
+    "side": "home",
+    "label": "Atlanta Hawks ML"
+   },
+   "data_warning": null,
+   "spread": {
+    "home": -10.0,
+    "away": 10.0
+   },
+   "total_points": 234.1,
+   "season": 2027,
+   "intervals_80": {
+    "home_margin": [
+     -8.0,
+     28.0
+    ],
+    "total": [
+     208.0,
+     260.0
+    ]
+   },
+   "game_warnings": [],
+   "warnings": [],
+   "key_factors": [
+    {
+     "label": "Los 4 modelos",
+     "favors": "home",
+     "detail": "4 de 4 modelos ven ganar a ATL. Margen de ATL: jugadores +9.9, Elo +12.0, equipo +10.8, cuatro factores +10.5.",
+     "supports_pick": true
+    },
+    {
+     "label": "Rotación",
+     "favors": "home",
+     "detail": "Con los minutos proyectados, la rotación de ATL vale 8.2 puntos más por partido.",
+     "supports_pick": true
+    },
+    {
+     "label": "Localía",
+     "favors": "home",
+     "detail": "Jugar en casa vale 1.7 puntos para ATL.",
+     "supports_pick": true
+    }
+   ]
+  },
+  {
+   "league_game_id": "401910228",
+   "espn_game_id": "401910228",
+   "starts_at": "2026-12-31T20:00Z",
+   "home": {
+    "name": "Cleveland Cavaliers",
+    "code": "CLE"
+   },
+   "away": {
+    "name": "LA Clippers",
+    "code": "LAC"
+   },
+   "projection": {
+    "home_score": 120.9,
+    "away_score": 111.1
+   },
+   "win_probability": {
+    "home": 0.7565,
+    "away": 0.2435
+   },
+   "pick": {
+    "market": "moneyline",
+    "side": "home",
+    "label": "Cleveland Cavaliers ML"
+   },
+   "data_warning": "Darius Garland está en duda (questionable)",
+   "spread": {
+    "home": -10.0,
+    "away": 10.0
+   },
+   "total_points": 231.9,
+   "season": 2027,
+   "intervals_80": {
+    "home_margin": [
+     -8.0,
+     28.0
+    ],
+    "total": [
+     206.0,
+     258.0
+    ]
+   },
+   "game_warnings": [
+    "Darius Garland está en duda (questionable)",
+    "Baba Miller está en duda (questionable)",
+    "Keaton Wagler está en duda (questionable)"
+   ],
+   "warnings": [],
+   "key_factors": [
+    {
+     "label": "Los 4 modelos",
+     "favors": "home",
+     "detail": "4 de 4 modelos ven ganar a CLE. Margen de CLE: jugadores +9.5, Elo +8.2, equipo +5.6, cuatro factores +5.1.",
+     "supports_pick": true
+    },
+    {
+     "label": "Rotación",
+     "favors": "home",
+     "detail": "Con los minutos proyectados, la rotación de CLE vale 7.9 puntos más por partido.",
+     "supports_pick": true
+    },
+    {
+     "label": "Localía",
+     "favors": "home",
+     "detail": "Jugar en casa vale 1.7 puntos para CLE.",
+     "supports_pick": true
+    }
+   ]
+  },
+  {
+   "league_game_id": "401910229",
+   "espn_game_id": "401910229",
+   "starts_at": "2026-12-31T20:00Z",
+   "home": {
+    "name": "Indiana Pacers",
+    "code": "IND"
+   },
+   "away": {
+    "name": "Orlando Magic",
+    "code": "ORL"
+   },
+   "projection": {
+    "home_score": 108.7,
+    "away_score": 107.4
+   },
+   "win_probability": {
+    "home": 0.5347,
+    "away": 0.4653
+   },
+   "pick": {
+    "market": "moneyline",
+    "side": "home",
+    "label": "Indiana Pacers ML"
+   },
+   "data_warning": null,
+   "spread": {
+    "home": -2.0,
+    "away": 2.0
+   },
+   "total_points": 216.1,
+   "season": 2027,
+   "intervals_80": {
+    "home_margin": [
+     -17.0,
+     19.0
+    ],
+    "total": [
+     190.0,
+     242.0
+    ]
+   },
+   "game_warnings": [],
+   "warnings": [],
+   "key_factors": [
+    {
+     "label": "Los 4 modelos",
+     "favors": "home",
+     "detail": "4 de 4 modelos ven ganar a IND. Margen de IND: jugadores +1.3, Elo +2.3, equipo +0.6, cuatro factores +0.7.",
+     "supports_pick": true
+    },
+    {
+     "label": "Localía",
+     "favors": "home",
+     "detail": "Jugar en casa vale 1.6 puntos para IND.",
+     "supports_pick": true
+    },
+    {
+     "label": "Bajas de IND",
+     "favors": "away",
+     "detail": "Sin Tyrese Haliburton, Quenton Jackson, Ben Sheppard: IND pierde 0.7 puntos.",
      "supports_pick": false
     }
    ]
