@@ -2,80 +2,9 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2026-12-31T17:05:00.000610Z",
+ "generated_at": "2026-12-31T18:10:41.289747Z",
  "date_local": "2026-12-31",
  "games": [
-  {
-   "league_game_id": "401910226",
-   "espn_game_id": "401910226",
-   "starts_at": "2026-12-31T18:00Z",
-   "home": {
-    "name": "Charlotte Hornets",
-    "code": "CHA"
-   },
-   "away": {
-    "name": "San Antonio Spurs",
-    "code": "SA"
-   },
-   "projection": {
-    "home_score": 96.2,
-    "away_score": 105.6
-   },
-   "win_probability": {
-    "home": 0.2484,
-    "away": 0.7516
-   },
-   "pick": {
-    "market": "moneyline",
-    "side": "away",
-    "label": "San Antonio Spurs ML"
-   },
-   "data_warning": null,
-   "spread": {
-    "home": 9.0,
-    "away": -9.0
-   },
-   "total_points": 201.8,
-   "season": 2027,
-   "intervals_80": {
-    "home_margin": [
-     -27.0,
-     8.0
-    ],
-    "total": [
-     176.0,
-     228.0
-    ]
-   },
-   "game_warnings": [],
-   "warnings": [],
-   "key_factors": [
-    {
-     "label": "Los 4 modelos",
-     "favors": "away",
-     "detail": "4 de 4 modelos ven ganar a SA. Margen de SA: jugadores +9.4, Elo +5.3, equipo +6.2, cuatro factores +3.8.",
-     "supports_pick": true
-    },
-    {
-     "label": "Rotación",
-     "favors": "away",
-     "detail": "Con los minutos proyectados, la rotación de SA vale 10.9 puntos más por partido.",
-     "supports_pick": true
-    },
-    {
-     "label": "Bajas de CHA",
-     "favors": "away",
-     "detail": "Sin Kon Knueppel, Coby White, Grant Williams: CHA pierde 3.7 puntos.",
-     "supports_pick": true
-    },
-    {
-     "label": "Localía",
-     "favors": "home",
-     "detail": "Jugar en casa vale 1.6 puntos para CHA.",
-     "supports_pick": false
-    }
-   ]
-  },
   {
    "league_game_id": "401910227",
    "espn_game_id": "401910227",
@@ -626,6 +555,77 @@
      "label": "Localía",
      "favors": "home",
      "detail": "Jugar en casa vale 1.6 puntos para PHX.",
+     "supports_pick": false
+    }
+   ]
+  },
+  {
+   "league_game_id": "401910226",
+   "espn_game_id": "401910226",
+   "starts_at": "2026-12-31T18:00Z",
+   "home": {
+    "name": "Charlotte Hornets",
+    "code": "CHA"
+   },
+   "away": {
+    "name": "San Antonio Spurs",
+    "code": "SA"
+   },
+   "projection": {
+    "home_score": 96.2,
+    "away_score": 105.6
+   },
+   "win_probability": {
+    "home": 0.2484,
+    "away": 0.7516
+   },
+   "pick": {
+    "market": "moneyline",
+    "side": "away",
+    "label": "San Antonio Spurs ML"
+   },
+   "data_warning": null,
+   "spread": {
+    "home": 9.0,
+    "away": -9.0
+   },
+   "total_points": 201.8,
+   "season": 2027,
+   "intervals_80": {
+    "home_margin": [
+     -27.0,
+     8.0
+    ],
+    "total": [
+     176.0,
+     228.0
+    ]
+   },
+   "game_warnings": [],
+   "warnings": [],
+   "key_factors": [
+    {
+     "label": "Los 4 modelos",
+     "favors": "away",
+     "detail": "4 de 4 modelos ven ganar a SA. Margen de SA: jugadores +9.4, Elo +5.3, equipo +6.2, cuatro factores +3.8.",
+     "supports_pick": true
+    },
+    {
+     "label": "Rotación",
+     "favors": "away",
+     "detail": "Con los minutos proyectados, la rotación de SA vale 10.9 puntos más por partido.",
+     "supports_pick": true
+    },
+    {
+     "label": "Bajas de CHA",
+     "favors": "away",
+     "detail": "Sin Kon Knueppel, Coby White, Grant Williams: CHA pierde 3.7 puntos.",
+     "supports_pick": true
+    },
+    {
+     "label": "Localía",
+     "favors": "home",
+     "detail": "Jugar en casa vale 1.6 puntos para CHA.",
      "supports_pick": false
     }
    ]
