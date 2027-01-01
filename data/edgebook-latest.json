@@ -2,86 +2,9 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2027-01-01T21:15:00.000573Z",
+ "generated_at": "2027-01-01T22:15:00.000549Z",
  "date_local": "2027-01-01",
  "games": [
-  {
-   "league_game_id": "401910235",
-   "espn_game_id": "401910235",
-   "starts_at": "2027-01-01T22:00Z",
-   "home": {
-    "name": "Washington Wizards",
-    "code": "WSH"
-   },
-   "away": {
-    "name": "San Antonio Spurs",
-    "code": "SA"
-   },
-   "projection": {
-    "home_score": 100.2,
-    "away_score": 116.5
-   },
-   "win_probability": {
-    "home": 0.1174,
-    "away": 0.8826
-   },
-   "pick": {
-    "market": "moneyline",
-    "side": "away",
-    "label": "San Antonio Spurs ML"
-   },
-   "data_warning": null,
-   "spread": {
-    "home": 16.0,
-    "away": -16.0
-   },
-   "total_points": 216.6,
-   "season": 2027,
-   "intervals_80": {
-    "home_margin": [
-     -34.0,
-     2.0
-    ],
-    "total": [
-     191.0,
-     242.0
-    ]
-   },
-   "game_warnings": [],
-   "warnings": [],
-   "key_factors": [
-    {
-     "label": "Los 4 modelos",
-     "favors": "away",
-     "detail": "4 de 4 modelos ven ganar a SA. Margen de SA: jugadores +16.2, Elo +12.5, equipo +12.6, cuatro factores +11.5.",
-     "supports_pick": true
-    },
-    {
-     "label": "Rotación",
-     "favors": "away",
-     "detail": "Con los minutos proyectados, la rotación de SA vale 19.8 puntos más por partido.",
-     "supports_pick": true
-    },
-    {
-     "label": "Bajas de WSH",
-     "favors": "away",
-     "detail": "Sin Justin Champagnie, Kyshawn George, Draymond Green: WSH pierde 5.1 puntos.",
-     "supports_pick": true
-    },
-    {
-     "label": "Localía",
-     "favors": "home",
-     "detail": "Jugar en casa vale 1.6 puntos para WSH.",
-     "supports_pick": false
-    },
-    {
-     "label": "Descanso",
-     "favors": "home",
-     "detail": "SA juega su segundo partido en dos noches: 2.0 puntos.",
-     "supports_pick": false
-    }
-   ]
-  },
   {
    "league_game_id": "401910236",
    "espn_game_id": "401910236",
@@ -464,6 +387,86 @@
      "label": "Localía",
      "favors": "home",
      "detail": "Jugar en casa vale 1.7 puntos para UTAH.",
+     "supports_pick": false
+    }
+   ]
+  },
+  {
+   "league_game_id": "401910235",
+   "espn_game_id": "401910235",
+   "starts_at": "2027-01-01T22:00Z",
+   "home": {
+    "name": "Washington Wizards",
+    "code": "WSH"
+   },
+   "away": {
+    "name": "San Antonio Spurs",
+    "code": "SA"
+   },
+   "projection": {
+    "home_score": 100.6,
+    "away_score": 117.3
+   },
+   "win_probability": {
+    "home": 0.111,
+    "away": 0.889
+   },
+   "pick": {
+    "market": "moneyline",
+    "side": "away",
+    "label": "San Antonio Spurs ML"
+   },
+   "data_warning": "Will Riley está en duda (day-to-day)",
+   "spread": {
+    "home": 17.0,
+    "away": -17.0
+   },
+   "total_points": 217.9,
+   "season": 2027,
+   "intervals_80": {
+    "home_margin": [
+     -35.0,
+     2.0
+    ],
+    "total": [
+     192.0,
+     243.0
+    ]
+   },
+   "game_warnings": [
+    "Will Riley está en duda (day-to-day)",
+    "Alex Sarr está en duda (day-to-day)"
+   ],
+   "warnings": [],
+   "key_factors": [
+    {
+     "label": "Los 4 modelos",
+     "favors": "away",
+     "detail": "4 de 4 modelos ven ganar a SA. Margen de SA: jugadores +16.7, Elo +12.5, equipo +12.6, cuatro factores +11.5.",
+     "supports_pick": true
+    },
+    {
+     "label": "Rotación",
+     "favors": "away",
+     "detail": "Con los minutos proyectados, la rotación de SA vale 20.3 puntos más por partido.",
+     "supports_pick": true
+    },
+    {
+     "label": "Bajas de WSH",
+     "favors": "away",
+     "detail": "Sin Justin Champagnie, Kyshawn George, Draymond Green: WSH pierde 5.6 puntos.",
+     "supports_pick": true
+    },
+    {
+     "label": "Localía",
+     "favors": "home",
+     "detail": "Jugar en casa vale 1.6 puntos para WSH.",
+     "supports_pick": false
+    },
+    {
+     "label": "Descanso",
+     "favors": "home",
+     "detail": "SA juega su segundo partido en dos noches: 2.0 puntos.",
      "supports_pick": false
     }
    ]
