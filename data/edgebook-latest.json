@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2027-01-01T00:05:00.000625Z",
+ "generated_at": "2027-01-01T00:20:00.000621Z",
  "date_local": "2026-12-31",
  "games": [
   {
@@ -18,12 +18,12 @@
     "code": "LAL"
    },
    "projection": {
-    "home_score": 107.0,
-    "away_score": 120.4
+    "home_score": 106.1,
+    "away_score": 121.6
    },
    "win_probability": {
-    "home": 0.1645,
-    "away": 0.8355
+    "home": 0.1321,
+    "away": 0.8679
    },
    "pick": {
     "market": "moneyline",
@@ -32,15 +32,15 @@
    },
    "data_warning": "Saddiq Bey está en duda (questionable)",
    "spread": {
-    "home": 13.0,
-    "away": -13.0
+    "home": 15.0,
+    "away": -15.0
    },
-   "total_points": 227.4,
+   "total_points": 227.7,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
-     -31.0,
-     5.0
+     -33.0,
+     3.0
     ],
     "total": [
      202.0,
@@ -48,22 +48,20 @@
     ]
    },
    "game_warnings": [
-    "Saddiq Bey está en duda (questionable)",
-    "Herbert Jones está en duda (questionable)",
-    "Michael Porter Jr. está en duda (questionable)"
+    "Saddiq Bey está en duda (questionable)"
    ],
    "warnings": [],
    "key_factors": [
     {
      "label": "Los 4 modelos",
      "favors": "away",
-     "detail": "4 de 4 modelos ven ganar a LAL. Margen de LAL: jugadores +13.7, Elo +8.8, equipo +7.0, cuatro factores +5.5.",
+     "detail": "4 de 4 modelos ven ganar a LAL. Margen de LAL: jugadores +15.7, Elo +8.8, equipo +7.0, cuatro factores +5.5.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "away",
-     "detail": "Con los minutos proyectados, la rotación de LAL vale 13.3 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de LAL vale 15.3 puntos más por partido.",
      "supports_pick": true
     },
     {
@@ -75,7 +73,7 @@
     {
      "label": "Bajas de NO",
      "favors": "away",
-     "detail": "Sin Zion Williamson: NO pierde 3.5 puntos.",
+     "detail": "Sin Herbert Jones, Michael Porter Jr., Zion Williamson: NO pierde 5.6 puntos.",
      "supports_pick": true
     },
     {
@@ -170,48 +168,50 @@
     "code": "NY"
    },
    "projection": {
-    "home_score": 110.3,
-    "away_score": 112.5
+    "home_score": 110.4,
+    "away_score": 112.0
    },
    "win_probability": {
-    "home": 0.4347,
-    "away": 0.5653
+    "home": 0.4506,
+    "away": 0.5494
    },
    "pick": {
     "market": "moneyline",
     "side": "away",
     "label": "New York Knicks ML"
    },
-   "data_warning": null,
+   "data_warning": "Dejounte Murray está en duda (questionable)",
    "spread": {
-    "home": 3.0,
-    "away": -3.0
+    "home": 2.0,
+    "away": -2.0
    },
-   "total_points": 222.8,
+   "total_points": 222.4,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
-     -20.0,
+     -19.0,
      16.0
     ],
     "total": [
      197.0,
-     249.0
+     248.0
     ]
    },
-   "game_warnings": [],
+   "game_warnings": [
+    "Dejounte Murray está en duda (questionable)"
+   ],
    "warnings": [],
    "key_factors": [
     {
      "label": "Los 4 modelos",
      "favors": "away",
-     "detail": "3 de 4 modelos ven ganar a NY. Margen de NY: jugadores +2.1, Elo -0.4, equipo +2.2, cuatro factores +1.6.",
+     "detail": "3 de 4 modelos ven ganar a NY. Margen de NY: jugadores +1.5, Elo -0.4, equipo +2.2, cuatro factores +1.6.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "away",
-     "detail": "Con los minutos proyectados, la rotación de NY vale 3.7 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de NY vale 3.1 puntos más por partido.",
      "supports_pick": true
     },
     {
@@ -223,7 +223,7 @@
     {
      "label": "Bajas de NY",
      "favors": "home",
-     "detail": "Sin OG Anunoby, Miles McBride, Landry Shamet: NY pierde 1.3 puntos.",
+     "detail": "Sin OG Anunoby, Miles McBride, Landry Shamet: NY pierde 1.8 puntos.",
      "supports_pick": false
     }
    ]
