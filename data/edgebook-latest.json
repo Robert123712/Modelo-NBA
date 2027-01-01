@@ -2,80 +2,9 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2027-01-01T01:20:00.000551Z",
+ "generated_at": "2027-01-01T02:15:00.000608Z",
  "date_local": "2026-12-31",
  "games": [
-  {
-   "league_game_id": "401910234",
-   "espn_game_id": "401910234",
-   "starts_at": "2027-01-01T02:00Z",
-   "home": {
-    "name": "Phoenix Suns",
-    "code": "PHX"
-   },
-   "away": {
-    "name": "New York Knicks",
-    "code": "NY"
-   },
-   "projection": {
-    "home_score": 110.4,
-    "away_score": 111.7
-   },
-   "win_probability": {
-    "home": 0.4586,
-    "away": 0.5414
-   },
-   "pick": {
-    "market": "moneyline",
-    "side": "away",
-    "label": "New York Knicks ML"
-   },
-   "data_warning": null,
-   "spread": {
-    "home": 2.0,
-    "away": -2.0
-   },
-   "total_points": 222.1,
-   "season": 2027,
-   "intervals_80": {
-    "home_margin": [
-     -19.0,
-     17.0
-    ],
-    "total": [
-     197.0,
-     248.0
-    ]
-   },
-   "game_warnings": [],
-   "warnings": [],
-   "key_factors": [
-    {
-     "label": "Los 4 modelos",
-     "favors": "away",
-     "detail": "3 de 4 modelos ven ganar a NY. Margen de NY: jugadores +1.3, Elo -0.4, equipo +2.2, cuatro factores +1.6.",
-     "supports_pick": true
-    },
-    {
-     "label": "Rotación",
-     "favors": "away",
-     "detail": "Con los minutos proyectados, la rotación de NY vale 2.9 puntos más por partido.",
-     "supports_pick": true
-    },
-    {
-     "label": "Localía",
-     "favors": "home",
-     "detail": "Jugar en casa vale 1.6 puntos para PHX.",
-     "supports_pick": false
-    },
-    {
-     "label": "Bajas de NY",
-     "favors": "home",
-     "detail": "Sin OG Anunoby, Miles McBride, Landry Shamet: NY pierde 2.1 puntos.",
-     "supports_pick": false
-    }
-   ]
-  },
   {
    "league_game_id": "401910226",
    "espn_game_id": "401910226",
@@ -636,6 +565,79 @@
      "label": "Bajas de OKC",
      "favors": "away",
      "detail": "Sin Chet Holmgren, Ajay Mitchell, Cason Wallace: OKC pierde 5.8 puntos.",
+     "supports_pick": false
+    }
+   ]
+  },
+  {
+   "league_game_id": "401910234",
+   "espn_game_id": "401910234",
+   "starts_at": "2027-01-01T02:00Z",
+   "home": {
+    "name": "Phoenix Suns",
+    "code": "PHX"
+   },
+   "away": {
+    "name": "New York Knicks",
+    "code": "NY"
+   },
+   "projection": {
+    "home_score": 110.4,
+    "away_score": 112.0
+   },
+   "win_probability": {
+    "home": 0.4506,
+    "away": 0.5494
+   },
+   "pick": {
+    "market": "moneyline",
+    "side": "away",
+    "label": "New York Knicks ML"
+   },
+   "data_warning": "Dejounte Murray está en duda (questionable)",
+   "spread": {
+    "home": 2.0,
+    "away": -2.0
+   },
+   "total_points": 222.4,
+   "season": 2027,
+   "intervals_80": {
+    "home_margin": [
+     -19.0,
+     16.0
+    ],
+    "total": [
+     197.0,
+     248.0
+    ]
+   },
+   "game_warnings": [
+    "Dejounte Murray está en duda (questionable)"
+   ],
+   "warnings": [],
+   "key_factors": [
+    {
+     "label": "Los 4 modelos",
+     "favors": "away",
+     "detail": "3 de 4 modelos ven ganar a NY. Margen de NY: jugadores +1.5, Elo -0.4, equipo +2.2, cuatro factores +1.6.",
+     "supports_pick": true
+    },
+    {
+     "label": "Rotación",
+     "favors": "away",
+     "detail": "Con los minutos proyectados, la rotación de NY vale 3.1 puntos más por partido.",
+     "supports_pick": true
+    },
+    {
+     "label": "Localía",
+     "favors": "home",
+     "detail": "Jugar en casa vale 1.6 puntos para PHX.",
+     "supports_pick": false
+    },
+    {
+     "label": "Bajas de NY",
+     "favors": "home",
+     "detail": "Sin OG Anunoby, Miles McBride, Landry Shamet: NY pierde 1.8 puntos.",
      "supports_pick": false
     }
    ]
