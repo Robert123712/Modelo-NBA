@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2027-01-01T05:05:00.000553Z",
+ "generated_at": "2027-01-01T15:00:00.731571Z",
  "date_local": "2027-01-01",
  "games": [
   {
@@ -22,8 +22,8 @@
     "away_score": 116.5
    },
    "win_probability": {
-    "home": 0.137,
-    "away": 0.863
+    "home": 0.1368,
+    "away": 0.8632
    },
    "pick": {
     "market": "moneyline",
@@ -120,7 +120,7 @@
    "intervals_80": {
     "home_margin": [
      -9.0,
-     26.0
+     26.1
     ],
     "total": [
      184.0,
@@ -256,12 +256,12 @@
     "code": "PHI"
    },
    "projection": {
-    "home_score": 110.8,
-    "away_score": 120.6
+    "home_score": 110.9,
+    "away_score": 120.7
    },
    "win_probability": {
-    "home": 0.2386,
-    "away": 0.7614
+    "home": 0.2381,
+    "away": 0.7619
    },
    "pick": {
     "market": "moneyline",
@@ -341,8 +341,8 @@
     "away_score": 108.2
    },
    "win_probability": {
-    "home": 0.7274,
-    "away": 0.2726
+    "home": 0.7278,
+    "away": 0.2722
    },
    "pick": {
     "market": "moneyline",
@@ -414,11 +414,11 @@
    },
    "projection": {
     "home_score": 107.7,
-    "away_score": 120.5
+    "away_score": 120.6
    },
    "win_probability": {
-    "home": 0.1779,
-    "away": 0.8221
+    "home": 0.1777,
+    "away": 0.8223
    },
    "pick": {
     "market": "moneyline",
@@ -430,7 +430,7 @@
     "home": 13.0,
     "away": -13.0
    },
-   "total_points": 228.2,
+   "total_points": 228.3,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
@@ -476,7 +476,5 @@
   }
  ],
  "skipped_without_id": 0,
- "warnings": [
-  "Sin alineaciones de la NBA (HTTPError); titular del partido anterior"
- ]
+ "warnings": []
 }
