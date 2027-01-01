@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2027-01-01T22:55:00.000601Z",
+ "generated_at": "2027-01-01T23:00:00.000612Z",
  "date_local": "2027-01-01",
  "games": [
   {
@@ -95,50 +95,48 @@
     "code": "LAC"
    },
    "projection": {
-    "home_score": 114.8,
-    "away_score": 106.0
+    "home_score": 114.7,
+    "away_score": 106.7
    },
    "win_probability": {
-    "home": 0.7389,
-    "away": 0.2611
+    "home": 0.7186,
+    "away": 0.2814
    },
    "pick": {
     "market": "moneyline",
     "side": "home",
     "label": "Toronto Raptors ML"
    },
-   "data_warning": "Jakob Poeltl está en duda (day-to-day)",
+   "data_warning": null,
    "spread": {
-    "home": -9.0,
-    "away": 9.0
+    "home": -8.0,
+    "away": 8.0
    },
-   "total_points": 220.9,
+   "total_points": 221.4,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
-     -9.0,
+     -10.0,
      26.0
     ],
     "total": [
-     195.0,
-     247.0
+     196.0,
+     248.0
     ]
    },
-   "game_warnings": [
-    "Jakob Poeltl está en duda (day-to-day)"
-   ],
+   "game_warnings": [],
    "warnings": [],
    "key_factors": [
     {
      "label": "Los 4 modelos",
      "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a TOR. Margen de TOR: jugadores +8.7, Elo +6.8, equipo +5.7, cuatro factores +6.6.",
+     "detail": "4 de 4 modelos ven ganar a TOR. Margen de TOR: jugadores +7.9, Elo +6.8, equipo +5.7, cuatro factores +6.6.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "home",
-     "detail": "Con los minutos proyectados, la rotación de TOR vale 5.1 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de TOR vale 4.3 puntos más por partido.",
      "supports_pick": true
     },
     {
@@ -156,7 +154,7 @@
     {
      "label": "Bajas de TOR",
      "favors": "away",
-     "detail": "Sin Scottie Barnes, Kawhi Leonard: TOR pierde 4.5 puntos.",
+     "detail": "Sin Scottie Barnes, Kawhi Leonard, Jakob Poeltl: TOR pierde 5.4 puntos.",
      "supports_pick": false
     }
    ]
