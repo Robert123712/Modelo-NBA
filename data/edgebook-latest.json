@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2027-01-01T23:00:00.000612Z",
+ "generated_at": "2027-01-01T23:10:00.000588Z",
  "date_local": "2027-01-01",
  "games": [
   {
@@ -172,19 +172,19 @@
     "code": "PHI"
    },
    "projection": {
-    "home_score": 110.9,
-    "away_score": 120.7
+    "home_score": 110.7,
+    "away_score": 120.8
    },
    "win_probability": {
-    "home": 0.2381,
-    "away": 0.7619
+    "home": 0.2293,
+    "away": 0.7707
    },
    "pick": {
     "market": "moneyline",
     "side": "away",
     "label": "Philadelphia 76ers ML"
    },
-   "data_warning": "Ryan Rollins está en duda (day-to-day)",
+   "data_warning": "Kentavious Caldwell-Pope está en duda (day-to-day)",
    "spread": {
     "home": 10.0,
     "away": -10.0
@@ -193,7 +193,7 @@
    "season": 2027,
    "intervals_80": {
     "home_margin": [
-     -27.0,
+     -28.0,
      8.0
     ],
     "total": [
@@ -202,7 +202,6 @@
     ]
    },
    "game_warnings": [
-    "Ryan Rollins está en duda (day-to-day)",
     "Kentavious Caldwell-Pope está en duda (day-to-day)",
     "VJ Edgecombe está en duda (day-to-day)"
    ],
@@ -211,13 +210,13 @@
     {
      "label": "Los 4 modelos",
      "favors": "away",
-     "detail": "4 de 4 modelos ven ganar a PHI. Margen de PHI: jugadores +9.7, Elo +6.8, equipo +5.9, cuatro factores +4.7.",
+     "detail": "4 de 4 modelos ven ganar a PHI. Margen de PHI: jugadores +10.0, Elo +6.8, equipo +5.9, cuatro factores +4.7.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "away",
-     "detail": "Con los minutos proyectados, la rotación de PHI vale 9.3 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de PHI vale 9.7 puntos más por partido.",
      "supports_pick": true
     },
     {
@@ -229,7 +228,7 @@
     {
      "label": "Bajas de MIL",
      "favors": "away",
-     "detail": "Sin Jaime Jaquez Jr., Kyle Kuzma, Myles Turner: MIL pierde 1.1 puntos.",
+     "detail": "Sin Jaime Jaquez Jr., Kyle Kuzma, Ryan Rollins: MIL pierde 1.4 puntos.",
      "supports_pick": true
     },
     {
