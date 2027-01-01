@@ -2,28 +2,28 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2027-01-01T02:15:00.000608Z",
- "date_local": "2026-12-31",
+ "generated_at": "2027-01-01T05:00:00.000581Z",
+ "date_local": "2027-01-01",
  "games": [
   {
-   "league_game_id": "401910226",
-   "espn_game_id": "401910226",
-   "starts_at": "2026-12-31T18:00Z",
+   "league_game_id": "401910235",
+   "espn_game_id": "401910235",
+   "starts_at": "2027-01-01T22:00Z",
    "home": {
-    "name": "Charlotte Hornets",
-    "code": "CHA"
+    "name": "Washington Wizards",
+    "code": "WSH"
    },
    "away": {
     "name": "San Antonio Spurs",
     "code": "SA"
    },
    "projection": {
-    "home_score": 96.2,
-    "away_score": 105.6
+    "home_score": 101.4,
+    "away_score": 116.4
    },
    "win_probability": {
-    "home": 0.2484,
-    "away": 0.7516
+    "home": 0.1383,
+    "away": 0.8617
    },
    "pick": {
     "market": "moneyline",
@@ -32,19 +32,19 @@
    },
    "data_warning": null,
    "spread": {
-    "home": 9.0,
-    "away": -9.0
+    "home": 15.0,
+    "away": -15.0
    },
-   "total_points": 201.8,
+   "total_points": 217.8,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
-     -27.0,
-     8.0
+     -33.0,
+     3.0
     ],
     "total": [
-     176.0,
-     228.0
+     192.0,
+     243.0
     ]
    },
    "game_warnings": [],
@@ -53,69 +53,75 @@
     {
      "label": "Los 4 modelos",
      "favors": "away",
-     "detail": "4 de 4 modelos ven ganar a SA. Margen de SA: jugadores +9.4, Elo +5.3, equipo +6.2, cuatro factores +3.8.",
+     "detail": "4 de 4 modelos ven ganar a SA. Margen de SA: jugadores +14.9, Elo +12.5, equipo +12.6, cuatro factores +11.5.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "away",
-     "detail": "Con los minutos proyectados, la rotación de SA vale 10.9 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de SA vale 18.5 puntos más por partido.",
      "supports_pick": true
     },
     {
-     "label": "Bajas de CHA",
+     "label": "Bajas de WSH",
      "favors": "away",
-     "detail": "Sin Kon Knueppel, Coby White, Grant Williams: CHA pierde 3.7 puntos.",
+     "detail": "Sin Justin Champagnie, Kyshawn George, Draymond Green: WSH pierde 3.8 puntos.",
      "supports_pick": true
     },
     {
      "label": "Localía",
      "favors": "home",
-     "detail": "Jugar en casa vale 1.6 puntos para CHA.",
+     "detail": "Jugar en casa vale 1.6 puntos para WSH.",
+     "supports_pick": false
+    },
+    {
+     "label": "Descanso",
+     "favors": "home",
+     "detail": "SA juega su segundo partido en dos noches: 2.0 puntos.",
      "supports_pick": false
     }
    ]
   },
   {
-   "league_game_id": "401910227",
-   "espn_game_id": "401910227",
-   "starts_at": "2026-12-31T20:00Z",
+   "league_game_id": "401910236",
+   "espn_game_id": "401910236",
+   "starts_at": "2027-01-02T00:30Z",
    "home": {
-    "name": "Atlanta Hawks",
-    "code": "ATL"
+    "name": "Detroit Pistons",
+    "code": "DET"
    },
    "away": {
-    "name": "Milwaukee Bucks",
-    "code": "MIL"
+    "name": "Orlando Magic",
+    "code": "ORL"
    },
    "projection": {
-    "home_score": 122.0,
-    "away_score": 112.1
+    "home_score": 109.0,
+    "away_score": 100.3
    },
    "win_probability": {
-    "home": 0.7661,
-    "away": 0.2339
+    "home": 0.7325,
+    "away": 0.2675
    },
    "pick": {
     "market": "moneyline",
     "side": "home",
-    "label": "Atlanta Hawks ML"
+    "label": "Detroit Pistons ML"
    },
    "data_warning": null,
    "spread": {
-    "home": -10.0,
-    "away": 10.0
+    "home": -9.0,
+    "away": 9.0
    },
-   "total_points": 234.1,
+   "total_points": 209.4,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
-     -8.0,
-     28.0
+     -9.0,
+     26.0
     ],
     "total": [
-     208.0,
-     260.0
+     184.0,
+     235.0
     ]
    },
    "game_warnings": [],
@@ -124,59 +130,152 @@
     {
      "label": "Los 4 modelos",
      "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a ATL. Margen de ATL: jugadores +9.9, Elo +12.0, equipo +10.8, cuatro factores +10.5.",
+     "detail": "4 de 4 modelos ven ganar a DET. Margen de DET: jugadores +8.6, Elo +3.9, equipo +4.2, cuatro factores +3.2.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "home",
-     "detail": "Con los minutos proyectados, la rotación de ATL vale 8.2 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de DET vale 5.1 puntos más por partido.",
      "supports_pick": true
     },
     {
      "label": "Localía",
      "favors": "home",
-     "detail": "Jugar en casa vale 1.7 puntos para ATL.",
+     "detail": "Jugar en casa vale 1.6 puntos para DET.",
+     "supports_pick": true
+    },
+    {
+     "label": "Descanso",
+     "favors": "home",
+     "detail": "ORL juega su segundo partido en dos noches: 1.9 puntos.",
+     "supports_pick": true
+    },
+    {
+     "label": "Bajas de ORL",
+     "favors": "home",
+     "detail": "Sin Paolo Banchero, Goga Bitadze, Franz Wagner: ORL pierde 2.8 puntos.",
      "supports_pick": true
     }
    ]
   },
   {
-   "league_game_id": "401910228",
-   "espn_game_id": "401910228",
-   "starts_at": "2026-12-31T20:00Z",
+   "league_game_id": "401910237",
+   "espn_game_id": "401910237",
+   "starts_at": "2027-01-02T00:30Z",
    "home": {
-    "name": "Cleveland Cavaliers",
-    "code": "CLE"
+    "name": "Toronto Raptors",
+    "code": "TOR"
    },
    "away": {
     "name": "LA Clippers",
     "code": "LAC"
    },
    "projection": {
-    "home_score": 120.9,
-    "away_score": 111.1
+    "home_score": 115.7,
+    "away_score": 107.6
    },
    "win_probability": {
-    "home": 0.7565,
-    "away": 0.2435
+    "home": 0.7218,
+    "away": 0.2782
    },
    "pick": {
     "market": "moneyline",
     "side": "home",
-    "label": "Cleveland Cavaliers ML"
+    "label": "Toronto Raptors ML"
    },
-   "data_warning": "Darius Garland está en duda (questionable)",
+   "data_warning": "Jakob Poeltl está en duda (questionable)",
    "spread": {
-    "home": -10.0,
-    "away": 10.0
+    "home": -8.0,
+    "away": 8.0
    },
-   "total_points": 231.9,
+   "total_points": 223.3,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
-     -8.0,
-     28.0
+     -10.0,
+     26.0
+    ],
+    "total": [
+     198.0,
+     250.0
+    ]
+   },
+   "game_warnings": [
+    "Jakob Poeltl está en duda (questionable)",
+    "Immanuel Quickley está en duda (questionable)",
+    "Baba Miller está en duda (day-to-day)"
+   ],
+   "warnings": [],
+   "key_factors": [
+    {
+     "label": "Los 4 modelos",
+     "favors": "home",
+     "detail": "4 de 4 modelos ven ganar a TOR. Margen de TOR: jugadores +8.1, Elo +6.8, equipo +5.7, cuatro factores +6.6.",
+     "supports_pick": true
+    },
+    {
+     "label": "Rotación",
+     "favors": "home",
+     "detail": "Con los minutos proyectados, la rotación de TOR vale 4.4 puntos más por partido.",
+     "supports_pick": true
+    },
+    {
+     "label": "Localía",
+     "favors": "home",
+     "detail": "Jugar en casa vale 1.6 puntos para TOR.",
+     "supports_pick": true
+    },
+    {
+     "label": "Descanso",
+     "favors": "home",
+     "detail": "LAC juega su segundo partido en dos noches: 2.0 puntos.",
+     "supports_pick": true
+    },
+    {
+     "label": "Bajas de TOR",
+     "favors": "away",
+     "detail": "Sin Scottie Barnes, Kawhi Leonard: TOR pierde 5.2 puntos.",
+     "supports_pick": false
+    }
+   ]
+  },
+  {
+   "league_game_id": "401910238",
+   "espn_game_id": "401910238",
+   "starts_at": "2027-01-02T01:00Z",
+   "home": {
+    "name": "Milwaukee Bucks",
+    "code": "MIL"
+   },
+   "away": {
+    "name": "Philadelphia 76ers",
+    "code": "PHI"
+   },
+   "projection": {
+    "home_score": 110.6,
+    "away_score": 121.2
+   },
+   "win_probability": {
+    "home": 0.2209,
+    "away": 0.7791
+   },
+   "pick": {
+    "market": "moneyline",
+    "side": "away",
+    "label": "Philadelphia 76ers ML"
+   },
+   "data_warning": "Ryan Rollins está en duda (day-to-day)",
+   "spread": {
+    "home": 10.0,
+    "away": -10.0
+   },
+   "total_points": 231.8,
+   "season": 2027,
+   "intervals_80": {
+    "home_margin": [
+     -28.0,
+     7.0
     ],
     "total": [
      206.0,
@@ -184,465 +283,196 @@
     ]
    },
    "game_warnings": [
-    "Darius Garland está en duda (questionable)",
-    "Baba Miller está en duda (questionable)",
-    "Keaton Wagler está en duda (questionable)"
-   ],
-   "warnings": [],
-   "key_factors": [
-    {
-     "label": "Los 4 modelos",
-     "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a CLE. Margen de CLE: jugadores +9.5, Elo +8.2, equipo +5.6, cuatro factores +5.1.",
-     "supports_pick": true
-    },
-    {
-     "label": "Rotación",
-     "favors": "home",
-     "detail": "Con los minutos proyectados, la rotación de CLE vale 7.9 puntos más por partido.",
-     "supports_pick": true
-    },
-    {
-     "label": "Localía",
-     "favors": "home",
-     "detail": "Jugar en casa vale 1.7 puntos para CLE.",
-     "supports_pick": true
-    }
-   ]
-  },
-  {
-   "league_game_id": "401910229",
-   "espn_game_id": "401910229",
-   "starts_at": "2026-12-31T20:00Z",
-   "home": {
-    "name": "Indiana Pacers",
-    "code": "IND"
-   },
-   "away": {
-    "name": "Orlando Magic",
-    "code": "ORL"
-   },
-   "projection": {
-    "home_score": 108.7,
-    "away_score": 107.4
-   },
-   "win_probability": {
-    "home": 0.5347,
-    "away": 0.4653
-   },
-   "pick": {
-    "market": "moneyline",
-    "side": "home",
-    "label": "Indiana Pacers ML"
-   },
-   "data_warning": null,
-   "spread": {
-    "home": -2.0,
-    "away": 2.0
-   },
-   "total_points": 216.1,
-   "season": 2027,
-   "intervals_80": {
-    "home_margin": [
-     -17.0,
-     19.0
-    ],
-    "total": [
-     190.0,
-     242.0
-    ]
-   },
-   "game_warnings": [],
-   "warnings": [],
-   "key_factors": [
-    {
-     "label": "Los 4 modelos",
-     "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a IND. Margen de IND: jugadores +1.3, Elo +2.3, equipo +0.6, cuatro factores +0.7.",
-     "supports_pick": true
-    },
-    {
-     "label": "Localía",
-     "favors": "home",
-     "detail": "Jugar en casa vale 1.6 puntos para IND.",
-     "supports_pick": true
-    },
-    {
-     "label": "Bajas de IND",
-     "favors": "away",
-     "detail": "Sin Tyrese Haliburton, Quenton Jackson, Ben Sheppard: IND pierde 0.7 puntos.",
-     "supports_pick": false
-    }
-   ]
-  },
-  {
-   "league_game_id": "401910230",
-   "espn_game_id": "401910230",
-   "starts_at": "2026-12-31T21:00Z",
-   "home": {
-    "name": "Minnesota Timberwolves",
-    "code": "MIN"
-   },
-   "away": {
-    "name": "Denver Nuggets",
-    "code": "DEN"
-   },
-   "projection": {
-    "home_score": 117.0,
-    "away_score": 113.9
-   },
-   "win_probability": {
-    "home": 0.5924,
-    "away": 0.4076
-   },
-   "pick": {
-    "market": "moneyline",
-    "side": "home",
-    "label": "Minnesota Timberwolves ML"
-   },
-   "data_warning": null,
-   "spread": {
-    "home": -4.0,
-    "away": 4.0
-   },
-   "total_points": 230.9,
-   "season": 2027,
-   "intervals_80": {
-    "home_margin": [
-     -15.0,
-     21.0
-    ],
-    "total": [
-     205.0,
-     257.0
-    ]
-   },
-   "game_warnings": [],
-   "warnings": [],
-   "key_factors": [
-    {
-     "label": "Los 4 modelos",
-     "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a MIN. Margen de MIN: jugadores +3.0, Elo +3.0, equipo +2.7, cuatro factores +2.9.",
-     "supports_pick": true
-    },
-    {
-     "label": "Rotación",
-     "favors": "home",
-     "detail": "Con los minutos proyectados, la rotación de MIN vale 1.3 puntos más por partido.",
-     "supports_pick": true
-    },
-    {
-     "label": "Localía",
-     "favors": "home",
-     "detail": "Jugar en casa vale 1.7 puntos para MIN.",
-     "supports_pick": true
-    },
-    {
-     "label": "Bajas de DEN",
-     "favors": "home",
-     "detail": "Sin Trevon Brazile, Rui Hachimura, Spencer Jones: DEN pierde 0.8 puntos.",
-     "supports_pick": true
-    }
-   ]
-  },
-  {
-   "league_game_id": "401910231",
-   "espn_game_id": "401910231",
-   "starts_at": "2026-12-31T23:00Z",
-   "home": {
-    "name": "Sacramento Kings",
-    "code": "SAC"
-   },
-   "away": {
-    "name": "Brooklyn Nets",
-    "code": "BKN"
-   },
-   "projection": {
-    "home_score": 109.6,
-    "away_score": 116.3
-   },
-   "win_probability": {
-    "home": 0.3149,
-    "away": 0.6851
-   },
-   "pick": {
-    "market": "moneyline",
-    "side": "away",
-    "label": "Brooklyn Nets ML"
-   },
-   "data_warning": null,
-   "spread": {
-    "home": 7.0,
-    "away": -7.0
-   },
-   "total_points": 225.9,
-   "season": 2027,
-   "intervals_80": {
-    "home_margin": [
-     -25.0,
-     11.0
-    ],
-    "total": [
-     200.0,
-     252.0
-    ]
-   },
-   "game_warnings": [],
-   "warnings": [],
-   "key_factors": [
-    {
-     "label": "Los 4 modelos",
-     "favors": "away",
-     "detail": "4 de 4 modelos ven ganar a BKN. Margen de BKN: jugadores +6.7, Elo +2.9, equipo +3.9, cuatro factores +0.1.",
-     "supports_pick": true
-    },
-    {
-     "label": "Rotación",
-     "favors": "away",
-     "detail": "Con los minutos proyectados, la rotación de BKN vale 8.4 puntos más por partido.",
-     "supports_pick": true
-    },
-    {
-     "label": "Bajas de SAC",
-     "favors": "away",
-     "detail": "Sin Leaky Black, De'Andre Hunter, Ben Simmons: SAC pierde 5.6 puntos.",
-     "supports_pick": true
-    },
-    {
-     "label": "Localía",
-     "favors": "home",
-     "detail": "Jugar en casa vale 1.7 puntos para SAC.",
-     "supports_pick": false
-    }
-   ]
-  },
-  {
-   "league_game_id": "401910232",
-   "espn_game_id": "401910232",
-   "starts_at": "2027-01-01T01:00Z",
-   "home": {
-    "name": "New Orleans Pelicans",
-    "code": "NO"
-   },
-   "away": {
-    "name": "Los Angeles Lakers",
-    "code": "LAL"
-   },
-   "projection": {
-    "home_score": 107.0,
-    "away_score": 120.4
-   },
-   "win_probability": {
-    "home": 0.1645,
-    "away": 0.8355
-   },
-   "pick": {
-    "market": "moneyline",
-    "side": "away",
-    "label": "Los Angeles Lakers ML"
-   },
-   "data_warning": "Saddiq Bey está en duda (questionable)",
-   "spread": {
-    "home": 13.0,
-    "away": -13.0
-   },
-   "total_points": 227.4,
-   "season": 2027,
-   "intervals_80": {
-    "home_margin": [
-     -31.0,
-     5.0
-    ],
-    "total": [
-     202.0,
-     253.0
-    ]
-   },
-   "game_warnings": [
-    "Saddiq Bey está en duda (questionable)",
-    "Herbert Jones está en duda (questionable)",
-    "Michael Porter Jr. está en duda (questionable)"
+    "Ryan Rollins está en duda (day-to-day)",
+    "Kentavious Caldwell-Pope está en duda (questionable)"
    ],
    "warnings": [],
    "key_factors": [
     {
      "label": "Los 4 modelos",
      "favors": "away",
-     "detail": "4 de 4 modelos ven ganar a LAL. Margen de LAL: jugadores +13.7, Elo +8.8, equipo +7.0, cuatro factores +5.5.",
+     "detail": "4 de 4 modelos ven ganar a PHI. Margen de PHI: jugadores +10.4, Elo +6.8, equipo +5.9, cuatro factores +4.7.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "away",
-     "detail": "Con los minutos proyectados, la rotación de LAL vale 13.3 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de PHI vale 10.1 puntos más por partido.",
      "supports_pick": true
     },
     {
      "label": "Descanso",
      "favors": "away",
-     "detail": "NO juega su segundo partido en dos noches: 2.0 puntos.",
+     "detail": "MIL juega su segundo partido en dos noches: 2.0 puntos.",
      "supports_pick": true
     },
     {
-     "label": "Bajas de NO",
+     "label": "Bajas de MIL",
      "favors": "away",
-     "detail": "Sin Zion Williamson: NO pierde 3.5 puntos.",
+     "detail": "Sin Jaime Jaquez Jr., Kyle Kuzma, Myles Turner: MIL pierde 1.8 puntos.",
      "supports_pick": true
     },
     {
      "label": "Localía",
      "favors": "home",
-     "detail": "Jugar en casa vale 1.7 puntos para NO.",
+     "detail": "Jugar en casa vale 1.6 puntos para MIL.",
      "supports_pick": false
     }
    ]
   },
   {
-   "league_game_id": "401910233",
-   "espn_game_id": "401910233",
-   "starts_at": "2027-01-01T01:00Z",
+   "league_game_id": "401910239",
+   "espn_game_id": "401910239",
+   "starts_at": "2027-01-02T01:30Z",
    "home": {
-    "name": "Oklahoma City Thunder",
-    "code": "OKC"
+    "name": "Houston Rockets",
+    "code": "HOU"
    },
    "away": {
-    "name": "Miami Heat",
-    "code": "MIA"
+    "name": "Dallas Mavericks",
+    "code": "DAL"
    },
    "projection": {
-    "home_score": 117.0,
-    "away_score": 113.2
+    "home_score": 117.5,
+    "away_score": 108.0
    },
    "win_probability": {
-    "home": 0.6061,
-    "away": 0.3939
+    "home": 0.7516,
+    "away": 0.2484
    },
    "pick": {
     "market": "moneyline",
     "side": "home",
-    "label": "Oklahoma City Thunder ML"
+    "label": "Houston Rockets ML"
    },
-   "data_warning": null,
+   "data_warning": "Tari Eason está en duda (questionable)",
    "spread": {
-    "home": -4.0,
-    "away": 4.0
+    "home": -9.0,
+    "away": 9.0
    },
-   "total_points": 230.2,
+   "total_points": 225.5,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
-     -14.0,
-     22.0
+     -9.0,
+     27.0
     ],
     "total": [
-     204.0,
-     256.0
+     200.0,
+     251.0
     ]
    },
-   "game_warnings": [],
+   "game_warnings": [
+    "Tari Eason está en duda (questionable)",
+    "Cooper Flagg está en duda (doubtful)",
+    "Daniel Gafford está en duda (doubtful)",
+    "Caleb Martin está en duda (doubtful)"
+   ],
    "warnings": [],
    "key_factors": [
     {
      "label": "Los 4 modelos",
      "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a OKC. Margen de OKC: jugadores +3.7, Elo +5.8, equipo +6.4, cuatro factores +6.9.",
+     "detail": "4 de 4 modelos ven ganar a HOU. Margen de HOU: jugadores +9.4, Elo +3.8, equipo +5.4, cuatro factores +4.9.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "home",
-     "detail": "Con los minutos proyectados, la rotación de OKC vale 2.0 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de HOU vale 7.8 puntos más por partido.",
      "supports_pick": true
     },
     {
      "label": "Localía",
      "favors": "home",
-     "detail": "Jugar en casa vale 1.7 puntos para OKC.",
+     "detail": "Jugar en casa vale 1.6 puntos para HOU.",
      "supports_pick": true
     },
     {
-     "label": "Bajas de OKC",
-     "favors": "away",
-     "detail": "Sin Chet Holmgren, Ajay Mitchell, Cason Wallace: OKC pierde 5.8 puntos.",
-     "supports_pick": false
+     "label": "Bajas de DAL",
+     "favors": "home",
+     "detail": "Sin Kyrie Irving, Dereck Lively II, P.J. Washington: DAL pierde 6.1 puntos.",
+     "supports_pick": true
     }
    ]
   },
   {
-   "league_game_id": "401910234",
-   "espn_game_id": "401910234",
-   "starts_at": "2027-01-01T02:00Z",
+   "league_game_id": "401910240",
+   "espn_game_id": "401910240",
+   "starts_at": "2027-01-02T02:30Z",
    "home": {
-    "name": "Phoenix Suns",
-    "code": "PHX"
+    "name": "Utah Jazz",
+    "code": "UTAH"
    },
    "away": {
-    "name": "New York Knicks",
-    "code": "NY"
+    "name": "Boston Celtics",
+    "code": "BOS"
    },
    "projection": {
-    "home_score": 110.4,
-    "away_score": 112.0
+    "home_score": 107.8,
+    "away_score": 120.5
    },
    "win_probability": {
-    "home": 0.4506,
-    "away": 0.5494
+    "home": 0.1802,
+    "away": 0.8198
    },
    "pick": {
     "market": "moneyline",
     "side": "away",
-    "label": "New York Knicks ML"
+    "label": "Boston Celtics ML"
    },
-   "data_warning": "Dejounte Murray está en duda (questionable)",
+   "data_warning": "Mitchell Robinson está en duda (questionable)",
    "spread": {
-    "home": 2.0,
-    "away": -2.0
+    "home": 13.0,
+    "away": -13.0
    },
-   "total_points": 222.4,
+   "total_points": 228.3,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
-     -19.0,
-     16.0
+     -30.0,
+     6.0
     ],
     "total": [
-     197.0,
-     248.0
+     203.0,
+     254.0
     ]
    },
    "game_warnings": [
-    "Dejounte Murray está en duda (questionable)"
+    "Mitchell Robinson está en duda (questionable)",
+    "Jayson Tatum está en duda (questionable)"
    ],
    "warnings": [],
    "key_factors": [
     {
      "label": "Los 4 modelos",
      "favors": "away",
-     "detail": "3 de 4 modelos ven ganar a NY. Margen de NY: jugadores +1.5, Elo -0.4, equipo +2.2, cuatro factores +1.6.",
+     "detail": "4 de 4 modelos ven ganar a BOS. Margen de BOS: jugadores +12.8, Elo +10.6, equipo +11.4, cuatro factores +11.4.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "away",
-     "detail": "Con los minutos proyectados, la rotación de NY vale 3.1 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de BOS vale 14.4 puntos más por partido.",
+     "supports_pick": true
+    },
+    {
+     "label": "Bajas de UTAH",
+     "favors": "away",
+     "detail": "Sin Ace Bailey, Josh Green, Jaxson Hayes: UTAH pierde 2.8 puntos.",
      "supports_pick": true
     },
     {
      "label": "Localía",
      "favors": "home",
-     "detail": "Jugar en casa vale 1.6 puntos para PHX.",
-     "supports_pick": false
-    },
-    {
-     "label": "Bajas de NY",
-     "favors": "home",
-     "detail": "Sin OG Anunoby, Miles McBride, Landry Shamet: NY pierde 1.8 puntos.",
+     "detail": "Jugar en casa vale 1.7 puntos para UTAH.",
      "supports_pick": false
     }
    ]
   }
  ],
  "skipped_without_id": 0,
- "warnings": []
+ "warnings": [
+  "Sin alineaciones de la NBA (HTTPError); titular del partido anterior"
+ ]
 }
