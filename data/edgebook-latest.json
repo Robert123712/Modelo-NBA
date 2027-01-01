@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2027-01-01T21:10:00.000609Z",
+ "generated_at": "2027-01-01T21:15:00.000573Z",
  "date_local": "2027-01-01",
  "games": [
   {
@@ -18,24 +18,24 @@
     "code": "SA"
    },
    "projection": {
-    "home_score": 100.4,
-    "away_score": 116.9
+    "home_score": 100.2,
+    "away_score": 116.5
    },
    "win_probability": {
-    "home": 0.1148,
-    "away": 0.8852
+    "home": 0.1174,
+    "away": 0.8826
    },
    "pick": {
     "market": "moneyline",
     "side": "away",
     "label": "San Antonio Spurs ML"
    },
-   "data_warning": "Will Riley está en duda (day-to-day)",
+   "data_warning": null,
    "spread": {
     "home": 16.0,
     "away": -16.0
    },
-   "total_points": 217.3,
+   "total_points": 216.6,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
@@ -43,31 +43,29 @@
      2.0
     ],
     "total": [
-     192.0,
-     243.0
+     191.0,
+     242.0
     ]
    },
-   "game_warnings": [
-    "Will Riley está en duda (day-to-day)"
-   ],
+   "game_warnings": [],
    "warnings": [],
    "key_factors": [
     {
      "label": "Los 4 modelos",
      "favors": "away",
-     "detail": "4 de 4 modelos ven ganar a SA. Margen de SA: jugadores +16.4, Elo +12.5, equipo +12.6, cuatro factores +11.5.",
+     "detail": "4 de 4 modelos ven ganar a SA. Margen de SA: jugadores +16.2, Elo +12.5, equipo +12.6, cuatro factores +11.5.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "away",
-     "detail": "Con los minutos proyectados, la rotación de SA vale 20.0 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de SA vale 19.8 puntos más por partido.",
      "supports_pick": true
     },
     {
      "label": "Bajas de WSH",
      "favors": "away",
-     "detail": "Sin Justin Champagnie, Kyshawn George, Draymond Green: WSH pierde 5.3 puntos.",
+     "detail": "Sin Justin Champagnie, Kyshawn George, Draymond Green: WSH pierde 5.1 puntos.",
      "supports_pick": true
     },
     {
