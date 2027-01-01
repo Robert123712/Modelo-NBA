@@ -4608,11 +4608,11 @@
   "tardia": false
  },
  "401910238": {
-  "generated_at": "2027-01-01T23:40:00.000636Z",
+  "generated_at": "2027-01-01T23:45:00.000604Z",
   "model_version": "nba-0.7.0",
   "game_id": 401910238,
   "starts_at": "2027-01-02T01:00Z",
-  "minutos_antes": 80.0,
+  "minutos_antes": 75.0,
   "proyeccion": {
    "league_game_id": "401910238",
    "espn_game_id": "401910238",
@@ -5655,35 +5655,35 @@
     "a": 4431678,
     "j": "Tyrese Maxey",
     "lado": "away",
-    "min": 32.9,
+    "min": 32.5,
     "s": {
      "puntos": [
-      23.7,
+      23.58,
       13.0,
-      36.0
+      35.0
      ],
      "rebotes": [
-      3.62,
+      3.61,
       1.0,
       6.0
      ],
      "asistencias": [
-      6.16,
+      6.12,
       3.0,
       10.0
      ],
      "pra": [
-      33.49,
+      33.31,
       21.0,
       47.0
      ],
      "puntos_rebotes": [
-      27.32,
+      27.19,
       16.0,
       40.0
      ],
      "puntos_asistencias": [
-      29.86,
+      29.7,
       18.0,
       43.0
      ]
@@ -5696,9 +5696,9 @@
       "assists": 1.087
      },
      "bajas": {
-      "points": 1.061,
+      "points": 1.052,
       "reb": 1.0,
-      "assists": 0.997
+      "assists": 0.996
      },
      "grupo": "G",
      "duda": false
@@ -5716,35 +5716,35 @@
     "a": 3917376,
     "j": "Jaylen Brown",
     "lado": "away",
-    "min": 30.9,
+    "min": 30.6,
     "s": {
      "puntos": [
-      21.32,
+      21.22,
       11.0,
       33.0
      ],
      "rebotes": [
-      5.98,
+      5.95,
       3.0,
       10.0
      ],
      "asistencias": [
-      4.14,
+      4.11,
       1.0,
       7.0
      ],
      "pra": [
-      31.44,
+      31.28,
       19.0,
       45.0
      ],
      "puntos_rebotes": [
-      27.3,
+      27.17,
       16.0,
       40.0
      ],
      "puntos_asistencias": [
-      25.46,
+      25.33,
       14.0,
       38.0
      ]
@@ -5757,9 +5757,9 @@
       "assists": 1.087
      },
      "bajas": {
-      "points": 1.068,
+      "points": 1.058,
       "reb": 1.0,
-      "assists": 0.997
+      "assists": 0.996
      },
      "grupo": "G",
      "duda": false
@@ -5777,35 +5777,35 @@
     "a": 1966,
     "j": "LeBron James",
     "lado": "away",
-    "min": 30.4,
+    "min": 30.1,
     "s": {
      "puntos": [
-      18.63,
+      18.52,
       9.0,
       29.0
      ],
      "rebotes": [
-      6.8,
+      6.77,
       3.0,
       11.0
      ],
      "asistencias": [
-      7.7,
+      7.65,
       4.0,
       12.0
      ],
      "pra": [
-      33.14,
-      21.0,
+      32.93,
+      20.0,
       46.0
      ],
      "puntos_rebotes": [
-      25.43,
-      15.0,
+      25.28,
+      14.0,
       37.0
      ],
      "puntos_asistencias": [
-      26.33,
+      26.17,
       15.0,
       38.0
      ]
@@ -5818,9 +5818,9 @@
       "assists": 1.104
      },
      "bajas": {
-      "points": 1.07,
+      "points": 1.06,
       "reb": 1.0,
-      "assists": 0.997
+      "assists": 0.996
      },
      "grupo": "F",
      "duda": false
@@ -5838,35 +5838,35 @@
     "a": 3059318,
     "j": "Joel Embiid",
     "lado": "away",
-    "min": 30.1,
+    "min": 29.8,
     "s": {
      "puntos": [
-      22.1,
+      22.05,
       11.0,
       34.0
      ],
      "rebotes": [
-      9.25,
+      9.18,
       5.0,
       14.0
      ],
      "asistencias": [
-      5.03,
+      4.99,
       2.0,
       8.0
      ],
      "pra": [
-      36.38,
-      22.0,
+      36.23,
+      23.0,
       51.0
      ],
      "puntos_rebotes": [
-      31.35,
+      31.23,
       19.0,
       45.0
      ],
      "puntos_asistencias": [
-      27.13,
+      27.04,
       15.0,
       40.0
      ]
@@ -5879,9 +5879,9 @@
       "assists": 1.127
      },
      "bajas": {
-      "points": 1.07,
+      "points": 1.061,
       "reb": 1.0,
-      "assists": 0.997
+      "assists": 0.996
      },
      "grupo": "C",
      "duda": false
@@ -5899,50 +5899,50 @@
     "a": 4870562,
     "j": "Dominick Barlow",
     "lado": "away",
-    "min": 21.8,
+    "min": 25.3,
     "s": {
      "puntos": [
-      7.6,
-      2.0,
-      14.0
+      8.34,
+      3.0,
+      15.0
      ],
      "rebotes": [
-      4.52,
+      4.92,
       2.0,
       8.0
      ],
      "asistencias": [
-      1.44,
+      1.57,
       0.0,
       3.0
      ],
      "pra": [
-      13.56,
-      6.0,
-      22.0
+      14.82,
+      7.0,
+      23.0
      ],
      "puntos_rebotes": [
-      12.12,
-      5.0,
-      20.0
+      13.26,
+      6.0,
+      21.0
      ],
      "puntos_asistencias": [
-      9.04,
-      3.0,
-      16.0
+      9.91,
+      4.0,
+      17.0
      ]
     },
     "ctx": {
-     "min_sano": 19.7,
+     "min_sano": 23.6,
      "rival": {
       "points": 1.0,
       "reb": 1.032,
       "assists": 1.104
      },
      "bajas": {
-      "points": 1.116,
+      "points": 1.079,
       "reb": 1.0,
-      "assists": 0.997
+      "assists": 0.996
      },
      "grupo": "F",
      "duda": false
@@ -5960,15 +5960,15 @@
     "a": 4351851,
     "j": "Anfernee Simons",
     "lado": "away",
-    "min": 21.3,
+    "min": 21.0,
     "s": {
      "puntos": [
-      10.71,
+      10.64,
       4.0,
       19.0
      ],
      "rebotes": [
-      2.22,
+      2.2,
       0.0,
       4.0
      ],
@@ -5978,17 +5978,17 @@
       4.0
      ],
      "pra": [
-      15.15,
+      15.06,
       7.0,
       24.0
      ],
      "puntos_rebotes": [
-      12.93,
+      12.83,
       5.0,
       21.0
      ],
      "puntos_asistencias": [
-      12.93,
+      12.86,
       5.0,
       21.0
      ]
@@ -6001,9 +6001,9 @@
       "assists": 1.087
      },
      "bajas": {
-      "points": 1.127,
+      "points": 1.111,
       "reb": 1.0,
-      "assists": 0.997
+      "assists": 0.996
      },
      "grupo": "G",
      "duda": false
@@ -6021,35 +6021,35 @@
     "a": 3912848,
     "j": "Dean Wade",
     "lado": "away",
-    "min": 21.2,
+    "min": 20.9,
     "s": {
      "puntos": [
-      4.97,
+      4.95,
       1.0,
       10.0
      ],
      "rebotes": [
-      4.53,
+      4.48,
       2.0,
       8.0
      ],
      "asistencias": [
-      1.72,
+      1.7,
       0.0,
       4.0
      ],
      "pra": [
-      11.22,
+      11.13,
       5.0,
       18.0
      ],
      "puntos_rebotes": [
-      9.5,
+      9.43,
       4.0,
       16.0
      ],
      "puntos_asistencias": [
-      6.69,
+      6.65,
       2.0,
       12.0
      ]
@@ -6062,9 +6062,9 @@
       "assists": 1.104
      },
      "bajas": {
-      "points": 1.129,
+      "points": 1.112,
       "reb": 1.0,
-      "assists": 0.997
+      "assists": 0.996
      },
      "grupo": "F",
      "duda": false
@@ -6082,15 +6082,15 @@
     "a": 5105637,
     "j": "Adem Bona",
     "lado": "away",
-    "min": 16.9,
+    "min": 16.5,
     "s": {
      "puntos": [
-      4.35,
+      4.32,
       0.0,
       9.0
      ],
      "rebotes": [
-      5.03,
+      4.99,
       2.0,
       9.0
      ],
@@ -6100,17 +6100,17 @@
       2.0
      ],
      "pra": [
-      10.14,
+      10.07,
       4.0,
       17.0
      ],
      "puntos_rebotes": [
-      9.38,
+      9.31,
       3.0,
       16.0
      ],
      "puntos_asistencias": [
-      5.11,
+      5.08,
       1.0,
       10.0
      ]
@@ -6123,9 +6123,9 @@
       "assists": 1.127
      },
      "bajas": {
-      "points": 1.181,
+      "points": 1.159,
       "reb": 1.0,
-      "assists": 0.997
+      "assists": 0.996
      },
      "grupo": "C",
      "duda": false
@@ -6143,11 +6143,11 @@
   "tardia": false
  },
  "401910239": {
-  "generated_at": "2027-01-01T23:40:00.000636Z",
+  "generated_at": "2027-01-01T23:45:00.000604Z",
   "model_version": "nba-0.7.0",
   "game_id": 401910239,
   "starts_at": "2027-01-02T01:30Z",
-  "minutos_antes": 110.0,
+  "minutos_antes": 105.0,
   "proyeccion": {
    "league_game_id": "401910239",
    "espn_game_id": "401910239",
@@ -7678,11 +7678,11 @@
   "tardia": false
  },
  "401910240": {
-  "generated_at": "2027-01-01T23:40:00.000636Z",
+  "generated_at": "2027-01-01T23:45:00.000604Z",
   "model_version": "nba-0.7.0",
   "game_id": 401910240,
   "starts_at": "2027-01-02T02:30Z",
-  "minutos_antes": 170.0,
+  "minutos_antes": 165.0,
   "proyeccion": {
    "league_game_id": "401910240",
    "espn_game_id": "401910240",
