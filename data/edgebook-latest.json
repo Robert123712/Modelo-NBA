@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2027-01-01T22:15:00.000549Z",
+ "generated_at": "2027-01-01T22:55:00.000601Z",
  "date_local": "2027-01-01",
  "games": [
   {
@@ -95,12 +95,12 @@
     "code": "LAC"
    },
    "projection": {
-    "home_score": 114.5,
+    "home_score": 114.8,
     "away_score": 106.0
    },
    "win_probability": {
-    "home": 0.7332,
-    "away": 0.2668
+    "home": 0.7389,
+    "away": 0.2611
    },
    "pick": {
     "market": "moneyline",
@@ -112,7 +112,7 @@
     "home": -9.0,
     "away": 9.0
    },
-   "total_points": 220.5,
+   "total_points": 220.9,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
@@ -125,21 +125,20 @@
     ]
    },
    "game_warnings": [
-    "Jakob Poeltl está en duda (day-to-day)",
-    "Immanuel Quickley está en duda (day-to-day)"
+    "Jakob Poeltl está en duda (day-to-day)"
    ],
    "warnings": [],
    "key_factors": [
     {
      "label": "Los 4 modelos",
      "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a TOR. Margen de TOR: jugadores +8.5, Elo +6.8, equipo +5.7, cuatro factores +6.6.",
+     "detail": "4 de 4 modelos ven ganar a TOR. Margen de TOR: jugadores +8.7, Elo +6.8, equipo +5.7, cuatro factores +6.6.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "home",
-     "detail": "Con los minutos proyectados, la rotación de TOR vale 4.9 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de TOR vale 5.1 puntos más por partido.",
      "supports_pick": true
     },
     {
@@ -157,7 +156,7 @@
     {
      "label": "Bajas de TOR",
      "favors": "away",
-     "detail": "Sin Scottie Barnes, Kawhi Leonard: TOR pierde 4.7 puntos.",
+     "detail": "Sin Scottie Barnes, Kawhi Leonard: TOR pierde 4.5 puntos.",
      "supports_pick": false
     }
    ]
