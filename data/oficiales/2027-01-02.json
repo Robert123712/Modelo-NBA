@@ -1531,11 +1531,11 @@
   "tardia": false
  },
  "401910242": {
-  "generated_at": "2027-01-02T18:05:00.000565Z",
+  "generated_at": "2027-01-02T18:10:00.000516Z",
   "model_version": "nba-0.7.0",
   "game_id": 401910242,
   "starts_at": "2027-01-02T22:00Z",
-  "minutos_antes": 235.0,
+  "minutos_antes": 230.0,
   "proyeccion": {
    "league_game_id": "401910242",
    "espn_game_id": "401910242",
@@ -3062,11 +3062,11 @@
   "tardia": false
  },
  "401910243": {
-  "generated_at": "2027-01-02T18:05:00.000565Z",
+  "generated_at": "2027-01-02T18:10:00.000516Z",
   "model_version": "nba-0.7.0",
   "game_id": 401910243,
   "starts_at": "2027-01-03T00:00Z",
-  "minutos_antes": 355.0,
+  "minutos_antes": 350.0,
   "proyeccion": {
    "league_game_id": "401910243",
    "espn_game_id": "401910243",
@@ -4591,11 +4591,11 @@
   "tardia": false
  },
  "401910244": {
-  "generated_at": "2027-01-02T18:05:00.000565Z",
+  "generated_at": "2027-01-02T18:10:00.000516Z",
   "model_version": "nba-0.7.0",
   "game_id": 401910244,
   "starts_at": "2027-01-03T00:00Z",
-  "minutos_antes": 355.0,
+  "minutos_antes": 350.0,
   "proyeccion": {
    "league_game_id": "401910244",
    "espn_game_id": "401910244",
@@ -6116,11 +6116,11 @@
   "tardia": false
  },
  "401910245": {
-  "generated_at": "2027-01-02T18:05:00.000565Z",
+  "generated_at": "2027-01-02T18:10:00.000516Z",
   "model_version": "nba-0.7.0",
   "game_id": 401910245,
   "starts_at": "2027-01-03T00:30Z",
-  "minutos_antes": 385.0,
+  "minutos_antes": 380.0,
   "proyeccion": {
    "league_game_id": "401910245",
    "espn_game_id": "401910245",
@@ -7168,41 +7168,41 @@
     "a": 5041939,
     "j": "Cooper Flagg",
     "lado": "away",
-    "min": 28.6,
+    "min": 33.4,
     "s": {
      "puntos": [
-      24.95,
-      13.0,
-      38.0
+      27.07,
+      15.0,
+      40.0
      ],
      "rebotes": [
-      6.57,
-      3.0,
-      10.0
-     ],
-     "asistencias": [
-      7.04,
+      7.05,
       3.0,
       11.0
      ],
+     "asistencias": [
+      7.6,
+      4.0,
+      12.0
+     ],
      "pra": [
-      38.56,
-      24.0,
-      55.0
+      41.72,
+      27.0,
+      58.0
      ],
      "puntos_rebotes": [
-      31.52,
-      18.0,
-      46.0
+      34.12,
+      21.0,
+      49.0
      ],
      "puntos_asistencias": [
-      31.99,
-      19.0,
-      47.0
+      34.67,
+      21.0,
+      49.0
      ]
     },
     "ctx": {
-     "min_sano": 29.5,
+     "min_sano": 34.3,
      "rival": {
       "points": 1.0,
       "reb": 1.0,
@@ -7232,12 +7232,12 @@
     "min": 28.5,
     "s": {
      "puntos": [
-      13.09,
+      12.98,
       5.0,
       22.0
      ],
      "rebotes": [
-      7.81,
+      7.83,
       4.0,
       12.0
      ],
@@ -7247,17 +7247,17 @@
       4.0
      ],
      "pra": [
-      22.86,
+      22.76,
       13.0,
       34.0
      ],
      "puntos_rebotes": [
-      20.9,
+      20.81,
       11.0,
       31.0
      ],
      "puntos_asistencias": [
-      15.06,
+      14.93,
       7.0,
       24.0
      ]
@@ -7293,32 +7293,32 @@
     "min": 26.4,
     "s": {
      "puntos": [
-      11.5,
+      11.34,
       4.0,
-      20.0
+      19.0
      ],
      "rebotes": [
-      4.29,
+      4.3,
       1.0,
       7.0
      ],
      "asistencias": [
-      1.21,
+      1.22,
       0.0,
       3.0
      ],
      "pra": [
-      17.0,
+      16.85,
       8.0,
       26.0
      ],
      "puntos_rebotes": [
-      15.79,
+      15.63,
       7.0,
       25.0
      ],
      "puntos_asistencias": [
-      12.71,
+      12.55,
       5.0,
       21.0
      ]
@@ -7354,12 +7354,12 @@
     "min": 25.8,
     "s": {
      "puntos": [
-      9.08,
+      8.93,
       3.0,
       16.0
      ],
      "rebotes": [
-      6.65,
+      6.63,
       3.0,
       11.0
      ],
@@ -7369,17 +7369,17 @@
       4.0
      ],
      "pra": [
-      17.72,
+      17.56,
       9.0,
       27.0
      ],
      "puntos_rebotes": [
-      15.73,
+      15.56,
       8.0,
-      25.0
+      24.0
      ],
      "puntos_asistencias": [
-      11.08,
+      10.93,
       4.0,
       19.0
      ]
@@ -7415,7 +7415,7 @@
     "min": 23.9,
     "s": {
      "puntos": [
-      8.17,
+      8.05,
       2.0,
       15.0
      ],
@@ -7430,17 +7430,17 @@
       5.0
      ],
      "pra": [
-      14.22,
+      14.1,
       7.0,
       23.0
      ],
      "puntos_rebotes": [
-      11.8,
+      11.68,
       5.0,
-      20.0
+      19.0
      ],
      "puntos_asistencias": [
-      10.59,
+      10.47,
       4.0,
       18.0
      ]
@@ -7476,32 +7476,32 @@
     "min": 22.4,
     "s": {
      "puntos": [
-      10.9,
+      10.84,
       4.0,
       19.0
      ],
      "rebotes": [
-      4.71,
+      4.68,
       2.0,
       8.0
      ],
      "asistencias": [
-      2.22,
+      2.21,
       0.0,
       4.0
      ],
      "pra": [
-      17.83,
+      17.73,
       9.0,
       28.0
      ],
      "puntos_rebotes": [
-      15.61,
+      15.52,
       7.0,
       25.0
      ],
      "puntos_asistencias": [
-      13.12,
+      13.04,
       5.0,
       22.0
      ]
@@ -7537,32 +7537,32 @@
     "min": 19.7,
     "s": {
      "puntos": [
-      15.42,
+      15.31,
       6.0,
       26.0
      ],
      "rebotes": [
-      3.19,
+      3.2,
       1.0,
       6.0
      ],
      "asistencias": [
-      3.78,
+      3.8,
       1.0,
       7.0
      ],
      "pra": [
-      22.4,
+      22.31,
       11.0,
       35.0
      ],
      "puntos_rebotes": [
-      18.61,
+      18.51,
       8.0,
       30.0
      ],
      "puntos_asistencias": [
-      19.21,
+      19.11,
       9.0,
       31.0
      ]
@@ -7598,32 +7598,32 @@
     "min": 17.7,
     "s": {
      "puntos": [
-      9.34,
+      9.33,
       3.0,
       17.0
      ],
      "rebotes": [
-      2.58,
+      2.57,
       0.0,
       5.0
      ],
      "asistencias": [
-      1.98,
+      1.97,
       0.0,
       4.0
      ],
      "pra": [
-      13.9,
+      13.87,
       5.0,
       23.0
      ],
      "puntos_rebotes": [
-      11.92,
+      11.9,
       4.0,
       21.0
      ],
      "puntos_asistencias": [
-      11.32,
+      11.3,
       4.0,
       20.0
      ]
@@ -7656,11 +7656,11 @@
   "tardia": false
  },
  "401910246": {
-  "generated_at": "2027-01-02T18:05:00.000565Z",
+  "generated_at": "2027-01-02T18:10:00.000516Z",
   "model_version": "nba-0.7.0",
   "game_id": 401910246,
   "starts_at": "2027-01-03T01:00Z",
-  "minutos_antes": 415.0,
+  "minutos_antes": 410.0,
   "proyeccion": {
    "league_game_id": "401910246",
    "espn_game_id": "401910246",
@@ -9188,11 +9188,11 @@
   "tardia": false
  },
  "401910247": {
-  "generated_at": "2027-01-02T18:05:00.000565Z",
+  "generated_at": "2027-01-02T18:10:00.000516Z",
   "model_version": "nba-0.7.0",
   "game_id": 401910247,
   "starts_at": "2027-01-03T01:00Z",
-  "minutos_antes": 415.0,
+  "minutos_antes": 410.0,
   "proyeccion": {
    "league_game_id": "401910247",
    "espn_game_id": "401910247",
@@ -10726,11 +10726,11 @@
   "tardia": false
  },
  "401910248": {
-  "generated_at": "2027-01-02T18:05:00.000565Z",
+  "generated_at": "2027-01-02T18:10:00.000516Z",
   "model_version": "nba-0.7.0",
   "game_id": 401910248,
   "starts_at": "2027-01-03T01:30Z",
-  "minutos_antes": 445.0,
+  "minutos_antes": 440.0,
   "proyeccion": {
    "league_game_id": "401910248",
    "espn_game_id": "401910248",
@@ -12257,11 +12257,11 @@
   "tardia": false
  },
  "401910249": {
-  "generated_at": "2027-01-02T18:05:00.000565Z",
+  "generated_at": "2027-01-02T18:10:00.000516Z",
   "model_version": "nba-0.7.0",
   "game_id": 401910249,
   "starts_at": "2027-01-03T02:00Z",
-  "minutos_antes": 475.0,
+  "minutos_antes": 470.0,
   "proyeccion": {
    "league_game_id": "401910249",
    "espn_game_id": "401910249",
@@ -13786,11 +13786,11 @@
   "tardia": false
  },
  "401910250": {
-  "generated_at": "2027-01-02T18:05:00.000565Z",
+  "generated_at": "2027-01-02T18:10:00.000516Z",
   "model_version": "nba-0.7.0",
   "game_id": 401910250,
   "starts_at": "2027-01-03T03:00Z",
-  "minutos_antes": 535.0,
+  "minutos_antes": 530.0,
   "proyeccion": {
    "league_game_id": "401910250",
    "espn_game_id": "401910250",
