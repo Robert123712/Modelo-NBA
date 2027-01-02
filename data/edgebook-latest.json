@@ -2,80 +2,9 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2027-01-02T01:15:00.000537Z",
+ "generated_at": "2027-01-02T01:45:00.000645Z",
  "date_local": "2027-01-01",
  "games": [
-  {
-   "league_game_id": "401910239",
-   "espn_game_id": "401910239",
-   "starts_at": "2027-01-02T01:30Z",
-   "home": {
-    "name": "Houston Rockets",
-    "code": "HOU"
-   },
-   "away": {
-    "name": "Dallas Mavericks",
-    "code": "DAL"
-   },
-   "projection": {
-    "home_score": 118.9,
-    "away_score": 108.1
-   },
-   "win_probability": {
-    "home": 0.7801,
-    "away": 0.2199
-   },
-   "pick": {
-    "market": "moneyline",
-    "side": "home",
-    "label": "Houston Rockets ML"
-   },
-   "data_warning": null,
-   "spread": {
-    "home": -11.0,
-    "away": 11.0
-   },
-   "total_points": 227.0,
-   "season": 2027,
-   "intervals_80": {
-    "home_margin": [
-     -7.0,
-     29.0
-    ],
-    "total": [
-     201.0,
-     253.0
-    ]
-   },
-   "game_warnings": [],
-   "warnings": [],
-   "key_factors": [
-    {
-     "label": "Los 4 modelos",
-     "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a HOU. Margen de HOU: jugadores +10.8, Elo +3.8, equipo +5.4, cuatro factores +4.9.",
-     "supports_pick": true
-    },
-    {
-     "label": "Rotación",
-     "favors": "home",
-     "detail": "Con los minutos proyectados, la rotación de HOU vale 9.2 puntos más por partido.",
-     "supports_pick": true
-    },
-    {
-     "label": "Localía",
-     "favors": "home",
-     "detail": "Jugar en casa vale 1.6 puntos para HOU.",
-     "supports_pick": true
-    },
-    {
-     "label": "Bajas de DAL",
-     "favors": "home",
-     "detail": "Sin Cooper Flagg, Daniel Gafford, Kyrie Irving: DAL pierde 7.4 puntos.",
-     "supports_pick": true
-    }
-   ]
-  },
   {
    "league_game_id": "401910240",
    "espn_game_id": "401910240",
@@ -455,6 +384,77 @@
      "favors": "home",
      "detail": "Sin Kentavious Caldwell-Pope, VJ Edgecombe: PHI pierde 0.7 puntos.",
      "supports_pick": false
+    }
+   ]
+  },
+  {
+   "league_game_id": "401910239",
+   "espn_game_id": "401910239",
+   "starts_at": "2027-01-02T01:30Z",
+   "home": {
+    "name": "Houston Rockets",
+    "code": "HOU"
+   },
+   "away": {
+    "name": "Dallas Mavericks",
+    "code": "DAL"
+   },
+   "projection": {
+    "home_score": 118.9,
+    "away_score": 108.1
+   },
+   "win_probability": {
+    "home": 0.7801,
+    "away": 0.2199
+   },
+   "pick": {
+    "market": "moneyline",
+    "side": "home",
+    "label": "Houston Rockets ML"
+   },
+   "data_warning": null,
+   "spread": {
+    "home": -11.0,
+    "away": 11.0
+   },
+   "total_points": 227.0,
+   "season": 2027,
+   "intervals_80": {
+    "home_margin": [
+     -7.0,
+     29.0
+    ],
+    "total": [
+     201.0,
+     253.0
+    ]
+   },
+   "game_warnings": [],
+   "warnings": [],
+   "key_factors": [
+    {
+     "label": "Los 4 modelos",
+     "favors": "home",
+     "detail": "4 de 4 modelos ven ganar a HOU. Margen de HOU: jugadores +10.8, Elo +3.8, equipo +5.4, cuatro factores +4.9.",
+     "supports_pick": true
+    },
+    {
+     "label": "Rotación",
+     "favors": "home",
+     "detail": "Con los minutos proyectados, la rotación de HOU vale 9.2 puntos más por partido.",
+     "supports_pick": true
+    },
+    {
+     "label": "Localía",
+     "favors": "home",
+     "detail": "Jugar en casa vale 1.6 puntos para HOU.",
+     "supports_pick": true
+    },
+    {
+     "label": "Bajas de DAL",
+     "favors": "home",
+     "detail": "Sin Cooper Flagg, Daniel Gafford, Kyrie Irving: DAL pierde 7.4 puntos.",
+     "supports_pick": true
     }
    ]
   }
