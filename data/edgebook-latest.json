@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2027-01-02T05:05:00.000609Z",
+ "generated_at": "2027-01-02T05:30:00.000646Z",
  "date_local": "2027-01-02",
  "games": [
   {
@@ -307,48 +307,46 @@
     "code": "DAL"
    },
    "projection": {
-    "home_score": 117.1,
-    "away_score": 112.1
+    "home_score": 115.8,
+    "away_score": 112.2
    },
    "win_probability": {
-    "home": 0.6412,
-    "away": 0.3588
+    "home": 0.6014,
+    "away": 0.3986
    },
    "pick": {
     "market": "moneyline",
     "side": "home",
     "label": "Atlanta Hawks ML"
    },
-   "data_warning": null,
+   "data_warning": "Cooper Flagg está en duda (day-to-day)",
    "spread": {
-    "home": -5.0,
-    "away": 5.0
+    "home": -4.0,
+    "away": 4.0
    },
-   "total_points": 229.2,
+   "total_points": 228.1,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
-     -13.0,
-     23.0
+     -14.0,
+     21.0
     ],
     "total": [
-     203.0,
-     256.0
+     202.0,
+     254.0
     ]
    },
-   "game_warnings": [],
+   "game_warnings": [
+    "Cooper Flagg está en duda (day-to-day)",
+    "Daniel Gafford está en duda (day-to-day)",
+    "Caleb Martin está en duda (day-to-day)"
+   ],
    "warnings": [],
    "key_factors": [
     {
      "label": "Los 4 modelos",
      "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a ATL. Margen de ATL: jugadores +5.0, Elo +1.5, equipo +1.2, cuatro factores +0.9.",
-     "supports_pick": true
-    },
-    {
-     "label": "Rotación",
-     "favors": "home",
-     "detail": "Con los minutos proyectados, la rotación de ATL vale 1.2 puntos más por partido.",
+     "detail": "4 de 4 modelos ven ganar a ATL. Margen de ATL: jugadores +3.6, Elo +1.5, equipo +1.2, cuatro factores +0.9.",
      "supports_pick": true
     },
     {
@@ -366,7 +364,7 @@
     {
      "label": "Bajas de DAL",
      "favors": "home",
-     "detail": "Sin Cooper Flagg, Daniel Gafford, Kyrie Irving: DAL pierde 4.9 puntos.",
+     "detail": "Sin Kyrie Irving, Dereck Lively II, P.J. Washington: DAL pierde 3.5 puntos.",
      "supports_pick": true
     }
    ]
@@ -457,24 +455,24 @@
     "code": "UTAH"
    },
    "projection": {
-    "home_score": 120.9,
-    "away_score": 110.6
+    "home_score": 120.2,
+    "away_score": 110.5
    },
    "win_probability": {
-    "home": 0.7708,
-    "away": 0.2292
+    "home": 0.758,
+    "away": 0.242
    },
    "pick": {
     "market": "moneyline",
     "side": "home",
     "label": "Oklahoma City Thunder ML"
    },
-   "data_warning": null,
+   "data_warning": "Ace Bailey está en duda (day-to-day)",
    "spread": {
     "home": -10.0,
     "away": 10.0
    },
-   "total_points": 231.4,
+   "total_points": 230.6,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
@@ -482,23 +480,26 @@
      28.0
     ],
     "total": [
-     206.0,
-     257.0
+     205.0,
+     256.0
     ]
    },
-   "game_warnings": [],
+   "game_warnings": [
+    "Ace Bailey está en duda (day-to-day)",
+    "Jaxson Hayes está en duda (day-to-day)"
+   ],
    "warnings": [],
    "key_factors": [
     {
      "label": "Los 4 modelos",
      "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a OKC. Margen de OKC: jugadores +10.4, Elo +10.6, equipo +9.9, cuatro factores +11.9.",
+     "detail": "4 de 4 modelos ven ganar a OKC. Margen de OKC: jugadores +9.8, Elo +10.6, equipo +9.9, cuatro factores +11.9.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "home",
-     "detail": "Con los minutos proyectados, la rotación de OKC vale 6.7 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de OKC vale 6.0 puntos más por partido.",
      "supports_pick": true
     },
     {
@@ -516,7 +517,7 @@
     {
      "label": "Bajas de OKC",
      "favors": "away",
-     "detail": "Sin Chet Holmgren, Ajay Mitchell, Cason Wallace: OKC pierde 3.4 puntos.",
+     "detail": "Sin Chet Holmgren, Ajay Mitchell, Cason Wallace: OKC pierde 4.0 puntos.",
      "supports_pick": false
     }
    ]
@@ -678,12 +679,12 @@
     "code": "BOS"
    },
    "projection": {
-    "home_score": 109.3,
-    "away_score": 112.1
+    "home_score": 108.6,
+    "away_score": 112.4
    },
    "win_probability": {
-    "home": 0.4198,
-    "away": 0.5802
+    "home": 0.3908,
+    "away": 0.6092
    },
    "pick": {
     "market": "moneyline",
@@ -692,36 +693,38 @@
    },
    "data_warning": "Paul George está en duda (day-to-day)",
    "spread": {
-    "home": 3.0,
-    "away": -3.0
+    "home": 4.0,
+    "away": -4.0
    },
-   "total_points": 221.3,
+   "total_points": 221.1,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
-     -21.0,
-     15.0
+     -22.0,
+     14.0
     ],
     "total": [
      195.0,
-     248.0
+     247.0
     ]
    },
    "game_warnings": [
-    "Paul George está en duda (day-to-day)"
+    "Paul George está en duda (day-to-day)",
+    "Mitchell Robinson está en duda (day-to-day)",
+    "Jayson Tatum está en duda (day-to-day)"
    ],
    "warnings": [],
    "key_factors": [
     {
      "label": "Los 4 modelos",
      "favors": "away",
-     "detail": "4 de 4 modelos ven ganar a BOS. Margen de BOS: jugadores +2.9, Elo +6.1, equipo +5.9, cuatro factores +6.1.",
+     "detail": "4 de 4 modelos ven ganar a BOS. Margen de BOS: jugadores +3.9, Elo +6.1, equipo +5.9, cuatro factores +6.1.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "away",
-     "detail": "Con los minutos proyectados, la rotación de BOS vale 6.6 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de BOS vale 7.6 puntos más por partido.",
      "supports_pick": true
     },
     {
@@ -734,12 +737,6 @@
      "label": "Descanso",
      "favors": "home",
      "detail": "BOS juega su segundo partido en dos noches: 2.1 puntos.",
-     "supports_pick": false
-    },
-    {
-     "label": "Bajas de BOS",
-     "favors": "home",
-     "detail": "Sin Devin Carter, Mitchell Robinson, Jayson Tatum: BOS pierde 1.0 puntos.",
      "supports_pick": false
     }
    ]
