@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2027-01-01T23:40:00.000636Z",
+ "generated_at": "2027-01-02T00:00:00.000588Z",
  "date_local": "2027-01-01",
  "games": [
   {
@@ -249,12 +249,12 @@
     "code": "DAL"
    },
    "projection": {
-    "home_score": 116.9,
-    "away_score": 108.4
+    "home_score": 117.6,
+    "away_score": 107.9
    },
    "win_probability": {
-    "home": 0.7281,
-    "away": 0.2719
+    "home": 0.7574,
+    "away": 0.2426
    },
    "pick": {
     "market": "moneyline",
@@ -263,15 +263,15 @@
    },
    "data_warning": "Tari Eason está en duda (day-to-day)",
    "spread": {
-    "home": -9.0,
-    "away": 9.0
+    "home": -10.0,
+    "away": 10.0
    },
-   "total_points": 225.3,
+   "total_points": 225.4,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
-     -10.0,
-     26.0
+     -8.0,
+     28.0
     ],
     "total": [
      200.0,
@@ -281,7 +281,6 @@
    "game_warnings": [
     "Tari Eason está en duda (day-to-day)",
     "Marcus Smart está en duda (day-to-day)",
-    "Cooper Flagg está en duda (day-to-day)",
     "Daniel Gafford está en duda (day-to-day)",
     "Caleb Martin está en duda (day-to-day)"
    ],
@@ -290,13 +289,13 @@
     {
      "label": "Los 4 modelos",
      "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a HOU. Margen de HOU: jugadores +8.5, Elo +3.8, equipo +5.4, cuatro factores +4.9.",
+     "detail": "4 de 4 modelos ven ganar a HOU. Margen de HOU: jugadores +9.7, Elo +3.8, equipo +5.4, cuatro factores +4.9.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "home",
-     "detail": "Con los minutos proyectados, la rotación de HOU vale 6.9 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de HOU vale 8.1 puntos más por partido.",
      "supports_pick": true
     },
     {
@@ -308,7 +307,7 @@
     {
      "label": "Bajas de DAL",
      "favors": "home",
-     "detail": "Sin Kyrie Irving, Dereck Lively II, P.J. Washington: DAL pierde 5.2 puntos.",
+     "detail": "Sin Cooper Flagg, Kyrie Irving, Dereck Lively II: DAL pierde 6.4 puntos.",
      "supports_pick": true
     }
    ]
