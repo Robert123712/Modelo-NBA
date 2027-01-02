@@ -2,7 +2,7 @@
  "schema_version": "1.1",
  "sport": "NBA",
  "model_version": "nba-0.7.0",
- "generated_at": "2027-01-02T00:00:00.000588Z",
+ "generated_at": "2027-01-02T00:05:00.000563Z",
  "date_local": "2027-01-01",
  "games": [
   {
@@ -249,53 +249,50 @@
     "code": "DAL"
    },
    "projection": {
-    "home_score": 117.6,
-    "away_score": 107.9
+    "home_score": 118.5,
+    "away_score": 107.6
    },
    "win_probability": {
-    "home": 0.7574,
-    "away": 0.2426
+    "home": 0.7836,
+    "away": 0.2164
    },
    "pick": {
     "market": "moneyline",
     "side": "home",
     "label": "Houston Rockets ML"
    },
-   "data_warning": "Tari Eason está en duda (day-to-day)",
+   "data_warning": "Marcus Smart está en duda (day-to-day)",
    "spread": {
-    "home": -10.0,
-    "away": 10.0
+    "home": -11.0,
+    "away": 11.0
    },
-   "total_points": 225.4,
+   "total_points": 226.1,
    "season": 2027,
    "intervals_80": {
     "home_margin": [
-     -8.0,
-     28.0
+     -7.0,
+     29.0
     ],
     "total": [
-     200.0,
-     251.0
+     201.0,
+     252.0
     ]
    },
    "game_warnings": [
-    "Tari Eason está en duda (day-to-day)",
-    "Marcus Smart está en duda (day-to-day)",
-    "Daniel Gafford está en duda (day-to-day)",
-    "Caleb Martin está en duda (day-to-day)"
+    "Marcus Smart está en duda (day-to-day)"
    ],
    "warnings": [],
    "key_factors": [
     {
      "label": "Los 4 modelos",
      "favors": "home",
-     "detail": "4 de 4 modelos ven ganar a HOU. Margen de HOU: jugadores +9.7, Elo +3.8, equipo +5.4, cuatro factores +4.9.",
+     "detail": "4 de 4 modelos ven ganar a HOU. Margen de HOU: jugadores +10.9, Elo +3.8, equipo +5.4, cuatro factores +4.9.",
      "supports_pick": true
     },
     {
      "label": "Rotación",
      "favors": "home",
-     "detail": "Con los minutos proyectados, la rotación de HOU vale 8.1 puntos más por partido.",
+     "detail": "Con los minutos proyectados, la rotación de HOU vale 9.3 puntos más por partido.",
      "supports_pick": true
     },
     {
@@ -307,7 +304,7 @@
     {
      "label": "Bajas de DAL",
      "favors": "home",
-     "detail": "Sin Cooper Flagg, Kyrie Irving, Dereck Lively II: DAL pierde 6.4 puntos.",
+     "detail": "Sin Cooper Flagg, Daniel Gafford, Kyrie Irving: DAL pierde 7.6 puntos.",
      "supports_pick": true
     }
    ]
